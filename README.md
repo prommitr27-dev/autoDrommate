@@ -1,1 +1,30 @@
 # autoDrommate
+Conceptual Design — สร้างชุดเอกสารใหม่ 2026-11-10
+
+หุ่นยนต์กวาดฝุ่นแบบ Sweep-in โครง PETG Modular ขนาดกว้าง × ยาวรวมไม่เกิน 25 × 25 ซม. ใช้ Brio 4K สองตัว แปรงลูกกลิ้ง V-Shape ด้านหน้าเพียงชุดเดียว ไม่มีแปรงข้างวงกลม และแบตเตอรี่ LiPo 3S 2,200mAh
+
+![รูปคอนเซ็ปต์ล่าสุด](assets/concept_robot_sweep_in.png)
+
+รูปเป็นภาพแนวคิด ไม่ใช่แบบผลิต: ขนาดยาว 26–28 ซม. และข้อความ Li-ion ในรูปเป็นข้อมูลเก่า ให้ยึดข้อกำหนดในเอกสารแทน ความสูงและอุปกรณ์ภายในที่เหลือยังต้องยืนยัน
+
+## เอกสารหลัก
+- [AI Context](AI_CONTEXT.md)
+- [Project Log](PROJECT_LOG.md)
+- [Requirements](docs/REQUIREMENTS.md)
+- [Mechanical Design](docs/MECHANICAL_DESIGN.md)
+- [Hardware](docs/HARDWARE.md)
+- [Arena and Test Plan](docs/ARENA_AND_TEST_PLAN.md)
+- [Roadmap](docs/ROADMAP.md)
+- [Codex Handoff](CODEX_HANDOFF.md)
+- [Image provenance](assets/README.md)
+
+## งานส่งรายวิชา
+- [Proposal](course_deliverables/01_Proposal/README.md)
+- [Engineering Drawing](course_deliverables/02_Engineering_Drawing/README.md)
+- [Engineering Notebook](course_deliverables/03_Engineering_Notebook/README.md)
+- [Presentation File](course_deliverables/04_Presentation_File/README.md)
+- [Final Gantt Chart](course_deliverables/05_Final_Gantt_Chart/README.md)
+
+ทั้งหมดเป็นโครงร่าง ยังไม่มี CAD ที่ยืนยันว่าเสร็จ ผลทดสอบจริง หรือหลักฐานส่งงาน
+Repository เป้าหมาย: prommitr27-dev/autoDrommate เป็น Public ตามข้อมูลผู้ใช้
+ไม่รวมเอกสารต้นฉบับอาจารย์ ข้อมูลส่วนตัว หรือความลับ ชุดเอกสารนี้เตรียมสำหรับ GitHub ตามคำอนุญาตล่าสุดของผู้ใช้

@@ -1,0 +1,8 @@
+.env
+.env.*
+!.env.example
+private/
+instructor_originals/
+*.zip
+__pycache__/
+Thumbs.db
