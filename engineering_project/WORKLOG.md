@@ -71,3 +71,4 @@
 - Update 2026-11-13: buck 4 ตัว (Joo OK); ESP32 เสนอ Mini360 5 V
 - Update 2026-11-13: ESP32 = Mini360 5 V (Joo OK); ผังไฟและสัญญาณ v1 (05_POWER_WIRING.md) ฟิวส์ 10 A, XT60, E-stop ตัดราง servo+มอเตอร์, ตัวแบ่งแรงดัน 30k/10k, MOSFET แปรง (รอ Joo ยืนยัน)
 - Update 2026-11-13: Joo ต้องการตัดระบบ 2 ทาง -> ปุ่มกด + สวิตช์ MOSFET kill (ESP32 EN fail-safe + Pi GPIO)
+- Update 2026-11-13: Joo ยืนยัน MOSFET แปรง + ตัดระบบ 2 ทาง
