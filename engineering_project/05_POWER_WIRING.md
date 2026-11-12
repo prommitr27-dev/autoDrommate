@@ -60,3 +60,40 @@
 ## 5. เพิ่มจากที่คุยไว้ (Joo ยืนยันแล้ว 2026-11-13)
 - **MOSFET ขับมอเตอร์แปรง**: MDD3A มี 2 ช่องใช้กับล้อหมดแล้ว ตัวเก่าใช้สวิตช์ SMRS-1 เปิดปิดมือ ตัวใหม่ต้องให้ ESP32 สั่งเองเพราะวิ่งอัตโนมัติ → โมดูล MOSFET ทางเดียวเล็ก ๆ (แปรงหมุนทางเดียว)
 - ปุ่มหยุดฉุกเฉิน, ฟิวส์ 10 A, XT60, ตัวแบ่งแรงดัน (เป็นข้อเสนอเดิมใน R-S01, R-S04, R-F08)
+
+## 6. Recap วงจรเทียบแหล่งข้อมูลภายนอก (2026-11-13)
+ตรวจสเปกอุปกรณ์ทุกตัวในวงจรกับ datasheet/ร้าน/ฟอรัม แล้วแยกเป็น "จำเป็น" กับ "ลดได้" · ข้อที่ยังไม่ได้วัดติดป้าย [สมมติ]
+
+### 6.1 สิ่งที่พบจากแหล่งข้อมูล
+| อุปกรณ์ | สิ่งที่พบ | ผลต่อแบบเรา | แหล่ง |
+|---|---|---|---|
+| Pi 5 | ถ้าไม่ได้คุย USB-PD กับแหล่งจ่าย 5 A จะจำกัดกระแส USB รวมที่ 600 mA และไม่บูตจาก USB; MINI560 คุย PD ไม่ได้ | **ต้องตั้ง `usb_max_current_enable=1` ใน config.txt** ไม่งั้น Brio + LiDAR อาจไฟไม่พอ | [RPi white paper](https://pip-assets.raspberrypi.com/categories/685-app-notes-guides-whitepapers/documents/RP-009856-WP-1-USB%20Power%20delivery%20on%20Raspberry%20Pi%205.pdf), [Pimoroni forum](https://forums.pimoroni.com/t/psus-for-raspberry-pi-5/23351) |
+| Pi 5 | แหล่งจ่ายทางการเป็น 5.1 V ไม่ใช่ 5.0 V | MINI560 5.0 V + สายตก อาจขึ้นเตือนไฟตก → ใช้สายสั้น/หนา แล้ว **วัดแรงดันที่ขา Pi ตอนโหลดเต็ม** [สมมติ] | สเปกแหล่งจ่าย Pi 5 ทางการ |
+| MINI560 | 5 A คือค่าสูงสุด บางร้านบอกต่อเนื่อง ~3 A ถ้าไม่มีระบายความร้อน; ขา EN: HIGH/ลอย = ทำงาน, LOW = ปิด; Vin ต้องสูงกว่า Vout ≥ 2 V | ราง Pi และราง servo ออกแบบไว้ 5 A → **เกินพิกัดต่อเนื่อง ถ้าโหลดจริงสูงถึงนั้น** ต้องวัดกระแสจริง และให้มีลมผ่าน | [kunkune](https://kunkune.co.uk/?p=1247), [electropeak](https://electropeak.com/mini560-pro-dc-dc-step-down-regulator-power-supply-module-5a), [cirkitdesigner](https://docs.cirkitdesigner.com/component/0678b063-5b3a-4757-a375-2c9391baf2c7/mini560) |
+| MG996R | stall ~2.5 A ที่ 6 V (พีคถึง ~3 A), วิ่งปกติ 0.5-0.9 A | 2 ตัว stall พร้อมกัน 5 A = เกิน MINI560 ต่อเนื่อง แต่เกิดสั้นและไม่บ่อย; **ใส่ตัวเก็บประจุใกล้ servo** และจำกัดมุม/ความเร่งในเฟิร์มแวร์ | [TowerPro datasheet](https://courses.ece.cornell.edu/ece5990/ECE5725_Spring2020_Projects/May_15_Demo/Smart%20Lock/W_pp445_yl656/datasheet/MG996R_Tower-Pro.pdf), [components101](https://components101.com/node/467) |
+| XL4005 | 5 A, ~90% ที่ 12→5 V 5 A, มี thermal shutdown, ขา EN: HIGH/ลอย = ทำงาน | ใช้ ~5 A ช่วง stall → ถือ 5 A เป็นค่าพีค **ต้องมีลมผ่าน** | [datasheet](https://www.thierry-lequeu.fr/data/XL4005.pdf), [done.land](https://done.land/components/power/powersupplies/dc-dc-converters/buck/xl4005/) |
+| Cytron MDD3A | 3 A ต่อเนื่อง / 5 A พีค ต่อช่อง, 4-16 V, ไม่ต้องฮีตซิงก์; ไฟ 5 V ขาออกได้แค่ 200 mA; ขนาดบอร์ด ~84.5 x 62 mm | ผ่าน (stall 2 A); **บอร์ดใหญ่กว่าที่เดาไว้ใน layout v2 (45 x 40)** ต้องแก้ layout; ไฟ 5 V ของบอร์ดไม่พอเลี้ยง ESP32 + ToF | [datasheet](https://cdn.shopify.com/s/files/1/0176/3274/files/MDD3A_Datasheet.pdf), [botland](https://botland.com.pl/en/motor-drivers-modules/15819-cytron-mdd3a-dual-channel-16v-3a-motor-controller.html) |
+| Mini360 | 1.8 A ต่อเนื่อง / 3 A พีค (บางร้านแนะ ≤ 1.2 A), Vin 4.75-23 V, 17 x 11 mm | โหลด ESP32 < 0.5 A [สมมติ] → ผ่านสบาย | [robotshop](https://robotshop.com/products/mini-360-dc-dc-buck-converter), [components101](https://components101.com/modules/mini360-dc-dc-buck-converter-module) |
+
+### 6.2 จำเป็น (ตัดไม่ได้)
+1. ฟิวส์ 10 A + XT60 + สวิตช์หลัก KCD4 — กันไฟลัดวงจรจากแบต LiPo (เกณฑ์ความปลอดภัย)
+2. ปุ่มหยุดฉุกเฉินตัดไฟจริง (ไม่พึ่งโปรแกรม)
+3. ราง servo แยกจากราง Pi — servo stall ทำไฟตก ถ้าใช้รางเดียวกัน Pi จะรีบูต
+4. ตัวเก็บประจุ: 1000 µF ที่ราง servo, 100-470 µF ที่ ESP32 — กันไฟกระเพื่อมตอน servo/มอเตอร์ออกตัว
+5. ตัวแบ่งแรงดัน 30k/10k วัดแบต — กันแบต LiPo ต่ำเกิน 10.5 V (แบตเสีย)
+6. ตัดเส้น VBUS ของสาย USB Pi→ESP32 — กันไฟ 2 แหล่งชนกัน
+7. ตั้ง `usb_max_current_enable=1` บน Pi (ไม่มีค่าใช้จ่าย)
+8. Mini360 แยกให้ ESP32 — MDD3A จ่าย 5 V ได้แค่ 200 mA ไม่พอ
+9. ระบายความร้อนให้ XL4005 และ MINI560 ทั้ง 2 ตัว (ช่องลมในเปลือก R-F14)
+
+### 6.3 ลดได้ / ทางเลือก (รอ Joo ตัดสิน)
+| # | ข้อเสนอ | ได้อะไร | ข้อแลก |
+|---|---|---|---|
+| L1 | **ตัด MOSFET "kill" ตัวแยก แล้วใช้ขา EN ของ XL4005 และ MINI560 (servo) แทน** ใส่ตัวต้านทานดึง EN ลงกราวด์ → ปิดเป็นค่าเริ่มต้น ESP32 ต้องดึง HIGH ค้างไว้ถึงจะมีไฟ, Pi ดึง LOW ผ่านไดโอดได้ | ไม่ต้องซื้อ MOSFET ≥ 10 A, ไม่มีความร้อน 0.6 W, สายน้อยลง | ต้องเช็กว่าโมดูลที่ซื้อมีจุด EN ให้บัดกรี; ตัดแค่ "เอาต์พุต buck" ไม่ได้ตัดไฟเข้า (ปุ่มฉุกเฉินยังตัดไฟจริงอยู่) |
+| L2 | ตัดขาอ่านสถานะปุ่มฉุกเฉินเข้า ESP32 | ประหยัด 1 ขา 1 เส้น | ESP32 ไม่รู้ว่ากดปุ่ม (ต้องใช้วิธีอื่น เช่น วัดว่ามอเตอร์ไม่มีไฟ) |
+| L3 | จำนวน ToF ตามเคส (A = 2, B = 4) ไม่ต้องซื้อ 6 | ประหยัดเงินและขา XSHUT | ตัดสินหลังรู้ว่าใช้ LiDAR ได้ไหม |
+| L4 | ตัด Mini360 แล้วให้ ESP32 กินไฟ USB จาก Pi | ประหยัด 1 buck | Joo เลือกให้ ESP32 มีไฟแยกแล้ว (2026-11-13) จึงไม่เสนอให้เปลี่ยน แค่บันทึกไว้ |
+
+### 6.4 ต้องวัดของจริง
+- กระแสจริงของราง Pi (Pi + Brio + LiDAR) และราง servo — ถ้าเกิน ~3 A ต่อเนื่อง ต้องเปลี่ยน buck เป็นตัวที่ใหญ่ขึ้น
+- แรงดันที่ขา Pi ตอนโหลดเต็ม (ต้องไม่ขึ้นเตือนไฟตก)
