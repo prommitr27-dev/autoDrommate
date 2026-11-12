@@ -13,11 +13,11 @@
   },
   {
     "path": "PROJECT_LOG.md",
-    "sha256": "F158211C460D11AF1FAA4F8891F00EDD2D095959697C1C0E22C49FB54D65767C"
+    "sha256": "3AE0BA23643B8061951133E308A37B69E8482A2455AD98E3691E1174EE336E80"
   },
   {
     "path": "README.md",
-    "sha256": "8F936CDBA4AD51F783BEE60637F5A6E97A5A6A39E66DB233532F43573BF7A294"
+    "sha256": "2478DAED8801CC61F0C291D98877BF33DA4104E1BCBC15AD29F5223B70A19537"
   },
   {
     "path": "assets/README.md",
@@ -106,5 +106,29 @@
   {
     "path": "engineering_project/WORKLOG.md",
     "sha256": "DBFB4824CBA3242CFBC0021A7914F75B0759113891ACDA39A90119F7EE892CA2"
+  },
+  {
+    "path": "reference/old_robot/README.md",
+    "sha256": "BFE59B596D30F8C72AF0A2856C5E05B312720FB49823965718978307C5E2A463"
+  },
+  {
+    "path": "reference/old_robot/ocr/app_paddle_baseline.py",
+    "sha256": "D867A26CBFF5FE3B55669B57EE14221EEEAEA5CA83BEB8CCA426C9BEA627252B"
+  },
+  {
+    "path": "reference/old_robot/ocr/ocr_fix_read_four_digits.py",
+    "sha256": "D030F9B36803DAEFACD9B23C8084CA89051577B633A7E733C63DB08235031C3E"
+  },
+  {
+    "path": "reference/old_robot/power_schematic/DormMate_power_schematic_v3.pdf",
+    "sha256": "1394FB140EFC52797F640D6FD24E0AC8E5074E7A5475F44569B80D414918670A"
+  },
+  {
+    "path": "reference/old_robot/power_schematic/DormMate_power_schematic_v3.png",
+    "sha256": "F4AB8EE0F8B8317AAC254CF9163804BD2E4A26953E8DD9E45B63F8FE3961B825"
+  },
+  {
+    "path": "reference/old_robot/power_schematic/DormMate_power_schematic_v3.svg",
+    "sha256": "5AF42D9A118C690911CD7B0B2DD8259B2840B9603A39DE6BCC33F0B5A80A26B6"
   }
 ]

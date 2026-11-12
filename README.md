@@ -19,6 +19,7 @@ Conceptual Design — สร้างชุดเอกสารใหม่ 202
 - [Roadmap](docs/ROADMAP.md)
 - [Codex Handoff](CODEX_HANDOFF.md)
 - [Image provenance](assets/README.md)
+- [ของจากหุ่นตัวเก่าที่ใช้อ้างอิง (OCR, ผังไฟ)](reference/old_robot/README.md)
 
 ## งานส่งรายวิชา
 - [Proposal](course_deliverables/01_Proposal/README.md)
