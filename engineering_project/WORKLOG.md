@@ -69,3 +69,4 @@
 - Update 2026-11-13: รางมอเตอร์ = XL4005 6 V (Joo เลือก)
 - Update 2026-11-13: ESP32 มี buck แยก (Joo); ผังจัดวาง v2: เพลา y=110, Pan-Tilt หน้า, LiDAR เสาท้ายสูงสุด, buck x4
 - Update 2026-11-13: buck 4 ตัว (Joo OK); ESP32 เสนอ Mini360 5 V
+- Update 2026-11-13: ESP32 = Mini360 5 V (Joo OK); ผังไฟและสัญญาณ v1 (05_POWER_WIRING.md) ฟิวส์ 10 A, XT60, E-stop ตัดราง servo+มอเตอร์, ตัวแบ่งแรงดัน 30k/10k, MOSFET แปรง (รอ Joo ยืนยัน)

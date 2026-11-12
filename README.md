@@ -13,6 +13,7 @@ Conceptual Design — สร้างชุดเอกสารใหม่ 202
   - [03 คำนวณเวลากวาด](engineering_project/03_CALC_COVERAGE.md)
   - [ผังจัดวางอุปกรณ์ v2](engineering_project/layout/layout_draft_v2.png) · [v1](engineering_project/layout/layout_draft_v1.png)
   - [04 คำนวณ/เหตุผลเลือกอุปกรณ์](engineering_project/04_CALC_COMPONENTS.md)
+  - [05 ผังไฟและการเดินสาย](engineering_project/05_POWER_WIRING.md) · [ภาพ](engineering_project/wiring/power_signal_v1.png)
   - [00 Brief](engineering_project/00_BRIEF.md) · [01 Requirements](engineering_project/01_REQUIREMENTS.md) · [02 System options มี/ไม่มี LiDAR](engineering_project/02_SYSTEM_OPTIONS_LiDAR.md) · [State](engineering_project/PROJECT_STATE.md) · [Worklog](engineering_project/WORKLOG.md)
 - [AI Context](AI_CONTEXT.md)
 - [Project Log](PROJECT_LOG.md)
