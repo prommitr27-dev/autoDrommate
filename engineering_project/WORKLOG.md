@@ -1,0 +1,51 @@
+# WORKLOG
+
+## 2026-10-26 — G0 brief
+- Action: รับโจทย์หุ่นตัวใหม่จาก Joo และเขียน brief
+- Files: 00_BRIEF.md, PROJECT_STATE.md, WORKLOG.md
+- Evidence checked: ข้อความของ Joo ในแชท, CLAUDE.md ของ repo (รายการอุปกรณ์ตัวเก่า)
+- Decisions: ยังไม่มีการเลือกอุปกรณ์ (ตามกฎ G0)
+- Next: รอ Approve G0 แล้วทำ Requirements (G1)
+
+## 2026-10-26 — G0 brief อัปเดต
+- Action: ใส่คำตอบของ Joo (มิเตอร์น้ำ 2x2 cm, ขนาดหุ่นไม่จำกัด, ระยะเข้าใกล้ >=10 cm, กำหนดส่ง/rubric ยังไม่รู้)
+- Files: 00_BRIEF.md, WORKLOG.md
+- Next: รอ Approve G0
+
+## 2026-10-26 — G0 ยืนยันคำตอบ
+- Action: Joo ยืนยันระยะจอด >=10 cm และมิเตอร์น้ำเป็นตัวเลขพิมพ์
+- Files: 00_BRIEF.md, WORKLOG.md
+- Next: รอ Approve G0
+
+## 2026-10-26 — G0 approved, G1 draft
+- Action: Joo พิมพ์ Approve G0; เขียน Requirements draft
+- Files: 01_REQUIREMENTS.md, PROJECT_STATE.md, WORKLOG.md
+- Evidence checked: คำตอบของ Joo, CLAUDE.md ของ repo
+- Decisions: ค่าเป้าหมายที่มีป้าย (เสนอ) ยังไม่ยืนยัน
+- Next: รอ Approve G1 และคำตอบ Q1-Q4
+
+## 2026-10-26 — G1 rev 0.2 จากเอกสารกติกา
+- Action: Joo ส่งเอกสาร Mission Specs; เขียน Requirements ใหม่ตามกติกา และแก้ข้อมูลมิเตอร์น้ำใน brief
+- Files: source/Mission_Specs_271391.pdf, 01_REQUIREMENTS.md, 00_BRIEF.md, PROJECT_STATE.md, WORKLOG.md
+- Evidence checked: Mission Specs ทั้ง 9 หน้า
+- Next: รอคำตอบ Q1-Q5 และ Approve G1
+
+## 2026-10-26 — G1 rev 0.3
+- Action: ใส่คำตอบของ Joo (ส่งผลเข้า dashboard, จุดเริ่มโซนขวาล่าง, ไม่บังคับกลับ, หน้าปัดน้ำหันขึ้น, ค่าเป้าหมาย OK, ArUco ยังไม่รู้)
+- Files: 01_REQUIREMENTS.md, source/start_area_from_Joo.png, WORKLOG.md
+- Next: รอ Approve G1
+
+## 2026-11-13 — เทียบกับ repo autoDrommate
+- Action: Joo ยืนยัน โครงเปลี่ยนเป็น PETG (ต้องการความแข็งแรง), แบตใช้ LiPo 3S 2,200mAh ก้อนเดิม, จำนวนกล้อง (1 หรือ 2) จะคุยกันอีกครั้ง
+- Files: 00_BRIEF.md, 01_REQUIREMENTS.md (R-C03, R-C04), WORKLOG.md
+- Open: ขนาด 25 x 25 cm ใน autoDrommate มาจากไหน, จำนวนกล้อง
+- Update 2026-11-13: ขนาด 25 x 25 cm เป็นเป้าหมายออกแบบที่ Joo ตั้งเอง (ไม่ใช่กติกา) ใส่ใน R-C07 และ brief แล้ว ที่ยังเปิดคือจำนวนกล้อง
+- Update 2026-11-13: Joo เพิ่มปัญหาตัวเก่าข้อ 3 อุปกรณ์ภายในกระจาย สายไฟพันกัน -> brief ข้อ 3 และ R-F11 (Must)
+- Update 2026-11-13: Joo เพิ่มปัญหาตัวเก่าข้อ 4 แปรงเสียงดัง -> brief ข้อ 4 และ R-F12 (ค่า dB TBD)
+- Update 2026-11-13: Joo ต้องการออกแบบใหม่ทั้งหมด ถอดง่าย บำรุงรักษาง่าย สวยงามมีเปลือกปิด -> R-F13, R-F14
+- Update 2026-11-13: ขยะไม่บังคับครบ 30 ข้ามชิ้นที่เสี่ยงออกนอกสนาม (R-P02); เสียงดังมาจาก N20 (R-F12, brief)
+- Update 2026-11-13: กำแพงสูง 40 cm, มี LiDAR (รุ่นไม่รู้), จะซื้อ IMU, กติกา LiDAR ไม่รู้ -> ร่าง 02_SYSTEM_OPTIONS_LiDAR.md (เคส A มี / B ไม่มี LiDAR)
+
+## 2026-11-13 — ย้ายมา autoDrommate
+- Action: Joo สั่งย้ายงานหุ่นตัวใหม่มาที่ repo autoDrommate; ไม่ย้าย source/ (Mission Specs ต้นฉบับอาจารย์ + รูปสนาม) เพราะ repo นี้เป็น Public
+- Files: engineering_project/*

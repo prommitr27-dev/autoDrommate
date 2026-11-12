@@ -1,4 +1,5 @@
 # AI Context
+งานวางแผนหลัก (gate G0-G7) อยู่ใน engineering_project/ ถ้าขัดกับไฟล์ใน docs/ ให้ยึด engineering_project/01_REQUIREMENTS.md
 ## ข้อกำหนดยืนยันจากแชต
 - autoDrommate อยู่ในขั้น Conceptual Design
 - กว้าง × ยาวรวมไม่เกิน 25 × 25 ซม.
@@ -32,7 +33,7 @@ Raspberry Pi 5, ESP32 และ buck converter ปรากฏในภาพ �
 ตัวเลขขนาดยาว 26–28 ซม. และแบตเตอรี่ Li-ion ในรูปขัดกับข้อกำหนดล่าสุด ให้ยึดข้อความข้อกำหนดด้านบน
 
 ## ยังไม่ทราบ
-จำนวนกล้องและการใช้ LiDAR (ดู docs/SYSTEM_OPTIONS.md รอเลือก; กติกา LiDAR ยังไม่รู้) กำหนดส่ง น้ำหนัก ความสูง มอเตอร์ ล้อ controller ที่เลือกจริง และ internal layout เป็น TBD
+จำนวนกล้องและการใช้ LiDAR (ดู engineering_project/02_SYSTEM_OPTIONS_LiDAR.md รอเลือก; กติกา LiDAR ยังไม่รู้) กำหนดส่ง น้ำหนัก ความสูง มอเตอร์ ล้อ controller ที่เลือกจริง และ internal layout เป็น TBD
 
 แยกข้อกำหนด ข้อเสนอ และผลทดสอบ ห้ามสร้างผลทดสอบหรืออ้างว่า CAD เสร็จ
 ผู้ใช้อนุญาตให้อัปโหลดชุดนี้ขึ้น GitHub แล้ว แต่ห้ามเผยแพร่ต้นฉบับอาจารย์ ข้อมูลส่วนตัว หรือความลับลง Public repository

@@ -1,4 +1,7 @@
 # Project Log
+## V3.12 — 2026-11-13
+ย้ายงานวางแผน (brief, requirements, system options, state, worklog) จาก dormmate-robot branch engineering/meter-cleaner-robot มาไว้ที่ engineering_project/ ไม่รวมต้นฉบับกติกาของอาจารย์
+
 ## V3.11 — 2026-11-13
 เทียบกับ brief/requirements เดิมใน dormmate-robot (branch engineering/meter-cleaner-robot) แล้วผู้ใช้ยืนยัน: PETG เพื่อความแข็งแรง, แบตก้อนเดิม, 25 × 25 ซม. เป็นเป้าหมายที่ตั้งเอง, กติกาสนามเหมือนเดิม, เป้าหมายเก็บ 30 ชิ้นและอ่านมิเตอร์น้ำ/ไฟเอง, ปัญหาตัวเก่า 4 ข้อ (รวมแปรงเสียงดัง)
 แนวทางออกแบบ: ออกแบบใหม่ทั้งหมด ถอดง่าย บำรุงรักษาง่าย สวยงามมีเปลือกปิด

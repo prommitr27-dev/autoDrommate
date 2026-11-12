@@ -8,6 +8,8 @@ Conceptual Design — สร้างชุดเอกสารใหม่ 202
 รูปเป็นภาพแนวคิด ไม่ใช่แบบผลิต: ขนาดยาว 26–28 ซม. และข้อความ Li-ion ในรูปเป็นข้อมูลเก่า ให้ยึดข้อกำหนดในเอกสารแทน ความสูงและอุปกรณ์ภายในที่เหลือยังต้องยืนยัน
 
 ## เอกสารหลัก
+- [Engineering project (Brief, Requirements, System options, State, Worklog)](engineering_project/)
+  - [00 Brief](engineering_project/00_BRIEF.md) · [01 Requirements](engineering_project/01_REQUIREMENTS.md) · [02 System options มี/ไม่มี LiDAR](engineering_project/02_SYSTEM_OPTIONS_LiDAR.md) · [State](engineering_project/PROJECT_STATE.md) · [Worklog](engineering_project/WORKLOG.md)
 - [AI Context](AI_CONTEXT.md)
 - [Project Log](PROJECT_LOG.md)
 - [Requirements](docs/REQUIREMENTS.md)
@@ -15,7 +17,6 @@ Conceptual Design — สร้างชุดเอกสารใหม่ 202
 - [Hardware](docs/HARDWARE.md)
 - [Arena and Test Plan](docs/ARENA_AND_TEST_PLAN.md)
 - [Roadmap](docs/ROADMAP.md)
-- [System options: มี/ไม่มี LiDAR](docs/SYSTEM_OPTIONS.md)
 - [Codex Handoff](CODEX_HANDOFF.md)
 - [Image provenance](assets/README.md)
 
