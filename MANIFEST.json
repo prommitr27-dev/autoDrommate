@@ -105,11 +105,15 @@
   },
   {
     "path": "engineering_project/04_CALC_COMPONENTS.md",
-    "sha256": "8428C1660E8EC52D2AC9015A80482F1ACCB5AF2BCB5485F618D6F3B4E1426381"
+    "sha256": "C0C1949593576FCB7544298FFC65E0D5F1BAE30CAB669E02F368CC0B6B707963"
   },
   {
     "path": "engineering_project/05_POWER_WIRING.md",
-    "sha256": "0AE7B759DC108FCE4C55FBCAF52647A2175899A42C2FA6D8AE62ED579BC7BE94"
+    "sha256": "C949F058D91428A42850F6B099ADAC231DCE37E628BE28ED2ADAFD8826DF617A"
+  },
+  {
+    "path": "engineering_project/06_LAYOUT_V3_ANALYSIS.md",
+    "sha256": "D6E792842E5F14853B372610274EB73FC56F09338BBB837648B21A434C8B7A15"
   },
   {
     "path": "engineering_project/NEXT_STEPS.md",
@@ -117,11 +121,11 @@
   },
   {
     "path": "engineering_project/PROJECT_STATE.md",
-    "sha256": "4A4CCC07B7D2938EA521B658047132924CD5066E4E228494B1919EBA3FB2BF75"
+    "sha256": "0C1ED7F42CCB4B71CFD3C57BBCBC8F69EB20467F5D2A565D3872DC622984A43A"
   },
   {
     "path": "engineering_project/WORKLOG.md",
-    "sha256": "30E0B04A43068B548C7D6A8EF3515323044F0EFAC8FEF1F3B34808619519761E"
+    "sha256": "3A00582E0B14204ED4C209E165A987C51123D28B78519B72C2852CDE89D333CF"
   },
   {
     "path": "engineering_project/layout/layout_draft_v1.png",
@@ -140,6 +144,14 @@
     "sha256": "92DC65918BCBBC32ED5F1908BA5405ACC2519CE7BCF975F67554C073166C30B5"
   },
   {
+    "path": "engineering_project/layout/layout_draft_v3.png",
+    "sha256": "EFC4F5726EDD95B2E38E16AEA383F93CBA2FABC9A7536357040638AD70AF38C9"
+  },
+  {
+    "path": "engineering_project/layout/layout_draft_v3.svg",
+    "sha256": "F670C355723AE73F262DB2230217A9237FA139955A82D982E42EEF3460476D71"
+  },
+  {
     "path": "engineering_project/source/Mission_Specs_271391.pdf",
     "sha256": "7D0227C385DB036EA861BB82BA8346611DB0DB3EC3812BE535A25B2CFFC932AB"
   },
@@ -152,12 +164,48 @@
     "sha256": "71BBA5DF128B6CBF9C72B3E836808289E7122492E68BB392BF9E64C1F79DF79C"
   },
   {
+    "path": "engineering_project/tools/cg_v3.py",
+    "sha256": "0BC76C5C5A5FE1358E619C80F00B99370F636C2DF3869D1E5ED8DD948582DBE0"
+  },
+  {
+    "path": "engineering_project/tools/draw_layout_v3.py",
+    "sha256": "D3D702273B458A247C7F340B9A2C4A60798836D8822CD411CB82B27D75C1C2D9"
+  },
+  {
+    "path": "engineering_project/tools/draw_wiring_v2.py",
+    "sha256": "9170D608D71AED27924A7E45A4C06D06D86CDC0697C3FB2C267B2AEB39C26179"
+  },
+  {
+    "path": "engineering_project/tools/render.js",
+    "sha256": "EE6025E94A6CAB03A7B901B5B2C03E178C54B9CFBC4AD9DA2C292B1F3446F35C"
+  },
+  {
+    "path": "engineering_project/tools/svgkit.py",
+    "sha256": "05031BE99C1101E1C7BD5858B22D8338AB8620AC0C846509285E5FC7E9FCAC5A"
+  },
+  {
     "path": "engineering_project/wiring/power_signal_v1.png",
     "sha256": "1FD8187533C1F0B9C919B1C5C1829A19CD529BC32E44DBD62BA3D069BE5FBF27"
   },
   {
     "path": "engineering_project/wiring/power_signal_v1.svg",
     "sha256": "A0FB5AE0ED2DEA384B4B40DC0301F3CE7729CB6D56A455642907C95CE687DA15"
+  },
+  {
+    "path": "engineering_project/wiring/power_v2.png",
+    "sha256": "2D60EDF7F94D2DD3BB69224A1BCE2B6C63F99989B23C0D35A72DF7E043F66E39"
+  },
+  {
+    "path": "engineering_project/wiring/power_v2.svg",
+    "sha256": "02D1A1BCE75CB7F8BC68A9375BB94EB5A55C425D9FC805A7BC94FAEBA4EC5A97"
+  },
+  {
+    "path": "engineering_project/wiring/signal_v2.png",
+    "sha256": "7348495B0D87BB48851D94C1F2306E4316E9E7B0CC72C8C56562EBC33C1F36AE"
+  },
+  {
+    "path": "engineering_project/wiring/signal_v2.svg",
+    "sha256": "65C20FA16BB7FA78E33FF8B2C942EF01BBE767EC405F2D11866EE2446B23BF2B"
   },
   {
     "path": "reference/old_robot/README.md",

@@ -1,6 +1,6 @@
 # 05 — ผังไฟและการเดินสาย (ร่าง v1, 2026-11-13)
 
-ผัง: [wiring/power_signal_v1.png](wiring/power_signal_v1.png) · ป้าย [จริง]/[สเปก]/[สมมติ] ตาม 04
+ผัง: **v2 (ล่าสุด)** [wiring/power_v2.png](wiring/power_v2.png) + [wiring/signal_v2.png](wiring/signal_v2.png) วิเคราะห์ใน [06](06_LAYOUT_V3_ANALYSIS.md) · v1 เดิม [wiring/power_signal_v1.png](wiring/power_signal_v1.png) · ป้าย [จริง]/[สเปก]/[สมมติ] ตาม 04
 
 ## 1. รางไฟ
 | ราง | ตัวแปลง | ไปที่ | กระแสสูงสุดที่ออกแบบ | กระแสฝั่งแบต (η 0.9, 11.1 V) |
