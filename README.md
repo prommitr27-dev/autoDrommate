@@ -11,7 +11,7 @@ Conceptual Design — สร้างชุดเอกสารใหม่ 202
 - [Engineering project (Brief, Requirements, System options, State, Worklog)](engineering_project/)
   - [แผนงานที่ทำได้ก่อน](engineering_project/NEXT_STEPS.md)
   - [03 คำนวณเวลากวาด](engineering_project/03_CALC_COVERAGE.md)
-  - [ร่างผังจัดวางอุปกรณ์ v1](engineering_project/layout/layout_draft_v1.png)
+  - [ผังจัดวางอุปกรณ์ v2](engineering_project/layout/layout_draft_v2.png) · [v1](engineering_project/layout/layout_draft_v1.png)
   - [04 คำนวณ/เหตุผลเลือกอุปกรณ์](engineering_project/04_CALC_COMPONENTS.md)
   - [00 Brief](engineering_project/00_BRIEF.md) · [01 Requirements](engineering_project/01_REQUIREMENTS.md) · [02 System options มี/ไม่มี LiDAR](engineering_project/02_SYSTEM_OPTIONS_LiDAR.md) · [State](engineering_project/PROJECT_STATE.md) · [Worklog](engineering_project/WORKLOG.md)
 - [AI Context](AI_CONTEXT.md)

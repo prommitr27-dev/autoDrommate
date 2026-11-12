@@ -17,7 +17,7 @@
   },
   {
     "path": "README.md",
-    "sha256": "35F61E52906B407043897B86EAFE6D6578AA3D8624F3262C99C3F051C0769FB6"
+    "sha256": "F08AF406DB1B4B9CE31742AB0C06F5BE9643AFC25948D2D51FEF8256DE83A437"
   },
   {
     "path": "assets/README.md",
@@ -73,7 +73,7 @@
   },
   {
     "path": "docs/HARDWARE.md",
-    "sha256": "8C9A2F7F47AE48C8162F72B7FE30017D4952053E5085D21DA7B11334E36DAF1A"
+    "sha256": "8C6CFCDA242A50E2A250551F8B4B0915F77C20EEB3FF4712020F324C71367638"
   },
   {
     "path": "docs/MECHANICAL_DESIGN.md",
@@ -117,7 +117,7 @@
   },
   {
     "path": "engineering_project/WORKLOG.md",
-    "sha256": "890D70F06372B29108D552BFF51CA0D121A59AAAC0B4563C989F2D0FF316C230"
+    "sha256": "915F9DE822F95B639C90D47E847BB851EC80EEA382C088F17CBC49DA8E1F056B"
   },
   {
     "path": "engineering_project/layout/layout_draft_v1.png",
@@ -126,6 +126,14 @@
   {
     "path": "engineering_project/layout/layout_draft_v1.svg",
     "sha256": "90C934C6246B42047C5236F3C3201371AF50AA559F0CCBB333DF51C19E8713B7"
+  },
+  {
+    "path": "engineering_project/layout/layout_draft_v2.png",
+    "sha256": "D89AE6B1B1012E7965B249BD8835B19B39B00158B5A0D4A4B996E13CC45CF49F"
+  },
+  {
+    "path": "engineering_project/layout/layout_draft_v2.svg",
+    "sha256": "92DC65918BCBBC32ED5F1908BA5405ACC2519CE7BCF975F67554C073166C30B5"
   },
   {
     "path": "engineering_project/source/Mission_Specs_271391.pdf",
