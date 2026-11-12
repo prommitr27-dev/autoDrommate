@@ -15,6 +15,7 @@ Conceptual Design — สร้างชุดเอกสารใหม่ 202
 - [Hardware](docs/HARDWARE.md)
 - [Arena and Test Plan](docs/ARENA_AND_TEST_PLAN.md)
 - [Roadmap](docs/ROADMAP.md)
+- [System options: มี/ไม่มี LiDAR](docs/SYSTEM_OPTIONS.md)
 - [Codex Handoff](CODEX_HANDOFF.md)
 - [Image provenance](assets/README.md)
 
