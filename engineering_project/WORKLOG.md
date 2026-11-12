@@ -60,3 +60,4 @@
 - Update 2026-11-13: driver เสนอ Cytron MDD3A; Joo เลือกราง 6 V แยกด้วย buck สำหรับมอเตอร์ล้อ+แปรง
 - Update 2026-11-13: servo ใช้ MINI560 5 V 5 A แยกอีกตัว (ลองก่อน)
 - Update 2026-11-13: IMU ยังไม่ซื้อ เว้นที่ยึด + ขั้วต่อ I2C ไว้ (Joo)
+- Update 2026-11-13: ToF = VL53L0X (Joo OK); Joo ตั้งกฎ: ทุกอุปกรณ์/ทุกขั้นต้องมีการคำนวณ -> เริ่ม 04_CALC_COMPONENTS.md
