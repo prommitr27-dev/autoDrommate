@@ -59,3 +59,4 @@
 - Update 2026-11-13: Joo ยืนยันว่า servo กระตุกตอนสายกล้องรั้ง -> R-F17 + แนวทางกลไก Pan-Tilt ใน docs/MECHANICAL_DESIGN.md
 - Update 2026-11-13: driver เสนอ Cytron MDD3A; Joo เลือกราง 6 V แยกด้วย buck สำหรับมอเตอร์ล้อ+แปรง
 - Update 2026-11-13: servo ใช้ MINI560 5 V 5 A แยกอีกตัว (ลองก่อน)
+- Update 2026-11-13: IMU ยังไม่ซื้อ เว้นที่ยึด + ขั้วต่อ I2C ไว้ (Joo)
