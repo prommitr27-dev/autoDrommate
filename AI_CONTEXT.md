@@ -36,4 +36,4 @@ Raspberry Pi 5, ESP32 และ buck converter ปรากฏในภาพ �
 จำนวนกล้องและการใช้ LiDAR (ดู engineering_project/02_SYSTEM_OPTIONS_LiDAR.md รอเลือก; กติกา LiDAR ยังไม่รู้) กำหนดส่ง น้ำหนัก ความสูง มอเตอร์ ล้อ controller ที่เลือกจริง และ internal layout เป็น TBD
 
 แยกข้อกำหนด ข้อเสนอ และผลทดสอบ ห้ามสร้างผลทดสอบหรืออ้างว่า CAD เสร็จ
-ผู้ใช้อนุญาตให้อัปโหลดชุดนี้ขึ้น GitHub แล้ว แต่ห้ามเผยแพร่ต้นฉบับอาจารย์ ข้อมูลส่วนตัว หรือความลับลง Public repository
+Repository เป็น Private ตั้งแต่ 2026-11-13 ต้นฉบับกติกาอยู่ที่ engineering_project/source/ ห้ามใส่ token หรือรหัสผ่าน

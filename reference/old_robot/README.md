@@ -8,6 +8,6 @@
 | `ocr/ocr_fix_read_four_digits.py` | ส่วนแก้การอ่านเลข 4 หลัก | ใช้ต่อร่วมกับไฟล์บน |
 | `power_schematic/` | ผังไฟเลี้ยงหุ่นตัวเก่า v3 | อ้างอิงตอนออกแบบผังไฟใหม่ (ตัวใหม่จะเปลี่ยน XL4015 และ L298N เป็นรุ่นเล็กลง) |
 
-โค้ด OCR อ่าน token และที่อยู่เครื่อง PC จาก environment variable (`ROBOT_PI_TOKEN`, `DORMMATE_PC_HOST`) ไม่มีความลับในไฟล์ ห้ามใส่ token ลง repo นี้เพราะเป็น Public
+โค้ด OCR อ่าน token และที่อยู่เครื่อง PC จาก environment variable (`ROBOT_PI_TOKEN`, `DORMMATE_PC_HOST`) ไม่มีความลับในไฟล์ ห้ามใส่ token ลง repo
 
-ที่ไม่ได้ย้าย: ต้นฉบับกติกาของอาจารย์ (Mission Specs), รูปสนาม, ไฟล์ CAD/drawing/notebook/สไลด์ของหุ่นตัวเก่า (ไม่ใช้กับตัวใหม่ และบางไฟล์มีรหัสนักศึกษา)
+ที่ไม่ได้ย้าย: ไฟล์ CAD/drawing/notebook/สไลด์ของหุ่นตัวเก่า (ไม่ใช้กับตัวใหม่ และบางไฟล์มีรหัสนักศึกษา)

@@ -29,5 +29,4 @@ Conceptual Design — สร้างชุดเอกสารใหม่ 202
 - [Final Gantt Chart](course_deliverables/05_Final_Gantt_Chart/README.md)
 
 ทั้งหมดเป็นโครงร่าง ยังไม่มี CAD ที่ยืนยันว่าเสร็จ ผลทดสอบจริง หรือหลักฐานส่งงาน
-Repository เป้าหมาย: prommitr27-dev/autoDrommate เป็น Public ตามข้อมูลผู้ใช้
-ไม่รวมเอกสารต้นฉบับอาจารย์ ข้อมูลส่วนตัว หรือความลับ ชุดเอกสารนี้เตรียมสำหรับ GitHub ตามคำอนุญาตล่าสุดของผู้ใช้
+Repository: prommitr27-dev/autoDrommate เป็น **Private** (เปลี่ยน 2026-11-13) ต้นฉบับกติกาอยู่ที่ engineering_project/source/ ห้ามใส่ token หรือรหัสผ่าน

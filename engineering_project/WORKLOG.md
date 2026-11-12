@@ -49,3 +49,4 @@
 ## 2026-11-13 — ย้ายมา autoDrommate
 - Action: Joo สั่งย้ายงานหุ่นตัวใหม่มาที่ repo autoDrommate; ไม่ย้าย source/ (Mission Specs ต้นฉบับอาจารย์ + รูปสนาม) เพราะ repo นี้เป็น Public
 - Files: engineering_project/*
+- Update 2026-11-13: Joo เปลี่ยน repo เป็น Private (ตรวจแล้ว) แล้วย้าย source/ (Mission Specs + รูปจุดเริ่ม) มาด้วย

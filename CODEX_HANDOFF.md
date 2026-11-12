@@ -8,4 +8,4 @@ Repository เป้าหมาย: https://github.com/prommitr27-dev/autoDromm
 5. ตรวจ Markdown และไฟล์ก่อนเสนอการเปลี่ยนแปลง
 6. สรุปเพื่อทบทวน ผู้ใช้อนุญาตให้ commit และ push ชุดเอกสารนี้แล้ว
 
-Repository เป็น Public ตามข้อมูลผู้ใช้ ไม่เพิ่มต้นฉบับอาจารย์ ข้อมูลส่วนตัว ความลับ หรือ token
+Repository เป็น Private (2026-11-13) ไม่เพิ่ม token หรือรหัสผ่าน
