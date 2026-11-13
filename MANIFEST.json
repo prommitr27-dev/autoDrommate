@@ -129,7 +129,7 @@
   },
   {
     "path": "engineering_project/WORKLOG.md",
-    "sha256": "C7E5263E1824403004B3ABF7ED9730519F0F9D76D2488830E9CAA9D251DE4E33"
+    "sha256": "EB0DFC5CFC28FFFF79DCDAF5C25F5D25ED7BE212D193653C6F71056663BE790F"
   },
   {
     "path": "engineering_project/layout/layout_draft_v1.png",
@@ -157,11 +157,11 @@
   },
   {
     "path": "engineering_project/print/print_split_v1.png",
-    "sha256": "E55F56EDBB65BCE042BA25BE4EE77E01A9B6F8BEC4AE990F5C6C7C9B302DE072"
+    "sha256": "4E968015C441F5524557DADD7FBE9E1F7DD3CE46546AF61F261508D82C477065"
   },
   {
     "path": "engineering_project/print/print_split_v1.svg",
-    "sha256": "3E3699E89C769F44B9148407C96DD55F0E99A3EEC89DD50B5DEFC750098C4D56"
+    "sha256": "2EAD216209B01F9F33F066B062905C600E4E64BE834867198E5E2E116F04E7B0"
   },
   {
     "path": "engineering_project/source/Mission_Specs_271391.pdf",
@@ -177,7 +177,7 @@
   },
   {
     "path": "engineering_project/tools/calc_joints.py",
-    "sha256": "670AB4DA8D28032327FDCC4B5F23DA1FEEA0B4FEC9F1A053B7C31C10E0A48916"
+    "sha256": "7FA22F0FBF94E67D1B17189ACCC411A678F68A43ACA6124E946B54C8BCB1CDE0"
   },
   {
     "path": "engineering_project/tools/cg_v3.py",
@@ -189,7 +189,7 @@
   },
   {
     "path": "engineering_project/tools/draw_print_split_v1.py",
-    "sha256": "DF51101C03EDA699B1D8A037C5C19972B1837A46CA747DCCA0345FB0270A1A88"
+    "sha256": "1008B8513453445BC13E7B445628C60B34BDC5C4C10C6DF2F0863CC6358512C6"
   },
   {
     "path": "engineering_project/tools/draw_wiring_v2.py",
