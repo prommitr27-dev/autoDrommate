@@ -1,0 +1,10 @@
+{
+	"autodeskProduct":	"Fusion360",
+	"type":	"script",
+	"author":	"",
+	"description":	{
+		"":	"autoDrommate: Raspberry Pi 5 mounting holes on Deck_Rear + dummy board"
+	},
+	"supportedOS":	"windows|mac",
+	"editEnabled":	true
+}
