@@ -29,7 +29,7 @@
   },
   {
     "path": "cad/README.md",
-    "sha256": "5727BDF0D74A6CD3162525BA00F381D243365593DA61AEC26945FFDA7AF49117"
+    "sha256": "885EF2002AD0AA8DEA17AC37B7407CECEC7FCC7B568D65D1259546FABC529251"
   },
   {
     "path": "cad/fusion_scripts/BuildFloorV1/BuildFloorV1.manifest",
@@ -38,6 +38,14 @@
   {
     "path": "cad/fusion_scripts/BuildFloorV1/BuildFloorV1.py",
     "sha256": "F0D6341A023C206AD6BEC5833E4A5036E5C51806939EA0794E87361E28C98F66"
+  },
+  {
+    "path": "cad/fusion_scripts/BuildMotorBracketV1/BuildMotorBracketV1.manifest",
+    "sha256": "9F969C7CB3C98A71F20C2A25F39F4E491BBC7F5F6C0E9A9EABF813A7778D24ED"
+  },
+  {
+    "path": "cad/fusion_scripts/BuildMotorBracketV1/BuildMotorBracketV1.py",
+    "sha256": "65FAE741117DC3AC502B8D6528ADF8B771ECBF15726B586181B37939307684BA"
   },
   {
     "path": "cad/fusion_scripts/BuildUpperDeckV1/BuildUpperDeckV1.manifest",
@@ -149,7 +157,7 @@
   },
   {
     "path": "engineering_project/WORKLOG.md",
-    "sha256": "45508FF760EA27D2503E1E191A713A9020C892EB11ACC14B5A1F9B377E2ACD2C"
+    "sha256": "4D5EFDD8FDFE2876702F5EC5987C4D5ADCE33D0DB76BA2AC8F4536B830CC5BE4"
   },
   {
     "path": "engineering_project/layout/layout_draft_v1.png",

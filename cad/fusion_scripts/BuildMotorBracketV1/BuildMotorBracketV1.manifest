@@ -1,0 +1,10 @@
+{
+	"autodeskProduct":	"Fusion360",
+	"type":	"script",
+	"author":	"",
+	"description":	{
+		"":	"autoDrommate: 25GA motor L-bracket x2 from drawing, placed in floor pockets"
+	},
+	"supportedOS":	"windows|mac",
+	"editEnabled":	true
+}
