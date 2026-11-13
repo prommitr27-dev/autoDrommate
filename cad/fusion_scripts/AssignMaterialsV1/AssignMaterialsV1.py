@@ -1,0 +1,133 @@
+# autoDrommate — ใส่วัสดุ/มวลให้ทุกชิ้นใน "autoDrommate chassis v1" แล้วรายงานมวล + จุดศูนย์ถ่วง (CG)
+# ชิ้นพิมพ์: PETG ความหนาแน่น 1.27 g/cm³ [สเปก PETG ทั่วไป] (คิดแบบทึบ 100 %; มวลจริงตาม infill ให้ดูจาก slicer)
+# ชิ้นซื้อ/ชิ้นจำลอง: ตั้งความหนาแน่นให้มวลรวมเท่ามวลเป้าหมาย (ชิ้นจำลองไม่ได้กลวงเหมือนของจริง)
+# มวลเป้าหมายมาจาก 04 หัวข้อ 1b / cg_v3.py; ป้าย [จริง]/[สเปก]/[สมมติ] — ชั่งของจริงแล้วแก้ตาราง TARGET
+import os
+import traceback
+import adsk.core
+import adsk.fusion
+
+PETG = ('PETG (autoDrommate)', 1.27)       # g/cm³ [สเปก]
+BRASS = ('Brass (autoDrommate)', 8.50)     # g/cm³ [สเปก] เสา M3x40
+PRINTED_BODIES = ['Floor_A', 'Floor_B', 'Deck_Front', 'Deck_Rear']
+# (คำขึ้นต้นชื่อ component, มวลเป้าหมายต่อ 1 ชิ้น g, ป้าย)
+TARGET = [
+    ('LiPo_3S_2200', 175.0, 'สเปก'),
+    ('Caster_CY-15A', 25.0, 'สมมติ'),
+    ('Motor_Bracket', 15.0, 'สเปก ร้าน'),
+    ('Motor_25GA370', 95.0, 'สเปก'),
+    ('Wheel', 35.0, 'สเปก'),
+]
+STANDOFF_PREFIX = 'Standoffs_M3x40'
+
+
+def run(context):
+    ui = None
+    try:
+        app = adsk.core.Application.get()
+        ui = app.userInterface
+        design = adsk.fusion.Design.cast(app.activeProduct)
+        root = design.rootComponent
+        ACC = adsk.fusion.CalculationAccuracy.HighCalculationAccuracy
+
+        base = None
+        for i in range(app.materialLibraries.count):
+            lib = app.materialLibraries.item(i)
+            for j in range(lib.materials.count):
+                m = lib.materials.item(j)
+                if 'ABS' in m.name and 'Plastic' in m.name:
+                    base = m
+                    break
+            if base:
+                break
+        if base is None:
+            raise RuntimeError('ไม่พบวัสดุตั้งต้น (ABS Plastic) ในคลังวัสดุ')
+
+        def density_prop(mat):
+            for k in range(mat.materialProperties.count):
+                p = mat.materialProperties.item(k)
+                if 'density' in (p.id + p.name).lower():
+                    return p
+            raise RuntimeError('วัสดุ %s ไม่มีค่า Density' % mat.name)
+
+        def get_mat(name):
+            m = design.materials.itemByName(name)
+            if m is None:
+                m = design.materials.addByCopy(base, name)
+            return m
+
+        def set_density(mat, bodies, g_cm3):
+            # หน่วยภายใน API ไม่แน่นอน → ตั้งค่า แล้ววัดกลับจากมวล/ปริมาตรจริง แล้วปรับตามสัดส่วนจนตรง
+            p = density_prop(mat)
+            p.value = g_cm3 / 1000.0          # เดา kg/cm³ ก่อน
+            for b in bodies:
+                b.material = mat
+            for _ in range(3):
+                mass_g = sum(b.physicalProperties.mass for b in bodies) * 1000.0
+                vol = sum(b.physicalProperties.volume for b in bodies)
+                if vol <= 0 or mass_g <= 0:
+                    break
+                got = mass_g / vol
+                if abs(got - g_cm3) / g_cm3 < 0.001:
+                    break
+                p.value = p.value * g_cm3 / got
+            return sum(b.physicalProperties.mass for b in bodies) * 1000.0
+
+        rows = []
+        # 1) ชิ้นพิมพ์ PETG
+        pb = []
+        for occ in root.allOccurrences:
+            for n in PRINTED_BODIES:
+                b = occ.component.bRepBodies.itemByName(n)
+                if b:
+                    pb.append(b)
+        if pb:
+            set_density(get_mat(PETG[0]), pb, PETG[1])
+            for b in pb:
+                rows.append((b.name, b.physicalProperties.mass * 1000.0, 'PETG 1.27 ทึบ [สเปก]'))
+
+        # 2) ชิ้นซื้อ/จำลอง: ตั้งตามมวลเป้าหมาย (แต่ละชิ้นได้วัสดุของตัวเอง เพราะปริมาตรต่างกัน)
+        done = set()
+        for occ in root.allOccurrences:
+            cn = occ.component.name
+            for (pre, mass, tag) in TARGET:
+                if cn.startswith(pre) and occ.fullPathName not in done:
+                    bodies = [occ.component.bRepBodies.item(i) for i in range(occ.component.bRepBodies.count)]
+                    if not bodies:
+                        continue
+                    vol = sum(b.physicalProperties.volume for b in bodies)
+                    mat = get_mat('mass %s %.0fg' % (pre, mass))
+                    got = set_density(mat, bodies, mass / vol)
+                    rows.append((cn, got, '%.0f g [%s]' % (mass, tag)))
+                    done.add(occ.fullPathName)
+            if cn.startswith(STANDOFF_PREFIX):
+                bodies = [occ.component.bRepBodies.item(i) for i in range(occ.component.bRepBodies.count)]
+                got = set_density(get_mat(BRASS[0]), bodies, BRASS[1])
+                rows.append((cn, got, 'ทองเหลือง 8.5 [สเปก]'))
+
+        # 3) ชิ้นที่ไม่ได้ใส่วัสดุ (ใช้ค่าเดิมของ Fusion) → แจ้งให้ตรวจ
+        named = set(r[0] for r in rows)
+        other = []
+        for occ in root.allOccurrences:
+            c = occ.component
+            for i in range(c.bRepBodies.count):
+                b = c.bRepBodies.item(i)
+                if c.name not in named and b.name not in named:
+                    other.append((c.name + ' / ' + b.name, b.physicalProperties.mass * 1000.0, 'ยังไม่ใส่: ' + (b.material.name if b.material else '-')))
+
+        pp = root.getPhysicalProperties(ACC)
+        cg = pp.centerOfMass
+        total = pp.mass * 1000.0
+        lines = ['ชิ้น | มวล g | ที่มา']
+        lines += ['%s | %.1f | %s' % r for r in rows + other]
+        lines.append('รวมทั้งแบบ | %.1f g' % total)
+        lines.append('CG: x = %.1f mm (กลาง 125), ห่างหน้า = %.1f mm (แกนล้อ 110), z = %.1f mm เหนือใต้พื้น' % (cg.x * 10, -cg.y * 10, cg.z * 10))
+        lines.append('หมายเหตุ: ยังไม่มี Pi, Brio, Pan-Tilt, แปรง, ถัง, MDD3A, buck, ESP32, สาย, พัดลม, เปลือก ในแบบ → CG นี้ยังไม่ใช่ CG ทั้งหุ่น')
+        out = os.path.join(os.path.dirname(os.path.realpath(__file__)), 'mass_report.txt')
+        with open(out, 'w', encoding='utf-8') as f:
+            f.write('\n'.join(lines) + '\n')
+        if not globals().get('BRIDGE'):
+            ui.messageBox('\n'.join(lines[-3:]) + '\n\nรายละเอียด: ' + out)
+    except Exception:
+        if ui:
+            ui.messageBox('ผิดพลาด:\n{}'.format(traceback.format_exc()))

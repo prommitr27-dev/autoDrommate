@@ -56,6 +56,14 @@
     "sha256": "B9EE2830E7EBEBF14B45615378B717EC6A5142DDAB5D596787DC9D6C50604133"
   },
   {
+    "path": "cad/fusion_scripts/AssignMaterialsV1/AssignMaterialsV1.manifest",
+    "sha256": "D8BFADE5ACF27BA63C9A462B537BDD4C1D3757D318CA7C0C54024F15FF291A28"
+  },
+  {
+    "path": "cad/fusion_scripts/AssignMaterialsV1/AssignMaterialsV1.py",
+    "sha256": "5B8D7C6308599D3A9D8E95A45680093101278556C0C4FE9E340FCF22CCE4B197"
+  },
+  {
     "path": "cad/fusion_scripts/BuildFloorV1/BuildFloorV1.manifest",
     "sha256": "6E4B47F0AF8B13313CBBC7777236ED289307CC3A900EB1C96EC4EC01AAC6DDEB"
   },

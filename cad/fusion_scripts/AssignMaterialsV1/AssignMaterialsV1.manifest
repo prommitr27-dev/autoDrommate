@@ -1,0 +1,10 @@
+{
+	"autodeskProduct":	"Fusion360",
+	"type":	"script",
+	"author":	"",
+	"description":	{
+		"":	"autoDrommate: assign materials and target masses, report mass + CG"
+	},
+	"supportedOS":	"windows|mac",
+	"editEnabled":	true
+}
