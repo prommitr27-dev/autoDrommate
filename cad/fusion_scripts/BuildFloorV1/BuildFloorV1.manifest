@@ -1,0 +1,10 @@
+{
+	"autodeskProduct":	"Fusion360",
+	"type":	"script",
+	"author":	"",
+	"description":	{
+		"":	"autoDrommate: floor plates A/B v1 with lap joint (engineering_project/07)"
+	},
+	"supportedOS":	"windows|mac",
+	"editEnabled":	true
+}
