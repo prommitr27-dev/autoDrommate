@@ -1,0 +1,10 @@
+{
+	"autodeskProduct":	"Fusion360",
+	"type":	"script",
+	"author":	"",
+	"description":	{
+		"":	"autoDrommate: M3 holes 3.4 to 3.2 in the existing chassis"
+	},
+	"supportedOS":	"windows|mac",
+	"editEnabled":	true
+}

@@ -6,7 +6,7 @@ import adsk.fusion
 
 POSTS = [(32, 60), (218, 60), (45, 150), (205, 150), (45, 235), (205, 235)]  # (x, ระยะจากหน้า) mm
 FLOOR_T, DECK_Z, DECK_T = 5.0, 45.0, 4.0
-BOLT_D, CSK_D, CSK_DEPTH, POST_AF = 3.4, 6.3, 1.5, 5.5
+BOLT_D, CSK_D, CSK_DEPTH, POST_AF = 3.2, 6.3, 1.5, 5.5
 
 
 def run(context):

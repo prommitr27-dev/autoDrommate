@@ -35,7 +35,7 @@ def run(context):
             if up.itemByName(n) is None:
                 up.add(n, adsk.core.ValueInput.createByString(v), 'mm', c)
         if up.itemByName('bolt_d') is None:
-            up.add('bolt_d', adsk.core.ValueInput.createByString('3.4 mm'), 'mm', 'รูน็อต M3')
+            up.add('bolt_d', adsk.core.ValueInput.createByString('3.2 mm'), 'mm', 'รูน็อต M3 (Joo ใช้ประจำ 3.1-3.2)')
         if up.itemByName('dowel_d') is None:
             up.add('dowel_d', adsk.core.ValueInput.createByString('3.1 mm'), 'mm', 'รูหมุด 3 mm [สมมติ]')
 
