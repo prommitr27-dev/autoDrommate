@@ -68,8 +68,8 @@ def run(context):
             for _ in range(3):
                 mass_g = sum(b.physicalProperties.mass for b in bodies) * 1000.0
                 vol = sum(b.physicalProperties.volume for b in bodies)
-                if vol <= 0 or mass_g <= 0:
-                    break
+                if vol <= 0 or mass_g <= 1e-6:
+                    raise RuntimeError('ใส่วัสดุแล้วมวลอ่านกลับได้ 0 (%s)' % mat.name)
                 got = mass_g / vol
                 if abs(got - g_cm3) / g_cm3 < 0.001:
                     break
@@ -125,51 +125,75 @@ def run(context):
 
         adjust = []   # (มวลจริงในแบบ, CG, มวลเป้าหมาย, CG) สำหรับชิ้นที่ใส่วัสดุไม่ได้ (เช่น linked component)
 
-        handled = set()      # ชื่อ component ที่ใส่วัสดุแล้ว (รวมชิ้นย่อย)
-        matched_paths = []
-        for occ in root.allOccurrences:
-            cn = occ.component.name
-            if any(occ.fullPathName.startswith(mp + '+') for mp in matched_paths):
-                continue
-            for (pre, mass, tag) in TARGET:
-                if cn.startswith(pre):
-                    matched_paths.append(occ.fullPathName)
-                    bodies = bodies_of(occ)
-                    vol = sum(b.physicalProperties.volume for b in bodies)
-                    if vol <= 0:
-                        rows.append((cn, 0.0, 'ไม่มีเนื้อ!'))
-                        break
-                    try:
-                        natives = [bb.nativeObject or bb for bb in bodies]
-                        mat = get_mat('mass %s %.0fg' % (pre, mass))
-                        got = set_density(mat, natives, mass / vol)
-                        rows.append((cn, got, '%.0f g [%s] (%d body)' % (mass, tag, len(bodies))))
-                    except Exception:
-                        m0, c0 = mass_cg(bodies)
-                        v0, cv = vol_centroid(bodies)
-                        adjust.append((m0, c0, mass, cv))
-                        rows.append((cn, mass, '%.0f g [%s] ใส่วัสดุไม่ได้ (linked?) → คิดมวลเป้าหมายที่ centroid แทน %.1f g ในแบบ' % (mass, tag, m0)))
-                    handled.add(cn)
-                    for ch in occ.component.allOccurrences:
-                        if not is_sep(ch.component.name):
-                            handled.add(ch.component.name)
-                    break
-            if cn.startswith(STANDOFF_PREFIX):
-                bodies = [occ.component.bRepBodies.item(i) for i in range(occ.component.bRepBodies.count)]
-                got = set_density(get_mat(BRASS[0]), bodies, BRASS[1])
-                rows.append((cn, got, 'ทองเหลือง 8.5 [สเปก]'))
-                handled.add(cn)
-        sep_done = set()
+        def is_linked(o):
+            while o is not None:
+                try:
+                    if o.isReferencedComponent:
+                        return True
+                except Exception:
+                    pass
+                o = o.assemblyContext
+            return False
+
+        claimed = set()      # entityToken ของ body ที่นับแล้ว → นับแต่ละชิ้นครั้งเดียว
+        handled = set()      # ชื่อ component ที่จัดการแล้ว
+
+        def fresh(bodies):
+            out = [bb for bb in bodies if bb.entityToken not in claimed]
+            for bb in out:
+                claimed.add(bb.entityToken)
+            return out
+
+        def apply(name, bodies, mat_name, target_g, tag):
+            # target_g = มวลเป้าหมายรวมของ bodies; ชิ้น linked ไม่แตะวัสดุ → คิดมวลเป้าหมายที่ centroid แทน
+            vol = sum(bb.physicalProperties.volume for bb in bodies)
+            if vol <= 0:
+                rows.append((name, 0.0, 'ไม่มีเนื้อ!'))
+                return
+            linked = any(is_linked(bb.assemblyContext) for bb in bodies)
+            if not linked:
+                try:
+                    natives = [bb.nativeObject or bb for bb in bodies]
+                    got = set_density(get_mat(mat_name), natives, target_g / vol)
+                    rows.append((name, got, '%s (%d body)' % (tag, len(bodies))))
+                    return
+                except Exception as e:
+                    tag += ' ใส่วัสดุไม่ได้: %s' % e
+            m0, c0 = mass_cg(bodies)
+            v0, cv = vol_centroid(bodies)
+            adjust.append((m0, c0, target_g, cv))
+            rows.append((name, target_g, '%s [linked: ไม่แก้วัสดุ, คิดมวลแทนที่ centroid; ในแบบ %.1f g]' % (tag, m0)))
+
+        # 2a) ชิ้นย่อยที่แยกนับ (คัปปลิ้ง, น็อต) ก่อน เพื่อไม่ให้ไปรวมกับล้อ/มอเตอร์
         for occ in root.allOccurrences:
             cn = occ.component.name
             for (pre, mname, dens, tag) in SEPARATE:
                 if cn.startswith(pre):
-                    bodies = [occ.component.bRepBodies.item(i) for i in range(occ.component.bRepBodies.count)]
-                    if bodies and cn not in sep_done:
-                        set_density(get_mat(mname), bodies, dens)
-                        sep_done.add(cn)
-                    rows.append((cn, sum(b.physicalProperties.mass for b in bodies) * 1000.0, tag))
+                    bodies = fresh([occ.bRepBodies.item(i) for i in range(occ.bRepBodies.count)])
+                    if bodies:
+                        vol = sum(bb.physicalProperties.volume for bb in bodies)
+                        apply(cn, bodies, mname, dens * vol, tag)
                     handled.add(cn)
+        # 2b) ชิ้นซื้อ/จำลองตามมวลเป้าหมาย (รวมชิ้นย่อยทุกชั้น, ชิ้นที่ซ้อนกันนับครั้งเดียว)
+        for occ in root.allOccurrences:
+            cn = occ.component.name
+            for (pre, mass, tag) in TARGET:
+                if cn.startswith(pre):
+                    bodies = fresh(bodies_of(occ))
+                    if bodies:
+                        apply(cn, bodies, 'mass %s %.0fg' % (pre, mass), mass, '%.0f g [%s]' % (mass, tag))
+                    handled.add(cn)
+                    break
+            if cn.startswith(STANDOFF_PREFIX):
+                bodies = fresh([occ.bRepBodies.item(i) for i in range(occ.bRepBodies.count)])
+                if bodies:
+                    vol = sum(bb.physicalProperties.volume for bb in bodies)
+                    apply(cn, bodies, BRASS[0], BRASS[1] * vol, 'ทองเหลือง 8.5 [สเปก]')
+                handled.add(cn)
+        for occ in root.allOccurrences:
+            for o2 in root.allOccurrences:
+                if o2.fullPathName.startswith(occ.fullPathName + '+') and occ.component.name in handled:
+                    handled.add(o2.component.name)
 
         # 3) ชิ้นที่ไม่ได้ใส่วัสดุ (ใช้ค่าเดิมของ Fusion) → แจ้งให้ตรวจ
         named = set(r[0] for r in rows) | handled
