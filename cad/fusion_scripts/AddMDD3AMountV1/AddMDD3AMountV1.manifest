@@ -1,0 +1,10 @@
+{
+	"autodeskProduct":	"Fusion360",
+	"type":	"script",
+	"author":	"",
+	"description":	{
+		"":	"autoDrommate: Cytron MDD3A mounting holes on Floor_A + dummy board"
+	},
+	"supportedOS":	"windows|mac",
+	"editEnabled":	true
+}
