@@ -1,0 +1,10 @@
+{
+	"autodeskProduct":	"Fusion360",
+	"type":	"script",
+	"author":	"",
+	"description":	{
+		"":	"autoDrommate: upper deck front/rear v1 with lap joint, added to the open design (engineering_project/07)"
+	},
+	"supportedOS":	"windows|mac",
+	"editEnabled":	true
+}

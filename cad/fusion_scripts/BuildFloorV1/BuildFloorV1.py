@@ -31,6 +31,8 @@ PARAMS = [  # ชื่อ, ค่า, คำอธิบาย
     ('brk_x_in', '33 mm', 'ขอบ bracket ซ้ายจากขอบหุ่น (เหลือผนังบ่า ~3 mm จากร่องล้อ) [สมมติ: ต้องวัด]'),
     ('brk_clr', '0.1 mm', 'ค่าเผื่อบ่า bracket ต่อด้าน (หลวม 0.2 → ล้อเอียง ≤ 0.67°) [07 ข้อ 4]'),
     ('pocket_d', '2 mm', 'ความลึกบ่า bracket'),
+    ('csk_d', '6.3 mm', 'ปากรูหัวจม M3 (หัว ~6 mm) [สเปกทั่วไป ISO 10642]'),
+    ('csk_depth', '1.5 mm', 'ลึกหัวจม 90° (6.3→3.3 mm) < ซีก lap 2.5 ✓'),
 ]
 BOLT_X = [50, 95, 155, 200]   # mm จากขอบซ้าย (07)
 DOWEL_X = [72, 178]
@@ -85,6 +87,21 @@ def run(context):
             extrude(comp, sk, 'plate_t', CUT, NEG, body)
             return sk
 
+        def countersinks(comp, body, pts):
+            # รูหัวจม M3 90° จากใต้พื้น: วงกลม Ø csk_d ที่ z=0 ตัดขึ้นด้วยมุมเรียว -45° → กรวย
+            sk = comp.sketches.add(comp.xYConstructionPlane)
+            for (x, y) in pts:
+                sk.sketchCurves.sketchCircles.addByCenterRadius(P(x, y), mm('csk_d') / 20.0)
+            col = adsk.core.ObjectCollection.create()
+            for i in range(sk.profiles.count):
+                col.add(sk.profiles.item(i))
+            ei = comp.features.extrudeFeatures.createInput(col, CUT)
+            ei.setOneSideExtent(adsk.fusion.DistanceExtentDefinition.create(VS('csk_depth')), POS, VS('-45 deg'))
+            ei.participantBodies = [body]
+            f = comp.features.extrudeFeatures.add(ei)
+            sk.name = 'countersinks (ใต้พื้น)'
+            return f
+
         x0, w, t = mm('plate_x0'), mm('plate_w'), mm('plate_t')
         x1 = x0 + w
         seam, lap, L = mm('seam_y'), mm('lap_len'), mm('floor_len')
@@ -125,8 +142,10 @@ def run(context):
                 bp.append((xr, yr))
                 bp.append((250 - xr, yr))
         holes(A, bodyA, 'plate_t', bp, 'bolt_d').name = 'motor bracket bolt holes'
+        countersinks(A, bodyA, bp)
         holes(A, bodyA, 'plate_t/2', bolt_pts, 'bolt_d').name = 'A bolt holes'
         holes(A, bodyA, 'plate_t/2', dowel_pts, 'dowel_d').name = 'A dowel holes'
+        countersinks(A, bodyA, bolt_pts)
 
         # ---------- พื้น B ----------
         occB = root.occurrences.addNewComponent(adsk.core.Matrix3D.create())

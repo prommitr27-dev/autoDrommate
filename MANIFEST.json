@@ -29,7 +29,7 @@
   },
   {
     "path": "cad/README.md",
-    "sha256": "B8C52582109940460B05D7AE74F03B6BB21A96210D3781109BA7AA83EA2D922D"
+    "sha256": "5727BDF0D74A6CD3162525BA00F381D243365593DA61AEC26945FFDA7AF49117"
   },
   {
     "path": "cad/fusion_scripts/BuildFloorV1/BuildFloorV1.manifest",
@@ -37,7 +37,15 @@
   },
   {
     "path": "cad/fusion_scripts/BuildFloorV1/BuildFloorV1.py",
-    "sha256": "3B7865B52243BB147C5460E53CBBEA97E097DEA275714F9D1BA2E959D518B448"
+    "sha256": "F0D6341A023C206AD6BEC5833E4A5036E5C51806939EA0794E87361E28C98F66"
+  },
+  {
+    "path": "cad/fusion_scripts/BuildUpperDeckV1/BuildUpperDeckV1.manifest",
+    "sha256": "FC9ED9A405015BC18ACCAA17516411522642DB152B3F124F9058B855C2108C6A"
+  },
+  {
+    "path": "cad/fusion_scripts/BuildUpperDeckV1/BuildUpperDeckV1.py",
+    "sha256": "2939FF9AD10AE3EB07879A71D20CAB3A830C0304AD883203FA39035A04CAFF0F"
   },
   {
     "path": "course_deliverables/01_Proposal/README.md",
