@@ -37,7 +37,7 @@
   },
   {
     "path": "cad/fusion_scripts/BuildFloorV1/BuildFloorV1.py",
-    "sha256": "A88A4670879A249ADD2FCB46339C95D35D27DEF11FFE791856A9E71D40A519EB"
+    "sha256": "341ED04661687F686EAEBE47B5DA702D97DF4A1428AFC70AEDB529257345CF15"
   },
   {
     "path": "course_deliverables/01_Proposal/README.md",
@@ -129,7 +129,7 @@
   },
   {
     "path": "engineering_project/07_PRINT_SPLIT_JOINTS.md",
-    "sha256": "F7912B2484F2B5E2092AC7E3BD8CEBF984F48A48DF95F3D89072879DF8DC579E"
+    "sha256": "6A80CAAE2198AF5DCD002CE0C3268DA3333F31EEE7E5D22828506AD5D7E9DAC7"
   },
   {
     "path": "engineering_project/NEXT_STEPS.md",
@@ -141,7 +141,7 @@
   },
   {
     "path": "engineering_project/WORKLOG.md",
-    "sha256": "092DB4BBFC19B651A92DE8A5B4CAF032E05A79DAF18DC26ED5BACBC7F8F9E5D8"
+    "sha256": "45508FF760EA27D2503E1E191A713A9020C892EB11ACC14B5A1F9B377E2ACD2C"
   },
   {
     "path": "engineering_project/layout/layout_draft_v1.png",
