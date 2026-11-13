@@ -1,0 +1,10 @@
+{
+	"autodeskProduct":	"Fusion360",
+	"type":	"script",
+	"author":	"",
+	"description":	{
+		"":	"autoDrommate: M3x40 standoffs x6 between floor and upper deck (holes + models)"
+	},
+	"supportedOS":	"windows|mac",
+	"editEnabled":	true
+}
