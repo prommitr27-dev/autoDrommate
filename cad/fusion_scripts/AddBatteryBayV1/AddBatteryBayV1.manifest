@@ -1,0 +1,10 @@
+{
+	"autodeskProduct":	"Fusion360",
+	"type":	"script",
+	"author":	"",
+	"description":	{
+		"":	"autoDrommate: battery bay walls + strap slots on Floor_B (LiPo 3S 2200)"
+	},
+	"supportedOS":	"windows|mac",
+	"editEnabled":	true
+}
