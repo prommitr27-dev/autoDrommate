@@ -94,11 +94,36 @@ def run(context):
             return any(name.startswith(sp[0]) for sp in SEPARATE)
 
         def bodies_of(occ):
-            out = [occ.component.bRepBodies.item(i) for i in range(occ.component.bRepBodies.count)]
-            for ch in occ.component.allOccurrences:
-                if not is_sep(ch.component.name):
-                    out += [ch.component.bRepBodies.item(i) for i in range(ch.component.bRepBodies.count)]
+            # proxy ในบริบท root (ได้ CG ตำแหน่งจริงในหุ่น) รวมชิ้นย่อยทุกชั้น ยกเว้น SEPARATE
+            out = []
+            for o in root.allOccurrences:
+                if o.fullPathName == occ.fullPathName or o.fullPathName.startswith(occ.fullPathName + '+'):
+                    if o is not occ and o.fullPathName != occ.fullPathName and is_sep(o.component.name):
+                        continue
+                    out += [o.bRepBodies.item(i) for i in range(o.bRepBodies.count)]
             return out
+
+        def mass_cg(bodies):
+            m = sum(bb.physicalProperties.mass for bb in bodies) * 1000.0
+            if m <= 0:
+                return 0.0, (0.0, 0.0, 0.0)
+            c = [0.0, 0.0, 0.0]
+            for bb in bodies:
+                mm = bb.physicalProperties.mass * 1000.0
+                p0 = bb.physicalProperties.centerOfMass
+                c[0] += mm * p0.x; c[1] += mm * p0.y; c[2] += mm * p0.z
+            return m, (c[0] / m, c[1] / m, c[2] / m)
+
+        def vol_centroid(bodies):
+            v = sum(bb.physicalProperties.volume for bb in bodies)
+            c = [0.0, 0.0, 0.0]
+            for bb in bodies:
+                vv = bb.physicalProperties.volume
+                p0 = bb.physicalProperties.centerOfMass
+                c[0] += vv * p0.x; c[1] += vv * p0.y; c[2] += vv * p0.z
+            return v, (c[0] / v, c[1] / v, c[2] / v) if v > 0 else (0, 0, 0)
+
+        adjust = []   # (มวลจริงในแบบ, CG, มวลเป้าหมาย, CG) สำหรับชิ้นที่ใส่วัสดุไม่ได้ (เช่น linked component)
 
         handled = set()      # ชื่อ component ที่ใส่วัสดุแล้ว (รวมชิ้นย่อย)
         matched_paths = []
@@ -114,9 +139,16 @@ def run(context):
                     if vol <= 0:
                         rows.append((cn, 0.0, 'ไม่มีเนื้อ!'))
                         break
-                    mat = get_mat('mass %s %.0fg' % (pre, mass))
-                    got = set_density(mat, bodies, mass / vol)
-                    rows.append((cn, got, '%.0f g [%s] (%d body)' % (mass, tag, len(bodies))))
+                    try:
+                        natives = [bb.nativeObject or bb for bb in bodies]
+                        mat = get_mat('mass %s %.0fg' % (pre, mass))
+                        got = set_density(mat, natives, mass / vol)
+                        rows.append((cn, got, '%.0f g [%s] (%d body)' % (mass, tag, len(bodies))))
+                    except Exception:
+                        m0, c0 = mass_cg(bodies)
+                        v0, cv = vol_centroid(bodies)
+                        adjust.append((m0, c0, mass, cv))
+                        rows.append((cn, mass, '%.0f g [%s] ใส่วัสดุไม่ได้ (linked?) → คิดมวลเป้าหมายที่ centroid แทน %.1f g ในแบบ' % (mass, tag, m0)))
                     handled.add(cn)
                     for ch in occ.component.allOccurrences:
                         if not is_sep(ch.component.name):
@@ -150,8 +182,13 @@ def run(context):
                     other.append((c.name + ' / ' + b.name, b.physicalProperties.mass * 1000.0, 'ยังไม่ใส่: ' + (b.material.name if b.material else '-')))
 
         pp = root.getPhysicalProperties(ACC)
-        cg = pp.centerOfMass
-        total = pp.mass * 1000.0
+        M0 = pp.mass * 1000.0
+        cx, cy, cz = pp.centerOfMass.x * M0, pp.centerOfMass.y * M0, pp.centerOfMass.z * M0
+        total = M0
+        for (m0, c0, mt, ct) in adjust:
+            total += mt - m0
+            cx += mt * ct[0] - m0 * c0[0]; cy += mt * ct[1] - m0 * c0[1]; cz += mt * ct[2] - m0 * c0[2]
+        cg = adsk.core.Point3D.create(cx / total, cy / total, cz / total)
         lines = ['ชิ้น | มวล g | ที่มา']
         lines += ['%s | %.1f | %s' % r for r in rows + other]
         lines.append('รวมทั้งแบบ | %.1f g' % total)
