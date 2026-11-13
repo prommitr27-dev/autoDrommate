@@ -16,8 +16,11 @@ TARGET = [
     ('Caster_CY-15A', 25.0, 'สมมติ'),
     ('Motor_Bracket', 15.0, 'สเปก ร้าน'),
     ('Motor_25GA370', 95.0, 'สเปก'),
-    ('Wheel', 35.0, 'สเปก'),
+    ('65mm', 35.0, 'สเปก'),          # ล้อ 65 mm (ชื่อ component ขึ้นต้น "65mm..." ยาง+ขอบล้อ ไม่รวมคัปปลิ้ง)
 ]
+# ชิ้นย่อยที่ไม่นับรวมในมวลเป้าหมาย แต่ใส่วัสดุจริงแยก
+SEPARATE = [('3MM', 'Brass (autoDrommate)', 8.50, 'คัปปลิ้งทองเหลือง 8.5 [สเปก]'),
+            ('M2.5', 'Steel M2.5 (autoDrommate)', 7.85, 'น็อตเหล็ก 7.85 [สเปก]')]
 STANDOFF_PREFIX = 'Standoffs_M3x40'
 
 
@@ -86,27 +89,58 @@ def run(context):
             for b in pb:
                 rows.append((b.name, b.physicalProperties.mass * 1000.0, 'PETG 1.27 ทึบ [สเปก]'))
 
-        # 2) ชิ้นซื้อ/จำลอง: ตั้งตามมวลเป้าหมาย (แต่ละชิ้นได้วัสดุของตัวเอง เพราะปริมาตรต่างกัน)
-        done = set()
+        # 2) ชิ้นซื้อ/จำลอง: ตั้งตามมวลเป้าหมาย รวมเนื้อในชิ้นย่อยทุกชั้น ยกเว้นชิ้นใน SEPARATE
+        def is_sep(name):
+            return any(name.startswith(sp[0]) for sp in SEPARATE)
+
+        def bodies_of(occ):
+            out = [occ.component.bRepBodies.item(i) for i in range(occ.component.bRepBodies.count)]
+            for ch in occ.component.allOccurrences:
+                if not is_sep(ch.component.name):
+                    out += [ch.component.bRepBodies.item(i) for i in range(ch.component.bRepBodies.count)]
+            return out
+
+        handled = set()      # ชื่อ component ที่ใส่วัสดุแล้ว (รวมชิ้นย่อย)
+        matched_paths = []
         for occ in root.allOccurrences:
             cn = occ.component.name
+            if any(occ.fullPathName.startswith(mp + '+') for mp in matched_paths):
+                continue
             for (pre, mass, tag) in TARGET:
-                if cn.startswith(pre) and occ.fullPathName not in done:
-                    bodies = [occ.component.bRepBodies.item(i) for i in range(occ.component.bRepBodies.count)]
-                    if not bodies:
-                        continue
+                if cn.startswith(pre):
+                    matched_paths.append(occ.fullPathName)
+                    bodies = bodies_of(occ)
                     vol = sum(b.physicalProperties.volume for b in bodies)
+                    if vol <= 0:
+                        rows.append((cn, 0.0, 'ไม่มีเนื้อ!'))
+                        break
                     mat = get_mat('mass %s %.0fg' % (pre, mass))
                     got = set_density(mat, bodies, mass / vol)
-                    rows.append((cn, got, '%.0f g [%s]' % (mass, tag)))
-                    done.add(occ.fullPathName)
+                    rows.append((cn, got, '%.0f g [%s] (%d body)' % (mass, tag, len(bodies))))
+                    handled.add(cn)
+                    for ch in occ.component.allOccurrences:
+                        if not is_sep(ch.component.name):
+                            handled.add(ch.component.name)
+                    break
             if cn.startswith(STANDOFF_PREFIX):
                 bodies = [occ.component.bRepBodies.item(i) for i in range(occ.component.bRepBodies.count)]
                 got = set_density(get_mat(BRASS[0]), bodies, BRASS[1])
                 rows.append((cn, got, 'ทองเหลือง 8.5 [สเปก]'))
+                handled.add(cn)
+        sep_done = set()
+        for occ in root.allOccurrences:
+            cn = occ.component.name
+            for (pre, mname, dens, tag) in SEPARATE:
+                if cn.startswith(pre):
+                    bodies = [occ.component.bRepBodies.item(i) for i in range(occ.component.bRepBodies.count)]
+                    if bodies and cn not in sep_done:
+                        set_density(get_mat(mname), bodies, dens)
+                        sep_done.add(cn)
+                    rows.append((cn, sum(b.physicalProperties.mass for b in bodies) * 1000.0, tag))
+                    handled.add(cn)
 
         # 3) ชิ้นที่ไม่ได้ใส่วัสดุ (ใช้ค่าเดิมของ Fusion) → แจ้งให้ตรวจ
-        named = set(r[0] for r in rows)
+        named = set(r[0] for r in rows) | handled
         other = []
         for occ in root.allOccurrences:
             c = occ.component
@@ -121,6 +155,7 @@ def run(context):
         lines = ['ชิ้น | มวล g | ที่มา']
         lines += ['%s | %.1f | %s' % r for r in rows + other]
         lines.append('รวมทั้งแบบ | %.1f g' % total)
+        lines.append('ตรวจ: รวมจากตาราง = %.1f g' % sum(r[1] for r in rows + other))
         lines.append('CG: x = %.1f mm (กลาง 125), ห่างหน้า = %.1f mm (แกนล้อ 110), z = %.1f mm เหนือใต้พื้น' % (cg.x * 10, -cg.y * 10, cg.z * 10))
         lines.append('หมายเหตุ: ยังไม่มี Pi, Brio, Pan-Tilt, แปรง, ถัง, MDD3A, buck, ESP32, สาย, พัดลม, เปลือก ในแบบ → CG นี้ยังไม่ใช่ CG ทั้งหุ่น')
         out = os.path.join(os.path.dirname(os.path.realpath(__file__)), 'mass_report.txt')
