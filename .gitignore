@@ -5,3 +5,4 @@ private/
 *.zip
 __pycache__/
 Thumbs.db
+cad/fusion_scripts/*/stl/

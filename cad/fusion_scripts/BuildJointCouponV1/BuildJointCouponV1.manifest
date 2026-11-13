@@ -1,0 +1,10 @@
+{
+	"autodeskProduct":	"Fusion360",
+	"type":	"script",
+	"author":	"",
+	"description":	{
+		"":	"autoDrommate: print test coupon: lap joint, hole sizes, bracket pocket, M4 insert holes"
+	},
+	"supportedOS":	"windows|mac",
+	"editEnabled":	true
+}
