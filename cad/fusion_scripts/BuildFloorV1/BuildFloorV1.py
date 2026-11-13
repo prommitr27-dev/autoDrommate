@@ -26,7 +26,8 @@ PARAMS = [  # ชื่อ, ค่า, คำอธิบาย
     ('brk_l', '26.3 mm', 'ฐาน bracket กว้าง 26.3 (แกน Y) [จริง: drawing]'),
     ('brk_axis_h', '21 mm', 'ใต้ฐาน bracket ถึงกลางแกนมอเตอร์ [จริง: drawing] → ใต้ฐานสูงจากดิน 32.5-21 = 11.5'),
     ('brk_hole_pitch_y', '16 mm', 'รูฐาน 4 รู Ø3.5 ระยะตามแกน Y [จริง]'),
-    ('brk_hole_pitch_x', '14 mm', 'รูฐาน 4 รู ระยะตามแกน X [จริง] (ระยะจากแผ่นตั้งยังไม่รู้)'),
+    ('brk_hole_pitch_x', '14 mm', 'รูฐาน 4 รู ระยะตามแกน X [จริง]'),
+    ('brk_hole_x0', '7.7 mm', 'ผิวหลังแผ่นตั้งถึงแถวรูแรก [จริง: Joo วัดประมาณ 7.7]'),
     ('brk_x_in', '33 mm', 'ขอบ bracket ซ้ายจากขอบหุ่น (เหลือผนังบ่า ~3 mm จากร่องล้อ) [สมมติ: ต้องวัด]'),
     ('brk_clr', '0.1 mm', 'ค่าเผื่อบ่า bracket ต่อด้าน (หลวม 0.2 → ล้อเอียง ≤ 0.67°) [07 ข้อ 4]'),
     ('pocket_d', '2 mm', 'ความลึกบ่า bracket'),
@@ -116,6 +117,14 @@ def run(context):
         rect(sk, bx - c, ay - bl / 2 - c, bx + bw + c, ay + bl / 2 + c)
         rect(sk, 250 - bx - bw - c, ay - bl / 2 - c, 250 - bx + c, ay + bl / 2 + c)
         extrude(A, sk, 'pocket_d', CUT, NEG, bodyA)
+        # รูน็อตยึด bracket 4 รู/ข้าง (ใส่น็อตหัวจมจากใต้พื้น)
+        px, py, x0h = mm('brk_hole_pitch_x'), mm('brk_hole_pitch_y'), mm('brk_hole_x0')
+        bp = []
+        for xr in (bx + x0h, bx + x0h + px):
+            for yr in (ay - py / 2, ay + py / 2):
+                bp.append((xr, yr))
+                bp.append((250 - xr, yr))
+        holes(A, bodyA, 'plate_t', bp, 'bolt_d').name = 'motor bracket bolt holes'
         holes(A, bodyA, 'plate_t/2', bolt_pts, 'bolt_d').name = 'A bolt holes'
         holes(A, bodyA, 'plate_t/2', dowel_pts, 'dowel_d').name = 'A dowel holes'
 
