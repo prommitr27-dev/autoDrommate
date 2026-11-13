@@ -1,0 +1,10 @@
+{
+	"autodeskProduct":	"Fusion360",
+	"type":	"script",
+	"author":	"",
+	"description":	{
+		"":	"autoDrommate: caster: M4 bolt + nyloc nut trap instead of heat-set insert"
+	},
+	"supportedOS":	"windows|mac",
+	"editEnabled":	true
+}
