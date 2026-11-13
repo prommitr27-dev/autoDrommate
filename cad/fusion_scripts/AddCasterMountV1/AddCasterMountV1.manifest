@@ -1,0 +1,10 @@
+{
+	"autodeskProduct":	"Fusion360",
+	"type":	"script",
+	"author":	"",
+	"description":	{
+		"":	"autoDrommate: CY-15A caster mount + raised battery bed on Floor_B"
+	},
+	"supportedOS":	"windows|mac",
+	"editEnabled":	true
+}
