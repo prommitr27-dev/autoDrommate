@@ -1,0 +1,10 @@
+{
+	"autodeskProduct":	"Fusion360",
+	"type":	"script",
+	"author":	"",
+	"description":	{
+		"":	"autoDrommate: upper deck v4: buck rails + zip slots + ESP32 holes on Deck_Front"
+	},
+	"supportedOS":	"windows|mac",
+	"editEnabled":	true
+}
