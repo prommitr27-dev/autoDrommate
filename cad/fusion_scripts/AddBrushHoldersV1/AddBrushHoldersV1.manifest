@@ -1,0 +1,10 @@
+{
+	"autodeskProduct":	"Fusion360",
+	"type":	"script",
+	"author":	"",
+	"description":	{
+		"":	"autoDrommate: brush bearing-head holder + N20 motor holder + floor notch and bolt holes"
+	},
+	"supportedOS":	"windows|mac",
+	"editEnabled":	true
+}
