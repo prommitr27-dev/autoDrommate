@@ -119,18 +119,20 @@ def run(context):
                 pass
         note = ''
         try:
-            # 4) ปรับหัวจำลองเดิม (5 mm) เป็น 25 x 25 x 10
+            # 4) ปรับหัวจำลองเดิม (5 mm) เป็น 25 x 25 x 10 — ลบตัวเก่าด้วย Remove แล้วเพิ่มใน base feature ใหม่ (finishEdit เสมอ)
             for occ in root.occurrences:
                 if occ.component.name.startswith('Brush D40x150'):
                     c = occ.component
                     old = c.bRepBodies.itemByName('square cap 10x10')
-                    bf = c.features.baseFeatures.item(0)
-                    bf.startEdit()
                     if old:
-                        old.deleteMe()
-                    nb = c.bRepBodies.add(box(HEAD[0], AX_Y - 12.5, AX_Z - 12.5, HEAD[1], AX_Y + 12.5, AX_Z + 12.5), bf)
-                    nb.name = 'bearing head 25x25x10'
-                    bf.finishEdit()
+                        c.features.removeFeatures.add(old)
+                    bf = c.features.baseFeatures.add()
+                    bf.startEdit()
+                    try:
+                        nb = c.bRepBodies.add(box(HEAD[0], AX_Y - 12.5, AX_Z - 12.5, HEAD[1], AX_Y + 12.5, AX_Z + 12.5), bf)
+                        nb.name = 'bearing head 25x25x10'
+                    finally:
+                        bf.finishEdit()
         except Exception as e:
             note = '\n(แก้หัวจำลองไม่ได้: %s)' % e
         if not globals().get('BRIDGE'):
