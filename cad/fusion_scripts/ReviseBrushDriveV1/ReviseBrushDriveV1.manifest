@@ -1,0 +1,10 @@
+{
+	"autodeskProduct":	"Fusion360",
+	"type":	"script",
+	"author":	"",
+	"description":	{
+		"":	"autoDrommate: brush drive v2: adapter in brush bore, N20 moved in, head holder wall pulled back"
+	},
+	"supportedOS":	"windows|mac",
+	"editEnabled":	true
+}
