@@ -135,6 +135,10 @@ def run(context):
                         bf.finishEdit()
         except Exception as e:
             note = '\n(แก้หัวจำลองไม่ได้: %s)' % e
+        try:
+            design.activateRootComponent()
+        except Exception:
+            pass
         if not globals().get('BRIDGE'):
             ui.messageBox('เพิ่มตัวรับหัวแปรง + ตัวยึด N20 + บาก/รูในพื้น A แล้ว\nกล่องรับหัวต่ำสุด z = %.1f (ดิน −10)' % oz0 + note)
     except Exception:
