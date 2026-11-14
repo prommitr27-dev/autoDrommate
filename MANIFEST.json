@@ -136,6 +136,14 @@
     "sha256": "3DF5E377BA020DDE6856AEA8BF619F8B7E9ED769F86EF1EF35C5B25D8F84C762"
   },
   {
+    "path": "cad/fusion_scripts/ColorPartsV1/ColorPartsV1.manifest",
+    "sha256": "8943C597576EBEA74D66584AEEB56580A5AE9760C10BCDAE8BE7D8A61C34875A"
+  },
+  {
+    "path": "cad/fusion_scripts/ColorPartsV1/ColorPartsV1.py",
+    "sha256": "BBB268B86030FEE9B19AD6317EEF410C1FDB4C0F07790EF8180870D34E4D98B2"
+  },
+  {
     "path": "cad/fusion_scripts/UpdateCasterBoltsV1/UpdateCasterBoltsV1.manifest",
     "sha256": "456BDEC3FB57EE98A3B135C7048B6EB4CE5BFD84C7E6B9777F7D188256DA8274"
   },

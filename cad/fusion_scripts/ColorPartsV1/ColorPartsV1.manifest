@@ -1,0 +1,10 @@
+{
+	"autodeskProduct":	"Fusion360",
+	"type":	"script",
+	"author":	"",
+	"description":	{
+		"":	"autoDrommate: colour code: printed parts vs stand-in dummies"
+	},
+	"supportedOS":	"windows|mac",
+	"editEnabled":	true
+}
