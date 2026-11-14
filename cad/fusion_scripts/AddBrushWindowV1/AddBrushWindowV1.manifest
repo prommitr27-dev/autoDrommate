@@ -1,0 +1,10 @@
+{
+	"autodeskProduct":	"Fusion360",
+	"type":	"script",
+	"author":	"",
+	"description":	{
+		"":	"autoDrommate: brush + tray window in Floor_A, ribs, brush and N20 dummies"
+	},
+	"supportedOS":	"windows|mac",
+	"editEnabled":	true
+}
