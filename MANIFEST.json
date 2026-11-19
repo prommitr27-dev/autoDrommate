@@ -109,7 +109,7 @@
   },
   {
     "path": "cad/fusion_scripts/AddSkirtV1/AddSkirtV1.py",
-    "sha256": "623AB928E25D71FF591F888F9F19B5115E5CFD169E1598287C8036EE3A7E84C4"
+    "sha256": "806F55FE2E7E3C16580902B0492C25FDAA14756D6E83EBEADFAE0127D5875ACA"
   },
   {
     "path": "cad/fusion_scripts/AddStandoffsV1/AddStandoffsV1.manifest",
@@ -313,7 +313,7 @@
   },
   {
     "path": "engineering_project/09_SHELL_V1_PROPOSAL.md",
-    "sha256": "7413EA9A58F49D82A1640FC15DD697E26B7BFD9D3B6359EB11CBC76556DCF4A3"
+    "sha256": "39ED4FD385674469FD3A65BC6378AA491E253AF7ED9265B46C8D2BB44ECC74D0"
   },
   {
     "path": "engineering_project/NEXT_STEPS.md",
