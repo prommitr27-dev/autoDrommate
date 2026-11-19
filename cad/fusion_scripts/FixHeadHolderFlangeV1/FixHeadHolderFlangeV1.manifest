@@ -1,0 +1,10 @@
+{
+	"autodeskProduct":	"Fusion360",
+	"type":	"script",
+	"author":	"",
+	"description":	{
+		"":	"autoDrommate: trim head holder flanges to x 43.8 (clash with side rib)"
+	},
+	"supportedOS":	"windows|mac",
+	"editEnabled":	true
+}
