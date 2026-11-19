@@ -104,6 +104,14 @@
     "sha256": "F9EF22BA60CC3620931D83EE9B02038EE40A7564F0438FEEF18C9417FABD627C"
   },
   {
+    "path": "cad/fusion_scripts/AddSkirtV1/AddSkirtV1.manifest",
+    "sha256": "9DC0BEB5396CCEFF21D7923D0C8FA29E347012FCFE1E024A519FCEB99EF8BDA6"
+  },
+  {
+    "path": "cad/fusion_scripts/AddSkirtV1/AddSkirtV1.py",
+    "sha256": "623AB928E25D71FF591F888F9F19B5115E5CFD169E1598287C8036EE3A7E84C4"
+  },
+  {
     "path": "cad/fusion_scripts/AddStandoffsV1/AddStandoffsV1.manifest",
     "sha256": "90B4B1AAA3F2B791B01CD5E0907C88BA99D3F7621630965C9097CAE093F8AF7A"
   },
@@ -173,7 +181,7 @@
   },
   {
     "path": "cad/fusion_scripts/ColorPartsV1/ColorPartsV1.py",
-    "sha256": "1893A4B7E13D07A4FF4C848AFCE7EFD9DF9A7F54005BEF90E408116020BE6F2C"
+    "sha256": "A3136732666CD3B8DEF857B80988851207CC2C85D3CB58BE6BB6769101A78756"
   },
   {
     "path": "cad/fusion_scripts/FixHeadHolderFlangeV1/FixHeadHolderFlangeV1.manifest",
@@ -305,7 +313,7 @@
   },
   {
     "path": "engineering_project/09_SHELL_V1_PROPOSAL.md",
-    "sha256": "CC245CEF2E22DCC6087F5DED911CC55452B815A4BDFB2067E97B77687926615C"
+    "sha256": "7413EA9A58F49D82A1640FC15DD697E26B7BFD9D3B6359EB11CBC76556DCF4A3"
   },
   {
     "path": "engineering_project/NEXT_STEPS.md",

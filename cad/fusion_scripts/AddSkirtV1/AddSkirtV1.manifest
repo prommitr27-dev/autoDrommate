@@ -1,0 +1,10 @@
+{
+	"autodeskProduct":	"Fusion360",
+	"type":	"script",
+	"author":	"",
+	"description":	{
+		"":	"autoDrommate: lower skirt (4 pieces), rear battery door, 4 ToF mounts"
+	},
+	"supportedOS":	"windows|mac",
+	"editEnabled":	true
+}
