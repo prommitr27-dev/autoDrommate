@@ -112,6 +112,14 @@
     "sha256": "039A7FB3CE2C4AC00A82E236307D44CD1F41D57124EFF8697C7DB599557616CC"
   },
   {
+    "path": "cad/fusion_scripts/AddUpperCoverV1/AddUpperCoverV1.manifest",
+    "sha256": "8F3E7D2C3BD6BD999C7DCD62745BD2DA505423F30ABC6131F0746B8886E185EF"
+  },
+  {
+    "path": "cad/fusion_scripts/AddUpperCoverV1/AddUpperCoverV1.py",
+    "sha256": "9A0D47E890BC5E653BA7C0DA6237384E37749B94B8099FA41191C9C54A6A09B0"
+  },
+  {
     "path": "cad/fusion_scripts/AddUpperDeckMountsV1/AddUpperDeckMountsV1.manifest",
     "sha256": "31C12D23F4BFB80FAD130C72E9DBB5BFD45FA5658E7C387EDBCA9A552F37BE21"
   },
@@ -165,7 +173,7 @@
   },
   {
     "path": "cad/fusion_scripts/ColorPartsV1/ColorPartsV1.py",
-    "sha256": "A533CB05C8C3AFD12E01EC5D4B85D2C8743EAAEC3E90A0F136115CAAF802AC4A"
+    "sha256": "1893A4B7E13D07A4FF4C848AFCE7EFD9DF9A7F54005BEF90E408116020BE6F2C"
   },
   {
     "path": "cad/fusion_scripts/FixHeadHolderFlangeV1/FixHeadHolderFlangeV1.manifest",
@@ -297,7 +305,7 @@
   },
   {
     "path": "engineering_project/09_SHELL_V1_PROPOSAL.md",
-    "sha256": "9543F2CBAD74A86DBC2590677A8DEC8DFE8EE796FB0A1AB9B48F7844EF6076B8"
+    "sha256": "AA4DA406A7E4AE0B4E3DAB63A4D9A19D710C99809A3D275072CDC19AC7C5A137"
   },
   {
     "path": "engineering_project/NEXT_STEPS.md",

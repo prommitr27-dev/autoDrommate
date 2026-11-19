@@ -1,0 +1,10 @@
+{
+	"autodeskProduct":	"Fusion360",
+	"type":	"script",
+	"author":	"",
+	"description":	{
+		"":	"autoDrommate: upper cover v1 (front + rear, magnets, Brio nav cradle, pan-tilt opening) and Pi moved +5 mm"
+	},
+	"supportedOS":	"windows|mac",
+	"editEnabled":	true
+}
