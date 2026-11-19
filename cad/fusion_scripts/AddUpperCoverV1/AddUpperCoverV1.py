@@ -15,7 +15,7 @@ import traceback
 import adsk.core
 import adsk.fusion
 
-X0, X1, Y0, Y1, Z0, Z1, T = 26.0, 224.0, 10.0, 245.0, 49.0, 110.0, 2.4
+X0, X1, Y0, Y1, Z0, Z1, T = 26.0, 224.0, 7.6, 245.0, 49.0, 110.0, 2.4   # v1.1: หน้า y 7.6 (ผิวใน y 10 = ขอบหน้าชั้นบน) — v1 ผิวใน 12.4 ชนราง buck + ESP32 ที่ y 12.0 [Fusion 2026-11-19]
 SPLIT_Y = 120.0
 DECK_Z, DECK_T = 45.0, 4.0
 MAG_D, MAG_H, COL_D = 8.2, 3.1, 12.0
@@ -103,16 +103,21 @@ def run(context):
                 pass
             return occ
 
+        removed = []
         for occ in [o for o in root.occurrences]:
             if occ.component.name.startswith('Cover_') or occ.component.name.startswith('Cover parts (dummy)'):
-                raise RuntimeError('มีฝาบนอยู่แล้ว (รันซ้ำ) — ปิดไม่เซฟแล้วเปิดใหม่ก่อนรัน')
+                removed.append(occ.component.name)
+                occ.deleteMe()
+        msg.append('ลบรุ่นก่อน: ' + (', '.join(removed) or '-'))
 
         # 0) ย้าย Pi
         rc, rb = find_body('Deck_Rear')
-        circles(rc, rb, 'Pi5 old holes fill', FO.JoinFeatureOperation, DECK_Z, DECK_T, PI_OLD, 2.7)
-        circles(rc, rb, 'Pi5 M2.5 holes v2 (x+5)', FO.CutFeatureOperation, DECK_Z, DECK_T, [(x + PI_DX, y) for (x, y) in PI_OLD], 2.7)
+        pi_done = rc.sketches.itemByName('Pi5 M2.5 holes v2 (x+5)') is not None
+        if not pi_done:
+          circles(rc, rb, 'Pi5 old holes fill', FO.JoinFeatureOperation, DECK_Z, DECK_T, PI_OLD, 2.7)
+          circles(rc, rb, 'Pi5 M2.5 holes v2 (x+5)', FO.CutFeatureOperation, DECK_Z, DECK_T, [(x + PI_DX, y) for (x, y) in PI_OLD], 2.7)
         moved = False
-        for occ in root.occurrences:
+        for occ in (root.occurrences if not pi_done else []):
             if occ.component.name.startswith('RPi5 board'):
                 g = occ.isGrounded
                 occ.isGrounded = False
@@ -121,13 +126,14 @@ def run(context):
                 occ.transform = m
                 occ.isGrounded = g
                 moved = True
-        msg.append('ย้าย Pi +5: ' + ('ได้' if moved else 'ไม่พบบอร์ด Pi'))
+        msg.append('ย้าย Pi +5: ' + ('ทำไปแล้วรอบก่อน (ข้าม)' if pi_done else ('ได้' if moved else 'ไม่พบบอร์ด Pi')))
         if design.snapshots.hasPendingSnapshot:
             design.snapshots.add()
 
         # 1) เปลือกฝา
         sh = box(X0, Y0, Z0, X1, Y1, Z1)
         tb.booleanOperation(sh, box(X0 + T, Y0 + T, Z0 - 1, X1 - T, Y1 - T, Z1 - T), DIF)
+        tb.booleanOperation(sh, box(X0, Y0, DECK_Z, X1, Y0 + T, Z0 + 0.01), UNI)        # ผนังหน้าลงมาบังขอบหน้าชั้นบน (z 45–49)
         for (x, y) in MAGS_F + MAGS_R:
             tb.booleanOperation(sh, zcyl(x, y, Z0, Z1 - T + 0.01, COL_D), UNI)
         # แท่น Brio
@@ -141,7 +147,7 @@ def run(context):
             tab = box(x - 6.0, 112.0, Z1 - T - 3.0, x + 6.0, 128.0, Z1 - T)
             tb.booleanOperation(tab, zcyl(x, 124.0, Z1 - T - 4, Z1 + 1, 3.2), DIF)
             tabs.append(tab)
-        tb.booleanOperation(sh, box(X0, Y0, Z0, X1, Y1, Z1), INT)
+        tb.booleanOperation(sh, box(X0, Y0, DECK_Z, X1, Y1, Z1), INT)
         # ช่องต่าง ๆ
         cuts = [
             box(X0 - 1, 72.0, Z0 - 1, 37.0, 148.0, 62.0), box(213.0, 72.0, Z0 - 1, X1 + 1, 148.0, 62.0),   # บากล้อ
@@ -163,7 +169,7 @@ def run(context):
         for c in cuts:
             tb.booleanOperation(sh, c, DIF)
         front = tb.copy(sh)
-        tb.booleanOperation(front, box(X0 - 1, Y0 - 1, Z0 - 1, X1 + 1, SPLIT_Y, Z1 + 1), INT)
+        tb.booleanOperation(front, box(X0 - 1, Y0 - 1, DECK_Z - 1, X1 + 1, SPLIT_Y, Z1 + 1), INT)
         for tab in tabs:
             tb.booleanOperation(front, tab, UNI)
         rear = tb.copy(sh)
@@ -173,8 +179,10 @@ def run(context):
 
         # 2) หลุมแม่เหล็กในชั้นบน
         fc, fb = find_body('Deck_Front')
-        circles(fc, fb, 'cover magnet pockets', FO.CutFeatureOperation, DECK_Z + DECK_T - MAG_H, MAG_H + 0.5, MAGS_F, MAG_D)
-        circles(rc, rb, 'cover magnet pockets', FO.CutFeatureOperation, DECK_Z + DECK_T - MAG_H, MAG_H + 0.5, MAGS_R, MAG_D)
+        if fc.sketches.itemByName('cover magnet pockets') is None:
+          circles(fc, fb, 'cover magnet pockets', FO.CutFeatureOperation, DECK_Z + DECK_T - MAG_H, MAG_H + 0.5, MAGS_F, MAG_D)
+        if rc.sketches.itemByName('cover magnet pockets') is None:
+          circles(rc, rb, 'cover magnet pockets', FO.CutFeatureOperation, DECK_Z + DECK_T - MAG_H, MAG_H + 0.5, MAGS_R, MAG_D)
 
         # 3) ชิ้นจำลอง (ของซื้อ): Brio นำทาง, พัดลม 40x40x10, แม่เหล็ก 16 ก้อน
         parts = [('Brio nav 102x27x26.5', box(74.0, Y0 + T, 77.0, 176.0, Y0 + T + 26.5, 104.0)),

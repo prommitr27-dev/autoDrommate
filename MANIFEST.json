@@ -117,7 +117,7 @@
   },
   {
     "path": "cad/fusion_scripts/AddUpperCoverV1/AddUpperCoverV1.py",
-    "sha256": "9A0D47E890BC5E653BA7C0DA6237384E37749B94B8099FA41191C9C54A6A09B0"
+    "sha256": "2DE31E2F0DF252263F8644CC6F187131A0CBB54F967EB0FBFF8841097EA79450"
   },
   {
     "path": "cad/fusion_scripts/AddUpperDeckMountsV1/AddUpperDeckMountsV1.manifest",
@@ -305,7 +305,7 @@
   },
   {
     "path": "engineering_project/09_SHELL_V1_PROPOSAL.md",
-    "sha256": "AA4DA406A7E4AE0B4E3DAB63A4D9A19D710C99809A3D275072CDC19AC7C5A137"
+    "sha256": "CC245CEF2E22DCC6087F5DED911CC55452B815A4BDFB2067E97B77687926615C"
   },
   {
     "path": "engineering_project/NEXT_STEPS.md",
