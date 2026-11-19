@@ -6,8 +6,8 @@ import traceback
 import adsk.core
 import adsk.fusion
 
-PRINTED = ('AD printed PETG', (150, 190, 230), ['Floor_A', 'Floor_B', 'Deck_Front', 'Deck_Rear', 'Brush_Head_Holder', 'Brush_Motor_Holder', 'Brush_Adapter'])
-DUMMY = ('AD stand-in (not a made part)', (240, 140, 30), ['LiPo_3S_2200', 'Caster_CY-15A', 'RPi5 board', 'MDD3A', 'Upper deck boards', 'Brush D40x150', 'Standoffs_M3x40', 'Motor_Bracket'])
+PRINTED = ('AD printed PETG', (150, 190, 230), ['Floor_A', 'Floor_B', 'Deck_Front', 'Deck_Rear', 'Brush_Head_Holder', 'Brush_Motor_Holder', 'Brush_Adapter', 'Debris_Tray'])
+DUMMY = ('AD stand-in (not a made part)', (240, 140, 30), ['LiPo_3S_2200', 'Caster_CY-15A', 'RPi5 board', 'MDD3A', 'Upper deck boards', 'Brush D40x150', 'Standoffs_M3x40', 'Motor_Bracket', 'Tray screws'])
 
 
 def run(context):
