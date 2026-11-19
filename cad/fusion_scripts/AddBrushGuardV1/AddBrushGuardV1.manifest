@@ -1,0 +1,10 @@
+{
+	"autodeskProduct":	"Fusion360",
+	"type":	"script",
+	"author":	"",
+	"description":	{
+		"":	"autoDrommate: brush guard over the roller (deflects thrown debris into the tray)"
+	},
+	"supportedOS":	"windows|mac",
+	"editEnabled":	true
+}

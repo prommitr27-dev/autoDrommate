@@ -40,6 +40,14 @@
     "sha256": "1535B5F245262FBFD816793E6D79D709C5797540CEEDDB789D933045E1A5A3D9"
   },
   {
+    "path": "cad/fusion_scripts/AddBrushGuardV1/AddBrushGuardV1.manifest",
+    "sha256": "D66181D7DB6CC48C08D2AF73273E96A9726EF8C9B2F5108283483DBAD518D02D"
+  },
+  {
+    "path": "cad/fusion_scripts/AddBrushGuardV1/AddBrushGuardV1.py",
+    "sha256": "D0AA17C10CE887AF6D4FA62938916E985F67E108276FFCDD00CA864CD6C8C598"
+  },
+  {
     "path": "cad/fusion_scripts/AddBrushHoldersV1/AddBrushHoldersV1.manifest",
     "sha256": "A516A07AA538F708201B36E60432546E21B0CF9CA00EB0F96DBB6D14B02A35C0"
   },
@@ -149,7 +157,7 @@
   },
   {
     "path": "cad/fusion_scripts/ColorPartsV1/ColorPartsV1.py",
-    "sha256": "7C8C4F2290F116BB8617EE1B917AC23D9C25470F3DCF9CB9CD014B972E17C662"
+    "sha256": "8C304315578FEF55A9363B24AFF91697B49FE88192ACC044FFBD766292B86277"
   },
   {
     "path": "cad/fusion_scripts/ReviseBrushDriveV1/ReviseBrushDriveV1.manifest",
@@ -265,7 +273,7 @@
   },
   {
     "path": "engineering_project/07_PRINT_SPLIT_JOINTS.md",
-    "sha256": "DAA804FFB2BD714AEEF0D83D1BC99747A0F2BC162A6D87EDB5D7C8E3D1B4A489"
+    "sha256": "EF635E7A860FB4345471109181FF3B7D4FCBDB4E483781015D3612E2C9F43395"
   },
   {
     "path": "engineering_project/NEXT_STEPS.md",
