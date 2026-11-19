@@ -149,7 +149,7 @@
   },
   {
     "path": "cad/fusion_scripts/ReviseBrushDriveV1/ReviseBrushDriveV1.py",
-    "sha256": "5C7D00100CB0E14E6D677F6F423AFADF9CE640E661829D31744E872D0C2BF201"
+    "sha256": "5F47475CC0B7204E93DC5B597B5C270E96DB8A4E3D61F25A8B040824134F5C9F"
   },
   {
     "path": "cad/fusion_scripts/UpdateCasterBoltsV1/UpdateCasterBoltsV1.manifest",
@@ -257,7 +257,7 @@
   },
   {
     "path": "engineering_project/07_PRINT_SPLIT_JOINTS.md",
-    "sha256": "8C77F08B4DB5BF4D0F91C074A1D9EB85350A562561F16C21B35F3BA6144FE737"
+    "sha256": "6B96FF1DC4D24C6294BD1D18852AC68FD41442DC21A38F09454F75FDDDA58B4C"
   },
   {
     "path": "engineering_project/NEXT_STEPS.md",
