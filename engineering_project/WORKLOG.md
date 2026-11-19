@@ -82,3 +82,4 @@
 - 2026-11-13: Joo เลือก Fusion; สคริปต์ cad/fusion_scripts/BuildFloorV1 (พื้น A/B v1); รอยต่อพื้นเปลี่ยนเป็นน็อตทะลุ + nyloc
 - 2026-11-13: BuildFloorV1 + หัวจมใต้พื้น; เพิ่ม BuildUpperDeckV1 (ชั้นบน 2 ชิ้น)
 - 2026-11-19: Joo ถามอาจารย์แล้ว ไม่ใช้ LiDAR → เคส B (encoder + IMU + ToF); ตัดเสา LiDAR ท้ายออกจากแผน (ยังไม่เคยสร้างใน Fusion); IMU ต้องซื้อ; จำนวน Brio รอเลือก
+- 2026-11-19: Joo เลือก Brio 2 ตัว (B1): ตัวหน้านำทาง + ตัวบน Pan-Tilt อ่านมิเตอร์
