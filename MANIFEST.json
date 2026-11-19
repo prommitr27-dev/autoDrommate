@@ -296,6 +296,10 @@
     "sha256": "162D49CDC7C363A4FC901861726148E2A49074D45F3E0E641A28D2924FF299A8"
   },
   {
+    "path": "engineering_project/09_SHELL_V1_PROPOSAL.md",
+    "sha256": "9543F2CBAD74A86DBC2590677A8DEC8DFE8EE796FB0A1AB9B48F7844EF6076B8"
+  },
+  {
     "path": "engineering_project/NEXT_STEPS.md",
     "sha256": "34722D7109B284DEED1CDE1BCBB8AEF7880611609049A32F221ABDD6DDF48D9E"
   },
@@ -340,6 +344,14 @@
     "sha256": "E2D2CFF229D28B43DC9D7C71B87048AF98E9CA15F78A14021FC790C3A5E97A6C"
   },
   {
+    "path": "engineering_project/layout/shell_v1_proposal.png",
+    "sha256": "E96DC47E5190AB93A40114CCC9E3FD92A705158932B6C0656B52101056234F0F"
+  },
+  {
+    "path": "engineering_project/layout/shell_v1_proposal.svg",
+    "sha256": "0B321E602CAA97EB535F18BBA58EF0C3815EB03890854EB77C9876F86DCCA262"
+  },
+  {
     "path": "engineering_project/print/print_split_v1.png",
     "sha256": "4E968015C441F5524557DADD7FBE9E1F7DD3CE46546AF61F261508D82C477065"
   },
@@ -382,6 +394,10 @@
   {
     "path": "engineering_project/tools/draw_print_split_v1.py",
     "sha256": "1008B8513453445BC13E7B445628C60B34BDC5C4C10C6DF2F0863CC6358512C6"
+  },
+  {
+    "path": "engineering_project/tools/draw_shell_v1.py",
+    "sha256": "871643FDFA451AC71404C71F6B5BED08D60860DCBF070986156549CEA476C294"
   },
   {
     "path": "engineering_project/tools/draw_wiring_v2.py",
