@@ -293,7 +293,7 @@
   },
   {
     "path": "engineering_project/04_CALC_COMPONENTS.md",
-    "sha256": "854C9A6D3F68DF6A2DDB22175A9EF4E2DA68A79E47253C5317FBF871A1BB728A"
+    "sha256": "E00CD69A56EA5FB736A55BD7330C3B85F6D5041EEA77ECAC67926C772FB31A49"
   },
   {
     "path": "engineering_project/05_POWER_WIRING.md",
@@ -301,7 +301,7 @@
   },
   {
     "path": "engineering_project/06_LAYOUT_V3_ANALYSIS.md",
-    "sha256": "9EF5855FBACAD078C00DCBB8203A5711D6D5C951DE8BC99DECFB4E49583ED2FE"
+    "sha256": "C71AF167030F9CEFA2E4027950C36C623303A135D8CB9A0A66D8E40E989EA63E"
   },
   {
     "path": "engineering_project/07_PRINT_SPLIT_JOINTS.md",
@@ -314,6 +314,10 @@
   {
     "path": "engineering_project/09_SHELL_V1_PROPOSAL.md",
     "sha256": "5A3FA2AC2DD898ED65AAF6372A5915590796C8886B9785CAA490DEEF2712D513"
+  },
+  {
+    "path": "engineering_project/10_BOM_PRINT_LIST.md",
+    "sha256": "D765329C9915279C5D32A5A9558DCE3E5700FD1D303C30D9E6B81FE437D1A6E1"
   },
   {
     "path": "engineering_project/NEXT_STEPS.md",
@@ -398,6 +402,10 @@
   {
     "path": "engineering_project/tools/cg_v4.py",
     "sha256": "5F75EF73047D45DDFAEAF0A9E150873842E1426EC86F55A7591970B41E523DE5"
+  },
+  {
+    "path": "engineering_project/tools/cg_v5.py",
+    "sha256": "C5EB0FDCED3549CC25F320D8F9D8AAB8C20180945B0B8D4FDCBC8BE18BD8537E"
   },
   {
     "path": "engineering_project/tools/draw_layout_v3.py",
