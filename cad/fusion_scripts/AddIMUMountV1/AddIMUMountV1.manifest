@@ -1,0 +1,10 @@
+{
+	"autodeskProduct":	"Fusion360",
+	"type":	"script",
+	"author":	"",
+	"description":	{
+		"":	"autoDrommate: BNO085 IMU mount at robot centre on the axle line"
+	},
+	"supportedOS":	"windows|mac",
+	"editEnabled":	true
+}
