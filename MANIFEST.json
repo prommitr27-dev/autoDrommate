@@ -64,6 +64,10 @@
     "sha256": "1A3CC8093B1A7C1036E5AF6B8A080A3CE080A929CB943C01DC0ED66AB26EF32E"
   },
   {
+    "path": "cad/bridge/jobs/108_notch_fuse_switch.py",
+    "sha256": "52ECF09333D8DCF74B0D405F08FC477BB4971053BEA02D4777373E2EC9C0C899"
+  },
+  {
     "path": "cad/fusion_addins/ClaudeBridge/ClaudeBridge.manifest",
     "sha256": "B721066D89FE774DC1182892C0AD6DAE4FD7310233756281A78B7B84EE541B26"
   },
@@ -118,6 +122,14 @@
   {
     "path": "cad/fusion_scripts/AddDebrisTrayV1/AddDebrisTrayV1.py",
     "sha256": "21A15CF87197762C6270B612C6036AB9C704AD52AE9A61834E2C22BFE682D6BB"
+  },
+  {
+    "path": "cad/fusion_scripts/AddFuseSwitchV1/AddFuseSwitchV1.manifest",
+    "sha256": "1E1932D454AF103BC33A7EDBAFD16FDF296922145AC7C53E15F884B778179071"
+  },
+  {
+    "path": "cad/fusion_scripts/AddFuseSwitchV1/AddFuseSwitchV1.py",
+    "sha256": "603ABA4442A2F31F8E9353C3C2EDD1F499A1788E04A48990556BCFAC648DA9AC"
   },
   {
     "path": "cad/fusion_scripts/AddIMUMountV1/AddIMUMountV1.manifest",
@@ -237,7 +249,7 @@
   },
   {
     "path": "cad/fusion_scripts/ColorPartsV1/ColorPartsV1.py",
-    "sha256": "2113CC68A3C0B4E90FB1DDC7E0736A1585824D3832B2E1190BD2D8A3813051E7"
+    "sha256": "1BA5BFC20C187D3FE9557E4373CE7A30CE11C1099485496B96FF25A68EED3B40"
   },
   {
     "path": "cad/fusion_scripts/FixHeadHolderFlangeV1/FixHeadHolderFlangeV1.manifest",
@@ -286,6 +298,14 @@
   {
     "path": "cad/fusion_scripts/UpdateHolesV1/UpdateHolesV1.py",
     "sha256": "DA91D03569128A08CA1FC1A50F2DC1639A8CBF289CD5C905AA33C040F83393CD"
+  },
+  {
+    "path": "cad/fusion_scripts/WidenWheelNotchV1/WidenWheelNotchV1.manifest",
+    "sha256": "22BF6433EE6999DD5DFCAB3602B74E14E7CEF37BE9DE72A6E710C4FEE9AE2657"
+  },
+  {
+    "path": "cad/fusion_scripts/WidenWheelNotchV1/WidenWheelNotchV1.py",
+    "sha256": "7C9CCDD9A4CD53E5171094E15A6BFD621796BBD712611B825A75A388124251EB"
   },
   {
     "path": "cad/reference/old_pantilt_base_cover_a.step",

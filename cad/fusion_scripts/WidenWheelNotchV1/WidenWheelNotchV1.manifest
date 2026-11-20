@@ -1,0 +1,10 @@
+{
+	"autodeskProduct":	"Fusion360",
+	"type":	"script",
+	"author":	"",
+	"description":	{
+		"":	"autoDrommate: widen Floor_A wheel notches"
+	},
+	"supportedOS":	"windows|mac",
+	"editEnabled":	true
+}

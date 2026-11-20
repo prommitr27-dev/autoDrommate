@@ -10,7 +10,7 @@ import adsk.fusion
 PRINTED = ('AD printed PETG', (150, 190, 230), ['Floor_A', 'Floor_B', 'Deck_Front', 'Deck_Rear', 'Brush_Head_Holder', 'Brush_Motor_Holder', 'Brush_Adapter', 'Debris_Tray', 'Brush_Guard', 'Cover_Front', 'Cover_Rear', 'Skirt_', 'Battery_Door', 'Wheel_Liner_', 'Old PanTilt SERVO', 'Old PanTilt BASE COVER', 'old_pantilt_'])
 DECOR = ('AD printed decor 10% infill', (55, 60, 70), ['Face_Plate', 'Front_Grille', 'Fender_', 'Fan_Cover'])
 ACCENT = ('AD printed accent 10% infill', (60, 190, 240), ['Eye_', 'Stripe_'])
-DUMMY = ('AD stand-in (not a made part)', (240, 140, 30), ['LiPo_3S_2200', 'Caster_CY-15A', 'RPi5 board', 'MDD3A', 'Upper deck boards', 'Brush D40x150', 'Standoffs_M3x40', 'Motor_Bracket', 'Tray screws', 'IMU BNO085', 'Cover parts', 'Skirt parts', 'Trim parts', 'Old PanTilt parts'])
+DUMMY = ('AD stand-in (not a made part)', (240, 140, 30), ['LiPo_3S_2200', 'Caster_CY-15A', 'RPi5 board', 'MDD3A', 'Upper deck boards', 'Brush D40x150', 'Standoffs_M3x40', 'Motor_Bracket', 'Tray screws', 'IMU BNO085', 'Cover parts', 'Skirt parts', 'Trim parts', 'Old PanTilt parts', 'Power parts'])
 
 
 def run(context):

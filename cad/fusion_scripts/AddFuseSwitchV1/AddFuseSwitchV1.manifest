@@ -1,0 +1,10 @@
+{
+	"autodeskProduct":	"Fusion360",
+	"type":	"script",
+	"author":	"",
+	"description":	{
+		"":	"autoDrommate: main switch KCD4 + fuse cradle"
+	},
+	"supportedOS":	"windows|mac",
+	"editEnabled":	true
+}
