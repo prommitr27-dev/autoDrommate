@@ -320,6 +320,10 @@
     "sha256": "D765329C9915279C5D32A5A9558DCE3E5700FD1D303C30D9E6B81FE437D1A6E1"
   },
   {
+    "path": "engineering_project/11_SHELL_V2_STYLING.md",
+    "sha256": "6E25A94BB85AC02CB3949F37A4095A45CD016B092CCED7AE053E52D8579017BF"
+  },
+  {
     "path": "engineering_project/NEXT_STEPS.md",
     "sha256": "34722D7109B284DEED1CDE1BCBB8AEF7880611609049A32F221ABDD6DDF48D9E"
   },
@@ -370,6 +374,22 @@
   {
     "path": "engineering_project/layout/shell_v1_proposal.svg",
     "sha256": "0B321E602CAA97EB535F18BBA58EF0C3815EB03890854EB77C9876F86DCCA262"
+  },
+  {
+    "path": "engineering_project/layout/shell_v2_A_front.png",
+    "sha256": "A64F709BDDA47A038F8F433A52EB52E617F3EDFD984EBDC3A0FDF82783EA60EB"
+  },
+  {
+    "path": "engineering_project/layout/shell_v2_A_rear.png",
+    "sha256": "0F8225D7D10142AA422F7160A03449E960407922FDE298CB80D2378690B26F5E"
+  },
+  {
+    "path": "engineering_project/layout/shell_v2_A_side.png",
+    "sha256": "419883B4E3110364A129BF48C7D8217DA671324D2B25C6A5CDB8067DF581EED9"
+  },
+  {
+    "path": "engineering_project/layout/shell_v2_concepts.png",
+    "sha256": "EC02CB040B838412F022113CD66E10CC3553516DC9C289D886D5879E1B226C79"
   },
   {
     "path": "engineering_project/print/print_split_v1.png",
@@ -424,12 +444,20 @@
     "sha256": "871643FDFA451AC71404C71F6B5BED08D60860DCBF070986156549CEA476C294"
   },
   {
+    "path": "engineering_project/tools/draw_shell_v2_concepts.py",
+    "sha256": "2CA95846EA4C8DC94395E063810589A95DB9B189752816191D038F3EE95DD728"
+  },
+  {
     "path": "engineering_project/tools/draw_wiring_v2.py",
     "sha256": "9170D608D71AED27924A7E45A4C06D06D86CDC0697C3FB2C267B2AEB39C26179"
   },
   {
     "path": "engineering_project/tools/render.js",
     "sha256": "EE6025E94A6CAB03A7B901B5B2C03E178C54B9CFBC4AD9DA2C292B1F3446F35C"
+  },
+  {
+    "path": "engineering_project/tools/render_shell_v2.js",
+    "sha256": "4D83893E9460E5DC378724679EB1A79AEEEDA486B76ECCF97967AB54F93C76F7"
   },
   {
     "path": "engineering_project/tools/svgkit.py",
