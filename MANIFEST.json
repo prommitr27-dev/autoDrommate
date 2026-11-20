@@ -56,6 +56,10 @@
     "sha256": "81534A7CFEB96675503D62228BA84DCC60DFE64F54E49219505B8759A4273B4A"
   },
   {
+    "path": "cad/bridge/jobs/106_wire_pass.py",
+    "sha256": "826CFCCB9D4994982DCB79D1E18E39AB70C39F544E7BA4D4CDD9048DC4035590"
+  },
+  {
     "path": "cad/fusion_addins/ClaudeBridge/ClaudeBridge.manifest",
     "sha256": "B721066D89FE774DC1182892C0AD6DAE4FD7310233756281A78B7B84EE541B26"
   },
@@ -174,6 +178,14 @@
   {
     "path": "cad/fusion_scripts/AddUpperDeckMountsV1/AddUpperDeckMountsV1.py",
     "sha256": "782692023898D1F80CDE0DE2D9260AEEE0B8C3F1C0F4974C4F74B069FADD0D42"
+  },
+  {
+    "path": "cad/fusion_scripts/AddWirePassV1/AddWirePassV1.manifest",
+    "sha256": "450B690102165FC7905BA89E378C72E74302A2BF8D29F28A7BE76E4F20B22395"
+  },
+  {
+    "path": "cad/fusion_scripts/AddWirePassV1/AddWirePassV1.py",
+    "sha256": "2177DFD8B80A4077B67BCE23D442370EAA02A1BE82A7A432BF37D20F2EB4E16A"
   },
   {
     "path": "cad/fusion_scripts/AssignMaterialsV1/AssignMaterialsV1.manifest",
@@ -401,7 +413,7 @@
   },
   {
     "path": "engineering_project/13_WIRING_ROUTING.md",
-    "sha256": "74C94E25E91A91F79718449989823618D056F0919A1236D6283B5D3D5F6D84EB"
+    "sha256": "D293D2B69FAEE02B51BDCA546F346B0FC8EE8438749DB37AD3D51D5765938FB7"
   },
   {
     "path": "engineering_project/NEXT_STEPS.md",
