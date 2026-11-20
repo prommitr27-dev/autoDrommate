@@ -72,6 +72,10 @@
     "sha256": "E55D38706D2F42AF06FC21CCDA251B080EE7E7A9241D4E9C11850235A92894F8"
   },
   {
+    "path": "cad/bridge/jobs/110_fan_louver.py",
+    "sha256": "B457FFEFB73D81E071BB61CE677F58B51D0955E47740F02E390F0B6AFCF8060A"
+  },
+  {
     "path": "cad/fusion_addins/ClaudeBridge/ClaudeBridge.manifest",
     "sha256": "B721066D89FE774DC1182892C0AD6DAE4FD7310233756281A78B7B84EE541B26"
   },
@@ -189,7 +193,7 @@
   },
   {
     "path": "cad/fusion_scripts/AddStyleTrimV1/AddStyleTrimV1.py",
-    "sha256": "AA2FC0706B3EFE08111C6321C20F4D92AE93B9589E10A1E3ADA8B19B98E2E5A7"
+    "sha256": "012728848D51E1DEB0837D699673724A7ACDA45452822A7DF4527DDED110F8E6"
   },
   {
     "path": "cad/fusion_scripts/AddUpperCoverV1/AddUpperCoverV1.manifest",
@@ -437,7 +441,7 @@
   },
   {
     "path": "engineering_project/10_BOM_PRINT_LIST.md",
-    "sha256": "9707ABC53DFDF5B81F4A32859318DE1F68534E78D248FDE1A40CAF57C9F2AB78"
+    "sha256": "E34359774C1ED150B0B7FC8A70DA8C7B37D0962116E0088278F94106ED1AE4BB"
   },
   {
     "path": "engineering_project/11_SHELL_V2_STYLING.md",
@@ -465,7 +469,7 @@
   },
   {
     "path": "engineering_project/WORKLOG.md",
-    "sha256": "B6D7454D64E26BE9C3358459214A1F26D971F7BFC8D45B9604E28134B22715E9"
+    "sha256": "24755FC6A6C9644EAE809F83EC33312499703CDC6151CFE9DB268846D9755958"
   },
   {
     "path": "engineering_project/layout/layout_draft_v1.png",

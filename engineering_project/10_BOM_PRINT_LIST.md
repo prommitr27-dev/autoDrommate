@@ -33,7 +33,7 @@
 | 20 | Front_Grille | AddStyleTrimV1 | 13.47 | เทาเข้ม, 10 % |
 | 21–22 | Fender_L, Fender_R | AddStyleTrimV1 | 10.70 x2 | เทาเข้ม, 10 % (ส่วนหนามี heat-set) |
 | 23–24 | Wheel_Liner_L, Wheel_Liner_R | AddStyleTrimV1 | 5.72 x2 | เทาเข้ม, 10 % |
-| 25 | Fan_Cover | AddStyleTrimV1 | 5.27 | เทาเข้ม, 10 % |
+| 25 | Fan_Cover v2 (บานเกล็ด 45° ลมเข้าได้ มองไม่ทะลุ) | AddStyleTrimV1 | 4.63 | เทาเข้ม, พิมพ์หน้านอกลงฐาน |
 | 26–27 | Stripe_L, Stripe_R | AddStyleTrimV1 | 0.29 x2 | น้ำเงิน, 100 % |
 | — | Pan-Tilt หุ่นเก่า: SERVO BASE, SERVO FRAME, แผ่นปิด x2 | ของเดิม (ImportOldPanTiltV1) | 53.5 + 27.7 + 5.4 x2 | ไม่ต้องพิมพ์ใหม่ |
 
