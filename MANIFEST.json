@@ -52,6 +52,10 @@
     "sha256": "373F20C5D00893C36DC553598E5009CE67DE9E8908E137FD65A23A4FCDD13087"
   },
   {
+    "path": "cad/bridge/jobs/105_list_bodies.py",
+    "sha256": "81534A7CFEB96675503D62228BA84DCC60DFE64F54E49219505B8759A4273B4A"
+  },
+  {
     "path": "cad/fusion_addins/ClaudeBridge/ClaudeBridge.manifest",
     "sha256": "B721066D89FE774DC1182892C0AD6DAE4FD7310233756281A78B7B84EE541B26"
   },
@@ -394,6 +398,10 @@
   {
     "path": "engineering_project/12_FOV_CHECK.md",
     "sha256": "E2CD1AD3418ABDB2F44F08ECF9A09F29EF54022A2877FFEB2C263926E7CEE0BB"
+  },
+  {
+    "path": "engineering_project/13_WIRING_ROUTING.md",
+    "sha256": "74C94E25E91A91F79718449989823618D056F0919A1236D6283B5D3D5F6D84EB"
   },
   {
     "path": "engineering_project/NEXT_STEPS.md",
