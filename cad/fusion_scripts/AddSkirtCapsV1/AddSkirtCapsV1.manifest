@@ -1,0 +1,10 @@
+{
+	"autodeskProduct":	"Fusion360",
+	"type":	"script",
+	"author":	"",
+	"description":	{
+		"":	"autoDrommate: 3 mm top caps on skirts closing the gap to the deck"
+	},
+	"supportedOS":	"windows|mac",
+	"editEnabled":	true
+}

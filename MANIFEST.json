@@ -68,6 +68,10 @@
     "sha256": "52ECF09333D8DCF74B0D405F08FC477BB4971053BEA02D4777373E2EC9C0C899"
   },
   {
+    "path": "cad/bridge/jobs/109_skirt_caps.py",
+    "sha256": "E55D38706D2F42AF06FC21CCDA251B080EE7E7A9241D4E9C11850235A92894F8"
+  },
+  {
     "path": "cad/fusion_addins/ClaudeBridge/ClaudeBridge.manifest",
     "sha256": "B721066D89FE774DC1182892C0AD6DAE4FD7310233756281A78B7B84EE541B26"
   },
@@ -154,6 +158,14 @@
   {
     "path": "cad/fusion_scripts/AddPiMountV1/AddPiMountV1.py",
     "sha256": "F9EF22BA60CC3620931D83EE9B02038EE40A7564F0438FEEF18C9417FABD627C"
+  },
+  {
+    "path": "cad/fusion_scripts/AddSkirtCapsV1/AddSkirtCapsV1.manifest",
+    "sha256": "F1C0E0EE7DD7E631ADEEA9C335F1412AA82CF16642AC90665E5B31381095A9EE"
+  },
+  {
+    "path": "cad/fusion_scripts/AddSkirtCapsV1/AddSkirtCapsV1.py",
+    "sha256": "7BF8051D5AA76E5AC18EDCB687A5893BB94614914E4FF969AF486B1A736B9256"
   },
   {
     "path": "cad/fusion_scripts/AddSkirtV1/AddSkirtV1.manifest",
