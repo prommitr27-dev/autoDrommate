@@ -50,6 +50,14 @@ def trim_geometry(G):
         L = 2000.0
         return G.obox([p[i] + n[i] * L / 2 for i in range(3)], u, v, L, L, L)
 
+    def hexprism(cx, cy, z0, z1, af):
+        h = None
+        for a in (0.0, 60.0, 120.0):
+            n = (math.cos(math.radians(a)), math.sin(math.radians(a)), 0.0)
+            b = G.obox((cx, cy, (z0 + z1) / 2), n, (0.0, 0.0, 1.0), af, z1 - z0, af * 2)
+            h = b if h is None else G.inter(h, b)
+        return h
+
     out = {}
     # 1) หน้ากาก
     sil = G.box(FACE_X0, FACE_Y0, FACE_Z0, FACE_X1, WALL_Y, FACE_Z1)
@@ -117,9 +125,10 @@ def trim_geometry(G):
         ln = G.union(ln, bx(25.0, 70.4, 5.0, 36.6, 72.0, 45.0))
         ln = G.union(ln, bx(25.0, 148.0, 5.0, 36.6, 149.6, 45.0))
         for (ya, yb) in ((74.0, 94.0), (126.0, 146.0)):
-            ln = G.union(ln, bx(38.0, ya, 5.0, 44.1, yb, 8.0))
+            ln = G.union(ln, bx(38.0, ya, 5.0, 43.8, yb, 8.0))        # v1.1: ถึง x 43.8 (ซี่ข้างช่องแปรงพื้น A x 44–47, y 40–94 สูง 10; v1 ทับ 0.1 = 6 mm³)
         for y in LINER_HOLES_Y:
             ln = G.diff(ln, G.cyl((m(41.1), y, 4.0), (m(41.1), y, 9.0), 3.2))
+            ln = G.diff(ln, hexprism(m(41.1), y, 8.0 - 2.5, 9.0, 5.6))   # หลุมน็อตหกเหลี่ยม ด้านแบนหันหาซี่ → ขอบน็อต x 43.85 < ซี่ 44
         out['Wheel_Liner_L' if side == 0 else 'Wheel_Liner_R'] = ln
     # 6) ฝาครอบพัดลม
     fc = G.box(38.0, 247.0, 50.0, 86.0, 249.0, 97.4)

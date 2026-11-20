@@ -68,8 +68,9 @@ def run(context):
 
         cx, cy = SERVO_C
         dummies = [('MG996R pan body 40.7x19.7x42.9', box(cx - 20.35, cy - 9.85, TAB_Z - 26.0, cx + 20.35, cy + 9.85, TAB_Z - 26.0 + 42.9)),
-                   ('MG996R pan tabs 54x19.7x2.5 [assumed]', box(cx - 27.0, cy - 9.85, TAB_Z, cx + 27.0, cy + 9.85, TAB_Z + 2.5)),
-                   ('Tilt group envelope 60x50x60 [assumed]', box(cx - 30.0, cy - 25.0, 199.0, cx + 30.0, cy + 25.0, 259.0)),
+                   ('MG996R pan tab L [assumed 2.5 thick]', box(cx - 27.0, cy - 9.85, TAB_Z, cx - 20.35, cy + 9.85, TAB_Z + 2.5)),
+                   ('MG996R pan tab R [assumed 2.5 thick]', box(cx + 20.35, cy - 9.85, TAB_Z, cx + 27.0, cy + 9.85, TAB_Z + 2.5)),
+                   ('Tilt group envelope 60x50x64 [assumed]', box(cx - 30.0, cy - 25.0, TAB_Z - 26.0 + 42.9, cx + 30.0, cy + 25.0, 259.0)),
                    ('Brio OCR 102x26.5x27 [assumed position]', box(cx - 51.0, cy - 13.25, 259.0, cx + 51.0, cy + 13.25, 286.0))]
         occ = root.occurrences.addNewComponent(adsk.core.Matrix3D.create())
         c = occ.component

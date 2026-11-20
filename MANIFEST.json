@@ -40,6 +40,10 @@
     "sha256": "F7F9BDBAA77FE3E8B4200F9C847BB0A9CECDE5A5C9D43CDB5CC285F2B8F16B28"
   },
   {
+    "path": "cad/bridge/jobs/102_trim_fix.py",
+    "sha256": "4281BB659E5C3AA265CA7D913AFB24D76532DBD863EF155C6AD43549631C7114"
+  },
+  {
     "path": "cad/fusion_addins/ClaudeBridge/ClaudeBridge.manifest",
     "sha256": "B721066D89FE774DC1182892C0AD6DAE4FD7310233756281A78B7B84EE541B26"
   },
@@ -141,7 +145,7 @@
   },
   {
     "path": "cad/fusion_scripts/AddStyleTrimV1/AddStyleTrimV1.py",
-    "sha256": "0637EA9CB86317DC73A99DD157A3BA2843D53B7C9E6532DBC8A65A9CD08D2ACF"
+    "sha256": "AA2FC0706B3EFE08111C6321C20F4D92AE93B9589E10A1E3ADA8B19B98E2E5A7"
   },
   {
     "path": "cad/fusion_scripts/AddUpperCoverV1/AddUpperCoverV1.manifest",
@@ -221,7 +225,7 @@
   },
   {
     "path": "cad/fusion_scripts/ImportOldPanTiltV1/ImportOldPanTiltV1.py",
-    "sha256": "A4667BCB3E6E154B68E6FC2B874E40F4EB7CE7F1E8CC5F765936F92A4FE79C7D"
+    "sha256": "A0EFAB73AAAC5BA4A7D25E14A4482CFCF2A98FA72B56E45DB510BC461A65DC47"
   },
   {
     "path": "cad/fusion_scripts/ReshapeCoverV2/ReshapeCoverV2.manifest",
@@ -561,7 +565,7 @@
   },
   {
     "path": "engineering_project/tools/test_trim_v1.py",
-    "sha256": "DAE961986C35946610D3B5D08C0CCBA1077E34A75EE539C84DC0064C584C3D03"
+    "sha256": "2C48445D739660ACB601E81645FAFEDAFD62800A0EA080C7AE9429B37ECE32EA"
   },
   {
     "path": "engineering_project/wiring/power_signal_v1.png",

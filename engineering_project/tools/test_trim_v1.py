@@ -21,6 +21,7 @@ inside = {
     'skirt rear + door': G.box(25, 246, 0, 225, 250, 45),
     'brush guard (r22-24)': G.inter(G.diff(G.cyl((50, 30, 10), (200, 30, 10), 48), G.cyl((49, 30, 10), (201, 30, 10), 44)), G.box(50, 0, 5.5, 200, 52, 40)),
     'brush head holder': G.box(34.5, 16.5, 0, 48, 43.5, 20),
+    'floor A brush-window ribs x44-47/203-206': G.union(G.box(44, 40, 5, 47, 94, 15), G.box(203, 40, 5, 206, 94, 15)),
     'debris tray': G.box(47.5, 51, -6, 202.5, 91.5, 13),
     'bracket plate L': G.box(33, 96.85, 3, 36.1, 123.15, 39),
     'bracket plate R': G.box(213.9, 96.85, 3, 217, 123.15, 39),
