@@ -385,7 +385,7 @@
   },
   {
     "path": "engineering_project/06_LAYOUT_V3_ANALYSIS.md",
-    "sha256": "1B63EDBE72853AD6CED9D26250EEF63D4DA39AB1B15339B3515C6F3CB28A7154"
+    "sha256": "395F41558449DD47F9583500542DF23979E5CD09D1EA438901EC7500FFEDA5C0"
   },
   {
     "path": "engineering_project/07_PRINT_SPLIT_JOINTS.md",
@@ -416,6 +416,10 @@
     "sha256": "D293D2B69FAEE02B51BDCA546F346B0FC8EE8438749DB37AD3D51D5765938FB7"
   },
   {
+    "path": "engineering_project/14_PRINT_PLAN.md",
+    "sha256": "4755F3A3759DCB2B7953679B61DC0AAF9A7A635AB1F93EBCB399B426E72A48E5"
+  },
+  {
     "path": "engineering_project/NEXT_STEPS.md",
     "sha256": "34722D7109B284DEED1CDE1BCBB8AEF7880611609049A32F221ABDD6DDF48D9E"
   },
@@ -425,7 +429,7 @@
   },
   {
     "path": "engineering_project/WORKLOG.md",
-    "sha256": "16D2875CD5AFEC060904C0342EE342114F7BF116C8527047DEACDCFEF871C36E"
+    "sha256": "B839823AE79A8F442BEEF06C92E4F89AB1C8E1211FD2D456D2BFD06A434DCE13"
   },
   {
     "path": "engineering_project/layout/layout_draft_v1.png",
@@ -544,6 +548,10 @@
     "sha256": "E0B6656C4888DCF2DE3BF597BA589F359E0F4F86E406B87A834ECD54A892132D"
   },
   {
+    "path": "engineering_project/tools/cg_v7.py",
+    "sha256": "741064B0D0D0559CA74AAEF12B74D05A220D700026781DD8DBF89DCBA4094595"
+  },
+  {
     "path": "engineering_project/tools/draw_layout_v3.py",
     "sha256": "D3D702273B458A247C7F340B9A2C4A60798836D8822CD411CB82B27D75C1C2D9"
   },
@@ -570,6 +578,10 @@
   {
     "path": "engineering_project/tools/export_old_pantilt.py",
     "sha256": "B9A7D92CCD3CD49B7286C00EA0F1CF66E638C604ADCA8AC1697C93B9F3FFFDCD"
+  },
+  {
+    "path": "engineering_project/tools/fusion_bodies_105.csv",
+    "sha256": "A3DAEE9BF079374A106266DDD81DC289128C02024D0F6C9A8BED135845A7B69C"
   },
   {
     "path": "engineering_project/tools/ocp_backend.py",
