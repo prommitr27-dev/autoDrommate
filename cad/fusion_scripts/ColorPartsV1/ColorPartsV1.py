@@ -1,12 +1,15 @@
 # autoDrommate — ใส่สีแยกประเภทชิ้น (Joo 2026-11-14: ชิ้นจำลองแทนของจริงต้องสีต่างออกไป) รันซ้ำได้
 #   ฟ้าอ่อน  = ชิ้นที่เราพิมพ์เอง (ต้องทำได้จริง)
+#   เทาเข้ม = ชิ้นตกแต่ง infill 10% (แผ่นหน้า กระจังหน้า ซุ้มล้อ ฝาพัดลม), ฟ้าสด = ตา/แถบ (2026-11-20)
 #   ส้ม      = ชิ้นจำลองแทนของซื้อ/ของเดิม (ขนาดคร่าว ๆ ไว้เช็กชน ไม่ใช่ชิ้นที่จะผลิต)
 #   ชิ้น linked ของ Joo (ล้อ, มอเตอร์) ไม่แตะ
 import traceback
 import adsk.core
 import adsk.fusion
 
-PRINTED = ('AD printed PETG', (150, 190, 230), ['Floor_A', 'Floor_B', 'Deck_Front', 'Deck_Rear', 'Brush_Head_Holder', 'Brush_Motor_Holder', 'Brush_Adapter', 'Debris_Tray', 'Brush_Guard', 'Cover_Front', 'Cover_Rear', 'Skirt_', 'Battery_Door', 'Face_Plate', 'Eye_', 'Front_Grille', 'Fender_', 'Wheel_Liner_', 'Fan_Cover', 'Stripe_', 'Old PanTilt SERVO', 'Old PanTilt BASE COVER', 'old_pantilt_'])
+PRINTED = ('AD printed PETG', (150, 190, 230), ['Floor_A', 'Floor_B', 'Deck_Front', 'Deck_Rear', 'Brush_Head_Holder', 'Brush_Motor_Holder', 'Brush_Adapter', 'Debris_Tray', 'Brush_Guard', 'Cover_Front', 'Cover_Rear', 'Skirt_', 'Battery_Door', 'Wheel_Liner_', 'Old PanTilt SERVO', 'Old PanTilt BASE COVER', 'old_pantilt_'])
+DECOR = ('AD printed decor 10% infill', (55, 60, 70), ['Face_Plate', 'Front_Grille', 'Fender_', 'Fan_Cover'])
+ACCENT = ('AD printed accent 10% infill', (60, 190, 240), ['Eye_', 'Stripe_'])
 DUMMY = ('AD stand-in (not a made part)', (240, 140, 30), ['LiPo_3S_2200', 'Caster_CY-15A', 'RPi5 board', 'MDD3A', 'Upper deck boards', 'Brush D40x150', 'Standoffs_M3x40', 'Motor_Bracket', 'Tray screws', 'IMU BNO085', 'Cover parts', 'Skirt parts', 'Trim parts', 'Old PanTilt parts'])
 
 
@@ -57,7 +60,7 @@ def run(context):
             return False
 
         counts, skipped = {}, []
-        for (aname, rgb, prefixes) in (PRINTED, DUMMY):
+        for (aname, rgb, prefixes) in (PRINTED, DECOR, ACCENT, DUMMY):
             ap = get_app(aname, rgb)
             n = 0
             for occ in root.allOccurrences:
@@ -72,7 +75,7 @@ def run(context):
                     n += 1
             counts[aname] = n
         other = []
-        allp = PRINTED[2] + DUMMY[2]
+        allp = PRINTED[2] + DECOR[2] + ACCENT[2] + DUMMY[2]
         for occ in root.allOccurrences:
             cn = occ.component.name
             if not any(cn.startswith(p) for p in allp) and occ.component.bRepBodies.count and cn not in other:

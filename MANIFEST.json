@@ -1,7 +1,7 @@
 [
   {
     "path": ".gitignore",
-    "sha256": "8B825D22D4339EB0412682280D37547E3708D24F510E880C4AB88878AC453AFD"
+    "sha256": "28C2411560AD72E137A3522E8A92785AB76A583E55F51ACD9ADCA21747AB8687"
   },
   {
     "path": "AI_CONTEXT.md",
@@ -42,6 +42,10 @@
   {
     "path": "cad/bridge/jobs/102_trim_fix.py",
     "sha256": "4281BB659E5C3AA265CA7D913AFB24D76532DBD863EF155C6AD43549631C7114"
+  },
+  {
+    "path": "cad/bridge/jobs/103_color_stl.py",
+    "sha256": "51ABC55AB490FA4A0DD8E334245817AF3FE30F0A32E964FF941D83AE3E53C9B5"
   },
   {
     "path": "cad/fusion_addins/ClaudeBridge/ClaudeBridge.manifest",
@@ -209,7 +213,7 @@
   },
   {
     "path": "cad/fusion_scripts/ColorPartsV1/ColorPartsV1.py",
-    "sha256": "1CE414DC08D95E3E78E51F896377E54DA810D9A75200EA10ABB30BE1795410EB"
+    "sha256": "2113CC68A3C0B4E90FB1DDC7E0736A1585824D3832B2E1190BD2D8A3813051E7"
   },
   {
     "path": "cad/fusion_scripts/FixHeadHolderFlangeV1/FixHeadHolderFlangeV1.manifest",
@@ -384,6 +388,10 @@
     "sha256": "E487C0B5C207E39ACF08C5812C7D0DDD0F6DCB4BECBF776490A336C473B3C8C5"
   },
   {
+    "path": "engineering_project/12_FOV_CHECK.md",
+    "sha256": "E2CD1AD3418ABDB2F44F08ECF9A09F29EF54022A2877FFEB2C263926E7CEE0BB"
+  },
+  {
     "path": "engineering_project/NEXT_STEPS.md",
     "sha256": "34722D7109B284DEED1CDE1BCBB8AEF7880611609049A32F221ABDD6DDF48D9E"
   },
@@ -393,7 +401,7 @@
   },
   {
     "path": "engineering_project/WORKLOG.md",
-    "sha256": "1B0BD24D7ED3A8C777F9642DA9A0DDBFD0454DD1273D285D38E8B3FD05D75A8E"
+    "sha256": "16D2875CD5AFEC060904C0342EE342114F7BF116C8527047DEACDCFEF871C36E"
   },
   {
     "path": "engineering_project/layout/layout_draft_v1.png",
