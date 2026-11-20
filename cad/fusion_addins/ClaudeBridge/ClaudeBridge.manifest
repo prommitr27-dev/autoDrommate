@@ -1,0 +1,11 @@
+{
+	"autodeskProduct":	"Fusion360",
+	"type":	"addin",
+	"author":	"",
+	"description":	{
+		"":	"autoDrommate: run job scripts from cad/bridge/jobs and save logs + screenshots to cad/bridge/results"
+	},
+	"supportedOS":	"windows|mac",
+	"editEnabled":	true,
+	"runOnStartup":	true
+}

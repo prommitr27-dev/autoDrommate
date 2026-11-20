@@ -78,8 +78,11 @@ def run(context):
             if not any(cn.startswith(p) for p in allp) and occ.component.bRepBodies.count and cn not in other:
                 other.append(cn + (' [linked]' if linked(occ) else ''))
         msg = '\n'.join('%s: %d body' % kv for kv in counts.items()) + '\nไม่ได้ใส่สี: ' + (', '.join(other) if other else 'ไม่มี')
+        globals()['LAST_MSG'] = msg
         if not globals().get('BRIDGE'):
             ui.messageBox(msg)
     except Exception:
+        if globals().get('BRIDGE'):
+            raise
         if ui:
             ui.messageBox('ผิดพลาด:\n{}'.format(traceback.format_exc()))

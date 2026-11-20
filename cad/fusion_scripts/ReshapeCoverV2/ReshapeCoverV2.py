@@ -306,5 +306,7 @@ def run(context):
             ui.messageBox('ฝาบน v2 แล้ว\n' + '\n'.join(msg))
         globals()['LAST_MSG'] = '\n'.join(msg)
     except Exception:
+        if globals().get('BRIDGE'):
+            raise
         if ui:
             ui.messageBox('ผิดพลาด:\n{}'.format(traceback.format_exc()))
