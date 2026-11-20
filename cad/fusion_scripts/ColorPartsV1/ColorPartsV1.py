@@ -6,8 +6,8 @@ import traceback
 import adsk.core
 import adsk.fusion
 
-PRINTED = ('AD printed PETG', (150, 190, 230), ['Floor_A', 'Floor_B', 'Deck_Front', 'Deck_Rear', 'Brush_Head_Holder', 'Brush_Motor_Holder', 'Brush_Adapter', 'Debris_Tray', 'Brush_Guard', 'Cover_Front', 'Cover_Rear', 'Skirt_', 'Battery_Door'])
-DUMMY = ('AD stand-in (not a made part)', (240, 140, 30), ['LiPo_3S_2200', 'Caster_CY-15A', 'RPi5 board', 'MDD3A', 'Upper deck boards', 'Brush D40x150', 'Standoffs_M3x40', 'Motor_Bracket', 'Tray screws', 'IMU BNO085', 'Cover parts', 'Skirt parts'])
+PRINTED = ('AD printed PETG', (150, 190, 230), ['Floor_A', 'Floor_B', 'Deck_Front', 'Deck_Rear', 'Brush_Head_Holder', 'Brush_Motor_Holder', 'Brush_Adapter', 'Debris_Tray', 'Brush_Guard', 'Cover_Front', 'Cover_Rear', 'Skirt_', 'Battery_Door', 'Face_Plate', 'Eye_', 'Front_Grille', 'Fender_', 'Wheel_Liner_', 'Fan_Cover', 'Stripe_', 'Old PanTilt SERVO', 'Old PanTilt BASE COVER', 'old_pantilt_'])
+DUMMY = ('AD stand-in (not a made part)', (240, 140, 30), ['LiPo_3S_2200', 'Caster_CY-15A', 'RPi5 board', 'MDD3A', 'Upper deck boards', 'Brush D40x150', 'Standoffs_M3x40', 'Motor_Bracket', 'Tray screws', 'IMU BNO085', 'Cover parts', 'Skirt parts', 'Trim parts', 'Old PanTilt parts'])
 
 
 def run(context):

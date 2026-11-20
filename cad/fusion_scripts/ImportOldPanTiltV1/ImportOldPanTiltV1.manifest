@@ -1,0 +1,10 @@
+{
+	"autodeskProduct":	"Fusion360",
+	"type":	"script",
+	"author":	"",
+	"description":	{
+		"":	"autoDrommate: ImportOldPanTiltV1"
+	},
+	"supportedOS":	"windows|mac",
+	"editEnabled":	true
+}

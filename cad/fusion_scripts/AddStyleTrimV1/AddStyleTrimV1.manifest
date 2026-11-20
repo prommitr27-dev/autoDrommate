@@ -1,0 +1,10 @@
+{
+	"autodeskProduct":	"Fusion360",
+	"type":	"script",
+	"author":	"",
+	"description":	{
+		"":	"autoDrommate: AddStyleTrimV1"
+	},
+	"supportedOS":	"windows|mac",
+	"editEnabled":	true
+}

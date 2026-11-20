@@ -1,0 +1,10 @@
+{
+	"autodeskProduct":	"Fusion360",
+	"type":	"script",
+	"author":	"",
+	"description":	{
+		"":	"autoDrommate: upper cover v2 (style A chamfers, closed wheel wells, old pan-tilt mount, pegs)"
+	},
+	"supportedOS":	"windows|mac",
+	"editEnabled":	true
+}

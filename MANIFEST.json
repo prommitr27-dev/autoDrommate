@@ -120,6 +120,14 @@
     "sha256": "039A7FB3CE2C4AC00A82E236307D44CD1F41D57124EFF8697C7DB599557616CC"
   },
   {
+    "path": "cad/fusion_scripts/AddStyleTrimV1/AddStyleTrimV1.manifest",
+    "sha256": "1C529F8305DFEF039A0C33C3DC0C934569AE7D192F113F9FB767CCCA6E292997"
+  },
+  {
+    "path": "cad/fusion_scripts/AddStyleTrimV1/AddStyleTrimV1.py",
+    "sha256": "DF8C7B5E8A0C24E290413AF67D9329BD80AC8663CE52DEF899F18132C1B741D7"
+  },
+  {
     "path": "cad/fusion_scripts/AddUpperCoverV1/AddUpperCoverV1.manifest",
     "sha256": "8F3E7D2C3BD6BD999C7DCD62745BD2DA505423F30ABC6131F0746B8886E185EF"
   },
@@ -181,7 +189,7 @@
   },
   {
     "path": "cad/fusion_scripts/ColorPartsV1/ColorPartsV1.py",
-    "sha256": "A3136732666CD3B8DEF857B80988851207CC2C85D3CB58BE6BB6769101A78756"
+    "sha256": "3ACA1C493401289DA0214457CC1802A2EF6DEE40CDACD4CE32E7C4106AAA3D86"
   },
   {
     "path": "cad/fusion_scripts/FixHeadHolderFlangeV1/FixHeadHolderFlangeV1.manifest",
@@ -190,6 +198,22 @@
   {
     "path": "cad/fusion_scripts/FixHeadHolderFlangeV1/FixHeadHolderFlangeV1.py",
     "sha256": "C76BD510ADFECE79F0069911E3E1CED08CD91DC645F38ABE8C80FA155BE028CD"
+  },
+  {
+    "path": "cad/fusion_scripts/ImportOldPanTiltV1/ImportOldPanTiltV1.manifest",
+    "sha256": "8BDAEC1DDDD6688F569E993369E59AB9DD3D5B07F30CFC977931B8CACA912FC4"
+  },
+  {
+    "path": "cad/fusion_scripts/ImportOldPanTiltV1/ImportOldPanTiltV1.py",
+    "sha256": "5DBCF980F79D2F22DA128A460FE79CF67A7FA74F119DECEAD220E975BD4005B2"
+  },
+  {
+    "path": "cad/fusion_scripts/ReshapeCoverV2/ReshapeCoverV2.manifest",
+    "sha256": "1954FE1AA02930F9E6F5C278467DA6977BEE9EC8FC5C3D4346B7B2596BD0434F"
+  },
+  {
+    "path": "cad/fusion_scripts/ReshapeCoverV2/ReshapeCoverV2.py",
+    "sha256": "B73171C1619CA3158FCA76CF76C8156546F49B018D3A7279A57E2777E5608AE3"
   },
   {
     "path": "cad/fusion_scripts/ReviseBrushDriveV1/ReviseBrushDriveV1.manifest",
@@ -214,6 +238,22 @@
   {
     "path": "cad/fusion_scripts/UpdateHolesV1/UpdateHolesV1.py",
     "sha256": "DA91D03569128A08CA1FC1A50F2DC1639A8CBF289CD5C905AA33C040F83393CD"
+  },
+  {
+    "path": "cad/reference/old_pantilt_base_cover_a.step",
+    "sha256": "9559E18635AC0283C2AB9761AD05C4546F5CD10DA6C13ABE4C1DD69AB196355E"
+  },
+  {
+    "path": "cad/reference/old_pantilt_base_cover_b.step",
+    "sha256": "3A22FA12BAB63857F94B81EA94EFE222C601EC7FAD80B35AA8E33F84197EFD26"
+  },
+  {
+    "path": "cad/reference/old_pantilt_servo_base.step",
+    "sha256": "8118124FC3E3E03617BDED2AC3891C2432ED7E15A484A81EA80B4DF5925B3EFF"
+  },
+  {
+    "path": "cad/reference/old_pantilt_servo_frame.step",
+    "sha256": "50477D9F38561148A2327C371DCC36BF91128D879852D727ACC6B4FB8ECE6335"
   },
   {
     "path": "course_deliverables/01_Proposal/README.md",
@@ -452,6 +492,14 @@
     "sha256": "9170D608D71AED27924A7E45A4C06D06D86CDC0697C3FB2C267B2AEB39C26179"
   },
   {
+    "path": "engineering_project/tools/export_old_pantilt.py",
+    "sha256": "B9A7D92CCD3CD49B7286C00EA0F1CF66E638C604ADCA8AC1697C93B9F3FFFDCD"
+  },
+  {
+    "path": "engineering_project/tools/ocp_backend.py",
+    "sha256": "6243F39511009E00397636C741A7112F269323BA769B5BCFDEEEEFA9F0C85B00"
+  },
+  {
     "path": "engineering_project/tools/render.js",
     "sha256": "EE6025E94A6CAB03A7B901B5B2C03E178C54B9CFBC4AD9DA2C292B1F3446F35C"
   },
@@ -460,8 +508,20 @@
     "sha256": "4D83893E9460E5DC378724679EB1A79AEEEDA486B76ECCF97967AB54F93C76F7"
   },
   {
+    "path": "engineering_project/tools/render_v2_full.py",
+    "sha256": "34333DFF3588178C0C62F9CE30799EBD42C525AB3E519847565BFBF52859916C"
+  },
+  {
     "path": "engineering_project/tools/svgkit.py",
     "sha256": "05031BE99C1101E1C7BD5858B22D8338AB8620AC0C846509285E5FC7E9FCAC5A"
+  },
+  {
+    "path": "engineering_project/tools/test_cover_v2.py",
+    "sha256": "1680FEE27CE3B9E850A9D28937CB73C73C4159BBB57370129B3B95FDABB99D96"
+  },
+  {
+    "path": "engineering_project/tools/test_trim_v1.py",
+    "sha256": "DAE961986C35946610D3B5D08C0CCBA1077E34A75EE539C84DC0064C584C3D03"
   },
   {
     "path": "engineering_project/wiring/power_signal_v1.png",
