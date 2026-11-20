@@ -3,7 +3,7 @@
 ป้าย: [จริง] = จาก Fusion, [สเปก] = datasheet, [สมมติ] = ต้องยืนยันใน slicer
 STL ทุกชิ้น (31 ไฟล์) export แล้วที่เครื่อง Joo: `C:\Users\promm\Desktop\autoDrommate\cad\fusion_scripts\_export\stl\` (job 103, ไม่ขึ้น git เพราะไฟล์ใหญ่)
 **ทุกชิ้นลงฐาน 200 mm ได้** [จริง]: ใหญ่สุด Floor_A/B, Deck_Front/Rear = 200.0 พอดี (ฐานเต็ม 200 Joo ยืนยัน 2026-11-13 → ห้ามใส่ brim/skirt กับ 4 ชิ้นนี้), ฝา 198
-⚠ STL ชุดนี้ export ก่อนเจาะช่องร้อยสาย (job 106) → **Deck_Front/Deck_Rear ต้อง export ใหม่** ก่อนพิมพ์
+STL ถูก export ใหม่หลังเจาะช่องร้อยสายด้วย job 107 (ใช้ชุดล่าสุด)
 
 ## 1. ปริมาณและเวลา (คำนวณจากปริมาตรจริงใน Fusion, tools/cg_v7.py)
 | กลุ่ม | ชิ้น | ปริมาตรทึบ cm³ | สัดส่วนเนื้อพิมพ์ k [สมมติ] | PETG g |
