@@ -76,6 +76,10 @@
     "sha256": "B457FFEFB73D81E071BB61CE677F58B51D0955E47740F02E390F0B6AFCF8060A"
   },
   {
+    "path": "cad/bridge/jobs/111_servo_hub.py",
+    "sha256": "A7808D626460E40654A4DA41C952F8F6EDD545B5F566EDB77808E471C969BF97"
+  },
+  {
     "path": "cad/fusion_addins/ClaudeBridge/ClaudeBridge.manifest",
     "sha256": "B721066D89FE774DC1182892C0AD6DAE4FD7310233756281A78B7B84EE541B26"
   },
@@ -162,6 +166,14 @@
   {
     "path": "cad/fusion_scripts/AddPiMountV1/AddPiMountV1.py",
     "sha256": "F9EF22BA60CC3620931D83EE9B02038EE40A7564F0438FEEF18C9417FABD627C"
+  },
+  {
+    "path": "cad/fusion_scripts/AddServoHubMountV1/AddServoHubMountV1.manifest",
+    "sha256": "301BECBA70E877A86BDFB1A2C135FAAADB44E31F0FAC19406AE3CDF59DF4A5E6"
+  },
+  {
+    "path": "cad/fusion_scripts/AddServoHubMountV1/AddServoHubMountV1.py",
+    "sha256": "32E8FA0C59BD15357A0EB78AD786ED507898106D09E48AE6B7A9A923B076CA07"
   },
   {
     "path": "cad/fusion_scripts/AddSkirtCapsV1/AddSkirtCapsV1.manifest",
@@ -265,7 +277,7 @@
   },
   {
     "path": "cad/fusion_scripts/ColorPartsV1/ColorPartsV1.py",
-    "sha256": "1BA5BFC20C187D3FE9557E4373CE7A30CE11C1099485496B96FF25A68EED3B40"
+    "sha256": "6092110A9D2EB243956BAFA80103A344F55610AD12FE56358BA6B808841A22BA"
   },
   {
     "path": "cad/fusion_scripts/FixHeadHolderFlangeV1/FixHeadHolderFlangeV1.manifest",
