@@ -80,6 +80,10 @@
     "sha256": "A7808D626460E40654A4DA41C952F8F6EDD545B5F566EDB77808E471C969BF97"
   },
   {
+    "path": "cad/bridge/jobs/112_tie_anchors.py",
+    "sha256": "72D0BA1F178BB48333CE5F8A8F8A263746521796604BDA4F9B376155E5610D04"
+  },
+  {
     "path": "cad/fusion_addins/ClaudeBridge/ClaudeBridge.manifest",
     "sha256": "B721066D89FE774DC1182892C0AD6DAE4FD7310233756281A78B7B84EE541B26"
   },
@@ -206,6 +210,14 @@
   {
     "path": "cad/fusion_scripts/AddStyleTrimV1/AddStyleTrimV1.py",
     "sha256": "012728848D51E1DEB0837D699673724A7ACDA45452822A7DF4527DDED110F8E6"
+  },
+  {
+    "path": "cad/fusion_scripts/AddTieAnchorsV1/AddTieAnchorsV1.manifest",
+    "sha256": "E5E33622680E188177C6166A64A93CA4D1C607842EFBD5BF4115483C138FA99A"
+  },
+  {
+    "path": "cad/fusion_scripts/AddTieAnchorsV1/AddTieAnchorsV1.py",
+    "sha256": "A2ECAB75D56C0315191A68CFF15124DC9CF873EB9BA4C8A18921FD61619738AF"
   },
   {
     "path": "cad/fusion_scripts/AddUpperCoverV1/AddUpperCoverV1.manifest",

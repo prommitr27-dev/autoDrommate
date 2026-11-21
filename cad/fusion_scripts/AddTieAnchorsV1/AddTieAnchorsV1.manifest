@@ -1,0 +1,10 @@
+{
+	"autodeskProduct":	"Fusion360",
+	"type":	"script",
+	"author":	"",
+	"description":	{
+		"":	"autoDrommate: cable tie anchors on the upper deck"
+	},
+	"supportedOS":	"windows|mac",
+	"editEnabled":	true
+}
