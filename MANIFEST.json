@@ -84,6 +84,10 @@
     "sha256": "72D0BA1F178BB48333CE5F8A8F8A263746521796604BDA4F9B376155E5610D04"
   },
   {
+    "path": "cad/bridge/jobs/113_left_tof.py",
+    "sha256": "2CBCDAC498D18DF45518DBF4A7BD11AF37338AB514975F9C1D73C20F9E08D5D1"
+  },
+  {
     "path": "cad/fusion_addins/ClaudeBridge/ClaudeBridge.manifest",
     "sha256": "B721066D89FE774DC1182892C0AD6DAE4FD7310233756281A78B7B84EE541B26"
   },
@@ -154,6 +158,14 @@
   {
     "path": "cad/fusion_scripts/AddIMUMountV1/AddIMUMountV1.py",
     "sha256": "09554EE3E3B70A3302E512624B9466196D548323CD626B6CCAED21C93A41ED6A"
+  },
+  {
+    "path": "cad/fusion_scripts/AddLeftToFV1/AddLeftToFV1.manifest",
+    "sha256": "C99F8D8D0F220F82FF47969C9D99FEEEB64E73ED33D989E2E6EB3F777589E454"
+  },
+  {
+    "path": "cad/fusion_scripts/AddLeftToFV1/AddLeftToFV1.py",
+    "sha256": "A78B1B052FE0F61CEEE18F970D70802EE6C171F6C1A960B3E4401E489F0DC49F"
   },
   {
     "path": "cad/fusion_scripts/AddMDD3AMountV1/AddMDD3AMountV1.manifest",

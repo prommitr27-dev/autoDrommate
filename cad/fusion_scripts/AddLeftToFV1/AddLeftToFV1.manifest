@@ -1,0 +1,10 @@
+{
+	"autodeskProduct":	"Fusion360",
+	"type":	"script",
+	"author":	"",
+	"description":	{
+		"":	"autoDrommate: left-side ToF mounts (mirror of right)"
+	},
+	"supportedOS":	"windows|mac",
+	"editEnabled":	true
+}
