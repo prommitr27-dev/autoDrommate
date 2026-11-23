@@ -496,6 +496,10 @@
     "sha256": "4755F3A3759DCB2B7953679B61DC0AAF9A7A635AB1F93EBCB399B426E72A48E5"
   },
   {
+    "path": "engineering_project/15_LIDAR_REEVAL.md",
+    "sha256": "CDB50886F2EC374B842DEE2004AD7605790C8747A0A6D188EED7083A30A30263"
+  },
+  {
     "path": "engineering_project/NEXT_STEPS.md",
     "sha256": "34722D7109B284DEED1CDE1BCBB8AEF7880611609049A32F221ABDD6DDF48D9E"
   },
@@ -606,6 +610,10 @@
   {
     "path": "engineering_project/tools/calc_joints.py",
     "sha256": "7FA22F0FBF94E67D1B17189ACCC411A678F68A43ACA6124E946B54C8BCB1CDE0"
+  },
+  {
+    "path": "engineering_project/tools/cg_caseA.py",
+    "sha256": "61CB43034D8AC05C7AC5D6713A94CB580F532A8BEC2AB210D0BE3ADFEE304D37"
   },
   {
     "path": "engineering_project/tools/cg_v3.py",
