@@ -26,7 +26,8 @@ tm.column_dimensions["A"].width=8; tm.column_dimensions["B"].width=16; tm.column
 
 # ---------- Gantt ----------
 ws=wb.create_sheet("Gantt",0)
-PROGRESS={"3.1":2/3}  # J7 done (shaft 3 mm, E-stop 33x30) 2026-11-25; J3 XT60 side pending
+PROGRESS={"3.1":2/3,"1.5":1.0}  # 1.5 schematic done 2026-11-25 (jobs 134-136)
+#  # J7 done (shaft 3 mm, E-stop 33x30) 2026-11-25; J3 XT60 side pending
 START=D(2026,11,25); NDAY=98; DC=11  # day columns start at K
 sections=[
  ("1. ออกแบบ / CAD","4472C4",[
@@ -34,6 +35,7 @@ sections=[
   ("อัปเดต BOM + CG หลังเปลี่ยนเซนเซอร์/แบต 5200","P1","",D(2026,11,26),D(2026,11,30),"C1, C3"),
   ("แก้ที่ยึด ToF / ความสูง IR ตามบอร์ดจริง","P1","",D(2026,12,9),D(2026,12,12),"J2, J4"),
   ("แก้แบบ v2 จากผลประกอบ/ทดสอบ","P1","",D(2027,1,6),D(2027,1,12),""),
+  ("ผังวงจร (schematic) ใน Fusion Electronics + เลือก PCA9685 ขับเซอร์โว","P1","",D(2026,11,25),D(2026,11,25),"doc 19, 22; job 134-136"),
  ]),
  ("2. จัดซื้อ","ED7D31",[
   ("สั่ง VL53L1X x4, TCRT5000, R, น็อต M2, เสา M3x45 x6, LED (~฿900)","P1","",D(2026,11,25),D(2026,11,27),"J1, doc 18"),

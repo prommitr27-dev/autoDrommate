@@ -764,6 +764,14 @@
     "sha256": "BA884A64D061B5E3A9D33FFECAC72D725F190D0596A728A7E34BCB91EFF1CB1D"
   },
   {
+    "path": "cad/bridge/results/136_redraw_schematic_wider.log",
+    "sha256": "95EB718B491026C6E2A96003D2FC14BE56D27853043D39E00F4337C7311709E3"
+  },
+  {
+    "path": "cad/bridge/results/136_redraw_schematic_wider_schematic.png",
+    "sha256": "02127A316490905A48241F9AFC8B9BA2339C4EFE30D70EFF07D909608A9A9180"
+  },
+  {
     "path": "cad/fusion_addins/ClaudeBridge/ClaudeBridge.manifest",
     "sha256": "B721066D89FE774DC1182892C0AD6DAE4FD7310233756281A78B7B84EE541B26"
   },
@@ -1112,6 +1120,10 @@
     "sha256": "D71CF23E25F4D38944E8C3C83674291A99B4BE156466EE6CBCDECE904FCF10EB"
   },
   {
+    "path": "course_deliverables/01_Proposal/PROPOSAL_DRAFT.md",
+    "sha256": "65267DD199B27D36A61721FB2529FBB4E3C2F43256185670C8E5158B0E1270FE"
+  },
+  {
     "path": "course_deliverables/01_Proposal/README.md",
     "sha256": "390782027AB252E3B3A019C0E078EB56140F29E32D9659B5EC705807BD828EE9"
   },
@@ -1257,7 +1269,7 @@
   },
   {
     "path": "engineering_project/21_ENGINEERING_NOTEBOOK_DRAFT.md",
-    "sha256": "D675ACF5F4125D7A159F797D51F112F7297384A10ABB401ED92BE4F0CFD7A8D4"
+    "sha256": "BDF25B54B9A43433B89F07852D0126372758F6575CBFF41EB389041160B7B0EB"
   },
   {
     "path": "engineering_project/22_WIRING_GUIDE.md",
@@ -1365,11 +1377,11 @@
   },
   {
     "path": "engineering_project/plan/autoDrommate_Gantt_14wk.xlsx",
-    "sha256": "8D60C886FBC1E1071D225DFED1A4C1CCFC671A346C67B956F0E82E7B6F6F35F0"
+    "sha256": "AF4AAD8630AD8A89F8CB3D7E6D96C306D33A9E6B73A95A0E3EE31F65817FDF36"
   },
   {
     "path": "engineering_project/plan/build_gantt.py",
-    "sha256": "BCB3336CE26853A32AA56658F6C362EFEB7C337A5FE5158B233B9BA0FB48E0F8"
+    "sha256": "45CBE1894980ED97A8BC758DF147138745B18437CB06E28B0091367EF35C790F"
   },
   {
     "path": "engineering_project/print/print_split_v1.png",
@@ -1626,6 +1638,10 @@
   {
     "path": "engineering_project/wiring/esp32_pinout_v1.svg",
     "sha256": "AFFAB80811C27B184B8C64FB891D04A3614842D40B4C16238344BFBB59519374"
+  },
+  {
+    "path": "engineering_project/wiring/fusion_schematic_136.jpg",
+    "sha256": "716E714C2CA67340C204302FF5E9F77A29AA7C4D9C81787DD5145FFD200F2CF7"
   },
   {
     "path": "engineering_project/wiring/power_signal_v1.png",
