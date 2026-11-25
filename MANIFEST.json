@@ -172,6 +172,10 @@
     "sha256": "E7FEBA531DF14A3559C36D0B86A73CE874F2239C93D0A79CFE89A13993629CD8"
   },
   {
+    "path": "cad/bridge/jobs/136_redraw_schematic_wider.py",
+    "sha256": "856E731B14B54F2E9634A5D78A517768B9AA56DEAFDFD0E5E8346EA5099A0804"
+  },
+  {
     "path": "cad/bridge/results/130_mesh_dump_for_wiring.log",
     "sha256": "1E478EB23EC9412CDD55AFA11D4FC572FE7B2219914E55BD65350AA06BA2BC4B"
   },
@@ -1081,7 +1085,7 @@
   },
   {
     "path": "cad/wiring/autoDrommate_schematic_v1.scr",
-    "sha256": "1567DB29C6413152AC7715F45C97FE45F2A06EDB3010BF5E59CCF59FA48240DA"
+    "sha256": "9B6C10934FB35615032DA8B38B6BA341C9D7D640E02230A7C98179CB9813F30B"
   },
   {
     "path": "cad/wiring/clear_sheet.scr",
@@ -1097,7 +1101,7 @@
   },
   {
     "path": "cad/wiring/schematic_v1.py",
-    "sha256": "C0EE88B2948985AD3B73A827D34171E40514FE5A4AD50BCE9B183772ED5A46C2"
+    "sha256": "4CD72FA00162EE98E02C47E6E86CCFF07D792C6C14EC4075D1D7D423283795DF"
   },
   {
     "path": "cad/wiring/wiring_v1.py",
@@ -1641,7 +1645,7 @@
   },
   {
     "path": "engineering_project/wiring/schematic_v1.pdf",
-    "sha256": "171D09D9E3EF38F956112E919745105174756432F98FB8A23366F33DC7FA5B73"
+    "sha256": "D06FF51B2AF792E542953978E2A6C77B0EDFB020BC2930F439D812FC47F80E82"
   },
   {
     "path": "engineering_project/wiring/schematic_v1.png",
@@ -1649,7 +1653,7 @@
   },
   {
     "path": "engineering_project/wiring/schematic_v1.svg",
-    "sha256": "C2A6C1288D228BF00293639A084F7A76DC16EDB208D542B060D19D30FA151A9D"
+    "sha256": "39C9C8B2BE4D6E73FF018A852DE0925140C973F43A19E4DAACC9E22A37A31002"
   },
   {
     "path": "engineering_project/wiring/schematic_v1_netlist.json",
