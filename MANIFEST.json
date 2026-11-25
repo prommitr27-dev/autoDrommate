@@ -732,8 +732,12 @@
     "sha256": "860B65D77DDD3B62DDE065A90ED4F0E72BD21A32D326668FD70DBC86C075003B"
   },
   {
+    "path": "engineering_project/20_SOFTWARE_AGV_PLAN.md",
+    "sha256": "9AC297595E6020317E4573C6698A4FF137C3846AAA1DA5232C5DB3E8ACEFAD27"
+  },
+  {
     "path": "engineering_project/NEXT_STEPS.md",
-    "sha256": "8B0286056BE57AB81F927712E7FC2DCDB7CDDB65FDB0E58E74906EFCC7888E9A"
+    "sha256": "CC9C3689E947F4EA4E516AF627DFB7C1D84BB2E24F26372DD463B4ED774C2A27"
   },
   {
     "path": "engineering_project/PROJECT_STATE.md",
@@ -902,22 +906,6 @@
   {
     "path": "engineering_project/source/start_area_from_Joo_2.png",
     "sha256": "71BBA5DF128B6CBF9C72B3E836808289E7122492E68BB392BF9E64C1F79DF79C"
-  },
-  {
-    "path": "engineering_project/tools/__pycache__/cg_v7.cpython-313.pyc",
-    "sha256": "C88DCDA5C65013F8A1E2B18AA19F2D3E4A0BBF75B8E9E70F4867D42FE0FF832C"
-  },
-  {
-    "path": "engineering_project/tools/__pycache__/draw_shell_v2_concepts.cpython-313.pyc",
-    "sha256": "6B8D9054785E409BE990E06F5FA8A901A70E25E19CEA87FD8E1557C803C0D667"
-  },
-  {
-    "path": "engineering_project/tools/__pycache__/ocp_backend.cpython-313.pyc",
-    "sha256": "8A22374113BB210FC4E2B22CC214CDF2B7B8180162C83D89B31494EEA0CBF47E"
-  },
-  {
-    "path": "engineering_project/tools/__pycache__/svgkit.cpython-313.pyc",
-    "sha256": "A812223C81CE159EE7764FCE7BEEB4352D57B5922D8F64EAE1AF172D2E2CE293"
   },
   {
     "path": "engineering_project/tools/calc_joints.py",
