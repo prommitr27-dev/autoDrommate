@@ -148,6 +148,10 @@
     "sha256": "8DFCE65D79894089B947AC1504CC31A66822F19FAB3D60B6A9FC0FCDD14D6AFC"
   },
   {
+    "path": "cad/bridge/jobs/130_mesh_dump_for_wiring.py",
+    "sha256": "5A567D2B9BA76BAA317066871177D31234B5EF6DD1B173136971AB8C162E3AF0"
+  },
+  {
     "path": "cad/fusion_addins/ClaudeBridge/ClaudeBridge.manifest",
     "sha256": "B721066D89FE774DC1182892C0AD6DAE4FD7310233756281A78B7B84EE541B26"
   },
@@ -766,6 +770,78 @@
   {
     "path": "engineering_project/renders/2026-11-25_job125/125_imu_pad_retry_right.png",
     "sha256": "1A4FE7482B48CC2ED953DFC0DBD53B86C13B6A1429B51BD6E9480D857DA2812D"
+  },
+  {
+    "path": "engineering_project/renders/2026-11-25_wiring_v1/129_wiring_v1_all_iso_tl.png",
+    "sha256": "EB92CCA1B4D0D9BAADE5E3CA889C351C3F9FCDB44FB2A5E8C810F90A74E86FC0"
+  },
+  {
+    "path": "engineering_project/renders/2026-11-25_wiring_v1/129_wiring_v1_all_iso_tr.png",
+    "sha256": "562936570C7689E8C70C146E4FD8421C5DE69F460B4F1F15073826E1B4D9E051"
+  },
+  {
+    "path": "engineering_project/renders/2026-11-25_wiring_v1/129_wiring_v1_all_top.png",
+    "sha256": "B1B15CE2E9B1A031AF93434DC6D19D5418D57242D6CB5616BDA5D5AAF24B38C3"
+  },
+  {
+    "path": "engineering_project/renders/2026-11-25_wiring_v1/129_wiring_v1_grp_5V_iso.png",
+    "sha256": "28E6BC71B84867EC5C2C39A1AC03FABB5602561304100ECB4FE7A30DDAB149D3"
+  },
+  {
+    "path": "engineering_project/renders/2026-11-25_wiring_v1/129_wiring_v1_grp_5V_top.png",
+    "sha256": "2736C2A6D5455208A05D993A3C3FB43AF4EEBD9FB17F79E66D94ED21FEA98C5E"
+  },
+  {
+    "path": "engineering_project/renders/2026-11-25_wiring_v1/129_wiring_v1_grp_BAT_iso.png",
+    "sha256": "130F2388C15207AF1DE695A265B2CCBD5343AA8355D5EFFFA8B907C0BD2F2ED0"
+  },
+  {
+    "path": "engineering_project/renders/2026-11-25_wiring_v1/129_wiring_v1_grp_BAT_top.png",
+    "sha256": "D33AF8EE9C7C202FAAFBE04A5952C68E888FE5218EEF2EF3F0FA62A2C803EF03"
+  },
+  {
+    "path": "engineering_project/renders/2026-11-25_wiring_v1/129_wiring_v1_grp_MOT_iso.png",
+    "sha256": "AFC5512D1EC2FE02784791EF036B1CB8BEECE03F1CF545602771C29CE1CC89AE"
+  },
+  {
+    "path": "engineering_project/renders/2026-11-25_wiring_v1/129_wiring_v1_grp_MOT_top.png",
+    "sha256": "0284B37378882146F309D00EDAD94225AB34E0E73EFCE129ACB8F2BE5B8C27B1"
+  },
+  {
+    "path": "engineering_project/renders/2026-11-25_wiring_v1/129_wiring_v1_grp_SENS_iso.png",
+    "sha256": "E7888915E16A0FF5D9713A8785441CD2739940BE6F3E8F19C460EF88B08855CC"
+  },
+  {
+    "path": "engineering_project/renders/2026-11-25_wiring_v1/129_wiring_v1_grp_SENS_top.png",
+    "sha256": "CE008A764189A19656E8C3D92F0BBB23D28C958ADBEE3F0A7862DC643CF96BD1"
+  },
+  {
+    "path": "engineering_project/renders/2026-11-25_wiring_v1/129_wiring_v1_grp_SIG_iso.png",
+    "sha256": "02445D32B8D55E22EAEBF91E8D1F62CD1A78F5583CC6A34F13B38DC0F7CF3B23"
+  },
+  {
+    "path": "engineering_project/renders/2026-11-25_wiring_v1/129_wiring_v1_grp_SIG_top.png",
+    "sha256": "EEF19DF8A699ED03E0FDEA4D8DC8CB0E3D252EAC780F5A4B1B211B0FF0FB52B2"
+  },
+  {
+    "path": "engineering_project/renders/2026-11-25_wiring_v1/129_wiring_v1_grp_USB_iso.png",
+    "sha256": "7307718F05108B7A19BC76E597F4D03C0141AFE98EAB96F11CA4032D3D6C4870"
+  },
+  {
+    "path": "engineering_project/renders/2026-11-25_wiring_v1/129_wiring_v1_grp_USB_top.png",
+    "sha256": "62D06D3D8BB51691A44E9BDE4B8B7D0C667601D9762B912ADAAC005B7B0CD3B4"
+  },
+  {
+    "path": "engineering_project/renders/2026-11-25_wiring_v1/129_wiring_v1_lower_iso_tr.png",
+    "sha256": "8A0808975BF62947544AFF6A2CE69D0EEC0A01D88CE5E707E71BFC99A73A6BB9"
+  },
+  {
+    "path": "engineering_project/renders/2026-11-25_wiring_v1/129_wiring_v1_lower_top.png",
+    "sha256": "EB02F4557A247638298440A3A76BB15D184F564DDDA15E518D6DB6D1F4125777"
+  },
+  {
+    "path": "engineering_project/renders/2026-11-25_wiring_v1/job129_log.txt",
+    "sha256": "C00BF2F819FA2D269F535A2D9478921D7CA23A52F56BBCABD9462E3D322D5408"
   },
   {
     "path": "engineering_project/source/Mission_Specs_271391.pdf",
