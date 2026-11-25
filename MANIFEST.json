@@ -156,6 +156,10 @@
     "sha256": "4212E2A02DB0D1EB128DC47C0265A728459EFA8B06BDA2EBAFFA9F62FE40A305"
   },
   {
+    "path": "cad/bridge/jobs/132_show_all_bodies.py",
+    "sha256": "B4C822115BFE02A5FADC79BFA59B17FF1E549103B68DB18C27B9F54ED5347C4C"
+  },
+  {
     "path": "cad/bridge/results/130_mesh_dump_for_wiring.log",
     "sha256": "1E478EB23EC9412CDD55AFA11D4FC572FE7B2219914E55BD65350AA06BA2BC4B"
   },
@@ -698,6 +702,14 @@
   {
     "path": "cad/bridge/results/130_meshes/index.txt",
     "sha256": "4A06A5164E3277DC7CAEF2824F5892E3EE9D518E4BCFA950E29D592C0021244C"
+  },
+  {
+    "path": "cad/bridge/results/131_remove_wiring_v1.log",
+    "sha256": "2C55BB5B2A1820DB160BAEA60942192C35F6E89C5C69C65371C9CA70069A1BFB"
+  },
+  {
+    "path": "cad/bridge/results/131_remove_wiring_v1_iso.png",
+    "sha256": "5916AF6C720A5E3AC65ABC134CEADFB516AD6756262069709E968605744A28D6"
   },
   {
     "path": "cad/fusion_addins/ClaudeBridge/ClaudeBridge.manifest",
