@@ -1377,11 +1377,11 @@
   },
   {
     "path": "engineering_project/plan/autoDrommate_Gantt_14wk.xlsx",
-    "sha256": "AF4AAD8630AD8A89F8CB3D7E6D96C306D33A9E6B73A95A0E3EE31F65817FDF36"
+    "sha256": "433C89271EE0AA23876F0CD2CF19D1B478A3403161F11785A83FB8AB0DACAF3A"
   },
   {
     "path": "engineering_project/plan/build_gantt.py",
-    "sha256": "45CBE1894980ED97A8BC758DF147138745B18437CB06E28B0091367EF35C790F"
+    "sha256": "56103745227E01EE8301BC32CAF8C98D1CEDA8F1D9E4845994C066C700C4794E"
   },
   {
     "path": "engineering_project/print/print_split_v1.png",
