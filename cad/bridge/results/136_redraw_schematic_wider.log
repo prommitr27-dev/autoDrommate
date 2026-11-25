@@ -1,0 +1,15 @@
+ok=True time=7.1s at=2026-11-25 22:23:15
+เอกสาร: autoDrommate_schematic_v1 | ชนิด: adsk::electron::Schematic | saved เคย: True
+สคริปต์: C:/Users/promm/Desktop/autoDrommate/cad/wiring/clear_sheet.scr True
+runScript -> 'Executing script: C:/Users/promm/Desktop/autoDrommate/cad/wiring/clear_sheet.scr'
+สคริปต์: C:/Users/promm/Desktop/autoDrommate/cad/wiring/autoDrommate_schematic_v1.scr True
+runScript -> 'Executing script: C:/Users/promm/Desktop/autoDrommate/cad/wiring/autoDrommate_schematic_v1.scr'
+export -> '' True
+save -> True | project: d
+
+[screenshot failed]
+Traceback (most recent call last):
+  File "C:/Users/promm/Desktop/autoDrommate/cad/fusion_addins/ClaudeBridge/ClaudeBridge.py", line 53, in _run_job
+    vp.refresh()
+    ^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'refresh'
