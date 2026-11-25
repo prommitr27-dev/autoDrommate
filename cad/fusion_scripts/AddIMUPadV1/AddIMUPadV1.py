@@ -53,7 +53,7 @@ def run(context):
         tbm.booleanOperation(rim, box(CX - IN_X / 2, CY - IN_Y / 2, PAD_Z1 - 1, CX + IN_X / 2, CY + IN_Y / 2, PAD_Z1 + RIM_H + 1), DIF)
         tbm.booleanOperation(pad, rim, UNI)
         # ลูกศร +x บนขอบหน้า (y เล็ก) ของขอบกั้น: สามเหลี่ยมประมาณด้วยกล่องไล่ขั้น
-        for i in range(4):
+        for i in range(3):   # ไล่ความกว้าง 0.9 / 0.6 / 0.3 (i = 3 จะกว้าง 0 → createBox error ใน job 124)
             tbm.booleanOperation(pad, box(CX + 4 + i * 1.5, CY - oy + 0.3 + i * 0.15, PAD_Z1 + RIM_H - 0.01,
                                           CX + 5.5 + i * 1.5, CY - oy + 1.2 - i * 0.15, PAD_Z1 + RIM_H + 0.6), UNI)
         tbm.booleanOperation(pad, box(CX - 6, CY - oy + 0.6, PAD_Z1 + RIM_H - 0.01, CX + 4, CY - oy + 0.9, PAD_Z1 + RIM_H + 0.6), UNI)
