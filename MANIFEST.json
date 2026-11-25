@@ -484,6 +484,10 @@
     "sha256": "F91C459C60DA8EC7F4BE6E4BB48AA6BA5DBDD6A2F35E7CEE7466C7D39D9B9B65"
   },
   {
+    "path": "cad/wiring/wiring_v2.py",
+    "sha256": "D71CF23E25F4D38944E8C3C83674291A99B4BE156466EE6CBCDECE904FCF10EB"
+  },
+  {
     "path": "course_deliverables/01_Proposal/README.md",
     "sha256": "390782027AB252E3B3A019C0E078EB56140F29E32D9659B5EC705807BD828EE9"
   },
@@ -914,6 +918,10 @@
   {
     "path": "engineering_project/tools/cg_v8.py",
     "sha256": "44715A2B7912E3B588349EA6166838A45F96E0AD706C133D5559E8F2923F11C0"
+  },
+  {
+    "path": "engineering_project/tools/check_wiring.py",
+    "sha256": "8735194F3EF066E1719B5A44EFD17AB61820886500CD2C973E85706B8B3DC048"
   },
   {
     "path": "engineering_project/tools/draw_esp32_pinout.py",
