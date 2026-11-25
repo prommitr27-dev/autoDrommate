@@ -1,0 +1,5 @@
+# ล้างทุกอย่างบนแผ่นผังปัจจุบัน ก่อนวาดใหม่ (ใช้โดย job 135)
+SET CONFIRM YES;
+GROUP ALL;
+DELETE (>0 0);
+SET CONFIRM OFF;
