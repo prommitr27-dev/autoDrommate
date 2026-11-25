@@ -1,0 +1,10 @@
+{
+	"autodeskProduct":	"Fusion360",
+	"type":	"script",
+	"author":	"",
+	"description":	{
+		"":	"autoDrommate: IMU pad for BNO055 (foam tape, any board up to 28x22)"
+	},
+	"supportedOS":	"windows|mac",
+	"editEnabled":	true
+}

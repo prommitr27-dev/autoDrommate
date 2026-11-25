@@ -124,6 +124,10 @@
     "sha256": "35F2681A49DE5228631EC382EA58B684A7ECEDF4319C164C9F8FAE6C05DB96EA"
   },
   {
+    "path": "cad/bridge/jobs/124_imu_pad.py",
+    "sha256": "3C974AD375E79EA204CD9B118986A9A0EC8188A9CDFCB20B21438BF31E1E0DE8"
+  },
+  {
     "path": "cad/fusion_addins/ClaudeBridge/ClaudeBridge.manifest",
     "sha256": "B721066D89FE774DC1182892C0AD6DAE4FD7310233756281A78B7B84EE541B26"
   },
@@ -202,6 +206,14 @@
   {
     "path": "cad/fusion_scripts/AddIMUMountV1/AddIMUMountV1.py",
     "sha256": "09554EE3E3B70A3302E512624B9466196D548323CD626B6CCAED21C93A41ED6A"
+  },
+  {
+    "path": "cad/fusion_scripts/AddIMUPadV1/AddIMUPadV1.manifest",
+    "sha256": "C343AE64A6E44CEC69161F927094DF4283AE9868F4C14C74A01D99E2798140A2"
+  },
+  {
+    "path": "cad/fusion_scripts/AddIMUPadV1/AddIMUPadV1.py",
+    "sha256": "C72B98F6BD0AA89531AF82FB9EAA9AB7A90163166F95396DB2A6818F02948BFA"
   },
   {
     "path": "cad/fusion_scripts/AddLeftToFV1/AddLeftToFV1.manifest",
