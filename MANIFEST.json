@@ -120,6 +120,10 @@
     "sha256": "07FF42CEBF6253519B7ED08789E06C02D32CF92F42B30E61D35BC5D347D0A8BD"
   },
   {
+    "path": "cad/bridge/jobs/123_front_ir.py",
+    "sha256": "35F2681A49DE5228631EC382EA58B684A7ECEDF4319C164C9F8FAE6C05DB96EA"
+  },
+  {
     "path": "cad/fusion_addins/ClaudeBridge/ClaudeBridge.manifest",
     "sha256": "B721066D89FE774DC1182892C0AD6DAE4FD7310233756281A78B7B84EE541B26"
   },
@@ -174,6 +178,14 @@
   {
     "path": "cad/fusion_scripts/AddDebrisTrayV1/AddDebrisTrayV1.py",
     "sha256": "21A15CF87197762C6270B612C6036AB9C704AD52AE9A61834E2C22BFE682D6BB"
+  },
+  {
+    "path": "cad/fusion_scripts/AddFrontIRV1/AddFrontIRV1.manifest",
+    "sha256": "D7BB5648A793939D078AE9C767EC185F6764E0A4CF93969A455E70FFE94E88E3"
+  },
+  {
+    "path": "cad/fusion_scripts/AddFrontIRV1/AddFrontIRV1.py",
+    "sha256": "7D737B0FEAFFE192EE4C222BFCAEFA398D6B396702B4538EB3B5654668C04CA8"
   },
   {
     "path": "cad/fusion_scripts/AddFuseSwitchV1/AddFuseSwitchV1.manifest",

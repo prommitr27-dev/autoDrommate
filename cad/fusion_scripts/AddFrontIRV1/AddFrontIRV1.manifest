@@ -1,0 +1,10 @@
+{
+	"autodeskProduct":	"Fusion360",
+	"type":	"script",
+	"author":	"",
+	"description":	{
+		"":	"autoDrommate: front corner IR tape sensors (bare TCRT5000)"
+	},
+	"supportedOS":	"windows|mac",
+	"editEnabled":	true
+}
