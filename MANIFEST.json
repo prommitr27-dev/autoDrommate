@@ -1561,7 +1561,7 @@
   },
   {
     "path": "engineering_project/tools/render.js",
-    "sha256": "EE6025E94A6CAB03A7B901B5B2C03E178C54B9CFBC4AD9DA2C292B1F3446F35C"
+    "sha256": "ED04BABB956688AE2EAE5EC54A98B17BF5F53626BC0C4F76DA72A189B19D0A3A"
   },
   {
     "path": "engineering_project/tools/render_shell_v2.js",
@@ -1585,7 +1585,7 @@
   },
   {
     "path": "engineering_project/wiring/esp32_pinout_v1.png",
-    "sha256": "D5DA7EA10D23D1E64D6335EA7845B199E22C6232DEBFE8FAA226CA122F7DCCF5"
+    "sha256": "89AC164E048B7A10848B565C1A1D03DA00AD4ECD29BE382B81C9E3277FBE5531"
   },
   {
     "path": "engineering_project/wiring/esp32_pinout_v1.svg",
