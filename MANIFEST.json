@@ -677,7 +677,7 @@
   },
   {
     "path": "engineering_project/06_LAYOUT_V3_ANALYSIS.md",
-    "sha256": "395F41558449DD47F9583500542DF23979E5CD09D1EA438901EC7500FFEDA5C0"
+    "sha256": "7534D37833C5F93231AB980D1D0544E96A7EE65B58B7CABD637BA144D5BFB68E"
   },
   {
     "path": "engineering_project/07_PRINT_SPLIT_JOINTS.md",
@@ -946,6 +946,10 @@
   {
     "path": "engineering_project/tools/cg_v7.py",
     "sha256": "741064B0D0D0559CA74AAEF12B74D05A220D700026781DD8DBF89DCBA4094595"
+  },
+  {
+    "path": "engineering_project/tools/cg_v8.py",
+    "sha256": "44715A2B7912E3B588349EA6166838A45F96E0AD706C133D5559E8F2923F11C0"
   },
   {
     "path": "engineering_project/tools/draw_layout_v3.py",
