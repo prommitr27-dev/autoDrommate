@@ -111,3 +111,7 @@
 ## 2026-11-26 — กันเอกสารเก่าตกค้าง
 - Joo: เอกสารเก่าตกค้างเพราะลืมอัป → ทำ FACTS.md (ค่าปัจจุบันที่เดียว), tools/check_stale.py (หาค่าที่เลิกใช้), CLAUDE.md (กฎโหลดทุกเซสชัน), GitHub Action รันตัวเช็คทุก push
 - แก้ค่าเก่า 14 จุด: แบต 2200 → 5200 (05, 01, 04 §7 คำนวณเวลาใหม่ 46.2 Wh, 10, docs/, assets/), มอเตอร์ 220 → 280 rpm (docs/HARDWARE), Brio 2 → 1
+
+## 2026-11-26 — Joo รับข้อเสนอ safety G1–G6
+- doc 20 §1/§2/§4/§8: watchdog ESP32 0.5 s, Pi ตัด EN เมื่อ ESP32 เงียบ > 300 ms, FAULT ไม่ฟื้นเอง, t_ms ในเฟรม, config ไฟล์เดียว, log CSV
+- Gantt 8.1 (state machine) 50 %, notebook Week 1 เพิ่มบันทึก 26 NOV
