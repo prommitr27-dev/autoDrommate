@@ -26,6 +26,7 @@ tm.column_dimensions["A"].width=8; tm.column_dimensions["B"].width=16; tm.column
 
 # ---------- Gantt ----------
 ws=wb.create_sheet("Gantt",0)
+PROGRESS={"3.1":2/3}  # J7 done (shaft 3 mm, E-stop 33x30) 2026-11-25; J3 XT60 side pending
 START=D(2026,11,25); NDAY=98; DC=11  # day columns start at K
 sections=[
  ("1. ออกแบบ / CAD","4472C4",[
@@ -151,7 +152,7 @@ for si,(sname,color,tasks) in enumerate(sections):
         num = f"M{ti}" if sname.startswith("จุด") else f"{si+1}.{ti}"
         vals=[num,name,main,help_ or None,
               f'=IFERROR(INDEX(ทีม!$B:$B,MATCH(C{r},ทีม!$A:$A,0)),C{r})&IF(D{r}="",""," / "&IFERROR(INDEX(ทีม!$B:$B,MATCH(D{r},ทีม!$A:$A,0)),D{r}))',
-              st,en,f"=G{r}-F{r}+1",0,"" if ms else ref]
+              st,en,f"=G{r}-F{r}+1",PROGRESS.get(num,0),"" if ms else ref]
         for i,v in enumerate(vals,1):
             c=ws.cell(r,i,v); c.font=Font(name=F,size=9); c.border=bd
         ws.cell(r,6).number_format="d mmm yy"; ws.cell(r,7).number_format="d mmm yy"
