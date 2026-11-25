@@ -1,0 +1,10 @@
+{
+	"autodeskProduct":	"Fusion360",
+	"type":	"script",
+	"author":	"",
+	"description":	{
+		"":	"autoDrommate: low side ToF sensors left + right (water meter finder)"
+	},
+	"supportedOS":	"windows|mac",
+	"editEnabled":	true
+}

@@ -112,6 +112,10 @@
     "sha256": "21C82B4114EBF467E9FBC2407CA574E956DA410372396082163C46AA0E3FFD2B"
   },
   {
+    "path": "cad/bridge/jobs/121_side_tof_low.py",
+    "sha256": "04F315B5BDF1F1033F7459D337B261035AFD50C27B100D4421A7891C1F29A5EB"
+  },
+  {
     "path": "cad/fusion_addins/ClaudeBridge/ClaudeBridge.manifest",
     "sha256": "B721066D89FE774DC1182892C0AD6DAE4FD7310233756281A78B7B84EE541B26"
   },
@@ -214,6 +218,14 @@
   {
     "path": "cad/fusion_scripts/AddServoHubMountV1/AddServoHubMountV1.py",
     "sha256": "32E8FA0C59BD15357A0EB78AD786ED507898106D09E48AE6B7A9A923B076CA07"
+  },
+  {
+    "path": "cad/fusion_scripts/AddSideToFLowV1/AddSideToFLowV1.manifest",
+    "sha256": "043DA5B9F7E2147AE3B7483AEF4A133348F45D54E69E5148073D0BFE8C1C2B80"
+  },
+  {
+    "path": "cad/fusion_scripts/AddSideToFLowV1/AddSideToFLowV1.py",
+    "sha256": "49BC7E115B2029D90701475785436CC9C1349E1A3B9758A89C313B26BB92B74B"
   },
   {
     "path": "cad/fusion_scripts/AddSkirtCapsV1/AddSkirtCapsV1.manifest",
