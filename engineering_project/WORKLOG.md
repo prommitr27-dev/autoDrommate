@@ -101,3 +101,9 @@
 - Action: ตรวจ 6 repo + PaddleOCR skills; ติดตั้ง gpio-config, robotics-design-patterns และสร้าง autodrommate-system, hardware-validation, meter-ocr ใน .claude/skills/ (Joo อนุมัติ, firmware = Arduino)
 - Report: 23_AGENT_SKILLS_REVIEW.md
 - Open: boundary-navigation skill เมื่อเริ่มเขียนโค้ดนำทาง
+
+## 2026-11-25 — เช็ค repo ซ้ำด้วย skill ที่ลงใหม่
+- gpio-config: validate ผังขา 19 → ผ่าน 0 error, 6 warning (มีใน 19 แล้ว); เพิ่มข้อเช็คแรงดันเส้น EN ก่อนต่อ GPIO12 (19)
+- robotics-design-patterns: เจอช่องโหว่ 6 ข้อ (ESP32 ค้างเอง, เงื่อนไข Pi ตัด EN, FAULT, เวลาในเฟรม, config, log) → 20 §8 ข้อเสนอรอ Joo/Sea
+- แก้ข้อมูลเก่า: แบต 5200 / Brio ติด 1 ตัว / Arduino ใน PROJECT_STATE, AI_CONTEXT, README
+- meter-ocr: ย้ายโค้ด OCR หุ่นเก่าตัวเต็ม + คำอธิบายเข้า reference/old_robot/ocr/

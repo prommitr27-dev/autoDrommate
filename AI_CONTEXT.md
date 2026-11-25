@@ -4,9 +4,11 @@
 - autoDrommate อยู่ในขั้น Conceptual Design
 - กว้าง × ยาวรวมไม่เกิน 25 × 25 ซม.
 - โครง PETG แบบ Modular
-- Brio 4K จำนวนสองตัว
+- Brio 4K มี 2 ตัว ติดตั้ง 1 ตัวบน Pan-Tilt (2026-11-25, engineering_project/18)
 - แปรงลูกกลิ้ง V-Shape ด้านหน้าเพียงชุดเดียว ไม่มีแปรงข้างวงกลม
-- แบตเตอรี่ LiPo 3S 2,200mAh (ก้อนเดิมจากหุ่นตัวเก่า)
+- แบตเตอรี่ LiPo 3S 5,200mAh BEAT (เปลี่ยน 2026-11-25, engineering_project/17)
+- ESP32 firmware = Arduino; ไม่มี LiDAR/ROS (engineering_project/18–20)
+- Agent skills ของโปรเจกต์อยู่ที่ .claude/skills/ (engineering_project/23)
 - 25 × 25 ซม. เป็นเป้าหมายออกแบบที่ผู้ใช้ตั้งเอง ไม่ใช่กติกาสนาม
 - โครง PETG เพราะต้องการความแข็งแรง
 - หุ่นต้องทำงานอัตโนมัติทั้งหมด

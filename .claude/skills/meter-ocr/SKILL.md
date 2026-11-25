@@ -6,7 +6,7 @@ description: Reading autoDrommate's water and electric meters on the Pi 5 with t
 # autoDrommate meter OCR (Pi 5, local)
 
 ## Start from the old robot's working code — don't rewrite from scratch
-- `reference/old_robot/ocr/ocr_fix_read_four_digits.py` (repo) and the full Pi app `ocr/app_paddle_baseline.py` + explanation `ocr/อธิบาย_PaddleOCR.md` (project files). Read the explanation first; it lists every tuned parameter and why.
+- In the repo `reference/old_robot/ocr/`: `app_paddle_baseline.py` (full Pi app), `ocr_fix_read_four_digits.py`, explanation `อธิบาย_PaddleOCR.md`. Read the explanation first; it lists every tuned parameter and why.
 - Known-good settings there: `PP-OCRv5_mobile_det` + `PP-OCRv5_mobile_rec`, `lang=en`, CPU 4 threads, document orientation/unwarp/textline modules OFF, `text_det_limit_side_len=640`, `text_det_box_thresh=0.30`. Change a value only with a test that shows it helps.
 - OCR runs **locally on the Pi**. Do not use cloud OCR APIs or skills that need an access token (images must not leave the robot; the field may have no internet).
 
