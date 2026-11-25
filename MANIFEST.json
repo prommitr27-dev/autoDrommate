@@ -529,7 +529,7 @@
   },
   {
     "path": "engineering_project/17_BATTERY_5200_RAISE.md",
-    "sha256": "085B6218637B84EDF8F6DE15E19EFBA9AECBC40625170C2C96899A6545414CD2"
+    "sha256": "0A26D8C50A2B088A1253644F44A616676467E9A1127B12197E443D4E12B12DB5"
   },
   {
     "path": "engineering_project/NEXT_STEPS.md",
@@ -537,7 +537,7 @@
   },
   {
     "path": "engineering_project/PROJECT_STATE.md",
-    "sha256": "B34D1A23B8621BEE411DB2A9F96CE367D3F86294609F20F5CEE5E917291B7EEF"
+    "sha256": "1A93593F5B4B2F7005AA44C16F5743B61717F0E370321CB335A04E8BF68F95BB"
   },
   {
     "path": "engineering_project/QUESTIONS_2026-11-24.md",
@@ -546,6 +546,10 @@
   {
     "path": "engineering_project/WORKLOG.md",
     "sha256": "E0FCDBAC585EDFE9D314734077A3B5C15C2429863E0AAFBE5BC82FDBA3605E42"
+  },
+  {
+    "path": "engineering_project/layout/battery_5200_plan_v1.png",
+    "sha256": "19A5C873DC42566863635491DABD9903FF7767F32B544F6B4627AF3FB8729E07"
   },
   {
     "path": "engineering_project/layout/layout_draft_v1.png",
