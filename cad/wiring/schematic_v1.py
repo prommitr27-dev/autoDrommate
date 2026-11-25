@@ -21,7 +21,7 @@ NETS = {
     'GND':         ('GND',  'กราวด์รวม ทุกบอร์ดต้องถึงกัน', 'ดำ', 16),
     '6V_MOT':      ('MOT',  '6.0 V จาก XL4005 → MDD3A + แปรง', 'เหลือง', 20),
     '5V_PI':       ('5V',   '5.0 V จาก MINI560 #1 → Pi 5', 'แดง', 20),
-    '5V_SERVO':    ('5V',   '5.0 V จาก MINI560 #2 → เซอร์โว', 'ส้ม', 20),
+    '5V_SERVO':    ('5V',   '5.0 V จาก MINI560 #2 → ขั้วสกรู V+ ของ PCA9685 → เซอร์โว (ผ่านแถวขาบนบอร์ด)', 'ส้ม', 20),
     '5V_ESP':      ('5V',   '5.0 V จาก Mini360 → ESP32 + พัดลม', 'ส้ม', 22),
     '3V3':         ('5V',   '3.3 V จากขา 3V3 ของ ESP32 → เซนเซอร์ทุกตัว', 'แดง', 26),
     'EN':          ('SIG',  'เปิด/ปิด XL4005 + MINI560 #2 (HIGH = เปิด)', 'ม่วง', 26),
@@ -40,8 +40,8 @@ NETS = {
     'BRUSH_PWM':   ('SIG',  'สั่งมอเตอร์แปรง', 'เขียว', 26),
     'BRUSH+':      ('MOT',  'มอเตอร์แปรง +', 'เหลือง', 22),
     'BRUSH-':      ('MOT',  'มอเตอร์แปรง −', 'ดำ', 22),
-    'SERVO_PAN':   ('SIG',  'สัญญาณเซอร์โว Pan', 'เหลือง', 26),
-    'SERVO_TILT':  ('SIG',  'สัญญาณเซอร์โว Tilt', 'ขาว', 26),
+    'SERVO_PAN':   ('SIG',  'PCA9685 ช่อง 0 → เซอร์โว Pan (เสียบปลั๊กเซอร์โวเดิมที่แถวขา 0)', 'ปลั๊กเซอร์โว', 0),
+    'SERVO_TILT':  ('SIG',  'PCA9685 ช่อง 1 → เซอร์โว Tilt (เสียบปลั๊กเซอร์โวเดิมที่แถวขา 1)', 'ปลั๊กเซอร์โว', 0),
     'ENC_L_A':     ('SENS', 'encoder ซ้าย A', 'เหลือง', 26),
     'ENC_L_B':     ('SENS', 'encoder ซ้าย B', 'เขียว', 26),
     'ENC_R_A':     ('SENS', 'encoder ขวา A', 'เหลือง', 26),
@@ -90,13 +90,13 @@ part('U1', 'MINI560 #1 5V (Pi)', 'บัค MINI560 ตัวที่ 1 (5.0 V 
 part('U4', 'Mini360 set 5.0V (ESP32)', 'บัค Mini360 (ตั้ง 5.0 V)', 'โซน buck หน้าซ้าย', [('IN+', 'BUS+'), ('IN-', 'GND')], [('OUT+', '5V_ESP'), ('OUT-', 'GND')], 2)
 part('U3', 'XL4005 set 6.0V (motors)', 'บัค XL4005 (ตั้ง 6.0 V)', 'โซน buck หน้าซ้าย', [('IN+', 'MOT+'), ('IN-', 'GND'), ('EN', 'EN')], [('OUT+', '6V_MOT'), ('OUT-', 'GND')], 2)
 part('U2', 'MINI560 #2 5V (servo)', 'บัค MINI560 ตัวที่ 2 (5.0 V คงที่)', 'โซน buck หน้าซ้าย', [('IN+', 'MOT+'), ('IN-', 'GND'), ('EN', 'EN')], [('OUT+', '5V_SERVO'), ('OUT-', 'GND')], 2)
-part('C1', 'C1 1000uF 16V', 'ตัวเก็บประจุ 1000 µF (ที่แผงเซอร์โว)', 'แผงเซอร์โว', [('+', '5V_SERVO')], [('-', 'GND')], 2)
+part('C1', 'C1 1000uF 16V', 'ตัวเก็บประจุ 1000 µF (คร่อมขั้ว V+/GND ของ PCA9685)', 'ขั้วสกรู PCA9685', [('+', '5V_SERVO')], [('-', 'GND')], 2)
 part('C2', 'C2 470uF 16V', 'ตัวเก็บประจุ 470 µF (ที่ขา 5V ของ ESP32)', 'บอร์ดขยาย ESP32', [('+', '5V_ESP')], [('-', 'GND')], 2)
 part('FAN', 'FAN 40mm 5V', 'พัดลม 40 mm (หมุนตลอด)', 'ฝาท้าย', [('+', '5V_ESP'), ('-', 'GND')], [], 2)
 # คอลัมน์ 3: ESP32
 part('ESP', 'ESP32 DevKit (WROOM-32)', 'ESP32 DevKit บนบอร์ดขยาย', 'ชั้นบนหน้าขวา',
      [('5V/VIN', '5V_ESP'), ('GND', 'GND'), ('3V3', '3V3'), ('GPIO12', 'EN'), ('GPIO36', 'VBAT_SENSE'), ('GPIO39', 'ESTOP_SENSE'),
-      ('GPIO2', 'LED_G_DRV'), ('GPIO15', 'LED_R_DRV'), ('GPIO13', 'SERVO_PAN'), ('GPIO27', 'SERVO_TILT'), ('USB', 'USB_ESP')],
+      ('GPIO2', 'LED_G_DRV'), ('GPIO15', 'LED_R_DRV'), ('USB', 'USB_ESP')],
      [('GPIO16', 'PWM_L_A'), ('GPIO17', 'PWM_L_B'), ('GPIO18', 'PWM_R_A'), ('GPIO19', 'PWM_R_B'), ('GPIO4', 'BRUSH_PWM'),
       ('GPIO34', 'ENC_L_A'), ('GPIO35', 'ENC_L_B'), ('GPIO25', 'ENC_R_A'), ('GPIO26', 'ENC_R_B'),
       ('GPIO21', 'SDA'), ('GPIO22', 'SCL'), ('GPIO23', 'XSHUT_FL'), ('GPIO14', 'XSHUT_FR'), ('GPIO5', 'XSHUT_SL'),
@@ -130,6 +130,9 @@ part('R12', 'R12 10k', 'ตัวต้านทาน 10 kΩ (ดึงขึ�
 part('PI', 'RASPBERRY PI 5', 'Raspberry Pi 5', 'ชั้นบนหลังซ้าย',
      [('USB-C VBUS', '5V_PI'), ('USB-C GND', 'GND'), ('USB-A #1', 'USB_ESP'), ('USB-A #2', 'USB_BRIO'), ('pin11 GPIO17', 'PI_KILL'), ('pin9 GND', 'GND')], [], 7)
 part('CAM', 'LOGITECH BRIO (USB)', 'กล้อง Brio', 'บน Pan-Tilt', [('USB', 'USB_BRIO')], [], 7)
+part('PCA', 'PCA9685 16ch servo driver (I2C 0x40)', 'บอร์ดเซอร์โว PCA9685 (มีแล้ว)', 'ชั้นบนหน้า ใต้รูสาย Pan-Tilt',
+     [('VCC', '3V3'), ('GND', 'GND'), ('SDA', 'SDA'), ('SCL', 'SCL'), ('OE', 'GND'), ('V+ terminal', '5V_SERVO'), ('GND terminal', 'GND')],
+     [('CH0 PWM', 'SERVO_PAN'), ('CH1 PWM', 'SERVO_TILT')], 7)
 part('SV1', 'SERVO PAN MG996R', 'เซอร์โว Pan', 'Pan-Tilt', [('S orange', 'SERVO_PAN'), ('V+ red', '5V_SERVO'), ('GND brown', 'GND')], [], 7)
 part('SV2', 'SERVO TILT MG996R', 'เซอร์โว Tilt', 'Pan-Tilt', [('S orange', 'SERVO_TILT'), ('V+ red', '5V_SERVO'), ('GND brown', 'GND')], [], 7)
 part('R7', 'R7 150', 'ตัวต้านทาน 150 Ω (เขียว)', 'ที่ขา LED', [('1', 'LED_G_DRV')], [('2', 'LED_G')], 7)
@@ -142,6 +145,7 @@ NOTES = [
     'ESP32 GPIO pins are 3.3V only. All GND must be common (power board).',
     'USB ESP32-Pi: data only (cut the 5V wire). Pi config.txt: usb_max_current_enable=1',
     'E-stop (NC) cuts MOT+ : wheels, brush, servos stop; Pi + ESP32 stay on.',
+    'Servos plug into PCA9685 CH0 (pan) / CH1 (tilt). ESP32 GPIO13 and GPIO27 are now spare.',
 ]
 
 # ---------- ตรวจตัวเอง ----------
@@ -157,7 +161,7 @@ def check():
             raise SystemExit('net %s มีปลายเดียว: %s' % (n, ends[n]))
     esp = {pin: n for pin, n in [x for p in P if p['ref'] == 'ESP' for x in p['left'] + p['right']]}
     gp = sorted(int(k[4:]) for k in esp if k.startswith('GPIO'))
-    assert gp == sorted([16, 17, 18, 19, 34, 35, 25, 26, 13, 27, 4, 21, 22, 23, 14, 5, 32, 33, 36, 39, 12, 2, 15]), gp
+    assert gp == sorted([16, 17, 18, 19, 34, 35, 25, 26, 4, 21, 22, 23, 14, 5, 32, 33, 36, 39, 12, 2, 15]), gp
     return ends
 
 # ---------- วางตำแหน่ง (หน่วย mm, y ขึ้นบน แบบ EAGLE; ทุกค่าเป็นทวีคูณของ 2.54) ----------

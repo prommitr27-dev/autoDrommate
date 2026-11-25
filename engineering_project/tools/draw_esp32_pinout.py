@@ -27,10 +27,9 @@ LEFT = [  # (หัวกลุ่ม, สี, [(gpio, ป้าย)], หมา
     ('Encoder ล้อซ้าย', '#8e44ad', [(34, 'A'), (35, 'B')], 'ไฟ 3.3 V · ถ้าเป็น open-collector ใส่ R 10k ดึงขึ้น 3.3 V'),
     ('Encoder ล้อขวา', '#8e44ad', [(25, 'A'), (26, 'B')], 'ไฟ 3.3 V'),
     ('MOSFET มอเตอร์แปรง', '#e67e22', [(4, 'Gate (PWM)')], 'ไดโอดคร่อมมอเตอร์ · ไฟจากราง 6 V'),
-    ('เซอร์โว Pan-Tilt (MG996R)', '#16a085', [(13, 'Pan สัญญาณ'), (27, 'Tilt สัญญาณ')], 'ไฟ 5 V จาก MINI560 servo · GND ร่วม'),
 ]
 RIGHT = [
-    ('สาย I2C (ต่อพ่วงขนานทุกตัว)', '#2980b9', [(21, 'SDA'), (22, 'SCL')], 'ToF หน้าซ้าย · ToF หน้าขวา · ToF ข้างซ้าย · ToF ข้างขวา · IMU BNO055 — ไฟ 3.3 V + GND ทุกตัว'),
+    ('สาย I2C (ต่อพ่วงขนานทุกตัว)', '#2980b9', [(21, 'SDA'), (22, 'SCL')], 'ToF x4 · IMU BNO055 · PCA9685 (เซอร์โว Pan ช่อง 0 / Tilt ช่อง 1) — ไฟ 3.3 V + GND ทุกตัว'),
     ('XSHUT ตั้งแอดเดรส ToF', '#2980b9', [(23, 'ToF หน้าซ้าย'), (14, 'ToF หน้าขวา'), (5, 'ToF ข้างซ้าย')], 'ToF ข้างขวาไม่ต้องต่อ XSHUT (คงแอดเดรส 0x29)'),
     ('IR TCRT5000 (มุมหน้า)', '#7f8c8d', [(32, 'IR ซ้าย'), (33, 'IR ขวา')], 'LED: 3.3V─220Ω─LED─GND · ตัวรับ: 3.3V─10k─(ขา ADC)─C─E─GND'),
     ('วัดแรงดันแบต', '#c0392b', [(36, 'ADC')], 'แบต+ ─30k─┬─10k─GND (12.6 V → 3.15 V)'),
@@ -69,7 +68,7 @@ t(EX+EW/2, EY+EH-60, 'ไฟเข้า 5 V จาก Mini360', 16, 'normal', '
 t(EX+EW/2, EY+EH-36, 'ขา 3V3 → เลี้ยงเซนเซอร์ทุกตัว', 16, 'normal', 'middle', '#fff')
 t(EX+EW/2, EY+EH-12, 'GND ร่วมทุกบอร์ด', 16, 'normal', 'middle', '#fff')
 t(30, 50, 'ผังต่อสายเข้า ESP32 — autoDrommate (ตาม 19_PINMAP_AGV.md, 2026-11-25)', 28, 'bold')
-t(30, 82, 'ใช้ครบ 23 ขา · USB ไปหา Pi 5 (ตัดเส้น 5 V) · ขาว่างเหลือ 0 ขา → เพิ่มอุปกรณ์: พ่วง I2C / ขา Pi / PCF8574', 17, 'normal', 'start', '#444')
+t(30, 82, 'ใช้ 21 ขา · ว่าง GPIO13, GPIO27 · USB ไปหา Pi 5 (ตัดเส้น 5 V) · เซอร์โวย้ายไป PCA9685 บน I2C', 17, 'normal', 'start', '#444')
 svg = f"<svg xmlns='http://www.w3.org/2000/svg' width='{W}' height='{H}' viewBox='0 0 {W} {H}'><rect width='100%' height='100%' fill='#f7f7f5'/>" + ''.join(out) + '</svg>'
 p = os.path.join(os.path.dirname(__file__), '..', 'wiring', 'esp32_pinout_v1.svg')
 open(p, 'w', encoding='utf-8').write(svg)
