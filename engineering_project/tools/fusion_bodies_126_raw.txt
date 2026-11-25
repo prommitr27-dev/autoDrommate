@@ -1,0 +1,134 @@
+ok=True time=1.0s at=2026-11-25 15:04:10
+ROWS: path | component | body | linked | visible | vol_cm3 | cx cy cz (mm, y=จากหน้า) | x0 x1 y0 y1 z0 z1
+ROW|Floor_A (200x190) v1:1|Floor_A (200x190) v1|Floor_A|0|1|125.996|125.8|113.6|3.1|25.0|225.0|-0.0|200.0|-2.0|15.0
+ROW|Floor_B (200x60) v1:1|Floor_B (200x60) v1|Floor_B|0|1|155.230|129.8|216.8|7.9|25.0|225.0|180.0|250.0|-0.0|30.0
+ROW|65mm蓝色轮胎总装-实际外径68mm:1+À¶É«ÂÖì±:1|À¶É«ÂÖì±|Body1|1|1|11.557|236.5|110.0|24.0|222.8|247.8|74.0|146.0|-12.0|60.0
+ROW|65mm蓝色轮胎总装-实际外径68mm:1+ÂÖÌ¥:1|ÂÖÌ¥|Body1|1|1|21.824|235.2|110.0|24.0|221.7|248.8|66.7|153.3|-19.3|67.3
+ROW|65mm蓝色轮胎总装-实际外径68mm:1+3MMÁªÖáÆ÷:1|3MMÁªÖáÆ÷|Body1|1|1|1.793|226.7|110.0|24.0|217.0|235.2|100.9|119.1|15.1|32.9
+ROW|Motor_Bracket_L (25GA L):1|Motor_Bracket_L (25GA L)|Motor_Bracket_L (25GA L)|0|1|4.415|42.3|110.0|12.0|33.0|65.5|96.8|123.2|3.0|37.0
+ROW|Motor_Bracket_R (25GA L):1|Motor_Bracket_R (25GA L)|Motor_Bracket_R (25GA L)|0|1|4.415|207.7|110.0|12.0|184.5|217.0|96.8|123.2|3.0|37.0
+ROW|65mm蓝色轮胎总装-实际外径68mm:2+À¶É«ÂÖì±:1|À¶É«ÂÖì±|Body1|1|1|11.557|13.5|110.0|24.0|2.2|27.3|74.0|146.0|-12.0|60.0
+ROW|65mm蓝色轮胎总装-实际外径68mm:2+ÂÖÌ¥:1|ÂÖÌ¥|Body1|1|1|21.824|14.8|110.0|24.0|1.2|28.3|66.7|153.3|-19.3|67.3
+ROW|65mm蓝色轮胎总装-实际外径68mm:2+3MMÁªÖáÆ÷:1|3MMÁªÖáÆ÷|Body1|1|1|1.793|23.3|110.0|24.0|14.7|33.0|100.9|119.1|15.1|32.9
+ROW|Motor_25GA370-20.4x (1):1+Motor_25GA370-20.4x:1|Motor_25GA370-20.4x|Body1|1|1|23.190|60.5|110.0|24.0|22.6|89.7|97.5|122.5|11.5|36.5
+ROW|Motor_25GA370-20.4x (1):1+M2.5 x 16:1|M2.5 x 16|Body1|1|1|0.110|44.1|101.5|24.0|36.5|54.6|99.0|104.0|21.5|26.5
+ROW|Motor_25GA370-20.4x (1):1+M2.5 x 16:2|M2.5 x 16|Body1|1|1|0.110|44.1|118.5|24.0|36.5|54.6|116.0|121.0|21.5|26.5
+ROW|Motor_25GA370-20.4x (1):2+Motor_25GA370-20.4x:1|Motor_25GA370-20.4x|Body1|1|1|23.190|189.5|110.0|24.0|160.3|227.4|97.5|122.5|11.5|36.5
+ROW|Motor_25GA370-20.4x (1):2+M2.5 x 16:1|M2.5 x 16|Body1|1|1|0.110|205.9|118.5|24.0|195.4|213.5|116.0|121.0|21.5|26.5
+ROW|Motor_25GA370-20.4x (1):2+M2.5 x 16:2|M2.5 x 16|Body1|1|1|0.110|205.9|101.5|24.0|195.4|213.5|99.0|104.0|21.5|26.5
+ROW|Deck_Front (200x120) v1:1|Deck_Front (200x120) v1|Deck_Front|0|1|88.383|123.7|67.7|52.0|25.0|225.0|10.0|140.0|50.0|59.0
+ROW|Deck_Rear (200x115) v1:1|Deck_Rear (200x115) v1|Deck_Rear|0|0|89.504|124.5|187.8|52.2|25.0|225.0|120.0|245.0|50.0|60.0
+ROW|Standoffs_M3x45 x6:1|Standoffs_M3x45 x6|standoff M3x45 brass F-F @(40,182)|0|1|1.426|40.0|182.0|27.5|36.8|43.2|178.8|185.2|5.0|50.0
+ROW|Standoffs_M3x45 x6:1|Standoffs_M3x45 x6|standoff M3x45 brass F-F @(32,60)|0|1|1.426|32.0|60.0|27.5|28.8|35.2|56.8|63.2|5.0|50.0
+ROW|Standoffs_M3x45 x6:1|Standoffs_M3x45 x6|standoff M3x45 brass F-F @(218,60)|0|1|1.426|218.0|60.0|27.5|214.8|221.2|56.8|63.2|5.0|50.0
+ROW|Standoffs_M3x45 x6:1|Standoffs_M3x45 x6|standoff M3x45 brass F-F @(45,150)|0|1|1.426|45.0|150.0|27.5|41.8|48.2|146.8|153.2|5.0|50.0
+ROW|Standoffs_M3x45 x6:1|Standoffs_M3x45 x6|standoff M3x45 brass F-F @(205,150)|0|1|1.426|205.0|150.0|27.5|201.8|208.2|146.8|153.2|5.0|50.0
+ROW|Standoffs_M3x45 x6:1|Standoffs_M3x45 x6|standoff M3x45 brass F-F @(210,182)|0|1|1.426|210.0|182.0|27.5|206.8|213.2|178.8|185.2|5.0|50.0
+ROW|Caster_CY-15A (measured):1|Caster_CY-15A (measured)|CY-15A flange 50x35x0.8|0|1|1.400|125.0|230.0|11.4|100.0|150.0|212.5|247.5|11.0|11.8
+ROW|Caster_CY-15A (measured):1|Caster_CY-15A (measured)|CY-15A cup D27|0|1|9.161|125.0|230.0|3.0|111.5|138.5|216.5|243.5|-5.0|11.0
+ROW|Caster_CY-15A (measured):1|Caster_CY-15A (measured)|CY-15A ball D15.88|0|1|2.097|125.0|230.0|-2.1|117.1|132.9|222.1|237.9|-10.0|5.9
+ROW|RPi5 board (dummy 85x56):1|RPi5 board (dummy 85x56)|Raspberry Pi 5 board 85x56|0|1|7.616|72.5|178.0|60.8|30.0|115.0|150.0|206.0|60.0|61.6
+ROW|RPi5 board (dummy 85x56):1|RPi5 board (dummy 85x56)|Pi 5 standoff M2.5 h6 @(28,202)|0|1|0.118|33.5|202.5|57.0|31.0|36.0|200.0|205.0|54.0|60.0
+ROW|RPi5 board (dummy 85x56):1|RPi5 board (dummy 85x56)|Pi 5 standoff M2.5 h6 @(86,154)|0|1|0.118|91.5|153.5|57.0|89.0|94.0|151.0|156.0|54.0|60.0
+ROW|RPi5 board (dummy 85x56):1|RPi5 board (dummy 85x56)|Pi 5 standoff M2.5 h6 @(28,154)|0|1|0.118|33.5|153.5|57.0|31.0|36.0|151.0|156.0|54.0|60.0
+ROW|RPi5 board (dummy 85x56):1|RPi5 board (dummy 85x56)|Pi 5 standoff M2.5 h6 @(86,202)|0|1|0.118|91.5|202.5|57.0|89.0|94.0|200.0|205.0|54.0|60.0
+ROW|MDD3A (dummy 48.26x41.66x13.6):1|MDD3A (dummy 48.26x41.66x13.6)|MDD3A motor driver board 48.3x41.7|0|1|27.343|125.0|157.0|17.8|100.9|149.1|136.2|177.8|11.0|24.6
+ROW|MDD3A (dummy 48.26x41.66x13.6):1|MDD3A (dummy 48.26x41.66x13.6)|MDD3A standoff M2.5 brass h6 @(147,139)|0|1|0.118|146.6|138.7|8.0|144.1|149.1|136.2|141.2|5.0|11.0
+ROW|MDD3A (dummy 48.26x41.66x13.6):1|MDD3A (dummy 48.26x41.66x13.6)|MDD3A standoff M2.5 brass h6 @(103,175)|0|1|0.118|103.4|175.3|8.0|100.9|105.9|172.8|177.8|5.0|11.0
+ROW|MDD3A (dummy 48.26x41.66x13.6):1|MDD3A (dummy 48.26x41.66x13.6)|MDD3A standoff M2.5 brass h6 @(103,139)|0|1|0.118|103.4|138.7|8.0|100.9|105.9|136.2|141.2|5.0|11.0
+ROW|MDD3A (dummy 48.26x41.66x13.6):1|MDD3A (dummy 48.26x41.66x13.6)|MDD3A standoff M2.5 brass h6 @(147,175)|0|1|0.118|146.6|175.3|8.0|144.1|149.1|172.8|177.8|5.0|11.0
+ROW|Upper deck boards v4 (dummy: XL4005, MINI560 x2, Mini360, ESP32):1|Upper deck boards v4 (dummy: XL4005, MINI560 x2, Mini360, ESP32)|XL4005 buck (6V motor rail) 43x21|0|1|12.574|63.8|24.6|61.0|42.2|85.4|14.2|35.0|54.0|68.0
+ROW|Upper deck boards v4 (dummy: XL4005, MINI560 x2, Mini360, ESP32):1|Upper deck boards v4 (dummy: XL4005, MINI560 x2, Mini360, ESP32)|MINI560 buck (5V Pi 5) 33x18|0|1|3.208|58.7|51.2|56.7|42.2|75.2|42.2|60.2|54.0|59.4
+ROW|Upper deck boards v4 (dummy: XL4005, MINI560 x2, Mini360, ESP32):1|Upper deck boards v4 (dummy: XL4005, MINI560 x2, Mini360, ESP32)|MINI560 buck (5V servos) 33x18|0|1|3.208|58.7|75.8|56.7|42.2|75.2|66.8|84.8|54.0|59.4
+ROW|Upper deck boards v4 (dummy: XL4005, MINI560 x2, Mini360, ESP32):1|Upper deck boards v4 (dummy: XL4005, MINI560 x2, Mini360, ESP32)|Mini360 buck (ESP32) 17x11|0|1|0.748|50.7|96.9|56.0|42.2|59.2|91.4|102.4|54.0|58.0
+ROW|Upper deck boards v4 (dummy: XL4005, MINI560 x2, Mini360, ESP32):1|Upper deck boards v4 (dummy: XL4005, MINI560 x2, Mini360, ESP32)|ESP32 expansion board 53.4x68.2|0|1|5.463|184.7|46.1|62.8|158.0|211.4|12.0|80.2|62.0|63.5
+ROW|Upper deck boards v4 (dummy: XL4005, MINI560 x2, Mini360, ESP32):1|Upper deck boards v4 (dummy: XL4005, MINI560 x2, Mini360, ESP32)|ESP32 standoff M3 h8 @(166,78)|0|1|0.157|165.5|78.2|58.0|163.0|168.0|75.7|80.7|54.0|62.0
+ROW|Upper deck boards v4 (dummy: XL4005, MINI560 x2, Mini360, ESP32):1|Upper deck boards v4 (dummy: XL4005, MINI560 x2, Mini360, ESP32)|ESP32 standoff M3 h8 @(209,27)|0|1|0.157|208.9|27.4|58.0|206.4|211.4|24.9|29.9|54.0|62.0
+ROW|Upper deck boards v4 (dummy: XL4005, MINI560 x2, Mini360, ESP32):1|Upper deck boards v4 (dummy: XL4005, MINI560 x2, Mini360, ESP32)|ESP32 standoff M3 h8 @(160,26)|0|1|0.157|160.5|25.7|58.0|158.0|163.0|23.2|28.2|54.0|62.0
+ROW|Upper deck boards v4 (dummy: XL4005, MINI560 x2, Mini360, ESP32):1|Upper deck boards v4 (dummy: XL4005, MINI560 x2, Mini360, ESP32)|ESP32 standoff M3 h8 @(193,78)|0|1|0.157|193.5|78.2|58.0|191.0|196.0|75.7|80.7|54.0|62.0
+ROW|Brush_Head_Holder v2:1|Brush_Head_Holder v2|Brush_Head_Holder|0|1|3.110|40.0|30.0|9.4|34.5|48.0|11.5|48.5|1.1|18.8
+ROW|Brush_Motor_Holder_N20 v2:1|Brush_Motor_Holder_N20 v2|Brush_Motor_Holder_N20|0|1|4.584|218.8|30.0|11.1|204.0|232.0|13.0|47.0|2.0|18.2
+ROW|Brush_Adapter N20-D5:1|Brush_Adapter N20-D5|Brush_Adapter|0|1|0.138|196.6|30.0|10.1|192.0|202.0|27.5|32.5|7.5|12.5
+ROW|Brush D40x150 + N20 (dummy) v2:1|Brush D40x150 + N20 (dummy) v2|brush|0|1|188.299|124.9|30.0|10.0|50.0|200.0|10.0|50.0|-10.0|30.0
+ROW|Brush D40x150 + N20 (dummy) v2:1|Brush D40x150 + N20 (dummy) v2|bearing head 12.5x12.5x10|0|1|1.562|43.0|30.0|10.0|38.0|48.0|23.8|36.2|3.8|16.2
+ROW|Brush D40x150 + N20 (dummy) v2:1|Brush D40x150 + N20 (dummy) v2|brush square end (to head)|0|1|0.128|49.0|30.0|10.0|48.0|50.0|26.0|34.0|6.0|14.0
+ROW|Brush D40x150 + N20 (dummy) v2:1|Brush D40x150 + N20 (dummy) v2|N20 shaft D3|0|1|0.062|199.1|30.0|9.9|194.2|204.0|28.5|31.5|8.5|11.0
+ROW|Brush D40x150 + N20 (dummy) v2:1|Brush D40x150 + N20 (dummy) v2|N20 body|0|1|3.120|217.0|30.0|10.0|204.0|230.0|24.0|36.0|5.0|15.0
+ROW|Debris_Tray v1:1|Debris_Tray v1|Debris_Tray|0|1|27.230|125.0|65.9|-0.8|38.0|212.0|37.8|91.5|-9.5|13.0
+ROW|Tray screws + inserts (dummy):1|Tray screws + inserts (dummy)|thumb screw M3x8 @x41|0|1|0.371|41.0|65.0|-4.1|36.0|46.0|60.0|70.0|-7.0|5.0
+ROW|Tray screws + inserts (dummy):1|Tray screws + inserts (dummy)|heat-set M3 @x41|0|1|0.066|41.0|65.0|2.0|38.7|43.3|62.7|67.3|0.0|4.0
+ROW|Tray screws + inserts (dummy):1|Tray screws + inserts (dummy)|thumb screw M3x8 @x209|0|1|0.371|209.0|65.0|-4.1|204.0|214.0|60.0|70.0|-7.0|5.0
+ROW|Tray screws + inserts (dummy):1|Tray screws + inserts (dummy)|heat-set M3 @x209|0|1|0.066|209.0|65.0|2.0|206.7|211.3|62.7|67.3|0.0|4.0
+ROW|Brush_Guard v1:1|Brush_Guard v1|Brush_Guard|0|1|22.644|125.0|24.1|23.1|40.0|210.0|3.2|52.6|5.0|34.0
+ROW|Skirt_FL v1:1|Skirt_FL v1|Skirt_FL|0|1|11.766|25.7|30.1|29.7|22.6|43.5|-0.0|72.0|0.0|54.0
+ROW|Skirt_FR v1:1|Skirt_FR v1|Skirt_FR|0|1|12.703|225.4|30.3|28.6|206.5|235.4|-0.0|72.0|0.0|54.0
+ROW|Skirt_RL v1:1|Skirt_RL v1|Skirt_RL|0|1|17.180|26.9|209.4|28.1|22.6|49.0|148.0|250.0|0.0|54.0
+ROW|Skirt_RR v1:1|Skirt_RR v1|Skirt_RR|0|1|14.753|225.6|203.3|27.7|217.0|227.4|148.0|250.0|0.0|54.0
+ROW|Skirt parts (dummy):1|Skirt parts (dummy)|ToF VL53L1X front x34|0|1|0.362|34.5|6.2|35.5|25.6|43.4|5.4|7.0|29.1|41.9
+ROW|Skirt parts (dummy):1|Skirt parts (dummy)|ToF VL53L1X front x216|0|1|0.362|215.8|6.2|35.5|206.8|224.7|5.4|7.0|29.1|41.9
+ROW|Skirt parts (dummy):1|Skirt parts (dummy)|magnet door x45|0|1|0.085|45.0|247.5|30.0|42.0|48.0|246.0|249.0|27.0|33.0
+ROW|Skirt parts (dummy):1|Skirt parts (dummy)|magnet skirt x45|0|1|0.085|45.0|244.5|30.0|42.0|48.0|243.0|246.0|27.0|33.0
+ROW|Skirt parts (dummy):1|Skirt parts (dummy)|magnet door x221|0|1|0.085|221.0|247.5|30.0|218.0|224.0|246.0|249.0|27.0|33.0
+ROW|Skirt parts (dummy):1|Skirt parts (dummy)|magnet skirt x221|0|1|0.085|221.0|244.5|30.0|218.0|224.0|243.0|246.0|27.0|33.0
+ROW|Skirt parts (dummy):1|Skirt parts (dummy)|ToF VL53L1X side RIGHT low y168 (finds water meter)|0|1|0.362|221.2|168.0|17.5|220.4|222.0|159.1|176.9|11.2|23.8
+ROW|Skirt parts (dummy):1|Skirt parts (dummy)|ToF VL53L1X side LEFT low y168 (finds water meter)|0|1|0.362|28.8|168.0|17.5|28.0|29.6|159.1|176.9|11.2|23.8
+ROW|Cover_Front v2:1|Cover_Front v2|Cover_Front|0|0|144.741|125.5|56.1|92.0|26.0|224.0|7.6|128.0|50.0|115.0
+ROW|Cover_Rear v2:1|Cover_Rear v2|Cover_Rear|0|0|124.379|125.9|194.2|94.6|26.0|224.0|120.0|245.0|54.0|115.0
+ROW|Cover parts (dummy) v2:1|Cover parts (dummy) v2|Brio front camera 102x27x26.5 [optional 2nd camera, not fitted yet]|0|1|72.981|125.0|23.2|95.5|74.0|176.0|10.0|36.5|82.0|109.0
+ROW|Cover parts (dummy) v2:1|Cover parts (dummy) v2|Fan 40x40x10|0|1|16.000|62.0|237.6|80.0|42.0|82.0|232.6|242.6|60.0|100.0
+ROW|Cover parts (dummy) v2:1|Cover parts (dummy) v2|E-stop body 40x30x35 [assumed]|0|1|42.000|185.0|210.0|95.1|165.0|205.0|195.0|225.0|77.6|112.6
+ROW|Cover parts (dummy) v2:1|Cover parts (dummy) v2|E-stop head 28x10 [assumed]|0|1|6.158|185.0|210.0|120.0|171.0|199.0|196.0|224.0|115.0|125.0
+ROW|Cover parts (dummy) v2:1|Cover parts (dummy) v2|magnet cover 0|0|1|0.151|31.5|21.0|55.5|27.5|35.5|17.0|25.0|54.0|57.0
+ROW|Cover parts (dummy) v2:1|Cover parts (dummy) v2|magnet deck 0|0|1|0.151|31.5|21.0|52.5|27.5|35.5|17.0|25.0|51.0|54.0
+ROW|Cover parts (dummy) v2:1|Cover parts (dummy) v2|magnet cover 1|0|1|0.151|218.5|21.0|55.5|214.5|222.5|17.0|25.0|54.0|57.0
+ROW|Cover parts (dummy) v2:1|Cover parts (dummy) v2|magnet deck 1|0|1|0.151|218.5|21.0|52.5|214.5|222.5|17.0|25.0|51.0|54.0
+ROW|Cover parts (dummy) v2:1|Cover parts (dummy) v2|magnet cover 2|0|1|0.151|70.0|114.0|55.5|66.0|74.0|110.0|118.0|54.0|57.0
+ROW|Cover parts (dummy) v2:1|Cover parts (dummy) v2|magnet deck 2|0|1|0.151|70.0|114.0|52.5|66.0|74.0|110.0|118.0|51.0|54.0
+ROW|Cover parts (dummy) v2:1|Cover parts (dummy) v2|magnet cover 3|0|1|0.151|175.0|114.0|55.5|171.0|179.0|110.0|118.0|54.0|57.0
+ROW|Cover parts (dummy) v2:1|Cover parts (dummy) v2|magnet deck 3|0|1|0.151|175.0|114.0|52.5|171.0|179.0|110.0|118.0|51.0|54.0
+ROW|Cover parts (dummy) v2:1|Cover parts (dummy) v2|magnet cover 4|0|1|0.151|31.0|212.0|55.5|27.0|35.0|208.0|216.0|54.0|57.0
+ROW|Cover parts (dummy) v2:1|Cover parts (dummy) v2|magnet deck 4|0|1|0.151|31.0|212.0|52.5|27.0|35.0|208.0|216.0|51.0|54.0
+ROW|Cover parts (dummy) v2:1|Cover parts (dummy) v2|magnet cover 5|0|1|0.151|219.0|165.0|55.5|215.0|223.0|161.0|169.0|54.0|57.0
+ROW|Cover parts (dummy) v2:1|Cover parts (dummy) v2|magnet deck 5|0|1|0.151|219.0|165.0|52.5|215.0|223.0|161.0|169.0|51.0|54.0
+ROW|Cover parts (dummy) v2:1|Cover parts (dummy) v2|magnet cover 6|0|1|0.151|218.5|231.0|55.5|214.5|222.5|227.0|235.0|54.0|57.0
+ROW|Cover parts (dummy) v2:1|Cover parts (dummy) v2|magnet deck 6|0|1|0.151|218.5|231.0|52.5|214.5|222.5|227.0|235.0|51.0|54.0
+ROW|Cover parts (dummy) v2:1|Cover parts (dummy) v2|magnet cover 7|0|1|0.151|31.5|231.0|55.5|27.5|35.5|227.0|235.0|54.0|57.0
+ROW|Cover parts (dummy) v2:1|Cover parts (dummy) v2|magnet deck 7|0|1|0.151|31.5|231.0|52.5|27.5|35.5|227.0|235.0|51.0|54.0
+ROW|Old PanTilt SERVO BASE:1|Old PanTilt SERVO BASE|Old PanTilt SERVO BASE|0|1|53.496|125.2|76.9|134.5|68.0|182.0|37.0|117.0|115.0|145.0
+ROW|Old PanTilt SERVO FRAME:1|Old PanTilt SERVO FRAME|Old PanTilt SERVO FRAME|0|1|27.688|126.3|79.0|160.5|93.0|158.0|53.5|104.5|145.0|183.0
+ROW|Old PanTilt BASE COVER A:1|Old PanTilt BASE COVER A|Old PanTilt BASE COVER A|0|1|5.360|125.0|118.0|130.0|80.0|170.0|117.0|119.0|115.0|145.0
+ROW|Old PanTilt BASE COVER B:1|Old PanTilt BASE COVER B|Old PanTilt BASE COVER B|0|1|5.360|125.0|36.0|130.0|80.0|170.0|35.0|37.0|115.0|145.0
+ROW|Old PanTilt parts (dummy):1|Old PanTilt parts (dummy)|MG996R pan body 40.7x19.7x42.9|0|1|34.397|125.5|79.0|178.4|105.2|145.9|69.2|88.8|157.0|199.9
+ROW|Old PanTilt parts (dummy):1|Old PanTilt parts (dummy)|MG996R pan tab L [assumed 2.5 thick]|0|1|0.328|101.8|79.0|184.2|98.5|105.2|69.2|88.8|183.0|185.5
+ROW|Old PanTilt parts (dummy):1|Old PanTilt parts (dummy)|MG996R pan tab R [assumed 2.5 thick]|0|1|0.328|149.2|79.0|184.2|145.9|152.5|69.2|88.8|183.0|185.5
+ROW|Old PanTilt parts (dummy):1|Old PanTilt parts (dummy)|Tilt group envelope 60x50x64 [assumed]|0|1|192.300|125.5|79.0|231.9|95.5|155.5|54.0|104.0|199.9|264.0
+ROW|Old PanTilt parts (dummy):1|Old PanTilt parts (dummy)|Brio OCR 102x26.5x27 [assumed position]|0|1|72.981|125.5|79.0|277.5|74.5|176.5|65.8|92.2|264.0|291.0
+ROW|Power parts (dummy) v1:1|Power parts (dummy) v1|KCD4 bezel 34x26 [assumed]|0|1|1.768|125.0|246.0|85.0|108.0|142.0|245.0|247.0|72.0|98.0
+ROW|Power parts (dummy) v1:1|Power parts (dummy) v1|KCD4 body 30x22x26 [assumed]|0|1|16.623|125.0|232.0|85.0|110.2|139.8|219.0|245.0|74.2|95.8
+ROW|Power parts (dummy) v1:1|Power parts (dummy) v1|Fuse holder ATO 40x20x12 [assumed]|0|1|9.600|117.0|226.2|60.0|97.0|137.0|216.2|236.2|54.0|66.0
+ROW|Face_Plate v1:1|Face_Plate v1|Face_Plate|0|1|19.747|125.8|3.8|78.7|40.0|210.0|2.0|7.6|57.0|108.0
+ROW|Eye_L v1:1|Eye_L v1|Eye_L|0|1|0.597|59.0|4.0|94.0|45.0|73.0|2.0|5.6|90.0|98.0
+ROW|Eye_R v1:1|Eye_R v1|Eye_R|0|1|0.597|191.0|4.0|94.0|177.0|205.0|2.0|5.6|90.0|98.0
+ROW|Front_Grille v1:1|Front_Grille v1|Front_Grille|0|1|15.421|125.0|2.3|35.1|43.5|206.5|-0.0|18.0|15.0|50.0
+ROW|Fender_L v1:1|Fender_L v1|Fender_L|0|1|10.700|18.2|110.0|65.9|3.0|26.0|68.4|151.6|54.5|78.5
+ROW|Fender_R v1:1|Fender_R v1|Fender_R|0|1|10.700|231.8|110.0|65.9|224.0|247.0|68.4|151.6|54.5|78.5
+ROW|Wheel_Liner_L v1:1|Wheel_Liner_L v1|Wheel_Liner_L|0|1|6.410|35.9|110.0|26.9|25.0|43.8|70.4|149.6|5.0|50.0
+ROW|Wheel_Liner_R v1:1|Wheel_Liner_R v1|Wheel_Liner_R|0|1|6.410|214.1|110.0|26.9|206.2|225.0|70.4|149.6|5.0|50.0
+ROW|Fan_Cover v1:1|Fan_Cover v1|Fan_Cover|0|1|4.627|62.0|247.0|80.2|38.0|86.0|245.0|249.0|55.0|102.4
+ROW|Stripe_L v1:1|Stripe_L v1|Stripe_L|0|1|0.286|26.4|178.5|81.0|25.8|27.0|151.2|205.8|65.3|96.7
+ROW|Stripe_R v1:1|Stripe_R v1|Stripe_R|0|1|0.286|223.6|178.5|81.0|223.0|224.2|151.2|205.8|65.3|96.7
+ROW|Trim parts (dummy) v1:1|Trim parts (dummy) v1|heat-set fender L y100|0|1|0.050|24.0|100.0|72.0|22.0|26.0|98.0|102.0|70.0|74.0
+ROW|Trim parts (dummy) v1:1|Trim parts (dummy) v1|heat-set fender R y100|0|1|0.050|226.0|100.0|72.0|224.0|228.0|98.0|102.0|70.0|74.0
+ROW|Trim parts (dummy) v1:1|Trim parts (dummy) v1|heat-set fender L y120|0|1|0.050|24.0|120.0|72.0|22.0|26.0|118.0|122.0|70.0|74.0
+ROW|Trim parts (dummy) v1:1|Trim parts (dummy) v1|heat-set fender R y120|0|1|0.050|226.0|120.0|72.0|224.0|228.0|118.0|122.0|70.0|74.0
+ROW|Servo hub (dummy) v1:1|Servo hub (dummy) v1|perfboard 40x60 [assumed]|0|1|3.820|125.0|68.0|59.8|105.0|145.0|38.0|98.0|59.0|60.6
+ROW|Servo hub (dummy) v1:1|Servo hub (dummy) v1|cap 1000uF D10x20 [assumed]|0|1|1.571|125.0|52.0|70.6|120.0|130.0|47.0|57.0|60.6|80.6
+ROW|Servo hub (dummy) v1:1|Servo hub (dummy) v1|servo headers 3x2 [assumed]|0|1|1.020|125.0|76.0|64.8|117.5|132.5|72.0|80.0|60.6|69.1
+ROW|Battery_Door v2:1|Battery_Door v2|Battery_Door|0|1|28.367|133.0|247.9|35.1|41.2|224.8|245.2|250.0|15.2|54.0
+ROW|LiPo_3S_5200 (140x44x30):1|LiPo_3S_5200 (140x44x30)|LiPo 3S 5200 140x44x30|0|1|184.800|125.0|211.0|30.0|55.0|195.0|189.0|233.0|15.0|45.0
+ROW|XT60 junction (dummy):1|XT60 junction (dummy)|XT60 pair + 12AWG loop [assumed]|0|1|8.000|175.0|239.0|30.0|150.0|200.0|234.0|244.0|22.0|38.0
+ROW|IR sensors (dummy): TCRT5000 x2:1|IR sensors (dummy): TCRT5000 x2|TCRT5000 IR tape sensor FRONT LEFT (bare 5.8x10.2x7)|0|1|0.414|30.0|7.6|1.5|27.1|32.9|2.5|12.7|-2.0|5.0
+ROW|IR sensors (dummy): TCRT5000 x2:1|IR sensors (dummy): TCRT5000 x2|TCRT5000 IR tape sensor FRONT RIGHT (bare 5.8x10.2x7)|0|1|0.414|220.0|7.6|1.5|217.1|222.9|2.5|12.7|-2.0|5.0
+ROW|IMU BNO055 board (dummy, largest common size):1|IMU BNO055 board (dummy, largest common size)|BNO055 breakout 27x20 (Adafruit size) on 1 mm foam tape|0|1|0.864|125.0|112.0|11.8|111.5|138.5|102.0|122.0|11.0|12.6
+ROW|IMU BNO055 board (dummy, largest common size):1|IMU BNO055 board (dummy, largest common size)|double-sided foam tape 1 mm|0|1|0.540|125.0|112.0|10.5|111.5|138.5|102.0|122.0|10.0|11.0
+รวม 131 body
