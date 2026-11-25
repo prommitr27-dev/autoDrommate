@@ -132,6 +132,10 @@
     "sha256": "A6224F13F2C09C0D5436406D19025D0E2144AB07F52DE6D738F31EE2D801400B"
   },
   {
+    "path": "cad/bridge/jobs/126_bodies_for_cg.py",
+    "sha256": "56EF38572532B32A87817924757A55F07426DF885AEAC57D5719ACA6EC86B082"
+  },
+  {
     "path": "cad/bridge/jobs/__pycache__/101_shell_v2_all.cpython-313.pyc",
     "sha256": "0F48669D1DEDACF5717E4DD71E2D1188833DEBAAE03E42DCB7D50133045AA82C"
   },
@@ -665,7 +669,7 @@
   },
   {
     "path": "engineering_project/04_CALC_COMPONENTS.md",
-    "sha256": "FA5ED6CC1D1BD726FA73406F37435376441A89E703A77E743640CD994E068BFA"
+    "sha256": "52B7222CBA97FA8EAF367F056DC5BF4FD5C2DDF108C1C0B524B611FB4AB6F787"
   },
   {
     "path": "engineering_project/05_POWER_WIRING.md",
@@ -689,7 +693,7 @@
   },
   {
     "path": "engineering_project/10_BOM_PRINT_LIST.md",
-    "sha256": "E34359774C1ED150B0B7FC8A70DA8C7B37D0962116E0088278F94106ED1AE4BB"
+    "sha256": "8779B1D78CDF20212222C62E9805BD470C34B36A0D7054295A0EFE5112848E37"
   },
   {
     "path": "engineering_project/11_SHELL_V2_STYLING.md",
@@ -724,8 +728,12 @@
     "sha256": "D219D609D89381D829E28726F7E91279AB11907E05FB3067DB1BF092A3808FCA"
   },
   {
+    "path": "engineering_project/19_PINMAP_AGV.md",
+    "sha256": "860B65D77DDD3B62DDE065A90ED4F0E72BD21A32D326668FD70DBC86C075003B"
+  },
+  {
     "path": "engineering_project/NEXT_STEPS.md",
-    "sha256": "16A27E8B58027A71E82F7358E606FD25B48FF82636BB9F640919E78CAE5509F0"
+    "sha256": "8B0286056BE57AB81F927712E7FC2DCDB7CDDB65FDB0E58E74906EFCC7888E9A"
   },
   {
     "path": "engineering_project/PROJECT_STATE.md",
@@ -818,6 +826,14 @@
   {
     "path": "engineering_project/layout/shell_v2_concepts.png",
     "sha256": "EC02CB040B838412F022113CD66E10CC3553516DC9C289D886D5879E1B226C79"
+  },
+  {
+    "path": "engineering_project/plan/autoDrommate_Gantt_14wk.xlsx",
+    "sha256": "8D60C886FBC1E1071D225DFED1A4C1CCFC671A346C67B956F0E82E7B6F6F35F0"
+  },
+  {
+    "path": "engineering_project/plan/build_gantt.py",
+    "sha256": "BCB3336CE26853A32AA56658F6C362EFEB7C337A5FE5158B233B9BA0FB48E0F8"
   },
   {
     "path": "engineering_project/print/print_split_v1.png",
@@ -962,6 +978,10 @@
   {
     "path": "engineering_project/tools/fusion_bodies_105.csv",
     "sha256": "A3DAEE9BF079374A106266DDD81DC289128C02024D0F6C9A8BED135845A7B69C"
+  },
+  {
+    "path": "engineering_project/tools/fusion_bodies_126_raw.txt",
+    "sha256": "88CE1CE8A7E406F7239788B4EB19F5FE2C9B0451C35CF1A92D84D6194D641F7D"
   },
   {
     "path": "engineering_project/tools/ocp_backend.py",
