@@ -28,6 +28,7 @@ used = {i for _, ids, _ in STEPS for i in ids}
 assert used == set(cid), set(cid) ^ used
 L = ['# 22 คู่มือต่อสายไฟ autoDrommate (v1, 2026-11-25)', '',
      'สร้างอัตโนมัติจาก `cad/wiring/wiring_v1.py` (ไฟล์เดียวกับที่วาดสายลง Fusion job 129) — **แก้ที่ไฟล์นั้น แล้วรัน `make_guide.py` / `make_job.py` ใหม่**',
+     '> **ผังวงจร (ขาไหนต่อขาไหน): [wiring/schematic_v1.pdf](wiring/schematic_v1.pdf)** สร้างจาก `cad/wiring/schematic_v1.py` · เปิดใน Fusion Electronics: `SCRIPT cad/wiring/autoDrommate_schematic_v1.scr` · คู่มือนี้บอก *เส้นทางเดินสายในตัวหุ่น*',
      'อ้างอิง: 05 (ไฟ), 13 (ช่องร้อยสาย/ขั้วต่อ), 19 (ขา ESP32) · รูปใน Fusion: `engineering_project/renders/2026-11-25_wiring_v1/`', '',
      '## อ่านก่อนต่อ (กฎ 5 ข้อ)',
      '1. **ถอดแบตทุกครั้งที่ต่อ/แก้สาย** เสียบแบตเฉพาะตอนวัดแรงดัน',

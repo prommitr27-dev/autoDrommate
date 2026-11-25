@@ -29,7 +29,9 @@ def load():
         raw = open(os.path.join(MESH, '%04d.bin' % int(i)), 'rb').read()
         v = np.frombuffer(raw[:12 * nv], dtype='<f4').reshape(-1, 3).astype(float)
         f = np.frombuffer(raw[12 * nv:], dtype='<i4').reshape(-1, 3)
-        m = trimesh.Trimesh(v, f, process=True)
+        m = trimesh.Trimesh(v, f[:, ::-1], process=True)  # กลับลำดับจุด เพราะพลิกแกน y ทำให้ผิวกลับด้าน
+        if m.volume < 0:
+            m.invert()
         out.append(dict(name='%s / %s' % (comp, body), vis=int(vis), m=m, lo=m.bounds[0], hi=m.bounds[1]))
     return out
 

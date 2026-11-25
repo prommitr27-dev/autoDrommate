@@ -1,0 +1,816 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3061" height="995" viewBox="0 0 3061 995" font-family="Loma, Noto Sans Thai, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="385.8" y="111.4" width="386.1" height="599.4" fill="#f4f4f8" stroke="#667" stroke-dasharray="8 5" stroke-width="1.5"/>
+<text x="389.8" y="105.4" font-size="15" font-weight="bold" fill="#445">POWER BOARD (perfboard 50x30)</text>
+<rect x="131.8" y="141.9" width="121.9" height="61.0" rx="4" fill="#fffdf2" stroke="#333" stroke-width="2"/>
+<text x="131.8" y="123.9" font-size="14" font-weight="bold" fill="#111">BAT: BATTERY 3S 5200 (XT60)</text>
+<text x="131.8" y="137.9" font-size="12" fill="#555">แบต 3S 5200 mAh · ใต้ชั้นบน ท้ายหุ่น</text>
+<line x1="253.7" y1="162.2" x2="284.2" y2="162.2" stroke="#d81e1e" stroke-width="3"/>
+<circle cx="253.7" cy="162.2" r="3" fill="#d81e1e"/>
+<text x="249.7" y="166.2" font-size="12" fill="#222" text-anchor="end">+</text>
+<text x="287.2" y="166.2" font-size="12.5" font-weight="bold" fill="#d81e1e">BAT+</text>
+<line x1="253.7" y1="182.6" x2="284.2" y2="182.6" stroke="#222222" stroke-width="3"/>
+<circle cx="253.7" cy="182.6" r="3" fill="#222222"/>
+<text x="249.7" y="186.6" font-size="12" fill="#222" text-anchor="end">-</text>
+<text x="287.2" y="186.6" font-size="12.5" font-weight="bold" fill="#222222">GND</text>
+<rect x="131.8" y="243.5" width="91.4" height="40.6" rx="4" fill="#fffdf2" stroke="#333" stroke-width="2"/>
+<text x="131.8" y="225.5" font-size="14" font-weight="bold" fill="#111">F1: FUSE 10A (ATO)</text>
+<text x="131.8" y="239.5" font-size="12" fill="#555">ฟิวส์ 10 A · ชั้นบนหลัง</text>
+<line x1="131.8" y1="263.8" x2="101.3" y2="263.8" stroke="#d81e1e" stroke-width="3"/>
+<circle cx="131.8" cy="263.8" r="3" fill="#d81e1e"/>
+<text x="135.8" y="267.8" font-size="12" fill="#222">IN</text>
+<text x="98.3" y="267.8" font-size="12.5" font-weight="bold" fill="#d81e1e" text-anchor="end">BAT+</text>
+<line x1="223.2" y1="263.8" x2="253.7" y2="263.8" stroke="#d81e1e" stroke-width="3"/>
+<circle cx="223.2" cy="263.8" r="3" fill="#d81e1e"/>
+<text x="219.2" y="267.8" font-size="12" fill="#222" text-anchor="end">OUT</text>
+<text x="256.7" y="267.8" font-size="12.5" font-weight="bold" fill="#d81e1e">BAT_FUSED</text>
+<rect x="131.8" y="324.8" width="101.6" height="40.6" rx="4" fill="#fffdf2" stroke="#333" stroke-width="2"/>
+<text x="131.8" y="306.8" font-size="14" font-weight="bold" fill="#111">SW1: MAIN SWITCH KCD4</text>
+<text x="131.8" y="320.8" font-size="12" fill="#555">สวิตช์หลัก · ฝาท้าย</text>
+<line x1="131.8" y1="345.1" x2="101.3" y2="345.1" stroke="#d81e1e" stroke-width="3"/>
+<circle cx="131.8" cy="345.1" r="3" fill="#d81e1e"/>
+<text x="135.8" y="349.1" font-size="12" fill="#222">1</text>
+<text x="98.3" y="349.1" font-size="12.5" font-weight="bold" fill="#d81e1e" text-anchor="end">BAT_FUSED</text>
+<line x1="233.4" y1="345.1" x2="263.8" y2="345.1" stroke="#d81e1e" stroke-width="3"/>
+<circle cx="233.4" cy="345.1" r="3" fill="#d81e1e"/>
+<text x="229.4" y="349.1" font-size="12" fill="#222" text-anchor="end">2</text>
+<text x="266.8" y="349.1" font-size="12.5" font-weight="bold" fill="#d81e1e">BUS+</text>
+<rect x="131.8" y="406.1" width="81.3" height="40.6" rx="4" fill="#fffdf2" stroke="#333" stroke-width="2"/>
+<text x="131.8" y="388.1" font-size="14" font-weight="bold" fill="#111">ES1: E-STOP (NC)</text>
+<text x="131.8" y="402.1" font-size="12" fill="#555">ปุ่มหยุดฉุกเฉิน (ปกติปิด) · หลังคาฝาท้าย</text>
+<line x1="131.8" y1="426.4" x2="101.3" y2="426.4" stroke="#d81e1e" stroke-width="3"/>
+<circle cx="131.8" cy="426.4" r="3" fill="#d81e1e"/>
+<text x="135.8" y="430.4" font-size="12" fill="#222">NC1</text>
+<text x="98.3" y="430.4" font-size="12.5" font-weight="bold" fill="#d81e1e" text-anchor="end">BUS+</text>
+<line x1="213.0" y1="426.4" x2="243.5" y2="426.4" stroke="#d81e1e" stroke-width="3"/>
+<circle cx="213.0" cy="426.4" r="3" fill="#d81e1e"/>
+<text x="209.0" y="430.4" font-size="12" fill="#222" text-anchor="end">NC2</text>
+<text x="246.5" y="430.4" font-size="12.5" font-weight="bold" fill="#d81e1e">MOT+</text>
+<rect x="517.8" y="141.9" width="71.1" height="40.6" rx="4" fill="#fffdf2" stroke="#333" stroke-width="2"/>
+<text x="517.8" y="123.9" font-size="14" font-weight="bold" fill="#111">R1: R1 30k</text>
+<text x="517.8" y="137.9" font-size="12" fill="#555">ตัวต้านทาน 30 kΩ · power board</text>
+<line x1="517.8" y1="162.2" x2="487.4" y2="162.2" stroke="#d81e1e" stroke-width="3"/>
+<circle cx="517.8" cy="162.2" r="3" fill="#d81e1e"/>
+<text x="521.8" y="166.2" font-size="12" fill="#222">1</text>
+<text x="484.4" y="166.2" font-size="12.5" font-weight="bold" fill="#d81e1e" text-anchor="end">BUS+</text>
+<line x1="589.0" y1="162.2" x2="619.4" y2="162.2" stroke="#28a03c" stroke-width="3"/>
+<circle cx="589.0" cy="162.2" r="3" fill="#28a03c"/>
+<text x="585.0" y="166.2" font-size="12" fill="#222" text-anchor="end">2</text>
+<text x="622.4" y="166.2" font-size="12.5" font-weight="bold" fill="#28a03c">VBAT_SENSE</text>
+<rect x="517.8" y="223.2" width="71.1" height="40.6" rx="4" fill="#fffdf2" stroke="#333" stroke-width="2"/>
+<text x="517.8" y="205.2" font-size="14" font-weight="bold" fill="#111">R2: R2 10k</text>
+<text x="517.8" y="219.2" font-size="12" fill="#555">ตัวต้านทาน 10 kΩ · power board</text>
+<line x1="517.8" y1="243.5" x2="487.4" y2="243.5" stroke="#28a03c" stroke-width="3"/>
+<circle cx="517.8" cy="243.5" r="3" fill="#28a03c"/>
+<text x="521.8" y="247.5" font-size="12" fill="#222">1</text>
+<text x="484.4" y="247.5" font-size="12.5" font-weight="bold" fill="#28a03c" text-anchor="end">VBAT_SENSE</text>
+<line x1="589.0" y1="243.5" x2="619.4" y2="243.5" stroke="#222222" stroke-width="3"/>
+<circle cx="589.0" cy="243.5" r="3" fill="#222222"/>
+<text x="585.0" y="247.5" font-size="12" fill="#222" text-anchor="end">2</text>
+<text x="622.4" y="247.5" font-size="12.5" font-weight="bold" fill="#222222">GND</text>
+<rect x="517.8" y="304.5" width="71.1" height="40.6" rx="4" fill="#fffdf2" stroke="#333" stroke-width="2"/>
+<text x="517.8" y="286.5" font-size="14" font-weight="bold" fill="#111">R3: R3 30k</text>
+<text x="517.8" y="300.5" font-size="12" fill="#555">ตัวต้านทาน 30 kΩ · power board</text>
+<line x1="517.8" y1="324.8" x2="487.4" y2="324.8" stroke="#d81e1e" stroke-width="3"/>
+<circle cx="517.8" cy="324.8" r="3" fill="#d81e1e"/>
+<text x="521.8" y="328.8" font-size="12" fill="#222">1</text>
+<text x="484.4" y="328.8" font-size="12.5" font-weight="bold" fill="#d81e1e" text-anchor="end">MOT+</text>
+<line x1="589.0" y1="324.8" x2="619.4" y2="324.8" stroke="#28a03c" stroke-width="3"/>
+<circle cx="589.0" cy="324.8" r="3" fill="#28a03c"/>
+<text x="585.0" y="328.8" font-size="12" fill="#222" text-anchor="end">2</text>
+<text x="622.4" y="328.8" font-size="12.5" font-weight="bold" fill="#28a03c">ESTOP_SENSE</text>
+<rect x="517.8" y="385.8" width="71.1" height="40.6" rx="4" fill="#fffdf2" stroke="#333" stroke-width="2"/>
+<text x="517.8" y="367.8" font-size="14" font-weight="bold" fill="#111">R4: R4 10k</text>
+<text x="517.8" y="381.8" font-size="12" fill="#555">ตัวต้านทาน 10 kΩ · power board</text>
+<line x1="517.8" y1="406.1" x2="487.4" y2="406.1" stroke="#28a03c" stroke-width="3"/>
+<circle cx="517.8" cy="406.1" r="3" fill="#28a03c"/>
+<text x="521.8" y="410.1" font-size="12" fill="#222">1</text>
+<text x="484.4" y="410.1" font-size="12.5" font-weight="bold" fill="#28a03c" text-anchor="end">ESTOP_SENSE</text>
+<line x1="589.0" y1="406.1" x2="619.4" y2="406.1" stroke="#222222" stroke-width="3"/>
+<circle cx="589.0" cy="406.1" r="3" fill="#222222"/>
+<text x="585.0" y="410.1" font-size="12" fill="#222" text-anchor="end">2</text>
+<text x="622.4" y="410.1" font-size="12.5" font-weight="bold" fill="#222222">GND</text>
+<rect x="517.8" y="467.0" width="121.9" height="40.6" rx="4" fill="#fffdf2" stroke="#333" stroke-width="2"/>
+<text x="517.8" y="449.0" font-size="14" font-weight="bold" fill="#111">R5: R5 10k (EN pull-down)</text>
+<text x="517.8" y="463.0" font-size="12" fill="#555">ตัวต้านทาน 10 kΩ ดึง EN ลง · power board</text>
+<line x1="517.8" y1="487.4" x2="487.4" y2="487.4" stroke="#28a03c" stroke-width="3"/>
+<circle cx="517.8" cy="487.4" r="3" fill="#28a03c"/>
+<text x="521.8" y="491.4" font-size="12" fill="#222">1</text>
+<text x="484.4" y="491.4" font-size="12.5" font-weight="bold" fill="#28a03c" text-anchor="end">EN</text>
+<line x1="639.8" y1="487.4" x2="670.2" y2="487.4" stroke="#222222" stroke-width="3"/>
+<circle cx="639.8" cy="487.4" r="3" fill="#222222"/>
+<text x="635.8" y="491.4" font-size="12" fill="#222" text-anchor="end">2</text>
+<text x="673.2" y="491.4" font-size="12.5" font-weight="bold" fill="#222222">GND</text>
+<rect x="517.8" y="548.3" width="71.1" height="40.6" rx="4" fill="#fffdf2" stroke="#333" stroke-width="2"/>
+<text x="517.8" y="530.3" font-size="14" font-weight="bold" fill="#111">R6: R6 10k</text>
+<text x="517.8" y="544.3" font-size="12" fill="#555">ตัวต้านทาน 10 kΩ ขา B · power board</text>
+<line x1="517.8" y1="568.6" x2="487.4" y2="568.6" stroke="#28a03c" stroke-width="3"/>
+<circle cx="517.8" cy="568.6" r="3" fill="#28a03c"/>
+<text x="521.8" y="572.6" font-size="12" fill="#222">1</text>
+<text x="484.4" y="572.6" font-size="12.5" font-weight="bold" fill="#28a03c" text-anchor="end">PI_KILL</text>
+<line x1="589.0" y1="568.6" x2="619.4" y2="568.6" stroke="#28a03c" stroke-width="3"/>
+<circle cx="589.0" cy="568.6" r="3" fill="#28a03c"/>
+<text x="585.0" y="572.6" font-size="12" fill="#222" text-anchor="end">2</text>
+<text x="622.4" y="572.6" font-size="12.5" font-weight="bold" fill="#28a03c">Q1_B</text>
+<rect x="517.8" y="629.6" width="91.4" height="61.0" rx="4" fill="#fffdf2" stroke="#333" stroke-width="2"/>
+<text x="517.8" y="611.6" font-size="14" font-weight="bold" fill="#111">Q1: Q1 2N3904 (NPN)</text>
+<text x="517.8" y="625.6" font-size="12" fill="#555">ทรานซิสเตอร์ NPN 2N3904 · power board</text>
+<line x1="517.8" y1="649.9" x2="487.4" y2="649.9" stroke="#28a03c" stroke-width="3"/>
+<circle cx="517.8" cy="649.9" r="3" fill="#28a03c"/>
+<text x="521.8" y="653.9" font-size="12" fill="#222">B</text>
+<text x="484.4" y="653.9" font-size="12.5" font-weight="bold" fill="#28a03c" text-anchor="end">Q1_B</text>
+<line x1="609.3" y1="649.9" x2="639.8" y2="649.9" stroke="#28a03c" stroke-width="3"/>
+<circle cx="609.3" cy="649.9" r="3" fill="#28a03c"/>
+<text x="605.3" y="653.9" font-size="12" fill="#222" text-anchor="end">C</text>
+<text x="642.8" y="653.9" font-size="12.5" font-weight="bold" fill="#28a03c">EN</text>
+<line x1="609.3" y1="670.2" x2="639.8" y2="670.2" stroke="#222222" stroke-width="3"/>
+<circle cx="609.3" cy="670.2" r="3" fill="#222222"/>
+<text x="605.3" y="674.2" font-size="12" fill="#222" text-anchor="end">E</text>
+<text x="642.8" y="674.2" font-size="12.5" font-weight="bold" fill="#222222">GND</text>
+<rect x="893.8" y="141.9" width="111.8" height="61.0" rx="4" fill="#fffdf2" stroke="#333" stroke-width="2"/>
+<text x="893.8" y="123.9" font-size="14" font-weight="bold" fill="#111">U1: MINI560 #1 5V (Pi)</text>
+<text x="893.8" y="137.9" font-size="12" fill="#555">บัค MINI560 ตัวที่ 1 (5.0 V คงที่) · โซน buck หน้าซ้าย</text>
+<line x1="893.8" y1="162.2" x2="863.3" y2="162.2" stroke="#d81e1e" stroke-width="3"/>
+<circle cx="893.8" cy="162.2" r="3" fill="#d81e1e"/>
+<text x="897.8" y="166.2" font-size="12" fill="#222">IN+</text>
+<text x="860.3" y="166.2" font-size="12.5" font-weight="bold" fill="#d81e1e" text-anchor="end">BUS+</text>
+<line x1="893.8" y1="182.6" x2="863.3" y2="182.6" stroke="#222222" stroke-width="3"/>
+<circle cx="893.8" cy="182.6" r="3" fill="#222222"/>
+<text x="897.8" y="186.6" font-size="12" fill="#222">IN-</text>
+<text x="860.3" y="186.6" font-size="12.5" font-weight="bold" fill="#222222" text-anchor="end">GND</text>
+<line x1="1005.5" y1="162.2" x2="1036.0" y2="162.2" stroke="#ff7800" stroke-width="3"/>
+<circle cx="1005.5" cy="162.2" r="3" fill="#ff7800"/>
+<text x="1001.5" y="166.2" font-size="12" fill="#222" text-anchor="end">OUT+</text>
+<text x="1039.0" y="166.2" font-size="12.5" font-weight="bold" fill="#ff7800">5V_PI</text>
+<line x1="1005.5" y1="182.6" x2="1036.0" y2="182.6" stroke="#222222" stroke-width="3"/>
+<circle cx="1005.5" cy="182.6" r="3" fill="#222222"/>
+<text x="1001.5" y="186.6" font-size="12" fill="#222" text-anchor="end">OUT-</text>
+<text x="1039.0" y="186.6" font-size="12.5" font-weight="bold" fill="#222222">GND</text>
+<rect x="893.8" y="243.5" width="132.1" height="61.0" rx="4" fill="#fffdf2" stroke="#333" stroke-width="2"/>
+<text x="893.8" y="225.5" font-size="14" font-weight="bold" fill="#111">U4: Mini360 set 5.0V (ESP32)</text>
+<text x="893.8" y="239.5" font-size="12" fill="#555">บัค Mini360 (ตั้ง 5.0 V) · โซน buck หน้าซ้าย</text>
+<line x1="893.8" y1="263.8" x2="863.3" y2="263.8" stroke="#d81e1e" stroke-width="3"/>
+<circle cx="893.8" cy="263.8" r="3" fill="#d81e1e"/>
+<text x="897.8" y="267.8" font-size="12" fill="#222">IN+</text>
+<text x="860.3" y="267.8" font-size="12.5" font-weight="bold" fill="#d81e1e" text-anchor="end">BUS+</text>
+<line x1="893.8" y1="284.2" x2="863.3" y2="284.2" stroke="#222222" stroke-width="3"/>
+<circle cx="893.8" cy="284.2" r="3" fill="#222222"/>
+<text x="897.8" y="288.2" font-size="12" fill="#222">IN-</text>
+<text x="860.3" y="288.2" font-size="12.5" font-weight="bold" fill="#222222" text-anchor="end">GND</text>
+<line x1="1025.8" y1="263.8" x2="1056.3" y2="263.8" stroke="#ff7800" stroke-width="3"/>
+<circle cx="1025.8" cy="263.8" r="3" fill="#ff7800"/>
+<text x="1021.8" y="267.8" font-size="12" fill="#222" text-anchor="end">OUT+</text>
+<text x="1059.3" y="267.8" font-size="12.5" font-weight="bold" fill="#ff7800">5V_ESP</text>
+<line x1="1025.8" y1="284.2" x2="1056.3" y2="284.2" stroke="#222222" stroke-width="3"/>
+<circle cx="1025.8" cy="284.2" r="3" fill="#222222"/>
+<text x="1021.8" y="288.2" font-size="12" fill="#222" text-anchor="end">OUT-</text>
+<text x="1059.3" y="288.2" font-size="12.5" font-weight="bold" fill="#222222">GND</text>
+<rect x="893.8" y="345.1" width="132.1" height="81.3" rx="4" fill="#fffdf2" stroke="#333" stroke-width="2"/>
+<text x="893.8" y="327.1" font-size="14" font-weight="bold" fill="#111">U3: XL4005 set 6.0V (motors)</text>
+<text x="893.8" y="341.1" font-size="12" fill="#555">บัค XL4005 (ตั้ง 6.0 V) · โซน buck หน้าซ้าย</text>
+<line x1="893.8" y1="365.4" x2="863.3" y2="365.4" stroke="#d81e1e" stroke-width="3"/>
+<circle cx="893.8" cy="365.4" r="3" fill="#d81e1e"/>
+<text x="897.8" y="369.4" font-size="12" fill="#222">IN+</text>
+<text x="860.3" y="369.4" font-size="12.5" font-weight="bold" fill="#d81e1e" text-anchor="end">MOT+</text>
+<line x1="893.8" y1="385.8" x2="863.3" y2="385.8" stroke="#222222" stroke-width="3"/>
+<circle cx="893.8" cy="385.8" r="3" fill="#222222"/>
+<text x="897.8" y="389.8" font-size="12" fill="#222">IN-</text>
+<text x="860.3" y="389.8" font-size="12.5" font-weight="bold" fill="#222222" text-anchor="end">GND</text>
+<line x1="893.8" y1="406.1" x2="863.3" y2="406.1" stroke="#28a03c" stroke-width="3"/>
+<circle cx="893.8" cy="406.1" r="3" fill="#28a03c"/>
+<text x="897.8" y="410.1" font-size="12" fill="#222">EN</text>
+<text x="860.3" y="410.1" font-size="12.5" font-weight="bold" fill="#28a03c" text-anchor="end">EN</text>
+<line x1="1025.8" y1="365.4" x2="1056.3" y2="365.4" stroke="#c9a200" stroke-width="3"/>
+<circle cx="1025.8" cy="365.4" r="3" fill="#c9a200"/>
+<text x="1021.8" y="369.4" font-size="12" fill="#222" text-anchor="end">OUT+</text>
+<text x="1059.3" y="369.4" font-size="12.5" font-weight="bold" fill="#c9a200">6V_MOT</text>
+<line x1="1025.8" y1="385.8" x2="1056.3" y2="385.8" stroke="#222222" stroke-width="3"/>
+<circle cx="1025.8" cy="385.8" r="3" fill="#222222"/>
+<text x="1021.8" y="389.8" font-size="12" fill="#222" text-anchor="end">OUT-</text>
+<text x="1059.3" y="389.8" font-size="12.5" font-weight="bold" fill="#222222">GND</text>
+<rect x="893.8" y="467.0" width="121.9" height="81.3" rx="4" fill="#fffdf2" stroke="#333" stroke-width="2"/>
+<text x="893.8" y="449.0" font-size="14" font-weight="bold" fill="#111">U2: MINI560 #2 5V (servo)</text>
+<text x="893.8" y="463.0" font-size="12" fill="#555">บัค MINI560 ตัวที่ 2 (5.0 V คงที่) · โซน buck หน้าซ้าย</text>
+<line x1="893.8" y1="487.4" x2="863.3" y2="487.4" stroke="#d81e1e" stroke-width="3"/>
+<circle cx="893.8" cy="487.4" r="3" fill="#d81e1e"/>
+<text x="897.8" y="491.4" font-size="12" fill="#222">IN+</text>
+<text x="860.3" y="491.4" font-size="12.5" font-weight="bold" fill="#d81e1e" text-anchor="end">MOT+</text>
+<line x1="893.8" y1="507.7" x2="863.3" y2="507.7" stroke="#222222" stroke-width="3"/>
+<circle cx="893.8" cy="507.7" r="3" fill="#222222"/>
+<text x="897.8" y="511.7" font-size="12" fill="#222">IN-</text>
+<text x="860.3" y="511.7" font-size="12.5" font-weight="bold" fill="#222222" text-anchor="end">GND</text>
+<line x1="893.8" y1="528.0" x2="863.3" y2="528.0" stroke="#28a03c" stroke-width="3"/>
+<circle cx="893.8" cy="528.0" r="3" fill="#28a03c"/>
+<text x="897.8" y="532.0" font-size="12" fill="#222">EN</text>
+<text x="860.3" y="532.0" font-size="12.5" font-weight="bold" fill="#28a03c" text-anchor="end">EN</text>
+<line x1="1015.7" y1="487.4" x2="1046.2" y2="487.4" stroke="#ff7800" stroke-width="3"/>
+<circle cx="1015.7" cy="487.4" r="3" fill="#ff7800"/>
+<text x="1011.7" y="491.4" font-size="12" fill="#222" text-anchor="end">OUT+</text>
+<text x="1049.2" y="491.4" font-size="12.5" font-weight="bold" fill="#ff7800">5V_SERVO</text>
+<line x1="1015.7" y1="507.7" x2="1046.2" y2="507.7" stroke="#222222" stroke-width="3"/>
+<circle cx="1015.7" cy="507.7" r="3" fill="#222222"/>
+<text x="1011.7" y="511.7" font-size="12" fill="#222" text-anchor="end">OUT-</text>
+<text x="1049.2" y="511.7" font-size="12.5" font-weight="bold" fill="#222222">GND</text>
+<rect x="893.8" y="589.0" width="91.4" height="40.6" rx="4" fill="#fffdf2" stroke="#333" stroke-width="2"/>
+<text x="893.8" y="571.0" font-size="14" font-weight="bold" fill="#111">C1: C1 1000uF 16V</text>
+<text x="893.8" y="585.0" font-size="12" fill="#555">ตัวเก็บประจุ 1000 µF (ที่แผงเซอร์โว) · แผงเซอร์โว</text>
+<line x1="893.8" y1="609.3" x2="863.3" y2="609.3" stroke="#ff7800" stroke-width="3"/>
+<circle cx="893.8" cy="609.3" r="3" fill="#ff7800"/>
+<text x="897.8" y="613.3" font-size="12" fill="#222">+</text>
+<text x="860.3" y="613.3" font-size="12.5" font-weight="bold" fill="#ff7800" text-anchor="end">5V_SERVO</text>
+<line x1="985.2" y1="609.3" x2="1015.7" y2="609.3" stroke="#222222" stroke-width="3"/>
+<circle cx="985.2" cy="609.3" r="3" fill="#222222"/>
+<text x="981.2" y="613.3" font-size="12" fill="#222" text-anchor="end">-</text>
+<text x="1018.7" y="613.3" font-size="12.5" font-weight="bold" fill="#222222">GND</text>
+<rect x="893.8" y="670.2" width="81.3" height="40.6" rx="4" fill="#fffdf2" stroke="#333" stroke-width="2"/>
+<text x="893.8" y="652.2" font-size="14" font-weight="bold" fill="#111">C2: C2 470uF 16V</text>
+<text x="893.8" y="666.2" font-size="12" fill="#555">ตัวเก็บประจุ 470 µF (ที่ขา 5V ของ ESP32) · บอร์ดขยาย ESP32</text>
+<line x1="893.8" y1="690.6" x2="863.3" y2="690.6" stroke="#ff7800" stroke-width="3"/>
+<circle cx="893.8" cy="690.6" r="3" fill="#ff7800"/>
+<text x="897.8" y="694.6" font-size="12" fill="#222">+</text>
+<text x="860.3" y="694.6" font-size="12.5" font-weight="bold" fill="#ff7800" text-anchor="end">5V_ESP</text>
+<line x1="975.0" y1="690.6" x2="1005.5" y2="690.6" stroke="#222222" stroke-width="3"/>
+<circle cx="975.0" cy="690.6" r="3" fill="#222222"/>
+<text x="971.0" y="694.6" font-size="12" fill="#222" text-anchor="end">-</text>
+<text x="1008.5" y="694.6" font-size="12.5" font-weight="bold" fill="#222222">GND</text>
+<rect x="893.8" y="751.5" width="81.3" height="61.0" rx="4" fill="#fffdf2" stroke="#333" stroke-width="2"/>
+<text x="893.8" y="733.5" font-size="14" font-weight="bold" fill="#111">FAN: FAN 40mm 5V</text>
+<text x="893.8" y="747.5" font-size="12" fill="#555">พัดลม 40 mm (หมุนตลอด) · ฝาท้าย</text>
+<line x1="893.8" y1="771.8" x2="863.3" y2="771.8" stroke="#ff7800" stroke-width="3"/>
+<circle cx="893.8" cy="771.8" r="3" fill="#ff7800"/>
+<text x="897.8" y="775.8" font-size="12" fill="#222">+</text>
+<text x="860.3" y="775.8" font-size="12.5" font-weight="bold" fill="#ff7800" text-anchor="end">5V_ESP</text>
+<line x1="893.8" y1="792.2" x2="863.3" y2="792.2" stroke="#222222" stroke-width="3"/>
+<circle cx="893.8" cy="792.2" r="3" fill="#222222"/>
+<text x="897.8" y="796.2" font-size="12" fill="#222">-</text>
+<text x="860.3" y="796.2" font-size="12.5" font-weight="bold" fill="#222222" text-anchor="end">GND</text>
+<rect x="1279.8" y="141.9" width="132.1" height="345.4" rx="4" fill="#fffdf2" stroke="#333" stroke-width="2"/>
+<text x="1279.8" y="123.9" font-size="14" font-weight="bold" fill="#111">ESP: ESP32 DevKit (WROOM-32)</text>
+<text x="1279.8" y="137.9" font-size="12" fill="#555">ESP32 DevKit บนบอร์ดขยาย · ชั้นบนหน้าขวา</text>
+<line x1="1279.8" y1="162.2" x2="1249.4" y2="162.2" stroke="#ff7800" stroke-width="3"/>
+<circle cx="1279.8" cy="162.2" r="3" fill="#ff7800"/>
+<text x="1283.8" y="166.2" font-size="12" fill="#222">5V/VIN</text>
+<text x="1246.4" y="166.2" font-size="12.5" font-weight="bold" fill="#ff7800" text-anchor="end">5V_ESP</text>
+<line x1="1279.8" y1="182.6" x2="1249.4" y2="182.6" stroke="#222222" stroke-width="3"/>
+<circle cx="1279.8" cy="182.6" r="3" fill="#222222"/>
+<text x="1283.8" y="186.6" font-size="12" fill="#222">GND</text>
+<text x="1246.4" y="186.6" font-size="12.5" font-weight="bold" fill="#222222" text-anchor="end">GND</text>
+<line x1="1279.8" y1="202.9" x2="1249.4" y2="202.9" stroke="#ff7800" stroke-width="3"/>
+<circle cx="1279.8" cy="202.9" r="3" fill="#ff7800"/>
+<text x="1283.8" y="206.9" font-size="12" fill="#222">3V3</text>
+<text x="1246.4" y="206.9" font-size="12.5" font-weight="bold" fill="#ff7800" text-anchor="end">3V3</text>
+<line x1="1279.8" y1="223.2" x2="1249.4" y2="223.2" stroke="#28a03c" stroke-width="3"/>
+<circle cx="1279.8" cy="223.2" r="3" fill="#28a03c"/>
+<text x="1283.8" y="227.2" font-size="12" fill="#222">GPIO12</text>
+<text x="1246.4" y="227.2" font-size="12.5" font-weight="bold" fill="#28a03c" text-anchor="end">EN</text>
+<line x1="1279.8" y1="243.5" x2="1249.4" y2="243.5" stroke="#28a03c" stroke-width="3"/>
+<circle cx="1279.8" cy="243.5" r="3" fill="#28a03c"/>
+<text x="1283.8" y="247.5" font-size="12" fill="#222">GPIO36</text>
+<text x="1246.4" y="247.5" font-size="12.5" font-weight="bold" fill="#28a03c" text-anchor="end">VBAT_SENSE</text>
+<line x1="1279.8" y1="263.8" x2="1249.4" y2="263.8" stroke="#28a03c" stroke-width="3"/>
+<circle cx="1279.8" cy="263.8" r="3" fill="#28a03c"/>
+<text x="1283.8" y="267.8" font-size="12" fill="#222">GPIO39</text>
+<text x="1246.4" y="267.8" font-size="12.5" font-weight="bold" fill="#28a03c" text-anchor="end">ESTOP_SENSE</text>
+<line x1="1279.8" y1="284.2" x2="1249.4" y2="284.2" stroke="#28a03c" stroke-width="3"/>
+<circle cx="1279.8" cy="284.2" r="3" fill="#28a03c"/>
+<text x="1283.8" y="288.2" font-size="12" fill="#222">GPIO2</text>
+<text x="1246.4" y="288.2" font-size="12.5" font-weight="bold" fill="#28a03c" text-anchor="end">LED_G_DRV</text>
+<line x1="1279.8" y1="304.5" x2="1249.4" y2="304.5" stroke="#28a03c" stroke-width="3"/>
+<circle cx="1279.8" cy="304.5" r="3" fill="#28a03c"/>
+<text x="1283.8" y="308.5" font-size="12" fill="#222">GPIO15</text>
+<text x="1246.4" y="308.5" font-size="12.5" font-weight="bold" fill="#28a03c" text-anchor="end">LED_R_DRV</text>
+<line x1="1279.8" y1="324.8" x2="1249.4" y2="324.8" stroke="#28a03c" stroke-width="3"/>
+<circle cx="1279.8" cy="324.8" r="3" fill="#28a03c"/>
+<text x="1283.8" y="328.8" font-size="12" fill="#222">GPIO13</text>
+<text x="1246.4" y="328.8" font-size="12.5" font-weight="bold" fill="#28a03c" text-anchor="end">SERVO_PAN</text>
+<line x1="1279.8" y1="345.1" x2="1249.4" y2="345.1" stroke="#28a03c" stroke-width="3"/>
+<circle cx="1279.8" cy="345.1" r="3" fill="#28a03c"/>
+<text x="1283.8" y="349.1" font-size="12" fill="#222">GPIO27</text>
+<text x="1246.4" y="349.1" font-size="12.5" font-weight="bold" fill="#28a03c" text-anchor="end">SERVO_TILT</text>
+<line x1="1279.8" y1="365.4" x2="1249.4" y2="365.4" stroke="#787878" stroke-width="3"/>
+<circle cx="1279.8" cy="365.4" r="3" fill="#787878"/>
+<text x="1283.8" y="369.4" font-size="12" fill="#222">USB</text>
+<text x="1246.4" y="369.4" font-size="12.5" font-weight="bold" fill="#787878" text-anchor="end">USB_ESP</text>
+<line x1="1411.9" y1="162.2" x2="1442.4" y2="162.2" stroke="#28a03c" stroke-width="3"/>
+<circle cx="1411.9" cy="162.2" r="3" fill="#28a03c"/>
+<text x="1407.9" y="166.2" font-size="12" fill="#222" text-anchor="end">GPIO16</text>
+<text x="1445.4" y="166.2" font-size="12.5" font-weight="bold" fill="#28a03c">PWM_L_A</text>
+<line x1="1411.9" y1="182.6" x2="1442.4" y2="182.6" stroke="#28a03c" stroke-width="3"/>
+<circle cx="1411.9" cy="182.6" r="3" fill="#28a03c"/>
+<text x="1407.9" y="186.6" font-size="12" fill="#222" text-anchor="end">GPIO17</text>
+<text x="1445.4" y="186.6" font-size="12.5" font-weight="bold" fill="#28a03c">PWM_L_B</text>
+<line x1="1411.9" y1="202.9" x2="1442.4" y2="202.9" stroke="#28a03c" stroke-width="3"/>
+<circle cx="1411.9" cy="202.9" r="3" fill="#28a03c"/>
+<text x="1407.9" y="206.9" font-size="12" fill="#222" text-anchor="end">GPIO18</text>
+<text x="1445.4" y="206.9" font-size="12.5" font-weight="bold" fill="#28a03c">PWM_R_A</text>
+<line x1="1411.9" y1="223.2" x2="1442.4" y2="223.2" stroke="#28a03c" stroke-width="3"/>
+<circle cx="1411.9" cy="223.2" r="3" fill="#28a03c"/>
+<text x="1407.9" y="227.2" font-size="12" fill="#222" text-anchor="end">GPIO19</text>
+<text x="1445.4" y="227.2" font-size="12.5" font-weight="bold" fill="#28a03c">PWM_R_B</text>
+<line x1="1411.9" y1="243.5" x2="1442.4" y2="243.5" stroke="#28a03c" stroke-width="3"/>
+<circle cx="1411.9" cy="243.5" r="3" fill="#28a03c"/>
+<text x="1407.9" y="247.5" font-size="12" fill="#222" text-anchor="end">GPIO4</text>
+<text x="1445.4" y="247.5" font-size="12.5" font-weight="bold" fill="#28a03c">BRUSH_PWM</text>
+<line x1="1411.9" y1="263.8" x2="1442.4" y2="263.8" stroke="#1e6ee6" stroke-width="3"/>
+<circle cx="1411.9" cy="263.8" r="3" fill="#1e6ee6"/>
+<text x="1407.9" y="267.8" font-size="12" fill="#222" text-anchor="end">GPIO34</text>
+<text x="1445.4" y="267.8" font-size="12.5" font-weight="bold" fill="#1e6ee6">ENC_L_A</text>
+<line x1="1411.9" y1="284.2" x2="1442.4" y2="284.2" stroke="#1e6ee6" stroke-width="3"/>
+<circle cx="1411.9" cy="284.2" r="3" fill="#1e6ee6"/>
+<text x="1407.9" y="288.2" font-size="12" fill="#222" text-anchor="end">GPIO35</text>
+<text x="1445.4" y="288.2" font-size="12.5" font-weight="bold" fill="#1e6ee6">ENC_L_B</text>
+<line x1="1411.9" y1="304.5" x2="1442.4" y2="304.5" stroke="#1e6ee6" stroke-width="3"/>
+<circle cx="1411.9" cy="304.5" r="3" fill="#1e6ee6"/>
+<text x="1407.9" y="308.5" font-size="12" fill="#222" text-anchor="end">GPIO25</text>
+<text x="1445.4" y="308.5" font-size="12.5" font-weight="bold" fill="#1e6ee6">ENC_R_A</text>
+<line x1="1411.9" y1="324.8" x2="1442.4" y2="324.8" stroke="#1e6ee6" stroke-width="3"/>
+<circle cx="1411.9" cy="324.8" r="3" fill="#1e6ee6"/>
+<text x="1407.9" y="328.8" font-size="12" fill="#222" text-anchor="end">GPIO26</text>
+<text x="1445.4" y="328.8" font-size="12.5" font-weight="bold" fill="#1e6ee6">ENC_R_B</text>
+<line x1="1411.9" y1="345.1" x2="1442.4" y2="345.1" stroke="#1e6ee6" stroke-width="3"/>
+<circle cx="1411.9" cy="345.1" r="3" fill="#1e6ee6"/>
+<text x="1407.9" y="349.1" font-size="12" fill="#222" text-anchor="end">GPIO21</text>
+<text x="1445.4" y="349.1" font-size="12.5" font-weight="bold" fill="#1e6ee6">SDA</text>
+<line x1="1411.9" y1="365.4" x2="1442.4" y2="365.4" stroke="#1e6ee6" stroke-width="3"/>
+<circle cx="1411.9" cy="365.4" r="3" fill="#1e6ee6"/>
+<text x="1407.9" y="369.4" font-size="12" fill="#222" text-anchor="end">GPIO22</text>
+<text x="1445.4" y="369.4" font-size="12.5" font-weight="bold" fill="#1e6ee6">SCL</text>
+<line x1="1411.9" y1="385.8" x2="1442.4" y2="385.8" stroke="#1e6ee6" stroke-width="3"/>
+<circle cx="1411.9" cy="385.8" r="3" fill="#1e6ee6"/>
+<text x="1407.9" y="389.8" font-size="12" fill="#222" text-anchor="end">GPIO23</text>
+<text x="1445.4" y="389.8" font-size="12.5" font-weight="bold" fill="#1e6ee6">XSHUT_FL</text>
+<line x1="1411.9" y1="406.1" x2="1442.4" y2="406.1" stroke="#1e6ee6" stroke-width="3"/>
+<circle cx="1411.9" cy="406.1" r="3" fill="#1e6ee6"/>
+<text x="1407.9" y="410.1" font-size="12" fill="#222" text-anchor="end">GPIO14</text>
+<text x="1445.4" y="410.1" font-size="12.5" font-weight="bold" fill="#1e6ee6">XSHUT_FR</text>
+<line x1="1411.9" y1="426.4" x2="1442.4" y2="426.4" stroke="#1e6ee6" stroke-width="3"/>
+<circle cx="1411.9" cy="426.4" r="3" fill="#1e6ee6"/>
+<text x="1407.9" y="430.4" font-size="12" fill="#222" text-anchor="end">GPIO5</text>
+<text x="1445.4" y="430.4" font-size="12.5" font-weight="bold" fill="#1e6ee6">XSHUT_SL</text>
+<line x1="1411.9" y1="446.7" x2="1442.4" y2="446.7" stroke="#1e6ee6" stroke-width="3"/>
+<circle cx="1411.9" cy="446.7" r="3" fill="#1e6ee6"/>
+<text x="1407.9" y="450.7" font-size="12" fill="#222" text-anchor="end">GPIO32</text>
+<text x="1445.4" y="450.7" font-size="12.5" font-weight="bold" fill="#1e6ee6">IR_L</text>
+<line x1="1411.9" y1="467.0" x2="1442.4" y2="467.0" stroke="#1e6ee6" stroke-width="3"/>
+<circle cx="1411.9" cy="467.0" r="3" fill="#1e6ee6"/>
+<text x="1407.9" y="471.0" font-size="12" fill="#222" text-anchor="end">GPIO33</text>
+<text x="1445.4" y="471.0" font-size="12.5" font-weight="bold" fill="#1e6ee6">IR_R</text>
+<rect x="1665.9" y="141.9" width="111.8" height="162.6" rx="4" fill="#fffdf2" stroke="#333" stroke-width="2"/>
+<text x="1665.9" y="123.9" font-size="14" font-weight="bold" fill="#111">MDD: Cytron MDD3A</text>
+<text x="1665.9" y="137.9" font-size="12" fill="#555">ไดรเวอร์มอเตอร์ MDD3A · ใต้ชั้นบน กลาง</text>
+<line x1="1665.9" y1="162.2" x2="1635.4" y2="162.2" stroke="#c9a200" stroke-width="3"/>
+<circle cx="1665.9" cy="162.2" r="3" fill="#c9a200"/>
+<text x="1669.9" y="166.2" font-size="12" fill="#222">VB+</text>
+<text x="1632.4" y="166.2" font-size="12.5" font-weight="bold" fill="#c9a200" text-anchor="end">6V_MOT</text>
+<line x1="1665.9" y1="182.6" x2="1635.4" y2="182.6" stroke="#222222" stroke-width="3"/>
+<circle cx="1665.9" cy="182.6" r="3" fill="#222222"/>
+<text x="1669.9" y="186.6" font-size="12" fill="#222">VB-</text>
+<text x="1632.4" y="186.6" font-size="12.5" font-weight="bold" fill="#222222" text-anchor="end">GND</text>
+<line x1="1665.9" y1="202.9" x2="1635.4" y2="202.9" stroke="#28a03c" stroke-width="3"/>
+<circle cx="1665.9" cy="202.9" r="3" fill="#28a03c"/>
+<text x="1669.9" y="206.9" font-size="12" fill="#222">IN M1A</text>
+<text x="1632.4" y="206.9" font-size="12.5" font-weight="bold" fill="#28a03c" text-anchor="end">PWM_L_A</text>
+<line x1="1665.9" y1="223.2" x2="1635.4" y2="223.2" stroke="#28a03c" stroke-width="3"/>
+<circle cx="1665.9" cy="223.2" r="3" fill="#28a03c"/>
+<text x="1669.9" y="227.2" font-size="12" fill="#222">IN M1B</text>
+<text x="1632.4" y="227.2" font-size="12.5" font-weight="bold" fill="#28a03c" text-anchor="end">PWM_L_B</text>
+<line x1="1665.9" y1="243.5" x2="1635.4" y2="243.5" stroke="#28a03c" stroke-width="3"/>
+<circle cx="1665.9" cy="243.5" r="3" fill="#28a03c"/>
+<text x="1669.9" y="247.5" font-size="12" fill="#222">IN M2A</text>
+<text x="1632.4" y="247.5" font-size="12.5" font-weight="bold" fill="#28a03c" text-anchor="end">PWM_R_A</text>
+<line x1="1665.9" y1="263.8" x2="1635.4" y2="263.8" stroke="#28a03c" stroke-width="3"/>
+<circle cx="1665.9" cy="263.8" r="3" fill="#28a03c"/>
+<text x="1669.9" y="267.8" font-size="12" fill="#222">IN M2B</text>
+<text x="1632.4" y="267.8" font-size="12.5" font-weight="bold" fill="#28a03c" text-anchor="end">PWM_R_B</text>
+<line x1="1665.9" y1="284.2" x2="1635.4" y2="284.2" stroke="#222222" stroke-width="3"/>
+<circle cx="1665.9" cy="284.2" r="3" fill="#222222"/>
+<text x="1669.9" y="288.2" font-size="12" fill="#222">GND</text>
+<text x="1632.4" y="288.2" font-size="12.5" font-weight="bold" fill="#222222" text-anchor="end">GND</text>
+<line x1="1777.7" y1="162.2" x2="1808.2" y2="162.2" stroke="#c9a200" stroke-width="3"/>
+<circle cx="1777.7" cy="162.2" r="3" fill="#c9a200"/>
+<text x="1773.7" y="166.2" font-size="12" fill="#222" text-anchor="end">OUT M1A</text>
+<text x="1811.2" y="166.2" font-size="12.5" font-weight="bold" fill="#c9a200">MOTL+</text>
+<line x1="1777.7" y1="182.6" x2="1808.2" y2="182.6" stroke="#c9a200" stroke-width="3"/>
+<circle cx="1777.7" cy="182.6" r="3" fill="#c9a200"/>
+<text x="1773.7" y="186.6" font-size="12" fill="#222" text-anchor="end">OUT M1B</text>
+<text x="1811.2" y="186.6" font-size="12.5" font-weight="bold" fill="#c9a200">MOTL-</text>
+<line x1="1777.7" y1="202.9" x2="1808.2" y2="202.9" stroke="#c9a200" stroke-width="3"/>
+<circle cx="1777.7" cy="202.9" r="3" fill="#c9a200"/>
+<text x="1773.7" y="206.9" font-size="12" fill="#222" text-anchor="end">OUT M2A</text>
+<text x="1811.2" y="206.9" font-size="12.5" font-weight="bold" fill="#c9a200">MOTR+</text>
+<line x1="1777.7" y1="223.2" x2="1808.2" y2="223.2" stroke="#c9a200" stroke-width="3"/>
+<circle cx="1777.7" cy="223.2" r="3" fill="#c9a200"/>
+<text x="1773.7" y="227.2" font-size="12" fill="#222" text-anchor="end">OUT M2B</text>
+<text x="1811.2" y="227.2" font-size="12.5" font-weight="bold" fill="#c9a200">MOTR-</text>
+<rect x="1665.9" y="345.1" width="142.2" height="101.6" rx="4" fill="#fffdf2" stroke="#333" stroke-width="2"/>
+<text x="1665.9" y="327.1" font-size="14" font-weight="bold" fill="#111">ML: LEFT WHEEL GA370 + encoder</text>
+<text x="1665.9" y="341.1" font-size="12" fill="#555">มอเตอร์ล้อซ้าย + encoder · ซุ้มล้อซ้าย</text>
+<line x1="1665.9" y1="365.4" x2="1635.4" y2="365.4" stroke="#c9a200" stroke-width="3"/>
+<circle cx="1665.9" cy="365.4" r="3" fill="#c9a200"/>
+<text x="1669.9" y="369.4" font-size="12" fill="#222">M+</text>
+<text x="1632.4" y="369.4" font-size="12.5" font-weight="bold" fill="#c9a200" text-anchor="end">MOTL+</text>
+<line x1="1665.9" y1="385.8" x2="1635.4" y2="385.8" stroke="#c9a200" stroke-width="3"/>
+<circle cx="1665.9" cy="385.8" r="3" fill="#c9a200"/>
+<text x="1669.9" y="389.8" font-size="12" fill="#222">M-</text>
+<text x="1632.4" y="389.8" font-size="12.5" font-weight="bold" fill="#c9a200" text-anchor="end">MOTL-</text>
+<line x1="1808.2" y1="365.4" x2="1838.6" y2="365.4" stroke="#ff7800" stroke-width="3"/>
+<circle cx="1808.2" cy="365.4" r="3" fill="#ff7800"/>
+<text x="1804.2" y="369.4" font-size="12" fill="#222" text-anchor="end">VCC</text>
+<text x="1841.6" y="369.4" font-size="12.5" font-weight="bold" fill="#ff7800">3V3</text>
+<line x1="1808.2" y1="385.8" x2="1838.6" y2="385.8" stroke="#222222" stroke-width="3"/>
+<circle cx="1808.2" cy="385.8" r="3" fill="#222222"/>
+<text x="1804.2" y="389.8" font-size="12" fill="#222" text-anchor="end">GND</text>
+<text x="1841.6" y="389.8" font-size="12.5" font-weight="bold" fill="#222222">GND</text>
+<line x1="1808.2" y1="406.1" x2="1838.6" y2="406.1" stroke="#1e6ee6" stroke-width="3"/>
+<circle cx="1808.2" cy="406.1" r="3" fill="#1e6ee6"/>
+<text x="1804.2" y="410.1" font-size="12" fill="#222" text-anchor="end">A</text>
+<text x="1841.6" y="410.1" font-size="12.5" font-weight="bold" fill="#1e6ee6">ENC_L_A</text>
+<line x1="1808.2" y1="426.4" x2="1838.6" y2="426.4" stroke="#1e6ee6" stroke-width="3"/>
+<circle cx="1808.2" cy="426.4" r="3" fill="#1e6ee6"/>
+<text x="1804.2" y="430.4" font-size="12" fill="#222" text-anchor="end">B</text>
+<text x="1841.6" y="430.4" font-size="12.5" font-weight="bold" fill="#1e6ee6">ENC_L_B</text>
+<rect x="1665.9" y="487.4" width="152.4" height="101.6" rx="4" fill="#fffdf2" stroke="#333" stroke-width="2"/>
+<text x="1665.9" y="469.4" font-size="14" font-weight="bold" fill="#111">MR: RIGHT WHEEL GA370 + encoder</text>
+<text x="1665.9" y="483.4" font-size="12" fill="#555">มอเตอร์ล้อขวา + encoder · ซุ้มล้อขวา</text>
+<line x1="1665.9" y1="507.7" x2="1635.4" y2="507.7" stroke="#c9a200" stroke-width="3"/>
+<circle cx="1665.9" cy="507.7" r="3" fill="#c9a200"/>
+<text x="1669.9" y="511.7" font-size="12" fill="#222">M+</text>
+<text x="1632.4" y="511.7" font-size="12.5" font-weight="bold" fill="#c9a200" text-anchor="end">MOTR+</text>
+<line x1="1665.9" y1="528.0" x2="1635.4" y2="528.0" stroke="#c9a200" stroke-width="3"/>
+<circle cx="1665.9" cy="528.0" r="3" fill="#c9a200"/>
+<text x="1669.9" y="532.0" font-size="12" fill="#222">M-</text>
+<text x="1632.4" y="532.0" font-size="12.5" font-weight="bold" fill="#c9a200" text-anchor="end">MOTR-</text>
+<line x1="1818.3" y1="507.7" x2="1848.8" y2="507.7" stroke="#ff7800" stroke-width="3"/>
+<circle cx="1818.3" cy="507.7" r="3" fill="#ff7800"/>
+<text x="1814.3" y="511.7" font-size="12" fill="#222" text-anchor="end">VCC</text>
+<text x="1851.8" y="511.7" font-size="12.5" font-weight="bold" fill="#ff7800">3V3</text>
+<line x1="1818.3" y1="528.0" x2="1848.8" y2="528.0" stroke="#222222" stroke-width="3"/>
+<circle cx="1818.3" cy="528.0" r="3" fill="#222222"/>
+<text x="1814.3" y="532.0" font-size="12" fill="#222" text-anchor="end">GND</text>
+<text x="1851.8" y="532.0" font-size="12.5" font-weight="bold" fill="#222222">GND</text>
+<line x1="1818.3" y1="548.3" x2="1848.8" y2="548.3" stroke="#1e6ee6" stroke-width="3"/>
+<circle cx="1818.3" cy="548.3" r="3" fill="#1e6ee6"/>
+<text x="1814.3" y="552.3" font-size="12" fill="#222" text-anchor="end">A</text>
+<text x="1851.8" y="552.3" font-size="12.5" font-weight="bold" fill="#1e6ee6">ENC_R_A</text>
+<line x1="1818.3" y1="568.6" x2="1848.8" y2="568.6" stroke="#1e6ee6" stroke-width="3"/>
+<circle cx="1818.3" cy="568.6" r="3" fill="#1e6ee6"/>
+<text x="1814.3" y="572.6" font-size="12" fill="#222" text-anchor="end">B</text>
+<text x="1851.8" y="572.6" font-size="12.5" font-weight="bold" fill="#1e6ee6">ENC_R_B</text>
+<rect x="1665.9" y="629.6" width="111.8" height="101.6" rx="4" fill="#fffdf2" stroke="#333" stroke-width="2"/>
+<text x="1665.9" y="611.6" font-size="14" font-weight="bold" fill="#111">Q2: BRUSH MOSFET module</text>
+<text x="1665.9" y="625.6" font-size="12" fill="#555">โมดูล MOSFET มอเตอร์แปรง · ชั้นบนหน้า</text>
+<line x1="1665.9" y1="649.9" x2="1635.4" y2="649.9" stroke="#c9a200" stroke-width="3"/>
+<circle cx="1665.9" cy="649.9" r="3" fill="#c9a200"/>
+<text x="1669.9" y="653.9" font-size="12" fill="#222">VIN+</text>
+<text x="1632.4" y="653.9" font-size="12.5" font-weight="bold" fill="#c9a200" text-anchor="end">6V_MOT</text>
+<line x1="1665.9" y1="670.2" x2="1635.4" y2="670.2" stroke="#222222" stroke-width="3"/>
+<circle cx="1665.9" cy="670.2" r="3" fill="#222222"/>
+<text x="1669.9" y="674.2" font-size="12" fill="#222">VIN-</text>
+<text x="1632.4" y="674.2" font-size="12.5" font-weight="bold" fill="#222222" text-anchor="end">GND</text>
+<line x1="1665.9" y1="690.6" x2="1635.4" y2="690.6" stroke="#28a03c" stroke-width="3"/>
+<circle cx="1665.9" cy="690.6" r="3" fill="#28a03c"/>
+<text x="1669.9" y="694.6" font-size="12" fill="#222">SIG</text>
+<text x="1632.4" y="694.6" font-size="12.5" font-weight="bold" fill="#28a03c" text-anchor="end">BRUSH_PWM</text>
+<line x1="1665.9" y1="710.9" x2="1635.4" y2="710.9" stroke="#222222" stroke-width="3"/>
+<circle cx="1665.9" cy="710.9" r="3" fill="#222222"/>
+<text x="1669.9" y="714.9" font-size="12" fill="#222">GND</text>
+<text x="1632.4" y="714.9" font-size="12.5" font-weight="bold" fill="#222222" text-anchor="end">GND</text>
+<line x1="1777.7" y1="649.9" x2="1808.2" y2="649.9" stroke="#c9a200" stroke-width="3"/>
+<circle cx="1777.7" cy="649.9" r="3" fill="#c9a200"/>
+<text x="1773.7" y="653.9" font-size="12" fill="#222" text-anchor="end">OUT+</text>
+<text x="1811.2" y="653.9" font-size="12.5" font-weight="bold" fill="#c9a200">BRUSH+</text>
+<line x1="1777.7" y1="670.2" x2="1808.2" y2="670.2" stroke="#c9a200" stroke-width="3"/>
+<circle cx="1777.7" cy="670.2" r="3" fill="#c9a200"/>
+<text x="1773.7" y="674.2" font-size="12" fill="#222" text-anchor="end">OUT-</text>
+<text x="1811.2" y="674.2" font-size="12.5" font-weight="bold" fill="#c9a200">BRUSH-</text>
+<rect x="1665.9" y="771.8" width="91.4" height="61.0" rx="4" fill="#fffdf2" stroke="#333" stroke-width="2"/>
+<text x="1665.9" y="753.8" font-size="14" font-weight="bold" fill="#111">MB: BRUSH MOTOR N20</text>
+<text x="1665.9" y="767.8" font-size="12" fill="#555">มอเตอร์แปรง N20 · ชุดแปรงหน้า</text>
+<line x1="1665.9" y1="792.2" x2="1635.4" y2="792.2" stroke="#c9a200" stroke-width="3"/>
+<circle cx="1665.9" cy="792.2" r="3" fill="#c9a200"/>
+<text x="1669.9" y="796.2" font-size="12" fill="#222">+</text>
+<text x="1632.4" y="796.2" font-size="12.5" font-weight="bold" fill="#c9a200" text-anchor="end">BRUSH+</text>
+<line x1="1665.9" y1="812.5" x2="1635.4" y2="812.5" stroke="#c9a200" stroke-width="3"/>
+<circle cx="1665.9" cy="812.5" r="3" fill="#c9a200"/>
+<text x="1669.9" y="816.5" font-size="12" fill="#222">-</text>
+<text x="1632.4" y="816.5" font-size="12.5" font-weight="bold" fill="#c9a200" text-anchor="end">BRUSH-</text>
+<rect x="1665.9" y="873.4" width="121.9" height="40.6" rx="4" fill="#fffdf2" stroke="#333" stroke-width="2"/>
+<text x="1665.9" y="855.4" font-size="14" font-weight="bold" fill="#111">D1: D1 1N4007 (band to +)</text>
+<text x="1665.9" y="869.4" font-size="12" fill="#555">ไดโอด 1N4007 คร่อมมอเตอร์แปรง · ที่ขั้วมอเตอร์แปรง</text>
+<line x1="1665.9" y1="893.8" x2="1635.4" y2="893.8" stroke="#c9a200" stroke-width="3"/>
+<circle cx="1665.9" cy="893.8" r="3" fill="#c9a200"/>
+<text x="1669.9" y="897.8" font-size="12" fill="#222">K band</text>
+<text x="1632.4" y="897.8" font-size="12.5" font-weight="bold" fill="#c9a200" text-anchor="end">BRUSH+</text>
+<line x1="1787.8" y1="893.8" x2="1818.3" y2="893.8" stroke="#c9a200" stroke-width="3"/>
+<circle cx="1787.8" cy="893.8" r="3" fill="#c9a200"/>
+<text x="1783.8" y="897.8" font-size="12" fill="#222" text-anchor="end">A</text>
+<text x="1821.3" y="897.8" font-size="12.5" font-weight="bold" fill="#c9a200">BRUSH-</text>
+<rect x="2052.0" y="141.9" width="121.9" height="121.9" rx="4" fill="#fffdf2" stroke="#333" stroke-width="2"/>
+<text x="2052.0" y="123.9" font-size="14" font-weight="bold" fill="#111">TOF1: ToF FRONT-LEFT VL53L1X</text>
+<text x="2052.0" y="137.9" font-size="12" fill="#555">ToF หน้าซ้าย · กระโปรงหน้าซ้าย</text>
+<line x1="2052.0" y1="162.2" x2="2021.5" y2="162.2" stroke="#ff7800" stroke-width="3"/>
+<circle cx="2052.0" cy="162.2" r="3" fill="#ff7800"/>
+<text x="2056.0" y="166.2" font-size="12" fill="#222">VIN</text>
+<text x="2018.5" y="166.2" font-size="12.5" font-weight="bold" fill="#ff7800" text-anchor="end">3V3</text>
+<line x1="2052.0" y1="182.6" x2="2021.5" y2="182.6" stroke="#222222" stroke-width="3"/>
+<circle cx="2052.0" cy="182.6" r="3" fill="#222222"/>
+<text x="2056.0" y="186.6" font-size="12" fill="#222">GND</text>
+<text x="2018.5" y="186.6" font-size="12.5" font-weight="bold" fill="#222222" text-anchor="end">GND</text>
+<line x1="2052.0" y1="202.9" x2="2021.5" y2="202.9" stroke="#1e6ee6" stroke-width="3"/>
+<circle cx="2052.0" cy="202.9" r="3" fill="#1e6ee6"/>
+<text x="2056.0" y="206.9" font-size="12" fill="#222">SDA</text>
+<text x="2018.5" y="206.9" font-size="12.5" font-weight="bold" fill="#1e6ee6" text-anchor="end">SDA</text>
+<line x1="2052.0" y1="223.2" x2="2021.5" y2="223.2" stroke="#1e6ee6" stroke-width="3"/>
+<circle cx="2052.0" cy="223.2" r="3" fill="#1e6ee6"/>
+<text x="2056.0" y="227.2" font-size="12" fill="#222">SCL</text>
+<text x="2018.5" y="227.2" font-size="12.5" font-weight="bold" fill="#1e6ee6" text-anchor="end">SCL</text>
+<line x1="2052.0" y1="243.5" x2="2021.5" y2="243.5" stroke="#1e6ee6" stroke-width="3"/>
+<circle cx="2052.0" cy="243.5" r="3" fill="#1e6ee6"/>
+<text x="2056.0" y="247.5" font-size="12" fill="#222">XSHUT</text>
+<text x="2018.5" y="247.5" font-size="12.5" font-weight="bold" fill="#1e6ee6" text-anchor="end">XSHUT_FL</text>
+<rect x="2052.0" y="304.5" width="132.1" height="121.9" rx="4" fill="#fffdf2" stroke="#333" stroke-width="2"/>
+<text x="2052.0" y="286.5" font-size="14" font-weight="bold" fill="#111">TOF2: ToF FRONT-RIGHT VL53L1X</text>
+<text x="2052.0" y="300.5" font-size="12" fill="#555">ToF หน้าขวา · กระโปรงหน้าขวา</text>
+<line x1="2052.0" y1="324.8" x2="2021.5" y2="324.8" stroke="#ff7800" stroke-width="3"/>
+<circle cx="2052.0" cy="324.8" r="3" fill="#ff7800"/>
+<text x="2056.0" y="328.8" font-size="12" fill="#222">VIN</text>
+<text x="2018.5" y="328.8" font-size="12.5" font-weight="bold" fill="#ff7800" text-anchor="end">3V3</text>
+<line x1="2052.0" y1="345.1" x2="2021.5" y2="345.1" stroke="#222222" stroke-width="3"/>
+<circle cx="2052.0" cy="345.1" r="3" fill="#222222"/>
+<text x="2056.0" y="349.1" font-size="12" fill="#222">GND</text>
+<text x="2018.5" y="349.1" font-size="12.5" font-weight="bold" fill="#222222" text-anchor="end">GND</text>
+<line x1="2052.0" y1="365.4" x2="2021.5" y2="365.4" stroke="#1e6ee6" stroke-width="3"/>
+<circle cx="2052.0" cy="365.4" r="3" fill="#1e6ee6"/>
+<text x="2056.0" y="369.4" font-size="12" fill="#222">SDA</text>
+<text x="2018.5" y="369.4" font-size="12.5" font-weight="bold" fill="#1e6ee6" text-anchor="end">SDA</text>
+<line x1="2052.0" y1="385.8" x2="2021.5" y2="385.8" stroke="#1e6ee6" stroke-width="3"/>
+<circle cx="2052.0" cy="385.8" r="3" fill="#1e6ee6"/>
+<text x="2056.0" y="389.8" font-size="12" fill="#222">SCL</text>
+<text x="2018.5" y="389.8" font-size="12.5" font-weight="bold" fill="#1e6ee6" text-anchor="end">SCL</text>
+<line x1="2052.0" y1="406.1" x2="2021.5" y2="406.1" stroke="#1e6ee6" stroke-width="3"/>
+<circle cx="2052.0" cy="406.1" r="3" fill="#1e6ee6"/>
+<text x="2056.0" y="410.1" font-size="12" fill="#222">XSHUT</text>
+<text x="2018.5" y="410.1" font-size="12.5" font-weight="bold" fill="#1e6ee6" text-anchor="end">XSHUT_FR</text>
+<rect x="2052.0" y="467.0" width="121.9" height="121.9" rx="4" fill="#fffdf2" stroke="#333" stroke-width="2"/>
+<text x="2052.0" y="449.0" font-size="14" font-weight="bold" fill="#111">TOF3: ToF SIDE-LEFT VL53L1X</text>
+<text x="2052.0" y="463.0" font-size="12" fill="#555">ToF ข้างซ้าย (ต่ำ) · ข้างซ้าย หลังล้อ</text>
+<line x1="2052.0" y1="487.4" x2="2021.5" y2="487.4" stroke="#ff7800" stroke-width="3"/>
+<circle cx="2052.0" cy="487.4" r="3" fill="#ff7800"/>
+<text x="2056.0" y="491.4" font-size="12" fill="#222">VIN</text>
+<text x="2018.5" y="491.4" font-size="12.5" font-weight="bold" fill="#ff7800" text-anchor="end">3V3</text>
+<line x1="2052.0" y1="507.7" x2="2021.5" y2="507.7" stroke="#222222" stroke-width="3"/>
+<circle cx="2052.0" cy="507.7" r="3" fill="#222222"/>
+<text x="2056.0" y="511.7" font-size="12" fill="#222">GND</text>
+<text x="2018.5" y="511.7" font-size="12.5" font-weight="bold" fill="#222222" text-anchor="end">GND</text>
+<line x1="2052.0" y1="528.0" x2="2021.5" y2="528.0" stroke="#1e6ee6" stroke-width="3"/>
+<circle cx="2052.0" cy="528.0" r="3" fill="#1e6ee6"/>
+<text x="2056.0" y="532.0" font-size="12" fill="#222">SDA</text>
+<text x="2018.5" y="532.0" font-size="12.5" font-weight="bold" fill="#1e6ee6" text-anchor="end">SDA</text>
+<line x1="2052.0" y1="548.3" x2="2021.5" y2="548.3" stroke="#1e6ee6" stroke-width="3"/>
+<circle cx="2052.0" cy="548.3" r="3" fill="#1e6ee6"/>
+<text x="2056.0" y="552.3" font-size="12" fill="#222">SCL</text>
+<text x="2018.5" y="552.3" font-size="12.5" font-weight="bold" fill="#1e6ee6" text-anchor="end">SCL</text>
+<line x1="2052.0" y1="568.6" x2="2021.5" y2="568.6" stroke="#1e6ee6" stroke-width="3"/>
+<circle cx="2052.0" cy="568.6" r="3" fill="#1e6ee6"/>
+<text x="2056.0" y="572.6" font-size="12" fill="#222">XSHUT</text>
+<text x="2018.5" y="572.6" font-size="12.5" font-weight="bold" fill="#1e6ee6" text-anchor="end">XSHUT_SL</text>
+<rect x="2052.0" y="629.6" width="172.7" height="101.6" rx="4" fill="#fffdf2" stroke="#333" stroke-width="2"/>
+<text x="2052.0" y="611.6" font-size="14" font-weight="bold" fill="#111">TOF4: ToF SIDE-RIGHT VL53L1X (no XSHUT)</text>
+<text x="2052.0" y="625.6" font-size="12" fill="#555">ToF ข้างขวา (ต่ำ) ไม่ต่อ XSHUT · ข้างขวา หลังล้อ</text>
+<line x1="2052.0" y1="649.9" x2="2021.5" y2="649.9" stroke="#ff7800" stroke-width="3"/>
+<circle cx="2052.0" cy="649.9" r="3" fill="#ff7800"/>
+<text x="2056.0" y="653.9" font-size="12" fill="#222">VIN</text>
+<text x="2018.5" y="653.9" font-size="12.5" font-weight="bold" fill="#ff7800" text-anchor="end">3V3</text>
+<line x1="2052.0" y1="670.2" x2="2021.5" y2="670.2" stroke="#222222" stroke-width="3"/>
+<circle cx="2052.0" cy="670.2" r="3" fill="#222222"/>
+<text x="2056.0" y="674.2" font-size="12" fill="#222">GND</text>
+<text x="2018.5" y="674.2" font-size="12.5" font-weight="bold" fill="#222222" text-anchor="end">GND</text>
+<line x1="2052.0" y1="690.6" x2="2021.5" y2="690.6" stroke="#1e6ee6" stroke-width="3"/>
+<circle cx="2052.0" cy="690.6" r="3" fill="#1e6ee6"/>
+<text x="2056.0" y="694.6" font-size="12" fill="#222">SDA</text>
+<text x="2018.5" y="694.6" font-size="12.5" font-weight="bold" fill="#1e6ee6" text-anchor="end">SDA</text>
+<line x1="2052.0" y1="710.9" x2="2021.5" y2="710.9" stroke="#1e6ee6" stroke-width="3"/>
+<circle cx="2052.0" cy="710.9" r="3" fill="#1e6ee6"/>
+<text x="2056.0" y="714.9" font-size="12" fill="#222">SCL</text>
+<text x="2018.5" y="714.9" font-size="12.5" font-weight="bold" fill="#1e6ee6" text-anchor="end">SCL</text>
+<rect x="2052.0" y="771.8" width="162.6" height="121.9" rx="4" fill="#fffdf2" stroke="#333" stroke-width="2"/>
+<text x="2052.0" y="753.8" font-size="14" font-weight="bold" fill="#111">IMU: IMU BNO055 (ADR to GND = 0x28)</text>
+<text x="2052.0" y="767.8" font-size="12" fill="#555">IMU BNO055 · พื้นกลาง (แผ่นเทปโฟม)</text>
+<line x1="2052.0" y1="792.2" x2="2021.5" y2="792.2" stroke="#ff7800" stroke-width="3"/>
+<circle cx="2052.0" cy="792.2" r="3" fill="#ff7800"/>
+<text x="2056.0" y="796.2" font-size="12" fill="#222">VIN</text>
+<text x="2018.5" y="796.2" font-size="12.5" font-weight="bold" fill="#ff7800" text-anchor="end">3V3</text>
+<line x1="2052.0" y1="812.5" x2="2021.5" y2="812.5" stroke="#222222" stroke-width="3"/>
+<circle cx="2052.0" cy="812.5" r="3" fill="#222222"/>
+<text x="2056.0" y="816.5" font-size="12" fill="#222">GND</text>
+<text x="2018.5" y="816.5" font-size="12.5" font-weight="bold" fill="#222222" text-anchor="end">GND</text>
+<line x1="2052.0" y1="832.8" x2="2021.5" y2="832.8" stroke="#1e6ee6" stroke-width="3"/>
+<circle cx="2052.0" cy="832.8" r="3" fill="#1e6ee6"/>
+<text x="2056.0" y="836.8" font-size="12" fill="#222">SDA</text>
+<text x="2018.5" y="836.8" font-size="12.5" font-weight="bold" fill="#1e6ee6" text-anchor="end">SDA</text>
+<line x1="2052.0" y1="853.1" x2="2021.5" y2="853.1" stroke="#1e6ee6" stroke-width="3"/>
+<circle cx="2052.0" cy="853.1" r="3" fill="#1e6ee6"/>
+<text x="2056.0" y="857.1" font-size="12" fill="#222">SCL</text>
+<text x="2018.5" y="857.1" font-size="12.5" font-weight="bold" fill="#1e6ee6" text-anchor="end">SCL</text>
+<line x1="2052.0" y1="873.4" x2="2021.5" y2="873.4" stroke="#222222" stroke-width="3"/>
+<circle cx="2052.0" cy="873.4" r="3" fill="#222222"/>
+<text x="2056.0" y="877.4" font-size="12" fill="#222">ADR</text>
+<text x="2018.5" y="877.4" font-size="12.5" font-weight="bold" fill="#222222" text-anchor="end">GND</text>
+<rect x="2417.8" y="141.9" width="101.6" height="101.6" rx="4" fill="#fffdf2" stroke="#333" stroke-width="2"/>
+<text x="2417.8" y="123.9" font-size="14" font-weight="bold" fill="#111">IR1: IR LEFT TCRT5000</text>
+<text x="2417.8" y="137.9" font-size="12" fill="#555">IR ซ้าย TCRT5000 · มุมหน้าซ้าย ใต้พื้น</text>
+<line x1="2417.8" y1="162.2" x2="2387.3" y2="162.2" stroke="#1e6ee6" stroke-width="3"/>
+<circle cx="2417.8" cy="162.2" r="3" fill="#1e6ee6"/>
+<text x="2421.8" y="166.2" font-size="12" fill="#222">A (LED)</text>
+<text x="2384.3" y="166.2" font-size="12.5" font-weight="bold" fill="#1e6ee6" text-anchor="end">IRL_LED</text>
+<line x1="2417.8" y1="182.6" x2="2387.3" y2="182.6" stroke="#222222" stroke-width="3"/>
+<circle cx="2417.8" cy="182.6" r="3" fill="#222222"/>
+<text x="2421.8" y="186.6" font-size="12" fill="#222">K</text>
+<text x="2384.3" y="186.6" font-size="12.5" font-weight="bold" fill="#222222" text-anchor="end">GND</text>
+<line x1="2417.8" y1="202.9" x2="2387.3" y2="202.9" stroke="#1e6ee6" stroke-width="3"/>
+<circle cx="2417.8" cy="202.9" r="3" fill="#1e6ee6"/>
+<text x="2421.8" y="206.9" font-size="12" fill="#222">C</text>
+<text x="2384.3" y="206.9" font-size="12.5" font-weight="bold" fill="#1e6ee6" text-anchor="end">IR_L</text>
+<line x1="2417.8" y1="223.2" x2="2387.3" y2="223.2" stroke="#222222" stroke-width="3"/>
+<circle cx="2417.8" cy="223.2" r="3" fill="#222222"/>
+<text x="2421.8" y="227.2" font-size="12" fill="#222">E</text>
+<text x="2384.3" y="227.2" font-size="12.5" font-weight="bold" fill="#222222" text-anchor="end">GND</text>
+<rect x="2417.8" y="284.2" width="71.1" height="40.6" rx="4" fill="#fffdf2" stroke="#333" stroke-width="2"/>
+<text x="2417.8" y="266.2" font-size="14" font-weight="bold" fill="#111">R9: R9 220</text>
+<text x="2417.8" y="280.2" font-size="12" fill="#555">ตัวต้านทาน 220 Ω (LED IR ซ้าย) · ที่ตัว IR ซ้าย</text>
+<line x1="2417.8" y1="304.5" x2="2387.3" y2="304.5" stroke="#ff7800" stroke-width="3"/>
+<circle cx="2417.8" cy="304.5" r="3" fill="#ff7800"/>
+<text x="2421.8" y="308.5" font-size="12" fill="#222">1</text>
+<text x="2384.3" y="308.5" font-size="12.5" font-weight="bold" fill="#ff7800" text-anchor="end">3V3</text>
+<line x1="2488.9" y1="304.5" x2="2519.4" y2="304.5" stroke="#1e6ee6" stroke-width="3"/>
+<circle cx="2488.9" cy="304.5" r="3" fill="#1e6ee6"/>
+<text x="2484.9" y="308.5" font-size="12" fill="#222" text-anchor="end">2</text>
+<text x="2522.4" y="308.5" font-size="12.5" font-weight="bold" fill="#1e6ee6">IRL_LED</text>
+<rect x="2417.8" y="365.4" width="71.1" height="40.6" rx="4" fill="#fffdf2" stroke="#333" stroke-width="2"/>
+<text x="2417.8" y="347.4" font-size="14" font-weight="bold" fill="#111">R10: R10 10k</text>
+<text x="2417.8" y="361.4" font-size="12" fill="#555">ตัวต้านทาน 10 kΩ (ดึงขึ้น IR ซ้าย) · ที่ตัว IR ซ้าย</text>
+<line x1="2417.8" y1="385.8" x2="2387.3" y2="385.8" stroke="#ff7800" stroke-width="3"/>
+<circle cx="2417.8" cy="385.8" r="3" fill="#ff7800"/>
+<text x="2421.8" y="389.8" font-size="12" fill="#222">1</text>
+<text x="2384.3" y="389.8" font-size="12.5" font-weight="bold" fill="#ff7800" text-anchor="end">3V3</text>
+<line x1="2488.9" y1="385.8" x2="2519.4" y2="385.8" stroke="#1e6ee6" stroke-width="3"/>
+<circle cx="2488.9" cy="385.8" r="3" fill="#1e6ee6"/>
+<text x="2484.9" y="389.8" font-size="12" fill="#222" text-anchor="end">2</text>
+<text x="2522.4" y="389.8" font-size="12.5" font-weight="bold" fill="#1e6ee6">IR_L</text>
+<rect x="2417.8" y="446.7" width="101.6" height="101.6" rx="4" fill="#fffdf2" stroke="#333" stroke-width="2"/>
+<text x="2417.8" y="428.7" font-size="14" font-weight="bold" fill="#111">IR2: IR RIGHT TCRT5000</text>
+<text x="2417.8" y="442.7" font-size="12" fill="#555">IR ขวา TCRT5000 · มุมหน้าขวา ใต้พื้น</text>
+<line x1="2417.8" y1="467.0" x2="2387.3" y2="467.0" stroke="#1e6ee6" stroke-width="3"/>
+<circle cx="2417.8" cy="467.0" r="3" fill="#1e6ee6"/>
+<text x="2421.8" y="471.0" font-size="12" fill="#222">A (LED)</text>
+<text x="2384.3" y="471.0" font-size="12.5" font-weight="bold" fill="#1e6ee6" text-anchor="end">IRR_LED</text>
+<line x1="2417.8" y1="487.4" x2="2387.3" y2="487.4" stroke="#222222" stroke-width="3"/>
+<circle cx="2417.8" cy="487.4" r="3" fill="#222222"/>
+<text x="2421.8" y="491.4" font-size="12" fill="#222">K</text>
+<text x="2384.3" y="491.4" font-size="12.5" font-weight="bold" fill="#222222" text-anchor="end">GND</text>
+<line x1="2417.8" y1="507.7" x2="2387.3" y2="507.7" stroke="#1e6ee6" stroke-width="3"/>
+<circle cx="2417.8" cy="507.7" r="3" fill="#1e6ee6"/>
+<text x="2421.8" y="511.7" font-size="12" fill="#222">C</text>
+<text x="2384.3" y="511.7" font-size="12.5" font-weight="bold" fill="#1e6ee6" text-anchor="end">IR_R</text>
+<line x1="2417.8" y1="528.0" x2="2387.3" y2="528.0" stroke="#222222" stroke-width="3"/>
+<circle cx="2417.8" cy="528.0" r="3" fill="#222222"/>
+<text x="2421.8" y="532.0" font-size="12" fill="#222">E</text>
+<text x="2384.3" y="532.0" font-size="12.5" font-weight="bold" fill="#222222" text-anchor="end">GND</text>
+<rect x="2417.8" y="589.0" width="71.1" height="40.6" rx="4" fill="#fffdf2" stroke="#333" stroke-width="2"/>
+<text x="2417.8" y="571.0" font-size="14" font-weight="bold" fill="#111">R11: R11 220</text>
+<text x="2417.8" y="585.0" font-size="12" fill="#555">ตัวต้านทาน 220 Ω (LED IR ขวา) · ที่ตัว IR ขวา</text>
+<line x1="2417.8" y1="609.3" x2="2387.3" y2="609.3" stroke="#ff7800" stroke-width="3"/>
+<circle cx="2417.8" cy="609.3" r="3" fill="#ff7800"/>
+<text x="2421.8" y="613.3" font-size="12" fill="#222">1</text>
+<text x="2384.3" y="613.3" font-size="12.5" font-weight="bold" fill="#ff7800" text-anchor="end">3V3</text>
+<line x1="2488.9" y1="609.3" x2="2519.4" y2="609.3" stroke="#1e6ee6" stroke-width="3"/>
+<circle cx="2488.9" cy="609.3" r="3" fill="#1e6ee6"/>
+<text x="2484.9" y="613.3" font-size="12" fill="#222" text-anchor="end">2</text>
+<text x="2522.4" y="613.3" font-size="12.5" font-weight="bold" fill="#1e6ee6">IRR_LED</text>
+<rect x="2417.8" y="670.2" width="71.1" height="40.6" rx="4" fill="#fffdf2" stroke="#333" stroke-width="2"/>
+<text x="2417.8" y="652.2" font-size="14" font-weight="bold" fill="#111">R12: R12 10k</text>
+<text x="2417.8" y="666.2" font-size="12" fill="#555">ตัวต้านทาน 10 kΩ (ดึงขึ้น IR ขวา) · ที่ตัว IR ขวา</text>
+<line x1="2417.8" y1="690.6" x2="2387.3" y2="690.6" stroke="#ff7800" stroke-width="3"/>
+<circle cx="2417.8" cy="690.6" r="3" fill="#ff7800"/>
+<text x="2421.8" y="694.6" font-size="12" fill="#222">1</text>
+<text x="2384.3" y="694.6" font-size="12.5" font-weight="bold" fill="#ff7800" text-anchor="end">3V3</text>
+<line x1="2488.9" y1="690.6" x2="2519.4" y2="690.6" stroke="#1e6ee6" stroke-width="3"/>
+<circle cx="2488.9" cy="690.6" r="3" fill="#1e6ee6"/>
+<text x="2484.9" y="694.6" font-size="12" fill="#222" text-anchor="end">2</text>
+<text x="2522.4" y="694.6" font-size="12.5" font-weight="bold" fill="#1e6ee6">IR_R</text>
+<rect x="2763.2" y="141.9" width="111.8" height="142.2" rx="4" fill="#fffdf2" stroke="#333" stroke-width="2"/>
+<text x="2763.2" y="123.9" font-size="14" font-weight="bold" fill="#111">PI: RASPBERRY PI 5</text>
+<text x="2763.2" y="137.9" font-size="12" fill="#555">Raspberry Pi 5 · ชั้นบนหลังซ้าย</text>
+<line x1="2763.2" y1="162.2" x2="2732.7" y2="162.2" stroke="#ff7800" stroke-width="3"/>
+<circle cx="2763.2" cy="162.2" r="3" fill="#ff7800"/>
+<text x="2767.2" y="166.2" font-size="12" fill="#222">USB-C VBUS</text>
+<text x="2729.7" y="166.2" font-size="12.5" font-weight="bold" fill="#ff7800" text-anchor="end">5V_PI</text>
+<line x1="2763.2" y1="182.6" x2="2732.7" y2="182.6" stroke="#222222" stroke-width="3"/>
+<circle cx="2763.2" cy="182.6" r="3" fill="#222222"/>
+<text x="2767.2" y="186.6" font-size="12" fill="#222">USB-C GND</text>
+<text x="2729.7" y="186.6" font-size="12.5" font-weight="bold" fill="#222222" text-anchor="end">GND</text>
+<line x1="2763.2" y1="202.9" x2="2732.7" y2="202.9" stroke="#787878" stroke-width="3"/>
+<circle cx="2763.2" cy="202.9" r="3" fill="#787878"/>
+<text x="2767.2" y="206.9" font-size="12" fill="#222">USB-A #1</text>
+<text x="2729.7" y="206.9" font-size="12.5" font-weight="bold" fill="#787878" text-anchor="end">USB_ESP</text>
+<line x1="2763.2" y1="223.2" x2="2732.7" y2="223.2" stroke="#787878" stroke-width="3"/>
+<circle cx="2763.2" cy="223.2" r="3" fill="#787878"/>
+<text x="2767.2" y="227.2" font-size="12" fill="#222">USB-A #2</text>
+<text x="2729.7" y="227.2" font-size="12.5" font-weight="bold" fill="#787878" text-anchor="end">USB_BRIO</text>
+<line x1="2763.2" y1="243.5" x2="2732.7" y2="243.5" stroke="#28a03c" stroke-width="3"/>
+<circle cx="2763.2" cy="243.5" r="3" fill="#28a03c"/>
+<text x="2767.2" y="247.5" font-size="12" fill="#222">pin11 GPIO17</text>
+<text x="2729.7" y="247.5" font-size="12.5" font-weight="bold" fill="#28a03c" text-anchor="end">PI_KILL</text>
+<line x1="2763.2" y1="263.8" x2="2732.7" y2="263.8" stroke="#222222" stroke-width="3"/>
+<circle cx="2763.2" cy="263.8" r="3" fill="#222222"/>
+<text x="2767.2" y="267.8" font-size="12" fill="#222">pin9 GND</text>
+<text x="2729.7" y="267.8" font-size="12.5" font-weight="bold" fill="#222222" text-anchor="end">GND</text>
+<rect x="2763.2" y="324.8" width="111.8" height="40.6" rx="4" fill="#fffdf2" stroke="#333" stroke-width="2"/>
+<text x="2763.2" y="306.8" font-size="14" font-weight="bold" fill="#111">CAM: LOGITECH BRIO (USB)</text>
+<text x="2763.2" y="320.8" font-size="12" fill="#555">กล้อง Brio · บน Pan-Tilt</text>
+<line x1="2763.2" y1="345.1" x2="2732.7" y2="345.1" stroke="#787878" stroke-width="3"/>
+<circle cx="2763.2" cy="345.1" r="3" fill="#787878"/>
+<text x="2767.2" y="349.1" font-size="12" fill="#222">USB</text>
+<text x="2729.7" y="349.1" font-size="12.5" font-weight="bold" fill="#787878" text-anchor="end">USB_BRIO</text>
+<rect x="2763.2" y="406.1" width="101.6" height="81.3" rx="4" fill="#fffdf2" stroke="#333" stroke-width="2"/>
+<text x="2763.2" y="388.1" font-size="14" font-weight="bold" fill="#111">SV1: SERVO PAN MG996R</text>
+<text x="2763.2" y="402.1" font-size="12" fill="#555">เซอร์โว Pan · Pan-Tilt</text>
+<line x1="2763.2" y1="426.4" x2="2732.7" y2="426.4" stroke="#28a03c" stroke-width="3"/>
+<circle cx="2763.2" cy="426.4" r="3" fill="#28a03c"/>
+<text x="2767.2" y="430.4" font-size="12" fill="#222">S orange</text>
+<text x="2729.7" y="430.4" font-size="12.5" font-weight="bold" fill="#28a03c" text-anchor="end">SERVO_PAN</text>
+<line x1="2763.2" y1="446.7" x2="2732.7" y2="446.7" stroke="#ff7800" stroke-width="3"/>
+<circle cx="2763.2" cy="446.7" r="3" fill="#ff7800"/>
+<text x="2767.2" y="450.7" font-size="12" fill="#222">V+ red</text>
+<text x="2729.7" y="450.7" font-size="12.5" font-weight="bold" fill="#ff7800" text-anchor="end">5V_SERVO</text>
+<line x1="2763.2" y1="467.0" x2="2732.7" y2="467.0" stroke="#222222" stroke-width="3"/>
+<circle cx="2763.2" cy="467.0" r="3" fill="#222222"/>
+<text x="2767.2" y="471.0" font-size="12" fill="#222">GND brown</text>
+<text x="2729.7" y="471.0" font-size="12.5" font-weight="bold" fill="#222222" text-anchor="end">GND</text>
+<rect x="2763.2" y="528.0" width="101.6" height="81.3" rx="4" fill="#fffdf2" stroke="#333" stroke-width="2"/>
+<text x="2763.2" y="510.0" font-size="14" font-weight="bold" fill="#111">SV2: SERVO TILT MG996R</text>
+<text x="2763.2" y="524.0" font-size="12" fill="#555">เซอร์โว Tilt · Pan-Tilt</text>
+<line x1="2763.2" y1="548.3" x2="2732.7" y2="548.3" stroke="#28a03c" stroke-width="3"/>
+<circle cx="2763.2" cy="548.3" r="3" fill="#28a03c"/>
+<text x="2767.2" y="552.3" font-size="12" fill="#222">S orange</text>
+<text x="2729.7" y="552.3" font-size="12.5" font-weight="bold" fill="#28a03c" text-anchor="end">SERVO_TILT</text>
+<line x1="2763.2" y1="568.6" x2="2732.7" y2="568.6" stroke="#ff7800" stroke-width="3"/>
+<circle cx="2763.2" cy="568.6" r="3" fill="#ff7800"/>
+<text x="2767.2" y="572.6" font-size="12" fill="#222">V+ red</text>
+<text x="2729.7" y="572.6" font-size="12.5" font-weight="bold" fill="#ff7800" text-anchor="end">5V_SERVO</text>
+<line x1="2763.2" y1="589.0" x2="2732.7" y2="589.0" stroke="#222222" stroke-width="3"/>
+<circle cx="2763.2" cy="589.0" r="3" fill="#222222"/>
+<text x="2767.2" y="593.0" font-size="12" fill="#222">GND brown</text>
+<text x="2729.7" y="593.0" font-size="12.5" font-weight="bold" fill="#222222" text-anchor="end">GND</text>
+<rect x="2763.2" y="649.9" width="71.1" height="40.6" rx="4" fill="#fffdf2" stroke="#333" stroke-width="2"/>
+<text x="2763.2" y="631.9" font-size="14" font-weight="bold" fill="#111">R7: R7 150</text>
+<text x="2763.2" y="645.9" font-size="12" fill="#555">ตัวต้านทาน 150 Ω (เขียว) · ที่ขา LED</text>
+<line x1="2763.2" y1="670.2" x2="2732.7" y2="670.2" stroke="#28a03c" stroke-width="3"/>
+<circle cx="2763.2" cy="670.2" r="3" fill="#28a03c"/>
+<text x="2767.2" y="674.2" font-size="12" fill="#222">1</text>
+<text x="2729.7" y="674.2" font-size="12.5" font-weight="bold" fill="#28a03c" text-anchor="end">LED_G_DRV</text>
+<line x1="2834.3" y1="670.2" x2="2864.8" y2="670.2" stroke="#28a03c" stroke-width="3"/>
+<circle cx="2834.3" cy="670.2" r="3" fill="#28a03c"/>
+<text x="2830.3" y="674.2" font-size="12" fill="#222" text-anchor="end">2</text>
+<text x="2867.8" y="674.2" font-size="12.5" font-weight="bold" fill="#28a03c">LED_G</text>
+<rect x="2763.2" y="731.2" width="71.1" height="40.6" rx="4" fill="#fffdf2" stroke="#333" stroke-width="2"/>
+<text x="2763.2" y="713.2" font-size="14" font-weight="bold" fill="#111">R8: R8 150</text>
+<text x="2763.2" y="727.2" font-size="12" fill="#555">ตัวต้านทาน 150 Ω (แดง) · ที่ขา LED</text>
+<line x1="2763.2" y1="751.5" x2="2732.7" y2="751.5" stroke="#28a03c" stroke-width="3"/>
+<circle cx="2763.2" cy="751.5" r="3" fill="#28a03c"/>
+<text x="2767.2" y="755.5" font-size="12" fill="#222">1</text>
+<text x="2729.7" y="755.5" font-size="12.5" font-weight="bold" fill="#28a03c" text-anchor="end">LED_R_DRV</text>
+<line x1="2834.3" y1="751.5" x2="2864.8" y2="751.5" stroke="#28a03c" stroke-width="3"/>
+<circle cx="2834.3" cy="751.5" r="3" fill="#28a03c"/>
+<text x="2830.3" y="755.5" font-size="12" fill="#222" text-anchor="end">2</text>
+<text x="2867.8" y="755.5" font-size="12.5" font-weight="bold" fill="#28a03c">LED_R</text>
+<rect x="2763.2" y="812.5" width="162.6" height="81.3" rx="4" fill="#fffdf2" stroke="#333" stroke-width="2"/>
+<text x="2763.2" y="794.5" font-size="14" font-weight="bold" fill="#111">LED1: STATUS LED red/green (common K)</text>
+<text x="2763.2" y="808.5" font-size="12" fill="#555">ไฟสถานะ 2 สี ขาร่วมแคโทด · หลังคาฝาท้าย ข้าง E-stop</text>
+<line x1="2763.2" y1="832.8" x2="2732.7" y2="832.8" stroke="#28a03c" stroke-width="3"/>
+<circle cx="2763.2" cy="832.8" r="3" fill="#28a03c"/>
+<text x="2767.2" y="836.8" font-size="12" fill="#222">G</text>
+<text x="2729.7" y="836.8" font-size="12.5" font-weight="bold" fill="#28a03c" text-anchor="end">LED_G</text>
+<line x1="2763.2" y1="853.1" x2="2732.7" y2="853.1" stroke="#28a03c" stroke-width="3"/>
+<circle cx="2763.2" cy="853.1" r="3" fill="#28a03c"/>
+<text x="2767.2" y="857.1" font-size="12" fill="#222">R</text>
+<text x="2729.7" y="857.1" font-size="12.5" font-weight="bold" fill="#28a03c" text-anchor="end">LED_R</text>
+<line x1="2763.2" y1="873.4" x2="2732.7" y2="873.4" stroke="#222222" stroke-width="3"/>
+<circle cx="2763.2" cy="873.4" r="3" fill="#222222"/>
+<text x="2767.2" y="877.4" font-size="12" fill="#222">K</text>
+<text x="2729.7" y="877.4" font-size="12.5" font-weight="bold" fill="#222222" text-anchor="end">GND</text>
+<rect x="20.0" y="925.4" width="18" height="10" fill="#d81e1e"/>
+<text x="44.0" y="934.4" font-size="13" fill="#222">ไฟแบต 11.1 V</text>
+<rect x="170.0" y="925.4" width="18" height="10" fill="#222222"/>
+<text x="194.0" y="934.4" font-size="13" fill="#222">กราวด์</text>
+<rect x="320.0" y="925.4" width="18" height="10" fill="#c9a200"/>
+<text x="344.0" y="934.4" font-size="13" fill="#222">ไฟ/สายมอเตอร์</text>
+<rect x="470.0" y="925.4" width="18" height="10" fill="#ff7800"/>
+<text x="494.0" y="934.4" font-size="13" fill="#222">ไฟ 5 V / 3.3 V</text>
+<rect x="620.0" y="925.4" width="18" height="10" fill="#28a03c"/>
+<text x="644.0" y="934.4" font-size="13" fill="#222">สัญญาณควบคุม</text>
+<rect x="770.0" y="925.4" width="18" height="10" fill="#1e6ee6"/>
+<text x="794.0" y="934.4" font-size="13" fill="#222">เซนเซอร์</text>
+<rect x="920.0" y="925.4" width="18" height="10" fill="#787878"/>
+<text x="944.0" y="934.4" font-size="13" fill="#222">USB</text>
+</svg>

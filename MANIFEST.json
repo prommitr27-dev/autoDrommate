@@ -152,6 +152,550 @@
     "sha256": "5A567D2B9BA76BAA317066871177D31234B5EF6DD1B173136971AB8C162E3AF0"
   },
   {
+    "path": "cad/bridge/results/130_mesh_dump_for_wiring.log",
+    "sha256": "1E478EB23EC9412CDD55AFA11D4FC572FE7B2219914E55BD65350AA06BA2BC4B"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0000.bin",
+    "sha256": "73358EF4BDC2A6C1A38A337650377582383D52F2E9E81CF0D2161B9C9032EBAC"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0001.bin",
+    "sha256": "C0770D4FF6D6FD7EE94C3DCE70300BD71ECA506CDA1897525D8D3A5DB1627CD1"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0002.bin",
+    "sha256": "AB4C98B96DE014CACD0C772000E1DFF4B22CBC5B147003BA91096CE87783624E"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0003.bin",
+    "sha256": "29D23B646D85F6549E105C237BB980635301886F0FE27B863168BD0FB70702AF"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0004.bin",
+    "sha256": "4009134A047A9615F8FE65F8091C2B7F74EF79A824CA8A3452C076813280BF22"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0005.bin",
+    "sha256": "BB48DF96187B6C7B898B5BEC75A419D8BC586741969CFA8DEC12C243E599552E"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0006.bin",
+    "sha256": "5CBAEB7F73B5A4AE5DCB83AF19639A0CFA784DA6A64BFD98C6628B95451E7FC4"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0007.bin",
+    "sha256": "1025C06C8595220AB798CE584FFD1D0B0D7F65D119BBCB5EBCAB84AD261E5BB6"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0008.bin",
+    "sha256": "FBB63C62518D9DED34F4EB7EB19447FD884B8C37B2215AB46125F6710A346D3D"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0009.bin",
+    "sha256": "4D54BF4341E6D7E8991269C01129EDCD7E7A3446CF55C4D6D5228D8CC357680C"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0010.bin",
+    "sha256": "C69EAB855CAC557965FFCC82BCC0FC8AA7FF350D38CED95D148C770B2BB27C98"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0011.bin",
+    "sha256": "5C000474C90221D5BAD193CDE83A00A4DDA48E08EF41CACE166F80A9EADD5DA6"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0012.bin",
+    "sha256": "0CCB8063A67394FD3603CC87C1906A04DD60D772B6FB830F2B32F3251BCBE251"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0013.bin",
+    "sha256": "14081EF6A52E913C8A64FCE81876F017BC15C9DD148CBFB59D7123D04BC454C0"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0014.bin",
+    "sha256": "5F984ED7FA1C6429FC499A86F417F41347C344BA824EF64921E01DC62F382BA4"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0015.bin",
+    "sha256": "53220179E5FBA3F031D99FA397ABA6C0AC17CF483EB6C5666E382FC28BE00671"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0016.bin",
+    "sha256": "8893F5295CA774F872A0D214BD4BE2A026B3C9A223DBDE8EBAA01B6DC09656DA"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0017.bin",
+    "sha256": "77C3B8C04911ED5AFEA616F478FFDB80B153CC23660A28DD938EBC5374373FAE"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0018.bin",
+    "sha256": "605CCE1AE52FC097BB3477D88C167D38690A4EC359F1F2673DD0DC6855F6FAE9"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0019.bin",
+    "sha256": "751D1E7590558067649084659DC4D35BA8ECAFBF34FF66B989C0CEF19BE8436F"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0020.bin",
+    "sha256": "DC6359A18678FB1EF3051D5A896DB0AC8D487EFAA18C30842DBC5B8B56496C35"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0021.bin",
+    "sha256": "F32EC5E1471010AFB2E73CA7230243A6629184679F24EB7B25E790E1992D2CD2"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0022.bin",
+    "sha256": "14C82839FC1E09D1622A723C9A474A988F6DA4F7676AB70B8F63AFCD1B68FC13"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0023.bin",
+    "sha256": "CC96F6A19CC12448EACA4BF4F0374EC9A92575856DD638A2042647D26DDFE633"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0024.bin",
+    "sha256": "5B3AD92CE025604473F158666A70A60416D02810C88F4012911F7289DBCD2DDD"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0025.bin",
+    "sha256": "1D53525383498414ADF2322ACC4E77B80BD8D6E1E2CAEE5505821C805325739D"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0026.bin",
+    "sha256": "4B592E40CF55721C1ACB34CA3C63C45AAE291274DD3D1790C18A7CE7C2BA1628"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0027.bin",
+    "sha256": "B2600542767F5F5EFE04EFFD6973CD75AD44ACDF34BBB6737A40C25D6ADADA93"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0028.bin",
+    "sha256": "59BBC2A3D81437E089CFD2C024FD33341FB27BAE80A463583E0065D92D3BF71A"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0029.bin",
+    "sha256": "96FA5C5F13AED223E2F52ECC700CB3534D23AA7895B7741EA21427E155BF1167"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0030.bin",
+    "sha256": "A1AE9D818FCFE96C8667A06BE60E9A95132AD66989599C085AB7E9F6F9A0F9B7"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0031.bin",
+    "sha256": "0D27A8CA5192EC20B5A90C499749AB8D7AE94CCF8B86C13DA6EEA57FD4C24952"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0032.bin",
+    "sha256": "11ACF16F8BA45AD832C8BEE52504E17EF4121473078FECFA01AEA0E4C5D3C053"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0033.bin",
+    "sha256": "9C2EFA2B037877C3B004200CDC548E240E7EECB9863EBB0195C9DC5696BB2CA1"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0034.bin",
+    "sha256": "81D8F895AC736D093F21D518E912ADDB1D31E7877B68439B632D256CE4DBA2F9"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0035.bin",
+    "sha256": "499985B539E81E4DF04A8C3CADC7167E7C099B6BF4849AD7EF6FF18339023A6E"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0036.bin",
+    "sha256": "6CB7A7FE0EF2FB07BEA7A832592F24C28604847F54806190E2BE649F5EEE3676"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0037.bin",
+    "sha256": "F57FD12D25BEAB026281591A100B2D2D762CDFB7BD8598CF7BA5D7231D855D93"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0038.bin",
+    "sha256": "238904E6A10DE11EED04A39E0D7BA4128F7EF9229E147483596AE2B0CAA4CB9D"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0039.bin",
+    "sha256": "46CE8B6FF3717DFC3C9F67646B44E704BE50B741D115B5316D8E98F1128637A2"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0040.bin",
+    "sha256": "C4AC802B9F152250B68039196F5FFD0C9C6424097414E955BD54806AF0D1DD9B"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0041.bin",
+    "sha256": "35B8A5550F03808726E39FFA85665971E7E4C534BE571F625B36DEAA57B66066"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0042.bin",
+    "sha256": "A4B68527443D2F56FAEB12B6D7540648BC8767454BB9895AED1D6F836B7FB00D"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0043.bin",
+    "sha256": "31481CC5DAC11AA2FFFCE44C25CD8A0E39FE9B766C9EB3E9F672E5213355CDB8"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0044.bin",
+    "sha256": "18B6577F3A5CDCF8D8925D2812CB56D204127EE808810C022095DDAE5AC4DE8C"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0045.bin",
+    "sha256": "2DBE688B0DE1FA9C7A728CDC72A4D7A9661E82724D241C2F24781AA12E7359D0"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0046.bin",
+    "sha256": "213890A8B84170A9F055E4DC2A435B886869C909CF728F46B88D4263ABA846B0"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0047.bin",
+    "sha256": "691B8D9A492F0A6062EAB7AA36641B3EDEF709A1CDBF77FDDC2C891A693DCEF2"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0048.bin",
+    "sha256": "98330209BA4792C99832960971FD21D16231F3F9AFA146295D9A7756272298AD"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0049.bin",
+    "sha256": "67F73C8DA231578E01A499D15ADB3378F04C7C255AC55CB00930D737F573EB62"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0050.bin",
+    "sha256": "16021520F2638BABE5B9F4F75D24B207E1DA7C9991040B8E19079C30208D36E1"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0051.bin",
+    "sha256": "AC2D1BD8219A778D6E2C50C8AFBF5F8A8C9B97EEF57F89B5269DFE55E9B5E0BA"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0052.bin",
+    "sha256": "3CE6733E7FA51E866B3C480443FEC2FFE86EDE6EF1104BBC2C71254F3F9FDC1D"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0053.bin",
+    "sha256": "771E3F0F589D9C2D55F375CB0EA9303248A682A5D733E7958E6B531E54535E17"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0054.bin",
+    "sha256": "4DA53FF0A41DFD690C88CC5ED378C51260F1003AB79A85E8F9DA3E65173F3BF2"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0055.bin",
+    "sha256": "AEA5ED7860F834FDE8A383A9734D99B53650E9034064EA581DAE1D74C79ADCD8"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0056.bin",
+    "sha256": "329BA11C4A4A43EA65ECECC3BFC0F29EA73CD51F34EBAB44AD75002041357687"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0057.bin",
+    "sha256": "0117BAD86EEC97E9518B096B203CFA585CD3B92C0D8013B076E1B7E2BD59A52C"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0058.bin",
+    "sha256": "B3E90A1A7ABA30CF9A63CE2E077DCF2FDDA5ED6F06DEE379CFFC9CB7C5224B95"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0059.bin",
+    "sha256": "69D5BAF8D8477557DB94DA37807E52B44201E671A6927EE582DB95904E0FFA78"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0060.bin",
+    "sha256": "BE531E0A43BD47F4BA9973D0CF78163F8BBF395D9E52BA1CC46C5845B46EBA04"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0061.bin",
+    "sha256": "B5D574592D8BD6EEE3A9DD90DD7F46F3F6148EFDAEE9333E9875D0ECE6A920A0"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0062.bin",
+    "sha256": "87DE9F14749ECBB097A843364B1D559A6E2AF8BCE5E7AD242157659E1452F91F"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0063.bin",
+    "sha256": "BD8C63AD06B5985E301FB3AAB082C06A961BA59672F83ABB2752028DC28F2361"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0064.bin",
+    "sha256": "7CC2459C3E567443ECC74E01994BA2E165FAAE93CC23C3F2C867D3AC6644503D"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0065.bin",
+    "sha256": "DFA4511DD317BC5039A4A9D4D11BDD386A1C2B8CEFD9B1DBA30A605BF08A9798"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0066.bin",
+    "sha256": "F2E6B6D4AB3110BDAE995834827D2934030CD3A73BB53FF358045B8D0AF7D8AC"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0067.bin",
+    "sha256": "6CEED4702CE4FF45A5444C7396F88F970C64C1909C36715802368256BAEFE760"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0068.bin",
+    "sha256": "2D438E5E800D8A33C7101D5EA3E2E8825D4A454EDD6641A4A70F752D1A4206D1"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0069.bin",
+    "sha256": "B4ED569C65B4DF2EA4049F514CB8977F6BB9C3FCD09B8B5B95619834F1A06D48"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0070.bin",
+    "sha256": "845F3E7D93A62D83E78C3B8CEBCE9274AB7927D33A22C28993FA1BED3684ACB8"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0071.bin",
+    "sha256": "F4BC4D00F40DD27E3C37CF430814A78CC7BC8B2E27C8577F2DDE6A3028C0DB58"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0072.bin",
+    "sha256": "F7871A7165D947EAEA188022FD79C7CAB7667EC86DA38B3BD8016F641944544B"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0073.bin",
+    "sha256": "3155A2F04AC7611356F6474B4594FB0610F1BE56CB1C7AE4F338F0E398C853E4"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0074.bin",
+    "sha256": "34BD09D258ED5FBDEB21A7AFA4351C7299C855EDC007CC4265001E92A8515755"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0075.bin",
+    "sha256": "426FB27B80323C82C943492B32AB23DBC7380FB1C03A8464D387E7127476D0EE"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0076.bin",
+    "sha256": "66B0F1D9945C04A0B51F03D2E807F402E93BC1F269063E404E17FE29A6B773B2"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0077.bin",
+    "sha256": "FC4612581814759C7CFB26AAE316BF2195A1C7E6867B311200E080B9B2588A63"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0078.bin",
+    "sha256": "99E8ADD5BD8F646DA7B1526192EE94905721112A79D3C8EF117C408860734BB9"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0079.bin",
+    "sha256": "9FBE8EDF9BDCBC9A7D167069823CCDF72CF01654E534C8AF0867D24991CFF3F1"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0080.bin",
+    "sha256": "8BDFC30EDDF0FDA8A750EC5E178C1ADE05102A56052E38133C22CA29DAE56166"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0081.bin",
+    "sha256": "3302C9AD33D965B2383F78358E206F6C2E8433C2C7B94EDDBCB390015D577D99"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0082.bin",
+    "sha256": "1FC4E00AE433B9C212411030AB7A319262ECFBE885659D80AF0083A5AD0EAAFC"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0083.bin",
+    "sha256": "F369D2C709F03A39C90CDF068A7CE3C5355C4C7CF48E3A1BA7E703F58BDEB103"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0084.bin",
+    "sha256": "B07B3FACC09F0F33EF670675593F3CEB3256FFE252E9025F0C0ECD5ADD6E7A45"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0085.bin",
+    "sha256": "59EBE476ADAF136E95869D1C787CDFC90826493B360C3A6C5E3359A251DADBC5"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0086.bin",
+    "sha256": "20273BB4FFBB84CC28B2A8C50A40CD0AD5EADE7A1D061B2DFE0F4972DD16E890"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0087.bin",
+    "sha256": "902D5D304014CE253951EF53C60995FF43B184799743B9521EB5999F3B829C67"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0088.bin",
+    "sha256": "EC2E276B925526D79BBCD079D339A1E926C86485EF28F7CC4FD7C5F85EB97CD5"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0089.bin",
+    "sha256": "B72371E454B888A56D44F01F2A3BFACC97197F8B6370EE307E4FB67C5FC74B2F"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0090.bin",
+    "sha256": "2A744641B409CCAE09175403C01EF5C72A69776E3C5B38B8B4604E96014B3514"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0091.bin",
+    "sha256": "92D61F471B062FC8D56D0A35C96E6F754DA617F0DC0B4BD26AD6727AEF9DE736"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0092.bin",
+    "sha256": "D61256C724540C4410F63FFFA08AAC9C42837B96E9F6A1DC6B5C2273DF44E8B0"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0093.bin",
+    "sha256": "0396E8F1DCBCECBB93C47083913551B4C26ACCE5EFA4D34800BA5A070E8697A2"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0094.bin",
+    "sha256": "3DF777EB1A56DF19F77F2173E877E3C3DA0F02EE4B7EA94AA2BA09EB3915395E"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0095.bin",
+    "sha256": "F34ED295F95BE56D48235B0A6B6B60BE8625E221241B782A6252A66764E75B0C"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0096.bin",
+    "sha256": "D27E739F8AF879B888B980A9D73EA7925CE02754A403248115D2B8DBCBAF980D"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0097.bin",
+    "sha256": "1C9181E93AC2D3CADFC30160DF7BDF22D77053A5C9D05ACB29193AD9127AE679"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0098.bin",
+    "sha256": "A4DFE699745DE5BE4C26433E4D2280FE12BA4E350BE00AC364EE64FD22639451"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0099.bin",
+    "sha256": "CF0B1908D379CC9ED1B1B3BBB3D59EB3A40B24B6FF4C2DB520FA68524F0D1BF8"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0100.bin",
+    "sha256": "E1C37FA53C3892515031FD2603F30DA05FA0E45A6F27A809C5F4A00EA0718E3B"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0101.bin",
+    "sha256": "7F35A3726C26A523E25DC3E438394D486EBC059AC6231B9B3002664B7806A1D7"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0102.bin",
+    "sha256": "177D3BF1D723458EBBC7498D921AE3700ED3A8BF19A5A784ADF16073A4913CF5"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0103.bin",
+    "sha256": "1EB96EF8BAA7849C5470D516953F2FCB6300C1E76CD45AF432E61FF475F9CE1B"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0104.bin",
+    "sha256": "2F40511A7559BA06D9219F20BF0DE40DF753DC1DF950C26CEBAAFCEF35FB43F4"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0105.bin",
+    "sha256": "78FBF84D282899C27642647B169D12BB5C3C3CDC347184ECEC74E3090A4A2D7B"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0106.bin",
+    "sha256": "07114C947875D76335FC13D2C05FC5CEC21E82CC7C266C8F0C766F3E0A8CA3A2"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0107.bin",
+    "sha256": "B0C16EEF1010945BF1ED367324C4E3FA936681CDC2D82E8B6342C2C555178E84"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0108.bin",
+    "sha256": "AE90EDDEA82427FD27DC9714A939D602815FF5EFCC176F3F60CD381D9EB6041C"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0109.bin",
+    "sha256": "C4482567C9E048F56341A6F6F3A22B725564F21BC868D6672F43973BE7DBCCC8"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0110.bin",
+    "sha256": "07100B144DC09C9FFF8B7A2309D7102102515A7632C1DE0AF6C563ADF295B7EE"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0111.bin",
+    "sha256": "54DE49E3266AF1761E8A8870FEACCECEAE687E6A0C1793F9C3BF386BFE90B33C"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0112.bin",
+    "sha256": "5E8DC55B165A3014F93B99F5342A8DD0F946E8A71AB5DAB0C5754F05A358224F"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0113.bin",
+    "sha256": "074676372EC8BA1CF0CEA52643EEA5A16C7F443343094E9FD09113594C6E9D6D"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0114.bin",
+    "sha256": "68DA580D98859CCC22D0288CBB5BF433359F23E8240F249A3E45DAC570CC8B44"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0115.bin",
+    "sha256": "19E307D8D115CC51E6D08CF87BE2BFA57EAB754895B62613A3E104280CF0505C"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0116.bin",
+    "sha256": "1A8EDB9DE43DDF23991ECFBE9D03411DF687BC4DA509166A67A7FECFC7C062A7"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0117.bin",
+    "sha256": "559D282CBE8F759D9FE94F7EF99D61172113DA9F0EA7933D7AB3272FE5EC854A"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0118.bin",
+    "sha256": "C9C3C669948C451D2A98C088E4A98A090292D183D5D1726A5FD05A7F034960AB"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0119.bin",
+    "sha256": "763C418C170D01A9E7F08CAF4C07BFE36D8952182AD58FD1474461012357FDEF"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0120.bin",
+    "sha256": "953CA60A9CB1191AEBE313EF5029175724DF7A47878457C1FB9F42FA7768B33D"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0121.bin",
+    "sha256": "AFDD7DB6AD9D64C02AC8F764A58270F6D66D9C1579360FAA3C2C78B351829738"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0122.bin",
+    "sha256": "CA8ED83E0ED76BCC400B6E3CE7DC1D6D4E1FCF0B9FEB30040BF27980E67D32A6"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0123.bin",
+    "sha256": "8498656C6E24202413716B7F71CAD0B7AE995BDD4B0507B85B0C89B3F659D489"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0124.bin",
+    "sha256": "5C71BC4BD5E11C9D24971C3E5720E08EB9BEDBE7E1B82D0F3E56A8169738203A"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0125.bin",
+    "sha256": "C9FB5FB8467233460349AB4493E256CEB1FC5CD543BCA053CA586DC602B7C1FD"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0126.bin",
+    "sha256": "FFC69874760090211D2BB04037980EA062ADF5FFE2E8D4D2BA9B89000E71547E"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0127.bin",
+    "sha256": "E77762E746558082BA371C6FDBD8D0EAFBBC9987A319436866B2E43CE105E6F0"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0128.bin",
+    "sha256": "DF87880A2D485507CBE9C5883027F0742F464339636DDC03D207DBCA57595626"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0129.bin",
+    "sha256": "919013263B4224F4417159F35A7F1AD257B380A1CBC1C66E2DA6921A8B7A31E2"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0130.bin",
+    "sha256": "688B3546D197A568783005A3490899F0F5EDD163D77B78E619179335F53228E5"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0131.bin",
+    "sha256": "5E8D33E6BD1C1B13BF7A337628A9A12A9985B3FF42E0BE6CE28684D5B026F10A"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0132.bin",
+    "sha256": "FAB8AC3E0CCE611AD0A392E2871FDF7AEFDC313E6F469148BAF847121B185179"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/0133.bin",
+    "sha256": "13F48E3E28CD9029E37A40D45887AED2B91DB534A0EB97730750336DCFCF3400"
+  },
+  {
+    "path": "cad/bridge/results/130_meshes/index.txt",
+    "sha256": "4A06A5164E3277DC7CAEF2824F5892E3EE9D518E4BCFA950E29D592C0021244C"
+  },
+  {
     "path": "cad/fusion_addins/ClaudeBridge/ClaudeBridge.manifest",
     "sha256": "B721066D89FE774DC1182892C0AD6DAE4FD7310233756281A78B7B84EE541B26"
   },
@@ -472,12 +1016,20 @@
     "sha256": "50477D9F38561148A2327C371DCC36BF91128D879852D727ACC6B4FB8ECE6335"
   },
   {
+    "path": "cad/wiring/autoDrommate_schematic_v1.scr",
+    "sha256": "863D68006C6C993A7D81BE3CA12466AE22BBF4FAC2BD9E4797DDDB0BEF6AC699"
+  },
+  {
     "path": "cad/wiring/make_guide.py",
-    "sha256": "A8AA7202898AAF49D367001F14926E89CD40DBD21C3B341C0D781C920947C9D4"
+    "sha256": "EAF942E6FDC335CF2019CCDE48F3119CCB88247390FEBA61C7058D46F2A26776"
   },
   {
     "path": "cad/wiring/make_job.py",
     "sha256": "6972BE02248FA927D5EE4C265AE201B597A07F20D1AFD52925055147925C8A00"
+  },
+  {
+    "path": "cad/wiring/schematic_v1.py",
+    "sha256": "719D6B81C0B1A619F52BA484CA2D98806008E2E202A5614C1718B75132B407BA"
   },
   {
     "path": "cad/wiring/wiring_v1.py",
@@ -637,7 +1189,7 @@
   },
   {
     "path": "engineering_project/22_WIRING_GUIDE.md",
-    "sha256": "D6B5E7FA81CF60A8A6EF522D1133DDFDD12BD216DC9D9296B9EDC64AEE7C0CFF"
+    "sha256": "F796B4518456B1C6055DCDF5C4C57202CF25976E71FC043D2E9E9AF495F690FF"
   },
   {
     "path": "engineering_project/NEXT_STEPS.md",
@@ -921,7 +1473,7 @@
   },
   {
     "path": "engineering_project/tools/check_wiring.py",
-    "sha256": "8735194F3EF066E1719B5A44EFD17AB61820886500CD2C973E85706B8B3DC048"
+    "sha256": "ABED5CE114A59B686593DF874F07F4283CD794512BECF3E6010F0863DE8628B4"
   },
   {
     "path": "engineering_project/tools/draw_esp32_pinout.py",
@@ -1014,6 +1566,22 @@
   {
     "path": "engineering_project/wiring/power_v2.svg",
     "sha256": "02D1A1BCE75CB7F8BC68A9375BB94EB5A55C425D9FC805A7BC94FAEBA4EC5A97"
+  },
+  {
+    "path": "engineering_project/wiring/schematic_v1.pdf",
+    "sha256": "B036AA56168B0A312350E0816EBE17FB56506E4EB421D68289705E37A4BA3F4E"
+  },
+  {
+    "path": "engineering_project/wiring/schematic_v1.png",
+    "sha256": "F58888680F14B7C0E60067A06DAA04F051BAB6364B66B7E94EAF5FA4745AB8EE"
+  },
+  {
+    "path": "engineering_project/wiring/schematic_v1.svg",
+    "sha256": "EEBED0894C05CF122623C131F9B8151C163B266C0E613A10CC99C544007F6F06"
+  },
+  {
+    "path": "engineering_project/wiring/schematic_v1_netlist.json",
+    "sha256": "F89848CC1960679D491938E2270BED176A9C5162AD0C95675B04D331B74C6830"
   },
   {
     "path": "engineering_project/wiring/signal_v2.png",
