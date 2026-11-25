@@ -712,6 +712,26 @@
     "sha256": "5916AF6C720A5E3AC65ABC134CEADFB516AD6756262069709E968605744A28D6"
   },
   {
+    "path": "cad/bridge/results/132_show_all_bodies.log",
+    "sha256": "9938947E47B578BFE458FC27EC5DE4AB78E12A24899CFC6C537836DE69812EC4"
+  },
+  {
+    "path": "cad/bridge/results/132_show_all_bodies.png",
+    "sha256": "714D3F3F3230EDE25AB5E88985F696B773A03BCDE8C0CF93060FE6C55561DFEE"
+  },
+  {
+    "path": "cad/bridge/results/132_show_all_bodies_front.png",
+    "sha256": "714D3F3F3230EDE25AB5E88985F696B773A03BCDE8C0CF93060FE6C55561DFEE"
+  },
+  {
+    "path": "cad/bridge/results/132_show_all_bodies_iso_tl.png",
+    "sha256": "866CD9B2CF163CCABE8ED91C365968CE62E083FDB08CA1C2662834E5A8012893"
+  },
+  {
+    "path": "cad/bridge/results/132_show_all_bodies_iso_tr.png",
+    "sha256": "D5ADD3CBE38059F6A49002F71F62DF5C539AFC836658FEFFE8B4D0555803D05C"
+  },
+  {
     "path": "cad/fusion_addins/ClaudeBridge/ClaudeBridge.manifest",
     "sha256": "B721066D89FE774DC1182892C0AD6DAE4FD7310233756281A78B7B84EE541B26"
   },
@@ -1221,7 +1241,7 @@
   },
   {
     "path": "engineering_project/SHOPPING_LIST.md",
-    "sha256": "618F29588FB1A6AC664C7872E5801A9DB81A765E04DD7B7D7503C7410B616A8A"
+    "sha256": "5938E1BEF2C1E029FA715B5EEC71CCB75086AC10985F92392EE6BAE33D8F41D7"
   },
   {
     "path": "engineering_project/WORKLOG.md",
@@ -1446,6 +1466,10 @@
   {
     "path": "engineering_project/source/parts_2026-11-25/new_parts.png",
     "sha256": "A75C64E92DB3187676B582E74DA6F84045019D9172EC3625F9C27083769BB42A"
+  },
+  {
+    "path": "engineering_project/source/photos/parts_on_hand_2026-11-25.jpeg",
+    "sha256": "C3C25530AC0949D8A8EE92E0F29A20BA3A214B4120B38B47BEFADE4C93762A1F"
   },
   {
     "path": "engineering_project/source/start_area_from_Joo.png",
