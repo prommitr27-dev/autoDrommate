@@ -2,6 +2,10 @@
 
 Reply to Joo in Thai. Full working rules: skill `autodrommate-system` (.claude/skills/).
 
+## Folder ownership (see AGENTS.md)
+- Claude works for Joo: edit `engineering_project/`, `cad/`, `docs/`, `course_deliverables/`, `assets/`, `reference/`, `.claude/`, root files.
+- `firmware/` belongs to Sea and `pi/` to Gun: do not edit them unless that person (or Joo) asks in so many words; put suggestions in their `REQUESTS.md` only when asked.
+
 ## Keep docs current (Joo 2026-11-26 — old facts were left behind before)
 1. Current values live in `engineering_project/FACTS.md`. When any fact changes (part, size, count, pin, decision):
    - update FACTS.md and the owner doc first;

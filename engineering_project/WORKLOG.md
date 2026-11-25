@@ -115,3 +115,6 @@
 ## 2026-11-26 — Joo รับข้อเสนอ safety G1–G6
 - doc 20 §1/§2/§4/§8: watchdog ESP32 0.5 s, Pi ตัด EN เมื่อ ESP32 เงียบ > 300 ms, FAULT ไม่ฟื้นเอง, t_ms ในเฟรม, config ไฟล์เดียว, log CSV
 - Gantt 8.1 (state machine) 50 %, notebook Week 1 เพิ่มบันทึก 26 NOV
+
+## 2026-11-26 — แยกโฟลเดอร์ Sea / Gun
+- เพิ่ม AGENTS.md (กฎสำหรับ AI ทุกตัว), firmware/ (Sea), pi/ (Gun) พร้อม AGENTS.md + README; CLAUDE.md ระบุว่า Claude ไม่แก้ 2 โฟลเดอร์นี้; ให้ทำงานบน branch sea/* gun/* แล้วเปิด PR
