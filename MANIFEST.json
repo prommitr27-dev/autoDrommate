@@ -500,6 +500,10 @@
     "sha256": "526F40F27BD0BFE3B05DF90E322D19F51200FD1374055A80FD101228D076D08D"
   },
   {
+    "path": "engineering_project/16_FIELD_PHOTOS_2026-11-25.md",
+    "sha256": "C69BC4A9311BA6F5B50811D9BD3A9DC600B3966415AF2F6E116BAC382B771B93"
+  },
+  {
     "path": "engineering_project/NEXT_STEPS.md",
     "sha256": "34722D7109B284DEED1CDE1BCBB8AEF7880611609049A32F221ABDD6DDF48D9E"
   },
@@ -598,6 +602,30 @@
   {
     "path": "engineering_project/source/Mission_Specs_271391.pdf",
     "sha256": "7D0227C385DB036EA861BB82BA8346611DB0DB3EC3812BE535A25B2CFFC932AB"
+  },
+  {
+    "path": "engineering_project/source/field_2026-11-25/field_1.jpg",
+    "sha256": "521D3F1881850422765937CB3D8DBD45047DB3ADF9F682CF49E01E3C36A65E4B"
+  },
+  {
+    "path": "engineering_project/source/field_2026-11-25/field_2.jpg",
+    "sha256": "705A272646826231DA4BB642C3D86BDF71DC0B08A478789D046304DD29767916"
+  },
+  {
+    "path": "engineering_project/source/field_2026-11-25/field_3.jpg",
+    "sha256": "97E324070F7F1C92FC281C023A51FD152AA1B0BE70A127CA5A141F16E3E80795"
+  },
+  {
+    "path": "engineering_project/source/field_2026-11-25/field_4.jpg",
+    "sha256": "BEAE3A642CD8C36704DEED2430163BE2AF22A3E30742183A83301D4D0910389F"
+  },
+  {
+    "path": "engineering_project/source/field_2026-11-25/field_5.jpg",
+    "sha256": "4A680B25E0B7E764F07A48AC48475F4AB0E5DA7CB2614792F94C0FA5BDBA54CD"
+  },
+  {
+    "path": "engineering_project/source/field_2026-11-25/field_6.jpg",
+    "sha256": "25406C1EF6B64496FE6AA743AE996AE40059D09B8EDE5955913F71FDC231FF8D"
   },
   {
     "path": "engineering_project/source/start_area_from_Joo.png",
