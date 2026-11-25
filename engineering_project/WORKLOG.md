@@ -96,3 +96,8 @@
 - Action: ร่าง 21_ENGINEERING_NOTEBOOK_DRAFT.md ตามโครงเล่ม DormMate (Week 0–1 เขียนแล้ว, Week 2–14 รวมสัปดาห์ตามงาน + ช่องรอผล, ภาคผนวก A คำนวณ A1–A16, ตารางทดสอบ T1–T14)
 - Found: เศษคาด ~26/30 < เป้า 27; เวลารวมประมาณ 162 s > เป้า 160 s (A12)
 - Open: ชื่อบนเอกสาร, วันส่ง, รูปแบบไฟล์ส่ง
+
+## 2026-11-25 — คัดเลือก Agent Skills
+- Action: ตรวจ 6 repo + PaddleOCR skills; ติดตั้ง gpio-config, robotics-design-patterns และสร้าง autodrommate-system, hardware-validation, meter-ocr ใน .claude/skills/ (Joo อนุมัติ, firmware = Arduino)
+- Report: 23_AGENT_SKILLS_REVIEW.md
+- Open: boundary-navigation skill เมื่อเริ่มเขียนโค้ดนำทาง
