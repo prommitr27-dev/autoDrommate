@@ -1,0 +1,39 @@
+ok=True time=0.9s at=2026-11-20 20:51:43
+รวม 121 bodies มวล 11632.7 g
+== หนักสุด 25 อันดับ (g | วัสดุ | cm3 | ความหนาแน่น g/cm3)
+  1509.6 g | Old PanTilt parts (dummy):1/Tilt group envelope 60x50x64 [assumed] | Steel | 192.30 cm3 | 7.85
+  1478.1 g | Brush D40x150 + N20 (dummy) v2:1/brush | Steel | 188.30 cm3 | 7.85
+  1136.2 g | Cover_Front v2:1/Cover_Front | Steel | 144.74 cm3 | 7.85
+  988.8 g | Cover_Rear v2:1/Cover_Rear | Steel | 125.96 cm3 | 7.85
+  572.9 g | Old PanTilt parts (dummy):1/Brio OCR 102x26.5x27 [assumed position] | Steel | 72.98 cm3 | 7.85
+  572.9 g | Cover parts (dummy) v2:1/Brio nav 102x27x26.5 | Steel | 72.98 cm3 | 7.85
+  419.9 g | Old PanTilt SERVO BASE:1/Body1 | Steel | 53.50 cm3 | 7.85
+  329.7 g | Cover parts (dummy) v2:1/E-stop body 40x30x35 [assumed] | Steel | 42.00 cm3 | 7.85
+  270.0 g | Old PanTilt parts (dummy):1/MG996R pan body 40.7x19.7x42.9 | Steel | 34.40 cm3 | 7.85
+  217.3 g | Old PanTilt SERVO FRAME:1/Body1 | Steel | 27.69 cm3 | 7.85
+  214.6 g | MDD3A (dummy 48.26x41.66x13.6):1/Body1 | Steel | 27.34 cm3 | 7.85
+  213.8 g | Debris_Tray v1:1/Debris_Tray | Steel | 27.23 cm3 | 7.85
+  182.0 g | Motor_25GA370-20.4x (1):2+Motor_25GA370-20.4x:1/Body1 | Steel | 23.19 cm3 | 7.85
+  182.0 g | Motor_25GA370-20.4x (1):1+Motor_25GA370-20.4x:1/Body1 | Steel | 23.19 cm3 | 7.85
+  177.8 g | Brush_Guard v1:1/Brush_Guard | Steel | 22.64 cm3 | 7.85
+  175.0 g | LiPo_3S_2200 (est 106x34x25):1/Body1 | mass LiPo_3S_2200 175g | 90.10 cm3 | 1.94
+  171.3 g | 65mm蓝色轮胎总装-实际外径68mm:2+ÂÖÌ¥:1/Body1 | Steel | 21.82 cm3 | 7.85
+  171.3 g | 65mm蓝色轮胎总装-实际外径68mm:1+ÂÖÌ¥:1/Body1 | Steel | 21.82 cm3 | 7.85
+  161.3 g | Floor_B (200x60) v1:1/Floor_B | PETG (autoDrommate) | 127.00 cm3 | 1.27
+  158.1 g | Floor_A (200x190) v1:1/Floor_A | PETG (autoDrommate) | 124.47 cm3 | 1.27
+  155.0 g | Face_Plate v1:1/Face_Plate | Steel | 19.75 cm3 | 7.85
+  127.4 g | Skirt_RL v1:1/Skirt_RL | Steel | 16.23 cm3 | 7.85
+  126.4 g | Skirt_RR v1:1/Skirt_RR | Steel | 16.10 cm3 | 7.85
+  125.6 g | Cover parts (dummy) v2:1/Fan 40x40x10 | Steel | 16.00 cm3 | 7.85
+  114.3 g | Deck_Front (200x120) v1:1/Deck_Front | PETG (autoDrommate) | 90.01 cm3 | 1.27
+== ตามวัสดุ
+  Steel: 105 bodies, 10791.1 g
+  PETG (autoDrommate): 4 bodies, 546.9 g
+  mass LiPo_3S_2200 175g: 1 bodies, 175.0 g
+  Brass (autoDrommate): 6 bodies, 64.6 g
+  mass Motor_Bracket 15g: 2 bodies, 30.0 g
+  mass Caster_CY-15A 25g: 3 bodies, 25.0 g
+CG (ตามวัสดุใน Fusion): x 125.7 y 95.5 z 90.7 mm
+ภาพ front_iso
+ภาพ front_iso_left
+ภาพ front_straight

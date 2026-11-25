@@ -1,0 +1,14 @@
+ok=True time=3.6s at=2026-11-23 01:11:35
+left ToF dummy components: 0  timeline 456 dirty False
+ตรวจชน 123 bodies -> 11 คู่
+  1604.1 mm3 | root / Body2 x root / Body3
+  447.1 mm3 | root / Body1 x root / Body1
+  447.1 mm3 | root / Body1 x root / Body1
+  38.5 mm3 | root / Body1 x root / Body1
+  38.3 mm3 | root / Body1 x root / Body1
+  28.3 mm3 | root / thumb screw M3x8 @x41 x root / heat-set M3 @x41
+  28.3 mm3 | root / thumb screw M3x8 @x209 x root / heat-set M3 @x209
+  16.2 mm3 | root / Floor_A x root / heat-set M3 @x209
+  16.2 mm3 | root / Floor_A x root / heat-set M3 @x41
+  0.0 mm3 | root / Body1 x root / Body1
+  0.0 mm3 | root / Body1 x root / Body1

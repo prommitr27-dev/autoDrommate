@@ -1,0 +1,47 @@
+ok=True time=45.9s at=2026-11-20 20:48:02
+==== AddStyleTrimV1
+ลบรุ่นก่อน: Face_Plate v1, Eye_L v1, Eye_R v1, Front_Grille v1, Fender_L v1, Fender_R v1, Wheel_Liner_L v1, Wheel_Liner_R v1, Fan_Cover v1, Stripe_L v1, Stripe_R v1, Trim parts (dummy) v1
+Face_Plate 19.75 cm3 (1 body)
+Eye_L 0.60 cm3 (1 body)
+Eye_R 0.60 cm3 (1 body)
+Front_Grille 13.47 cm3 (1 body)
+Fender_L 10.70 cm3 (1 body)
+Fender_R 10.70 cm3 (1 body)
+Wheel_Liner_L 5.59 cm3 (1 body)
+Wheel_Liner_R 5.59 cm3 (1 body)
+Fan_Cover 5.27 cm3 (1 body)
+Stripe_L 0.29 cm3 (1 body)
+Stripe_R 0.29 cm3 (1 body)
+ฝาแบต: ทำไปแล้ว (ข้าม)
+saved
+==== ImportOldPanTiltV1
+ลบรุ่นก่อน: Old PanTilt SERVO BASE, Old PanTilt SERVO FRAME, Old PanTilt BASE COVER A, Old PanTilt BASE COVER B, Old PanTilt parts (dummy)
+Old PanTilt SERVO BASE: 53.50 cm3, z 110.0–140.0 mm
+Old PanTilt SERVO FRAME: 27.69 cm3, z 140.0–178.0 mm
+Old PanTilt BASE COVER A: 5.36 cm3, z 110.0–140.0 mm
+Old PanTilt BASE COVER B: 5.36 cm3, z 110.0–140.0 mm
+saved
+==== ColorPartsV1
+AD printed PETG: 31 body
+AD stand-in (not a made part): 78 body
+ไม่ได้ใส่สี: À¶É«ÂÖì± [linked], ÂÖÌ¥ [linked], 3MMÁªÖáÆ÷ [linked], À¶É«ÂÖì± [linked], ÂÖÌ¥ [linked], 3MMÁªÖáÆ÷ [linked], Motor_25GA370-20.4x [linked], M2.5 x 16 [linked], M2.5 x 16 [linked], Motor_25GA370-20.4x [linked], M2.5 x 16 [linked], M2.5 x 16 [linked]
+saved
+ซ่อน analysis 2 รายการ
+ตรวจชน 121 bodies
+ชนทั้งหมด 11 คู่
+  1604.1 mm3 | root / Body2  x  root / Body3
+  447.1 mm3 | root / Body1  x  root / Body1
+  447.1 mm3 | root / Body1  x  root / Body1
+  38.5 mm3 | root / Body1  x  root / Body1
+  38.3 mm3 | root / Body1  x  root / Body1
+  28.3 mm3 | root / thumb screw M3x8 @x41  x  root / heat-set M3 @x41
+  28.3 mm3 | root / thumb screw M3x8 @x209  x  root / heat-set M3 @x209
+  16.2 mm3 | root / Floor_A  x  root / heat-set M3 @x209
+  16.2 mm3 | root / Floor_A  x  root / heat-set M3 @x41
+  0.0 mm3 | root / Body1  x  root / Body1
+  0.0 mm3 | root / Body1  x  root / Body1
+ภาพ iso_tr
+ภาพ iso_tl
+ภาพ iso_br
+ภาพ right
+ภาพ front

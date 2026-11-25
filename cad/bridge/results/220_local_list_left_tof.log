@@ -1,0 +1,35 @@
+ok=True time=0.1s at=2026-11-23 01:10:28
+timeline count 466 markerPosition 466
+== component "Skirt_FL v1" attr left_tof_v1=1
+   body "Skirt_FL" 10.550 cm3
+   baseFeature "Base Feature1" timelineIndex=322
+   baseFeature "Base Feature2" timelineIndex=404
+   baseFeature "Base Feature3" timelineIndex=456
+   baseFeature "Base Feature4" timelineIndex=458
+   combine "Combine1" op=0 timelineIndex=405
+   combine "Combine2" op=0 timelineIndex=457
+   combine "Combine3" op=1 timelineIndex=459
+== component "Skirt_RL v1" attr left_tof_v1=1
+   body "Skirt_RL" 17.805 cm3
+   baseFeature "Base Feature1" timelineIndex=328
+   baseFeature "Base Feature2" timelineIndex=400
+   baseFeature "Base Feature3" timelineIndex=460
+   baseFeature "Base Feature4" timelineIndex=462
+   combine "Combine1" op=0 timelineIndex=401
+   combine "Combine2" op=0 timelineIndex=461
+   combine "Combine3" op=1 timelineIndex=463
+== dummy component "Skirt parts (dummy) left ToF" occ "Skirt parts (dummy) left ToF:1"
+   body "ToF VL53L1X left y48" x 28.0..29.6 y 38.6..56.4 z 24.1..36.9
+   body "ToF VL53L1X left y235" x 28.0..29.6 y 226.1..243.9 z 24.1..36.9
+   TL[454] BaseFeature "Base Feature2"
+   TL[455] CombineFeature "Combine2"
+   TL[456] BaseFeature "Base Feature3"
+   TL[457] CombineFeature "Combine2"
+   TL[458] BaseFeature "Base Feature4"
+   TL[459] CombineFeature "Combine3"
+   TL[460] BaseFeature "Base Feature3"
+   TL[461] CombineFeature "Combine2"
+   TL[462] BaseFeature "Base Feature4"
+   TL[463] CombineFeature "Combine3"
+   TL[464] Occurrence "Skirt parts (dummy) left ToF:1"
+   TL[465] BaseFeature "Base Feature1"

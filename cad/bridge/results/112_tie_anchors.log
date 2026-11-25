@@ -1,0 +1,24 @@
+ok=True time=13.0s at=2026-11-22 02:16:17
+==== AddTieAnchorsV1
+Deck_Front: จุดยึดสายรัด 2 จุด เนื้อเพิ่ม 263 mm3, bodies 1
+Deck_Rear: จุดยึดสายรัด 2 จุด เนื้อเพิ่ม 263 mm3, bodies 1
+saved
+ซ่อน analysis 2 รายการ
+ตรวจชน 127 bodies
+ชนทั้งหมด 11 คู่
+  1604.1 mm3 | root / Body2  x  root / Body3
+  447.1 mm3 | root / Body1  x  root / Body1
+  447.1 mm3 | root / Body1  x  root / Body1
+  38.5 mm3 | root / Body1  x  root / Body1
+  38.3 mm3 | root / Body1  x  root / Body1
+  28.3 mm3 | root / thumb screw M3x8 @x41  x  root / heat-set M3 @x41
+  28.3 mm3 | root / thumb screw M3x8 @x209  x  root / heat-set M3 @x209
+  16.2 mm3 | root / Floor_A  x  root / heat-set M3 @x209
+  16.2 mm3 | root / Floor_A  x  root / heat-set M3 @x41
+  0.0 mm3 | root / Body1  x  root / Body1
+  0.0 mm3 | root / Body1  x  root / Body1
+ภาพ iso_tr
+ภาพ iso_tl
+ภาพ iso_br
+ภาพ right
+ภาพ front

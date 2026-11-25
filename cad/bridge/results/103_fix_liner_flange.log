@@ -1,0 +1,36 @@
+ok=True time=32.5s at=2026-11-20 20:47:01
+แทนค่าปีก liner: พบ 1 จุด
+==== AddStyleTrimV1
+ลบรุ่นก่อน: Face_Plate v1, Eye_L v1, Eye_R v1, Front_Grille v1, Fender_L v1, Fender_R v1, Wheel_Liner_L v1, Wheel_Liner_R v1, Fan_Cover v1, Stripe_L v1, Stripe_R v1, Trim parts (dummy) v1
+Face_Plate 19.75 cm3 (1 body)
+Eye_L 0.60 cm3 (1 body)
+Eye_R 0.60 cm3 (1 body)
+Front_Grille 13.47 cm3 (1 body)
+Fender_L 10.70 cm3 (1 body)
+Fender_R 10.70 cm3 (1 body)
+Wheel_Liner_L 5.71 cm3 (1 body)
+Wheel_Liner_R 5.71 cm3 (1 body)
+Fan_Cover 5.27 cm3 (1 body)
+Stripe_L 0.29 cm3 (1 body)
+Stripe_R 0.29 cm3 (1 body)
+ฝาแบต: ทำไปแล้ว (ข้าม)
+saved
+==== ColorPartsV1
+AD printed PETG: 31 body
+AD stand-in (not a made part): 77 body
+ไม่ได้ใส่สี: À¶É«ÂÖì± [linked], ÂÖÌ¥ [linked], 3MMÁªÖáÆ÷ [linked], À¶É«ÂÖì± [linked], ÂÖÌ¥ [linked], 3MMÁªÖáÆ÷ [linked], Motor_25GA370-20.4x [linked], M2.5 x 16 [linked], M2.5 x 16 [linked], Motor_25GA370-20.4x [linked], M2.5 x 16 [linked], M2.5 x 16 [linked]
+saved
+ตรวจชน 120 bodies
+ชนทั้งหมด 12 คู่
+  2004.5 mm3 | root / MG996R pan body 40.7x19.7x42.9  x  root / MG996R pan tabs 54x19.7x2.5 [assumed]
+  1604.1 mm3 | root / Body2  x  root / Body3
+  447.1 mm3 | root / Body1  x  root / Body1
+  447.1 mm3 | root / Body1  x  root / Body1
+  38.5 mm3 | root / Body1  x  root / Body1
+  38.3 mm3 | root / Body1  x  root / Body1
+  28.3 mm3 | root / thumb screw M3x8 @x41  x  root / heat-set M3 @x41
+  28.3 mm3 | root / thumb screw M3x8 @x209  x  root / heat-set M3 @x209
+  16.2 mm3 | root / Floor_A  x  root / heat-set M3 @x209
+  16.2 mm3 | root / Floor_A  x  root / heat-set M3 @x41
+  0.0 mm3 | root / Body1  x  root / Body1
+  0.0 mm3 | root / Body1  x  root / Body1

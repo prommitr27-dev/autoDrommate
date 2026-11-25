@@ -1,0 +1,9 @@
+ok=True time=0.1s at=2026-11-20 23:42:44
+Cover parts (dummy) v2:1 | Brio nav 102x27x26.5 | occVis=True bodyVis=True | 72.98 cm3 | x 74.0..176.0 y 10.0..36.5 z 77.0..104.0 | appearance=AD stand-in (not a made part)
+Cover parts (dummy) v2:1 | Fan 40x40x10 | occVis=True bodyVis=True | 16.00 cm3 | x 42.0..82.0 y 232.6..242.6 z 55.0..95.0 | appearance=AD stand-in (not a made part)
+Cover parts (dummy) v2:1 | E-stop body 40x30x35 [assumed] | occVis=True bodyVis=True | 42.00 cm3 | x 165.0..205.0 y 195.0..225.0 z 72.6..107.6 | appearance=AD stand-in (not a made part)
+Cover parts (dummy) v2:1 | E-stop head 28x10 [assumed] | occVis=True bodyVis=True | 6.16 cm3 | x 171.0..199.0 y 196.0..224.0 z 110.0..120.0 | appearance=AD stand-in (not a made part)
+Power parts (dummy) v1:1 | KCD4 bezel 34x26 [assumed] | occVis=True bodyVis=True | 1.77 cm3 | x 108.0..142.0 y 245.0..247.0 z 67.0..93.0 | appearance=AD stand-in (not a made part)
+Power parts (dummy) v1:1 | KCD4 body 30x22x26 [assumed] | occVis=True bodyVis=True | 16.62 cm3 | x 110.2..139.8 y 219.0..245.0 z 69.2..90.8 | appearance=AD stand-in (not a made part)
+Power parts (dummy) v1:1 | Fuse holder ATO 40x20x12 [assumed] | occVis=True bodyVis=True | 9.60 cm3 | x 97.0..137.0 y 216.2..236.2 z 49.0..61.0 | appearance=AD stand-in (not a made part)
+Fan_Cover found: False

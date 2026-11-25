@@ -1,0 +1,44 @@
+ok=True time=40.0s at=2026-11-20 20:59:16
+AD printed PETG: 22 body
+AD printed decor 10% infill: 5 body
+AD printed accent 10% infill: 4 body
+AD stand-in (not a made part): 78 body
+ไม่ได้ใส่สี: À¶É«ÂÖì± [linked], ÂÖÌ¥ [linked], 3MMÁªÖáÆ÷ [linked], À¶É«ÂÖì± [linked], ÂÖÌ¥ [linked], 3MMÁªÖáÆ÷ [linked], Motor_25GA370-20.4x [linked], M2.5 x 16 [linked], M2.5 x 16 [linked], Motor_25GA370-20.4x [linked], M2.5 x 16 [linked], M2.5 x 16 [linked]
+ซ่อน sketch 0 อัน
+saved
+== STL (ชื่อ | กรอบ x y z mm | ด้านยาวสุด | ปริมาตร cm3)
+Floor_A_(200x190)_v1 | 15.0 x 200.0 x 200.0 | 200.0 | 124.47 | ok
+Floor_B_(200x60)_v1 | 30.0 x 70.0 x 200.0 | 200.0 | 127.00 | ok
+Deck_Front_(200x120)_v1 | 7.0 x 130.0 x 200.0 | 200.0 | 87.89 | ok
+Deck_Rear_(200x115)_v1 | 4.0 x 125.0 x 200.0 | 200.0 | 87.99 | ok
+Brush_Head_Holder_v2 | 13.5 x 17.7 x 37.0 | 37.0 | 3.11 | ok
+Brush_Motor_Holder_N20_v2 | 16.2 x 28.0 x 34.0 | 34.0 | 4.58 | ok
+Brush_Adapter_N20-D5 | 5.0 x 5.0 x 10.0 | 10.0 | 0.14 | ok
+Debris_Tray_v1 | 22.5 x 53.7 x 174.0 | 174.0 | 27.23 | ok
+Brush_Guard_v1 | 29.0 x 49.4 x 170.0 | 170.0 | 22.64 | ok
+Skirt_FL_v1 | 20.9 x 45.0 x 72.0 | 72.0 | 9.36 | ok
+Skirt_FR_v1 | 28.9 x 45.0 x 72.0 | 72.0 | 10.08 | ok
+Skirt_RL_v1 | 45.0 x 46.4 x 102.0 | 102.0 | 16.23 | ok
+Skirt_RR_v1 | 45.0 x 46.4 x 102.0 | 102.0 | 16.10 | ok
+Battery_Door_v1 | 4.0 x 29.6 x 123.6 | 123.6 | 14.05 | ok
+Cover_Front_v2 | 65.0 x 120.4 x 198.0 | 198.0 | 144.74 | ok
+Cover_Rear_v2 | 61.0 x 125.0 x 198.0 | 198.0 | 125.96 | ok
+Face_Plate_v1 | 5.6 x 51.0 x 170.0 | 170.0 | 19.75 | ok
+Eye_L_v1 | 3.6 x 8.0 x 28.0 | 28.0 | 0.60 | ok
+Eye_R_v1 | 3.6 x 8.0 x 28.0 | 28.0 | 0.60 | ok
+Front_Grille_v1 | 18.0 x 30.0 x 163.0 | 163.0 | 13.47 | ok
+Fender_L_v1 | 23.0 x 24.0 x 83.1 | 83.1 | 10.70 | ok
+Fender_R_v1 | 23.0 x 24.0 x 83.1 | 83.1 | 10.70 | ok
+Wheel_Liner_L_v1 | 18.8 x 40.0 x 79.2 | 79.2 | 5.59 | ok
+Wheel_Liner_R_v1 | 18.8 x 40.0 x 79.2 | 79.2 | 5.59 | ok
+Fan_Cover_v1 | 4.0 x 47.4 x 48.0 | 48.0 | 5.27 | ok
+Stripe_L_v1 | 1.2 x 31.3 x 54.5 | 54.5 | 0.29 | ok
+Stripe_R_v1 | 1.2 x 31.3 x 54.5 | 54.5 | 0.29 | ok
+Old_PanTilt_SERVO_BASE | 30.0 x 80.0 x 114.0 | 114.0 | 53.50 | ok
+Old_PanTilt_SERVO_FRAME | 38.0 x 51.0 x 65.0 | 65.0 | 27.69 | ok
+Old_PanTilt_BASE_COVER_A | 2.0 x 30.0 x 90.0 | 90.0 | 5.36 | ok
+Old_PanTilt_BASE_COVER_B | 2.0 x 30.0 x 90.0 | 90.0 | 5.36 | ok
+STL ทั้งหมด 31 ไฟล์ ใน C:\Users\promm\Desktop\autoDrommate\cad\fusion_scripts\_export\stl
+ภาพ iso_tr
+ภาพ iso_tl
+ภาพ front
