@@ -144,50 +144,6 @@
     "sha256": "D4ADD57551B57CFD32FD91555664B6758A28F406977A048E4B0E5BE9786851F8"
   },
   {
-    "path": "cad/bridge/jobs/__pycache__/101_shell_v2_all.cpython-313.pyc",
-    "sha256": "0F48669D1DEDACF5717E4DD71E2D1188833DEBAAE03E42DCB7D50133045AA82C"
-  },
-  {
-    "path": "cad/bridge/jobs/__pycache__/116_raise_deck_battery5200.cpython-313.pyc",
-    "sha256": "64428416C2BE41B18771C2958D43539D47D5E224C160F64DB371115B1C6D0F12"
-  },
-  {
-    "path": "cad/bridge/jobs/__pycache__/117_probe_after_raise.cpython-313.pyc",
-    "sha256": "6BC8A6F74EC7E6E008335B06467ED3005375DB2FBFFAABA466E6F923AFE8B217"
-  },
-  {
-    "path": "cad/bridge/jobs/__pycache__/118_interference_all.cpython-313.pyc",
-    "sha256": "DBB940E6E5D2F0D8C3FC87AC037DE9629DA034B8487552586B6D6E27A5706496"
-  },
-  {
-    "path": "cad/bridge/jobs/__pycache__/119_name_dummies.cpython-313.pyc",
-    "sha256": "ECF7974E9B0BE48E59DF0BE74456DB0CF89CCE57F1138025980359056D722CFB"
-  },
-  {
-    "path": "cad/bridge/jobs/__pycache__/120_fix_mdd3a_label.cpython-313.pyc",
-    "sha256": "3344AA029C223881CA9EA843AF88DD6CACBB1F50E16D3C93DF76B63F48EB2A47"
-  },
-  {
-    "path": "cad/bridge/jobs/__pycache__/121_side_tof_low.cpython-313.pyc",
-    "sha256": "EF1152B99824C76B820C581DAF95F5815C33FFD0B55072312E8D8E4A525BF86C"
-  },
-  {
-    "path": "cad/bridge/jobs/__pycache__/122_probe_front_floor.cpython-313.pyc",
-    "sha256": "1639A8F7E09421763FA08C86A98286E525C7D093723E973F4E20EA15B3FB3081"
-  },
-  {
-    "path": "cad/bridge/jobs/__pycache__/123_front_ir.cpython-313.pyc",
-    "sha256": "46BE697579CA9509E492D742B39110C20E79824028B378AA3D2EE14F96499B3C"
-  },
-  {
-    "path": "cad/bridge/jobs/__pycache__/124_imu_pad.cpython-313.pyc",
-    "sha256": "69AE34EC8F608AEB73C21D75C3B33EFB6E07AE3DB601C82221E29B1545D89C8F"
-  },
-  {
-    "path": "cad/bridge/jobs/__pycache__/125_imu_pad_retry.cpython-313.pyc",
-    "sha256": "2236CE60C4FABB3FA1125ACB7599B850CEC760B300765F152AA2C50433AC09F0"
-  },
-  {
     "path": "cad/fusion_addins/ClaudeBridge/ClaudeBridge.manifest",
     "sha256": "B721066D89FE774DC1182892C0AD6DAE4FD7310233756281A78B7B84EE541B26"
   },
@@ -196,20 +152,12 @@
     "sha256": "2B6B046D7822FA5FEE5540833B6C34D72C3699AB257141C6EB5EB46D245B9C74"
   },
   {
-    "path": "cad/fusion_addins/ClaudeBridge/__pycache__/ClaudeBridge.cpython-313.pyc",
-    "sha256": "26E89379E2655CDE2B90D894FFF90105ED82B9540423BFB1ACEDCF4EBAF1468F"
-  },
-  {
     "path": "cad/fusion_scripts/AddBatteryBayV1/AddBatteryBayV1.manifest",
     "sha256": "6C3BEC483603E76473FB85C703E964E3DF03346F64A03DD410037D37A1D90DF7"
   },
   {
     "path": "cad/fusion_scripts/AddBatteryBayV1/AddBatteryBayV1.py",
     "sha256": "1535B5F245262FBFD816793E6D79D709C5797540CEEDDB789D933045E1A5A3D9"
-  },
-  {
-    "path": "cad/fusion_scripts/AddBatteryBayV1/__pycache__/AddBatteryBayV1.cpython-313.pyc",
-    "sha256": "5452D6E3DF9B5D2E9AEA6FD04415DFD260F33797BF0673F58B938DF20C6E12C0"
   },
   {
     "path": "cad/fusion_scripts/AddBrushGuardV1/AddBrushGuardV1.manifest",
@@ -228,10 +176,6 @@
     "sha256": "4DE63F59111B0CC4487E39C74DFD8DFA35579187BD3BBC294336578820A665AD"
   },
   {
-    "path": "cad/fusion_scripts/AddBrushHoldersV1/__pycache__/AddBrushHoldersV1.cpython-313.pyc",
-    "sha256": "5E5467B6EF5C779C0398345F7E4ACE7D936822313A51D4DD9D0F4E4F1D83617C"
-  },
-  {
     "path": "cad/fusion_scripts/AddBrushWindowV1/AddBrushWindowV1.manifest",
     "sha256": "1DA2FFFED4AA1A8228F8BAB6F441204F645E3ADC4A287829B85B09D8080952FB"
   },
@@ -240,20 +184,12 @@
     "sha256": "A922FCE1E52401ACFE58E1050C33AEDFCB677884210DAC4EDF23D114FF1FB38E"
   },
   {
-    "path": "cad/fusion_scripts/AddBrushWindowV1/__pycache__/AddBrushWindowV1.cpython-313.pyc",
-    "sha256": "1AFC6AEE62D1CBA21B48EDC14EF307F18F7ADABBD35BE216AE84FD940AF9E67B"
-  },
-  {
     "path": "cad/fusion_scripts/AddCasterMountV1/AddCasterMountV1.manifest",
     "sha256": "2D6261EFC90F06B9FC668EC80A1304CD516311C317374C82319193C323BEA545"
   },
   {
     "path": "cad/fusion_scripts/AddCasterMountV1/AddCasterMountV1.py",
     "sha256": "69773D490650A441930AA9104DE123BF0EE7DF82BC5974BB839020DC4126CF81"
-  },
-  {
-    "path": "cad/fusion_scripts/AddCasterMountV1/__pycache__/AddCasterMountV1.cpython-313.pyc",
-    "sha256": "6299576A53DDE5BB75C80164A8FA26D36CC0C00587EFC3C219C841BC54FF2A9C"
   },
   {
     "path": "cad/fusion_scripts/AddDebrisTrayV1/AddDebrisTrayV1.manifest",
@@ -270,10 +206,6 @@
   {
     "path": "cad/fusion_scripts/AddFrontIRV1/AddFrontIRV1.py",
     "sha256": "7D737B0FEAFFE192EE4C222BFCAEFA398D6B396702B4538EB3B5654668C04CA8"
-  },
-  {
-    "path": "cad/fusion_scripts/AddFrontIRV1/__pycache__/AddFrontIRV1.cpython-313.pyc",
-    "sha256": "9EBC96D2BCEBE720C2EB355FF7E6A68ED7F5217770A7F6DFCB8DA72DF1274132"
   },
   {
     "path": "cad/fusion_scripts/AddFuseSwitchV1/AddFuseSwitchV1.manifest",
@@ -300,10 +232,6 @@
     "sha256": "33255DDE912F069FEE22A2062CD54C985651A82684C6E6EBC35DEB7FAE68BFBC"
   },
   {
-    "path": "cad/fusion_scripts/AddIMUPadV1/__pycache__/AddIMUPadV1.cpython-313.pyc",
-    "sha256": "666246371BE078425455C79D9F9221E9E14F83A37F1576F611DF0ADE56A99D6B"
-  },
-  {
     "path": "cad/fusion_scripts/AddLeftToFV1/AddLeftToFV1.manifest",
     "sha256": "C99F8D8D0F220F82FF47969C9D99FEEEB64E73ED33D989E2E6EB3F777589E454"
   },
@@ -320,20 +248,12 @@
     "sha256": "43E4291E93A6527B2DD197188B956B4796BE94260AD155CB04AC1048A5F9544A"
   },
   {
-    "path": "cad/fusion_scripts/AddMDD3AMountV1/__pycache__/AddMDD3AMountV1.cpython-313.pyc",
-    "sha256": "39E0335F199DCFAB62C24CE727B03BBFCE01F2DEE87129498651FADE4177B726"
-  },
-  {
     "path": "cad/fusion_scripts/AddPiMountV1/AddPiMountV1.manifest",
     "sha256": "78D293F80207B72980821BBD37BA0E8362BE43FB4BB0EE4D5C2E3954329C998C"
   },
   {
     "path": "cad/fusion_scripts/AddPiMountV1/AddPiMountV1.py",
     "sha256": "F9EF22BA60CC3620931D83EE9B02038EE40A7564F0438FEEF18C9417FABD627C"
-  },
-  {
-    "path": "cad/fusion_scripts/AddPiMountV1/__pycache__/AddPiMountV1.cpython-313.pyc",
-    "sha256": "D36E8C1E4FAB03A9C6BF0C719833FD84A047E848163B8BA0EF2277678F0EBA09"
   },
   {
     "path": "cad/fusion_scripts/AddServoHubMountV1/AddServoHubMountV1.manifest",
@@ -350,10 +270,6 @@
   {
     "path": "cad/fusion_scripts/AddSideToFLowV1/AddSideToFLowV1.py",
     "sha256": "49BC7E115B2029D90701475785436CC9C1349E1A3B9758A89C313B26BB92B74B"
-  },
-  {
-    "path": "cad/fusion_scripts/AddSideToFLowV1/__pycache__/AddSideToFLowV1.cpython-313.pyc",
-    "sha256": "C1A86F65B0CE755D7E1B15B5CF9EE7DFE6EC8035242FD4F4BC972F692DF1418B"
   },
   {
     "path": "cad/fusion_scripts/AddSkirtCapsV1/AddSkirtCapsV1.manifest",
@@ -380,20 +296,12 @@
     "sha256": "039A7FB3CE2C4AC00A82E236307D44CD1F41D57124EFF8697C7DB599557616CC"
   },
   {
-    "path": "cad/fusion_scripts/AddStandoffsV1/__pycache__/AddStandoffsV1.cpython-313.pyc",
-    "sha256": "72A15433493C4E8185FD744A6A985DC25F3EB0FFB5247A9609D93B6A4F2D4D27"
-  },
-  {
     "path": "cad/fusion_scripts/AddStyleTrimV1/AddStyleTrimV1.manifest",
     "sha256": "1C529F8305DFEF039A0C33C3DC0C934569AE7D192F113F9FB767CCCA6E292997"
   },
   {
     "path": "cad/fusion_scripts/AddStyleTrimV1/AddStyleTrimV1.py",
     "sha256": "012728848D51E1DEB0837D699673724A7ACDA45452822A7DF4527DDED110F8E6"
-  },
-  {
-    "path": "cad/fusion_scripts/AddStyleTrimV1/__pycache__/AddStyleTrimV1.cpython-313.pyc",
-    "sha256": "61A73B368BA072714BD7118D7B89EEDD47A44327EF1349EA8610CB87AD5E8477"
   },
   {
     "path": "cad/fusion_scripts/AddTieAnchorsV1/AddTieAnchorsV1.manifest",
@@ -420,10 +328,6 @@
     "sha256": "782692023898D1F80CDE0DE2D9260AEEE0B8C3F1C0F4974C4F74B069FADD0D42"
   },
   {
-    "path": "cad/fusion_scripts/AddUpperDeckMountsV1/__pycache__/AddUpperDeckMountsV1.cpython-313.pyc",
-    "sha256": "0ED736D6CDCA82C1A8A8BDBFD2D423171088F81EB3D5C3B7B348A9A3B25C7EEE"
-  },
-  {
     "path": "cad/fusion_scripts/AddWirePassV1/AddWirePassV1.manifest",
     "sha256": "450B690102165FC7905BA89E378C72E74302A2BF8D29F28A7BE76E4F20B22395"
   },
@@ -440,20 +344,12 @@
     "sha256": "8520E035883D12AC376D0CC26FFC4192856D7759F76858986A0162E4842D4569"
   },
   {
-    "path": "cad/fusion_scripts/AssignMaterialsV1/__pycache__/AssignMaterialsV1.cpython-313.pyc",
-    "sha256": "82E80D22B182A0EBFD19A575CC617FD6527B7A9F12728C3EC8B310CC470C2A84"
-  },
-  {
     "path": "cad/fusion_scripts/BuildFloorV1/BuildFloorV1.manifest",
     "sha256": "6E4B47F0AF8B13313CBBC7777236ED289307CC3A900EB1C96EC4EC01AAC6DDEB"
   },
   {
     "path": "cad/fusion_scripts/BuildFloorV1/BuildFloorV1.py",
     "sha256": "DDF6E225808BA9487C99C4E4E98C4C11AE6E0C9F60F96C0E462CEE82613A7E2E"
-  },
-  {
-    "path": "cad/fusion_scripts/BuildFloorV1/__pycache__/BuildFloorV1.cpython-313.pyc",
-    "sha256": "27E773030D660811FB3935C1D965F485CF1B9016475E08EBCA5008740C8ECC67"
   },
   {
     "path": "cad/fusion_scripts/BuildJointCouponV1/BuildJointCouponV1.manifest",
@@ -464,20 +360,12 @@
     "sha256": "D0DF30C7DB994675EE18D5BD790CD58E3DA66728C61C60829BD16B67A4CEA49B"
   },
   {
-    "path": "cad/fusion_scripts/BuildJointCouponV1/__pycache__/BuildJointCouponV1.cpython-313.pyc",
-    "sha256": "B87FA452D550AE3145EA97CA3470598472C5B5E85135B0061F66B41158AA4ABA"
-  },
-  {
     "path": "cad/fusion_scripts/BuildMotorBracketV1/BuildMotorBracketV1.manifest",
     "sha256": "9F969C7CB3C98A71F20C2A25F39F4E491BBC7F5F6C0E9A9EABF813A7778D24ED"
   },
   {
     "path": "cad/fusion_scripts/BuildMotorBracketV1/BuildMotorBracketV1.py",
     "sha256": "65FAE741117DC3AC502B8D6528ADF8B771ECBF15726B586181B37939307684BA"
-  },
-  {
-    "path": "cad/fusion_scripts/BuildMotorBracketV1/__pycache__/BuildMotorBracketV1.cpython-313.pyc",
-    "sha256": "51E74CCD6ECEE0F29A69910599759A13F778826F36F28390CE5F5CA8AF3CAA0C"
   },
   {
     "path": "cad/fusion_scripts/BuildUpperDeckV1/BuildUpperDeckV1.manifest",
@@ -488,20 +376,12 @@
     "sha256": "3DF5E377BA020DDE6856AEA8BF619F8B7E9ED769F86EF1EF35C5B25D8F84C762"
   },
   {
-    "path": "cad/fusion_scripts/BuildUpperDeckV1/__pycache__/BuildUpperDeckV1.cpython-313.pyc",
-    "sha256": "BD70B32CC1E9D1A9834271F64B7C61E08C0C6BA590B9A03F4B0BF7C456A60333"
-  },
-  {
     "path": "cad/fusion_scripts/ColorPartsV1/ColorPartsV1.manifest",
     "sha256": "8943C597576EBEA74D66584AEEB56580A5AE9760C10BCDAE8BE7D8A61C34875A"
   },
   {
     "path": "cad/fusion_scripts/ColorPartsV1/ColorPartsV1.py",
     "sha256": "6092110A9D2EB243956BAFA80103A344F55610AD12FE56358BA6B808841A22BA"
-  },
-  {
-    "path": "cad/fusion_scripts/ColorPartsV1/__pycache__/ColorPartsV1.cpython-313.pyc",
-    "sha256": "8FFFBEFCC6F51BE539569D09AE0C1072A2DCB24C223C70745ABD63579174D4AB"
   },
   {
     "path": "cad/fusion_scripts/FixHeadHolderFlangeV1/FixHeadHolderFlangeV1.manifest",
@@ -528,20 +408,12 @@
     "sha256": "83E60134245B574EB35502825C643789ECBED53F8CDFE709FDB00FEC480401B7"
   },
   {
-    "path": "cad/fusion_scripts/RaiseDeckBattery5200V1/__pycache__/RaiseDeckBattery5200V1.cpython-313.pyc",
-    "sha256": "798DF055DECAE88F39B290B100956C5E4B2318940CA80CFD60BE0FC8E5801F9E"
-  },
-  {
     "path": "cad/fusion_scripts/ReshapeCoverV2/ReshapeCoverV2.manifest",
     "sha256": "1954FE1AA02930F9E6F5C278467DA6977BEE9EC8FC5C3D4346B7B2596BD0434F"
   },
   {
     "path": "cad/fusion_scripts/ReshapeCoverV2/ReshapeCoverV2.py",
     "sha256": "BE72487CCFE231B0E78059599778EC7433FC053C751AE8AA378C5E50154DCEC1"
-  },
-  {
-    "path": "cad/fusion_scripts/ReshapeCoverV2/__pycache__/ReshapeCoverV2.cpython-313.pyc",
-    "sha256": "030CC1BF3DE594C01DCFDA99177A503C73ADF0D8C0782251D46E64F3B5744035"
   },
   {
     "path": "cad/fusion_scripts/ReviseBrushDriveV1/ReviseBrushDriveV1.manifest",
@@ -560,20 +432,12 @@
     "sha256": "1624576048A15D1C606698D87ABE8F6D3200FF9CAC23CB54ADB81678F5AA7EFA"
   },
   {
-    "path": "cad/fusion_scripts/UpdateCasterBoltsV1/__pycache__/UpdateCasterBoltsV1.cpython-313.pyc",
-    "sha256": "92FD5B2B14B649A1320E314397C6E691A215FBB14E2D016FAB468B50005A5657"
-  },
-  {
     "path": "cad/fusion_scripts/UpdateHolesV1/UpdateHolesV1.manifest",
     "sha256": "AB9E68ACDF486AD5A1843DDAAB52EA808CB3E0A0705529126BFD1742BCE1DB59"
   },
   {
     "path": "cad/fusion_scripts/UpdateHolesV1/UpdateHolesV1.py",
     "sha256": "DA91D03569128A08CA1FC1A50F2DC1639A8CBF289CD5C905AA33C040F83393CD"
-  },
-  {
-    "path": "cad/fusion_scripts/UpdateHolesV1/__pycache__/UpdateHolesV1.cpython-313.pyc",
-    "sha256": "A9156BD32A3C4585A475DF72D5D3E1AF3E7CA4F274822E963B6CFE7078AAC8A9"
   },
   {
     "path": "cad/fusion_scripts/WidenWheelNotchV1/WidenWheelNotchV1.manifest",
@@ -737,7 +601,7 @@
   },
   {
     "path": "engineering_project/19_PINMAP_AGV.md",
-    "sha256": "1C25A16BA45607D63BBDCF741EA10F3154DE423F66D89DE728F345176954A4A5"
+    "sha256": "6F43ACB3E54752D27D1A4BBE5300882F3586AF0FB613D255F05C17F08C0A33BD"
   },
   {
     "path": "engineering_project/20_SOFTWARE_AGV_PLAN.md",
@@ -956,6 +820,10 @@
     "sha256": "44715A2B7912E3B588349EA6166838A45F96E0AD706C133D5559E8F2923F11C0"
   },
   {
+    "path": "engineering_project/tools/draw_esp32_pinout.py",
+    "sha256": "CF696FBF12A525B0A5CA0F753213DDE5727D1DE628767A0C8D211BADDE39F7D2"
+  },
+  {
     "path": "engineering_project/tools/draw_layout_v3.py",
     "sha256": "D3D702273B458A247C7F340B9A2C4A60798836D8822CD411CB82B27D75C1C2D9"
   },
@@ -1018,6 +886,14 @@
   {
     "path": "engineering_project/tools/test_trim_v1.py",
     "sha256": "2C48445D739660ACB601E81645FAFEDAFD62800A0EA080C7AE9429B37ECE32EA"
+  },
+  {
+    "path": "engineering_project/wiring/esp32_pinout_v1.png",
+    "sha256": "D5DA7EA10D23D1E64D6335EA7845B199E22C6232DEBFE8FAA226CA122F7DCCF5"
+  },
+  {
+    "path": "engineering_project/wiring/esp32_pinout_v1.svg",
+    "sha256": "27179E268BE15E9B8E4B6D488FC6DDB20D6CC4E6D1A3F140EE5F9E86BFB78579"
   },
   {
     "path": "engineering_project/wiring/power_signal_v1.png",
