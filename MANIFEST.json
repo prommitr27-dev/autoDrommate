@@ -176,6 +176,350 @@
     "sha256": "856E731B14B54F2E9634A5D78A517768B9AA56DEAFDFD0E5E8346EA5099A0804"
   },
   {
+    "path": "cad/bridge/results/101_shell_v2_all.log",
+    "sha256": "C6936FA3FFC88A0690DB521D3A76AEA71C35077BA0D5351D9527D00C6EAA7818"
+  },
+  {
+    "path": "cad/bridge/results/101_shell_v2_all.png",
+    "sha256": "290093E08DD0BEE6944E55BBFB517DDA1E5B20EB73B8ED5DA16C53819B25ADCB"
+  },
+  {
+    "path": "cad/bridge/results/101_shell_v2_all_front.png",
+    "sha256": "290093E08DD0BEE6944E55BBFB517DDA1E5B20EB73B8ED5DA16C53819B25ADCB"
+  },
+  {
+    "path": "cad/bridge/results/101_shell_v2_all_iso_br.png",
+    "sha256": "367257C015E725B97B221AD32CFFD9CF5861AFFF6FB90958250138214066D36D"
+  },
+  {
+    "path": "cad/bridge/results/101_shell_v2_all_iso_tl.png",
+    "sha256": "1CC51650C56BEF9C94ED4AF68E9C7CA2C17367CDF59FE572507E85932476D2D8"
+  },
+  {
+    "path": "cad/bridge/results/101_shell_v2_all_iso_tr.png",
+    "sha256": "CAD25E7213A71C64218BDF117DBEB9B6617C853C279C3BE408027248AFD6A2E4"
+  },
+  {
+    "path": "cad/bridge/results/101_shell_v2_all_right.png",
+    "sha256": "CE5F169013843E50746B2E402FFEACF2D63DC78E7344B88C6E9AE4249BBEC4D5"
+  },
+  {
+    "path": "cad/bridge/results/102_diag_liner_clash.log",
+    "sha256": "45D533C296BDF78C1079EDA3C5A27663FA4563E2B0AF56328AAB745141E891CE"
+  },
+  {
+    "path": "cad/bridge/results/102_diag_liner_clash.png",
+    "sha256": "8FD0849883F01825581FB7304E4CF164DA9B27C5612D5B56F78DF07FDCABD485"
+  },
+  {
+    "path": "cad/bridge/results/102_trim_fix.log",
+    "sha256": "0CD04D95EC0634037B12E38B726A397A17FC96EB581EE789D0BAD7115A35463D"
+  },
+  {
+    "path": "cad/bridge/results/102_trim_fix.png",
+    "sha256": "166F24642AA496049D88BE6CCB48FBDC2D714BCD8672B7A16CB49B417C7B126A"
+  },
+  {
+    "path": "cad/bridge/results/102_trim_fix_front.png",
+    "sha256": "050E9C5A7539A81FB450358B759272C5583456E1452B9AEACDE7025A8A9585F9"
+  },
+  {
+    "path": "cad/bridge/results/102_trim_fix_iso_br.png",
+    "sha256": "704E4E39C503D31D49119054DA3E148D6E035FF4CC9DCC7FAA6439B5AD360D3C"
+  },
+  {
+    "path": "cad/bridge/results/102_trim_fix_iso_tl.png",
+    "sha256": "707C327AD9AB2F0F16081740A29862124A674C4CFF8E768FC50DA8289C1258F0"
+  },
+  {
+    "path": "cad/bridge/results/102_trim_fix_iso_tr.png",
+    "sha256": "5B20EA76BB46C6FC16A56114539B7C3677850C9E0BBD1E49E466E2461BF90287"
+  },
+  {
+    "path": "cad/bridge/results/102_trim_fix_right.png",
+    "sha256": "F4A7625E1FD96C60EEAB3AA768FA086E34B6A98DAB7A3C4F44B5B053AC106AF4"
+  },
+  {
+    "path": "cad/bridge/results/103_color_stl.log",
+    "sha256": "EF9750DDC383B685255178F62ED8163974AE1C85508A98F39B470D53912F95F7"
+  },
+  {
+    "path": "cad/bridge/results/103_color_stl.png",
+    "sha256": "A37FE3818CAE3AFD71473B1A413CB140F149E7CC04280BF217FE9665BE605CBC"
+  },
+  {
+    "path": "cad/bridge/results/103_color_stl_front.png",
+    "sha256": "A37FE3818CAE3AFD71473B1A413CB140F149E7CC04280BF217FE9665BE605CBC"
+  },
+  {
+    "path": "cad/bridge/results/103_color_stl_iso_tl.png",
+    "sha256": "305AF2B8E81A002BCC8E308A4860C667A59D2B25997ABB2C88FD3C6A015182C7"
+  },
+  {
+    "path": "cad/bridge/results/103_color_stl_iso_tr.png",
+    "sha256": "640699765370073ED7714286AA6501F7A7929D84DD6B777BDF32CE0CDD35ECDF"
+  },
+  {
+    "path": "cad/bridge/results/103_fix_liner_flange.log",
+    "sha256": "A4CCC543181822BF3CE7B6AC828D0F56A9B80116160B90617FA20EA28F1B0F90"
+  },
+  {
+    "path": "cad/bridge/results/103_fix_liner_flange.png",
+    "sha256": "CE5F169013843E50746B2E402FFEACF2D63DC78E7344B88C6E9AE4249BBEC4D5"
+  },
+  {
+    "path": "cad/bridge/results/103_fix_liner_flange_iso_tl.png",
+    "sha256": "1CC51650C56BEF9C94ED4AF68E9C7CA2C17367CDF59FE572507E85932476D2D8"
+  },
+  {
+    "path": "cad/bridge/results/103_fix_liner_flange_iso_tr.png",
+    "sha256": "CAD25E7213A71C64218BDF117DBEB9B6617C853C279C3BE408027248AFD6A2E4"
+  },
+  {
+    "path": "cad/bridge/results/103_fix_liner_flange_right.png",
+    "sha256": "CE5F169013843E50746B2E402FFEACF2D63DC78E7344B88C6E9AE4249BBEC4D5"
+  },
+  {
+    "path": "cad/bridge/results/104_probe_wirepass.log",
+    "sha256": "2AD18F39BB684656BCB1256F3B91549067F68A67C4A9AF29383BFED44A9F386D"
+  },
+  {
+    "path": "cad/bridge/results/104_probe_wirepass.png",
+    "sha256": "1E1B20304EE5DE46B8870C57D145BEF5939997AF832F9B14211671D309EEBCE0"
+  },
+  {
+    "path": "cad/bridge/results/105_list_bodies.log",
+    "sha256": "9032A7B2CC95AFE9AB34D1D8D0B92C4ED7F445A6909305682253D61E52B54058"
+  },
+  {
+    "path": "cad/bridge/results/105_list_bodies.png",
+    "sha256": "1E1B20304EE5DE46B8870C57D145BEF5939997AF832F9B14211671D309EEBCE0"
+  },
+  {
+    "path": "cad/bridge/results/106_wire_pass.log",
+    "sha256": "BF758F892A64F0BDEF0941E1878A7F9463F0348B7F2AE44FA49D846DA9E17605"
+  },
+  {
+    "path": "cad/bridge/results/106_wire_pass.png",
+    "sha256": "A37FE3818CAE3AFD71473B1A413CB140F149E7CC04280BF217FE9665BE605CBC"
+  },
+  {
+    "path": "cad/bridge/results/106_wire_pass_front.png",
+    "sha256": "A9B6ED1870147BAE29FA148AE2CB1F8E1B6F7B84FA24AB1CB32D1AB257B22981"
+  },
+  {
+    "path": "cad/bridge/results/106_wire_pass_iso_br.png",
+    "sha256": "6E128803D5C588D44F46BE077BA20DEB91369A83EAAD4E8DE0A25CE479234280"
+  },
+  {
+    "path": "cad/bridge/results/106_wire_pass_iso_tl.png",
+    "sha256": "305AF2B8E81A002BCC8E308A4860C667A59D2B25997ABB2C88FD3C6A015182C7"
+  },
+  {
+    "path": "cad/bridge/results/106_wire_pass_iso_tr.png",
+    "sha256": "640699765370073ED7714286AA6501F7A7929D84DD6B777BDF32CE0CDD35ECDF"
+  },
+  {
+    "path": "cad/bridge/results/106_wire_pass_right.png",
+    "sha256": "9DC6649FB5400EC1A4836FBC3160316ED387CE47447A381DF5F09D2584167476"
+  },
+  {
+    "path": "cad/bridge/results/107_stl_after_wirepass.log",
+    "sha256": "E28934419D5930C62B4BACA37015ECF3DBD075CF572421AF718770C99FFF9119"
+  },
+  {
+    "path": "cad/bridge/results/107_stl_after_wirepass.png",
+    "sha256": "A37FE3818CAE3AFD71473B1A413CB140F149E7CC04280BF217FE9665BE605CBC"
+  },
+  {
+    "path": "cad/bridge/results/107_stl_after_wirepass_front.png",
+    "sha256": "A37FE3818CAE3AFD71473B1A413CB140F149E7CC04280BF217FE9665BE605CBC"
+  },
+  {
+    "path": "cad/bridge/results/107_stl_after_wirepass_iso_tl.png",
+    "sha256": "305AF2B8E81A002BCC8E308A4860C667A59D2B25997ABB2C88FD3C6A015182C7"
+  },
+  {
+    "path": "cad/bridge/results/107_stl_after_wirepass_iso_tr.png",
+    "sha256": "640699765370073ED7714286AA6501F7A7929D84DD6B777BDF32CE0CDD35ECDF"
+  },
+  {
+    "path": "cad/bridge/results/108_notch_fuse_switch.log",
+    "sha256": "0ADC72629901BE09ACBCDC3C1CD44BE658C93FD87CE47959EC339EEB6D748A27"
+  },
+  {
+    "path": "cad/bridge/results/108_notch_fuse_switch.png",
+    "sha256": "E64C59FEB29DF423FBFB39380A5EA84D0922DBBEA60402FAD85FD1E0AA549D28"
+  },
+  {
+    "path": "cad/bridge/results/108_notch_fuse_switch_front.png",
+    "sha256": "E64C59FEB29DF423FBFB39380A5EA84D0922DBBEA60402FAD85FD1E0AA549D28"
+  },
+  {
+    "path": "cad/bridge/results/108_notch_fuse_switch_iso_br.png",
+    "sha256": "87B27526DAA5E6EAEC24D76708D9952823BAFF1D4F187BF70063983F2D33E7E1"
+  },
+  {
+    "path": "cad/bridge/results/108_notch_fuse_switch_iso_tl.png",
+    "sha256": "810BE8BFDC6241062559CD5FD2F180D12F589D925CEDF3732471D46355F836C8"
+  },
+  {
+    "path": "cad/bridge/results/108_notch_fuse_switch_iso_tr.png",
+    "sha256": "5690A2219D159B90C34BE228E2AC67F8CC8E92BCBB212D659B38AC94A1ADEF9D"
+  },
+  {
+    "path": "cad/bridge/results/108_notch_fuse_switch_right.png",
+    "sha256": "6818A88882DB9A49EB640E547348CD5CA87591201FC3D4A43432799DA03DC5F8"
+  },
+  {
+    "path": "cad/bridge/results/109_skirt_caps.log",
+    "sha256": "BC78034434EB36E907419B6730DE100F9B199C8E49530AC2CC4636F3115D9DF3"
+  },
+  {
+    "path": "cad/bridge/results/109_skirt_caps.png",
+    "sha256": "D09DA8B267DA5F743E02B24EF549B4A426651F70D30A192FABF346A062204736"
+  },
+  {
+    "path": "cad/bridge/results/109_skirt_caps_front.png",
+    "sha256": "4D1AA39EE4663A76FF3F4B55B8F5326B421186237AD5980A6E62D1914A35E3E9"
+  },
+  {
+    "path": "cad/bridge/results/109_skirt_caps_iso_br.png",
+    "sha256": "14E94950E8225D3A3BF8866ECD545707D748386D63F1831BF1CF6064EC649F55"
+  },
+  {
+    "path": "cad/bridge/results/109_skirt_caps_iso_tl.png",
+    "sha256": "5BAC3D253BEF2E1A6E9829E2BC5FBA7F72B3ADEB063B9E9A78B3C51FEC7DFD86"
+  },
+  {
+    "path": "cad/bridge/results/109_skirt_caps_iso_tr.png",
+    "sha256": "D971E68CB6501E64B40650ADC7193174C915564CE6FE4498F68BFC9A1298FFA9"
+  },
+  {
+    "path": "cad/bridge/results/109_skirt_caps_right.png",
+    "sha256": "646E0CED4551543E964006C125AC689805D3371609A9279B596718A3A7AC88C8"
+  },
+  {
+    "path": "cad/bridge/results/110_fan_louver.log",
+    "sha256": "1CB62E6DA228605F87F75AA9D3E4B2A2846B1B25F90861A942D02848FDBF588D"
+  },
+  {
+    "path": "cad/bridge/results/110_fan_louver.png",
+    "sha256": "BD3960D0A06339CD4BBAF7CCBCDEF927E3478664F8D47922FC636474B53C6A23"
+  },
+  {
+    "path": "cad/bridge/results/110_fan_louver_front.png",
+    "sha256": "04A5AAFBF50DA78B6E3AC142C16D50CD277BC2D76A0ED94DE8F34219D195D7F5"
+  },
+  {
+    "path": "cad/bridge/results/110_fan_louver_iso_br.png",
+    "sha256": "5B561E864A6E9917DF10DB5C11C7C91F976CCFDC6BAFA554857F0EC3EC2D7D27"
+  },
+  {
+    "path": "cad/bridge/results/110_fan_louver_iso_tl.png",
+    "sha256": "C07008BEE19428CB9CE1CD3A86FF9CC8942518D4733F71428654E1A21283DB7D"
+  },
+  {
+    "path": "cad/bridge/results/110_fan_louver_iso_tr.png",
+    "sha256": "9E41CD924A07D2F32D31F4AF9256E7CF71E6EA4ED9BFC4ECFE1CCCCE3CC607CF"
+  },
+  {
+    "path": "cad/bridge/results/110_fan_louver_right.png",
+    "sha256": "0918A023B9BD6ED81356902B81D4497D48B64AFE2AB0A2198DADE49B87880903"
+  },
+  {
+    "path": "cad/bridge/results/111_servo_hub.log",
+    "sha256": "E796BB1D0D32FB60BD33C8AD2AAB4D5A3F55F77D94D5E3AFAB7888A08C329D5D"
+  },
+  {
+    "path": "cad/bridge/results/111_servo_hub.png",
+    "sha256": "AB8B698F4988554799B5AB8E611B354EFBF678A05EE46F857705A5680B14B2E2"
+  },
+  {
+    "path": "cad/bridge/results/111_servo_hub_front.png",
+    "sha256": "658DD0C298EEEE23CABCD3FB4056B06908BCBF838BA810BC17EAE5EFDE014156"
+  },
+  {
+    "path": "cad/bridge/results/111_servo_hub_iso_br.png",
+    "sha256": "1F981FACD6419234A78EE8FA263E00D05A0DCE4E4FF13E50C79E98B54340C933"
+  },
+  {
+    "path": "cad/bridge/results/111_servo_hub_iso_tl.png",
+    "sha256": "B48AE4AC39D17129C0F8B8BEB7DE9A9E0029BD574848A6B0E4381A7B21291B42"
+  },
+  {
+    "path": "cad/bridge/results/111_servo_hub_iso_tr.png",
+    "sha256": "C92529E2F168A53B5CD53C9E2082EEF8E4469715B54C69FDFD064F4611E4F9B9"
+  },
+  {
+    "path": "cad/bridge/results/111_servo_hub_right.png",
+    "sha256": "1C8BF4A01BC47B926F04628E1B073B71C225E7D1093F91E8081CE80A1A701625"
+  },
+  {
+    "path": "cad/bridge/results/112_tie_anchors.log",
+    "sha256": "EE7A231A2E8467431023C11CED70A8609359A621C1FB39AAC32BA79C213C0CD9"
+  },
+  {
+    "path": "cad/bridge/results/112_tie_anchors.png",
+    "sha256": "77C36A2EBB39367861D9DDF57F53989061FA69E1ECE001555D7DED9AA976FBF6"
+  },
+  {
+    "path": "cad/bridge/results/112_tie_anchors_front.png",
+    "sha256": "77C36A2EBB39367861D9DDF57F53989061FA69E1ECE001555D7DED9AA976FBF6"
+  },
+  {
+    "path": "cad/bridge/results/112_tie_anchors_iso_br.png",
+    "sha256": "6E5A4B277F45988B7FFABB920415A95A34BE41D04E0956DA882102F96EE49D61"
+  },
+  {
+    "path": "cad/bridge/results/112_tie_anchors_iso_tl.png",
+    "sha256": "1FC02BD1E5CA7CE9B82820E718E6135A5769F9979F284775B19191F96B225786"
+  },
+  {
+    "path": "cad/bridge/results/112_tie_anchors_iso_tr.png",
+    "sha256": "C24E927A679C1E929E2E2EE46AF099274B93E5CFE5D368967F5F2ABE0848B4C4"
+  },
+  {
+    "path": "cad/bridge/results/112_tie_anchors_right.png",
+    "sha256": "4E18CE3082F2862F0D4778735F023DC4FAED9889608564810E89BE709C8A0F70"
+  },
+  {
+    "path": "cad/bridge/results/113_left_tof.log",
+    "sha256": "029F503F268C50A63B5ECC52023951D1A18BBBEBB61FEB4B1692CB5215FAE4B5"
+  },
+  {
+    "path": "cad/bridge/results/113_left_tof.png",
+    "sha256": "C19184E5D8CE02275C6E1301AFFD45D99A8A6E0F7D47ECD5CE34F41FEAFA813C"
+  },
+  {
+    "path": "cad/bridge/results/113_left_tof_front.png",
+    "sha256": "C19184E5D8CE02275C6E1301AFFD45D99A8A6E0F7D47ECD5CE34F41FEAFA813C"
+  },
+  {
+    "path": "cad/bridge/results/113_left_tof_iso_br.png",
+    "sha256": "C7BFBC8D77205C55EA12F0E7D8A10C3F6FD37FD83884B191449CF9266F96C54A"
+  },
+  {
+    "path": "cad/bridge/results/113_left_tof_iso_tl.png",
+    "sha256": "76E3A657AC3EA4856C0234533BF4FE315D7D1372D79FAAC3D2D95505D9E2646B"
+  },
+  {
+    "path": "cad/bridge/results/113_left_tof_iso_tr.png",
+    "sha256": "F438B82781FD385C8E0EC22420CE4D06C5D794C7373AD6A68028AA4DECCF7683"
+  },
+  {
+    "path": "cad/bridge/results/113_left_tof_right.png",
+    "sha256": "8351D09495E9C8EDE5701C8B69CEBC8C895C8BCF562E7BE15BE11C2A0C10886A"
+  },
+  {
+    "path": "cad/bridge/results/114_remove_left_tof.log",
+    "sha256": "E1CECC30245299B53A18694200E682940ED21A880F3F54B63C0F8C9B6FE3D802"
+  },
+  {
+    "path": "cad/bridge/results/114_remove_left_tof.png",
+    "sha256": "C19184E5D8CE02275C6E1301AFFD45D99A8A6E0F7D47ECD5CE34F41FEAFA813C"
+  },
+  {
     "path": "cad/bridge/results/130_mesh_dump_for_wiring.log",
     "sha256": "1E478EB23EC9412CDD55AFA11D4FC572FE7B2219914E55BD65350AA06BA2BC4B"
   },
@@ -748,6 +1092,10 @@
     "sha256": "D5ADD3CBE38059F6A49002F71F62DF5C539AFC836658FEFFE8B4D0555803D05C"
   },
   {
+    "path": "cad/bridge/results/133_probe_electronics.log",
+    "sha256": "10FD4E353D182D82CE3B045DB3A4E3D9CD7891DAD2BC4045913B2A31D831A921"
+  },
+  {
     "path": "cad/bridge/results/134_run_schematic_script.log",
     "sha256": "45208817D06CBA784BC892AF25A8A721338FD5566090AD9EA2B1A1917FCECAA3"
   },
@@ -770,6 +1118,146 @@
   {
     "path": "cad/bridge/results/136_redraw_schematic_wider_schematic.png",
     "sha256": "02127A316490905A48241F9AFC8B9BA2339C4EFE30D70EFF07D909608A9A9180"
+  },
+  {
+    "path": "cad/bridge/results/201_local_dump_bodies.log",
+    "sha256": "276E841537E09088FE3089A19B35E6A95D210B10B8B9E9326103D94ACB900C9E"
+  },
+  {
+    "path": "cad/bridge/results/201_local_dump_bodies.png",
+    "sha256": "166F24642AA496049D88BE6CCB48FBDC2D714BCD8672B7A16CB49B417C7B126A"
+  },
+  {
+    "path": "cad/bridge/results/202_local_clearance.log",
+    "sha256": "B6363286DD800479C42789352E69286C7E3182A1ADC7567E59D6CB1AC7F64928"
+  },
+  {
+    "path": "cad/bridge/results/202_local_clearance.png",
+    "sha256": "166F24642AA496049D88BE6CCB48FBDC2D714BCD8672B7A16CB49B417C7B126A"
+  },
+  {
+    "path": "cad/bridge/results/204_local_mass_frontview.log",
+    "sha256": "A454E636D2FB8757134F0C1565F227835BC3847D320FE3711F258C042D47C6EF"
+  },
+  {
+    "path": "cad/bridge/results/204_local_mass_frontview.png",
+    "sha256": "1E1B20304EE5DE46B8870C57D145BEF5939997AF832F9B14211671D309EEBCE0"
+  },
+  {
+    "path": "cad/bridge/results/204_local_mass_frontview_front_iso.png",
+    "sha256": "699B2D95ABCBA0C2F94B8AA8A287068BC6D9A950C3EB5E2B1EC97527A17905DE"
+  },
+  {
+    "path": "cad/bridge/results/204_local_mass_frontview_front_iso_left.png",
+    "sha256": "45B29F2BCB759050F1B7A63064D7E09C847E8599AE48868B15FBAF617F862FB7"
+  },
+  {
+    "path": "cad/bridge/results/204_local_mass_frontview_front_straight.png",
+    "sha256": "1E1B20304EE5DE46B8870C57D145BEF5939997AF832F9B14211671D309EEBCE0"
+  },
+  {
+    "path": "cad/bridge/results/209_local_check_fancover.log",
+    "sha256": "2AC37062C3E419A2DCED26BB90C94481BECCBC15493A18B8A0E6E1E60970E95E"
+  },
+  {
+    "path": "cad/bridge/results/209_local_check_fancover.png",
+    "sha256": "E64C59FEB29DF423FBFB39380A5EA84D0922DBBEA60402FAD85FD1E0AA549D28"
+  },
+  {
+    "path": "cad/bridge/results/210_local_skirt_gap.log",
+    "sha256": "94BAC7A0BD82BEFFD4F50FAAADC4073CF722F8DF8736167CB17D8FDF449C9BA8"
+  },
+  {
+    "path": "cad/bridge/results/210_local_skirt_gap.png",
+    "sha256": "6AD0BD65B7C1BD0FF8B50195BE55CD280CDD3EBA425CC919E910B221729DB49A"
+  },
+  {
+    "path": "cad/bridge/results/211_local_skirt_closeups.log",
+    "sha256": "5CF313A833153344FA5F1F93BFD31386066953B69CA97968069A73FFB84363D4"
+  },
+  {
+    "path": "cad/bridge/results/211_local_skirt_closeups.png",
+    "sha256": "3B12AC6246EA829B9D27FA4F6D61757DD96A214B8F731E14A83DCE893ACAE482"
+  },
+  {
+    "path": "cad/bridge/results/212_local_rear_closeup.log",
+    "sha256": "18580149233775671C676409CB5A8DAA3B6B4DE64B94B4207D2C091B101F2EAA"
+  },
+  {
+    "path": "cad/bridge/results/212_local_rear_closeup.png",
+    "sha256": "14CA313325A749D6011192DC1643EDF2E721D8F09B7A4D6D8CE7F08132F45809"
+  },
+  {
+    "path": "cad/bridge/results/213_local_fan_louver_check.log",
+    "sha256": "771002359AB99B6D4B682F8CB37E5FC417DE4EDFD9D382355E0C20B062DEFDE1"
+  },
+  {
+    "path": "cad/bridge/results/213_local_fan_louver_check.png",
+    "sha256": "EF6B05F609E1EDC2FC97FCB91A09A009DC421C68826C38AAF363FC9A344B4CD6"
+  },
+  {
+    "path": "cad/bridge/results/214_local_ping.log",
+    "sha256": "FB5A23572D5D4C188722BE743F413D9A15B8AD7E9271FB2C6DF0819B913A884E"
+  },
+  {
+    "path": "cad/bridge/results/214_local_ping.png",
+    "sha256": "3B629C91AA5C7FBD6E57A8C2D01F909BFEDB91D7DACD16F9C075DFDB587D2C86"
+  },
+  {
+    "path": "cad/bridge/results/215_local_review_shots.log",
+    "sha256": "7A37E196D7991CFED23B0C58509B44AEB6D7D53AD2BF8FF9A725AE47F539D629"
+  },
+  {
+    "path": "cad/bridge/results/215_local_review_shots.png",
+    "sha256": "AD2835FF41EB4271686629AEC1EBA3BA1742BC3C99F631090272EC21BD23E60B"
+  },
+  {
+    "path": "cad/bridge/results/216_local_servo_hub_clear.log",
+    "sha256": "36D9500B8E179B8B23AA53BAD1EF74A457D249051E0F179A25726CD5A1210FAD"
+  },
+  {
+    "path": "cad/bridge/results/216_local_servo_hub_clear.png",
+    "sha256": "AB8B698F4988554799B5AB8E611B354EFBF678A05EE46F857705A5680B14B2E2"
+  },
+  {
+    "path": "cad/bridge/results/217_local_tie_anchor_clear.log",
+    "sha256": "4CE08B6FDECFB205DE47B357BB756E8B1736A0251A4A74850650F19672AD1B21"
+  },
+  {
+    "path": "cad/bridge/results/217_local_tie_anchor_clear.png",
+    "sha256": "77C36A2EBB39367861D9DDF57F53989061FA69E1ECE001555D7DED9AA976FBF6"
+  },
+  {
+    "path": "cad/bridge/results/218_local_left_tof_space.log",
+    "sha256": "7F13C3B5E27E9D78F9D9A5F3EAFDBE1158248332FAF0DC0FF3A79FBB4B76A6E3"
+  },
+  {
+    "path": "cad/bridge/results/218_local_left_tof_space.png",
+    "sha256": "8326B38CD80706B5E83899763FF28703B84D0B4F14E3CE0A6472A817A25E905F"
+  },
+  {
+    "path": "cad/bridge/results/219_local_list_left_tof.log",
+    "sha256": "B78CF0EB03E961B54F40DEC3067CFE9E70FE82995FC605CC5DF157D72C42DC74"
+  },
+  {
+    "path": "cad/bridge/results/219_local_list_left_tof.png",
+    "sha256": "C19184E5D8CE02275C6E1301AFFD45D99A8A6E0F7D47ECD5CE34F41FEAFA813C"
+  },
+  {
+    "path": "cad/bridge/results/220_local_list_left_tof.log",
+    "sha256": "0DF7B4B62E2772672ED25BB0ADF687EAEF0E786C88CA092C6B2F5997924AA22C"
+  },
+  {
+    "path": "cad/bridge/results/220_local_list_left_tof.png",
+    "sha256": "C19184E5D8CE02275C6E1301AFFD45D99A8A6E0F7D47ECD5CE34F41FEAFA813C"
+  },
+  {
+    "path": "cad/bridge/results/221_local_check_after_114.log",
+    "sha256": "134B242A5E3923E4F71CE374CA662DE72FAB07565D6263E774BF703A497D788E"
+  },
+  {
+    "path": "cad/bridge/results/221_local_check_after_114.png",
+    "sha256": "C19184E5D8CE02275C6E1301AFFD45D99A8A6E0F7D47ECD5CE34F41FEAFA813C"
   },
   {
     "path": "cad/fusion_addins/ClaudeBridge/ClaudeBridge.manifest",
@@ -972,6 +1460,10 @@
     "sha256": "8520E035883D12AC376D0CC26FFC4192856D7759F76858986A0162E4842D4569"
   },
   {
+    "path": "cad/fusion_scripts/AssignMaterialsV1/mass_report.txt",
+    "sha256": "A5C509C1692C0AD8CA5F4A5EBE8B0AC08ED2F093817EE756528FDE57CB78AF47"
+  },
+  {
     "path": "cad/fusion_scripts/BuildFloorV1/BuildFloorV1.manifest",
     "sha256": "6E4B47F0AF8B13313CBBC7777236ED289307CC3A900EB1C96EC4EC01AAC6DDEB"
   },
@@ -1076,6 +1568,18 @@
     "sha256": "7C9CCDD9A4CD53E5171094E15A6BFD621796BBD712611B825A75A388124251EB"
   },
   {
+    "path": "cad/fusion_scripts/_tmp/WheelTool/WheelTool.manifest",
+    "sha256": "9F969C7CB3C98A71F20C2A25F39F4E491BBC7F5F6C0E9A9EABF813A7778D24ED"
+  },
+  {
+    "path": "cad/fusion_scripts/_tmp/WheelTool/WheelTool.py",
+    "sha256": "58EE13A8DC2BF5427417B4E2A7312054CAEE085AFAA1B817CA8DD5FA8D28E11F"
+  },
+  {
+    "path": "cad/fusion_scripts/_tmp/WheelTool/mode.txt",
+    "sha256": "EC2ED7376D454537E41E7E894AEF8A22E6367D4C1AA9EAC69830E6F0CF3DA96F"
+  },
+  {
     "path": "cad/reference/old_pantilt_base_cover_a.step",
     "sha256": "9559E18635AC0283C2AB9761AD05C4546F5CD10DA6C13ABE4C1DD69AB196355E"
   },
@@ -1090,6 +1594,234 @@
   {
     "path": "cad/reference/old_pantilt_servo_frame.step",
     "sha256": "50477D9F38561148A2327C371DCC36BF91128D879852D727ACC6B4FB8ECE6335"
+  },
+  {
+    "path": "cad/review/001.png",
+    "sha256": "12C8E57758231ABCADE2C52BF6AEB942D9AEC0862C8F38F4B3C82958A02FA3D2"
+  },
+  {
+    "path": "cad/review/002.png",
+    "sha256": "AF79BF84680CF740D6BE1874FDFC756CB58718CA12E5975B4FC235E8B60298FE"
+  },
+  {
+    "path": "cad/review/003.png",
+    "sha256": "4BAB767410BC628701F3F120D267DC0C330C9F03CEFEA838973D097F10120D4B"
+  },
+  {
+    "path": "cad/review/004.png",
+    "sha256": "E52E18F0949B8600A236BF2ECA0260DDA5E786C857450A130C30799D4E5629D3"
+  },
+  {
+    "path": "cad/review/005.png",
+    "sha256": "116A4FB36980B8A168E3267B315D48610B65BCCD395FF352C0056837FEDD433B"
+  },
+  {
+    "path": "cad/review/006.png",
+    "sha256": "68285BBBA5081E89641061362B2BECE5549FEB9F75BEF142DE288D5926AD5024"
+  },
+  {
+    "path": "cad/review/007.png",
+    "sha256": "970B8F13D2B5076BB8A33CB127742B722D47CBE8E36982F9F863F309AC087E79"
+  },
+  {
+    "path": "cad/review/008_assembled.png",
+    "sha256": "EA52395811ABA686902F8E1AD3E83AD44DFDEC68CB3B0C4F4B1A0B6B210DD7FE"
+  },
+  {
+    "path": "cad/review/009.png",
+    "sha256": "0B97616F0442C2DF61087CAFC397985A3370AD750B193D949C7052A36F0914B5"
+  },
+  {
+    "path": "cad/review/010_bottom.png",
+    "sha256": "0E580A9B605B00D271406BC0EBF6059858B5A320E8DA037AA507B8B77F57A860"
+  },
+  {
+    "path": "cad/review/011_final.png",
+    "sha256": "DA10EB3767A763DE042AC5EC9DA98A4A6E1B9F56CD6B61B8AF8854F3578000E7"
+  },
+  {
+    "path": "cad/review/012_section_side.png",
+    "sha256": "07DFBE7BEE68FEF660E73BA980C6CADCC451D258C626B957543E2C5A859F7AC7"
+  },
+  {
+    "path": "cad/review/013_section_floor_joint.png",
+    "sha256": "1F959D87F2C48115EF03B983FB587F68A877A17DF5017230605756906ABB9F37"
+  },
+  {
+    "path": "cad/review/014_bracket_closeup.png",
+    "sha256": "6A0567860A0D1B3E8EA91C1B32F3D394AD773C8A1B92D0D545E8A057569988AF"
+  },
+  {
+    "path": "cad/review/015_wheels_rot90.png",
+    "sha256": "86C8E513F9F58932A9E77CF93BD2364AD5B75B4676584609E339AAFFC07A75D5"
+  },
+  {
+    "path": "cad/review/016_wheels_saved.png",
+    "sha256": "DE247DB32F634E7CD1BC606DCA5455422301AF095FDE1FDF3A8D67D867FF2284"
+  },
+  {
+    "path": "cad/review/017_deck_notches.png",
+    "sha256": "0B9412A74EE8BED4F8E0EF6ED77B56AEDE5C1B8BE68E33CB265A6E6D352F4C15"
+  },
+  {
+    "path": "cad/review/018_standoffs.png",
+    "sha256": "B486370167F9A954C4561702A694EC624CA5792ED791E603863ED64ACE416E5F"
+  },
+  {
+    "path": "cad/review/019_battery_bay.png",
+    "sha256": "7E078580B1BF664509505FF021A7CB42CDB5A275DB579E51A81807D0E387F300"
+  },
+  {
+    "path": "cad/review/020_caster.png",
+    "sha256": "0A4B94ACBDA04E8407F8A39656F2D9A5BAD49BCDFB0FD3CAB85DF83387404B9D"
+  },
+  {
+    "path": "cad/review/021_coupon.png",
+    "sha256": "1EA85C6CF81EC96B958327B708F375FB3C51086E778F25A8E46385429E3AF4C6"
+  },
+  {
+    "path": "cad/review/022_caster_nuts.png",
+    "sha256": "A9388D188C886F18BA8EB32AF9C87C56993031F0F1A40EF9E9DDA623B3B0D85F"
+  },
+  {
+    "path": "cad/review/023_pi.png",
+    "sha256": "5013DDBB126AA0D5263B05D444957C4FAAE028295B8BAE0631A428835C5DEDF8"
+  },
+  {
+    "path": "cad/review/024_mdd3a.png",
+    "sha256": "B9773E43774B403EEAD163D3A107090E8082085FD2AC5BD78DEA444FDEC484E8"
+  },
+  {
+    "path": "cad/review/025_upper_v4.png",
+    "sha256": "1FAE9DD1FDEAE45F33B3C6AA9772C4BB02B7EC0649D02DA716254DEF467D48BC"
+  },
+  {
+    "path": "cad/review/026_old_brush.png",
+    "sha256": "A8627AC1FA646B546994502F312F586E9FCF6A9E67BB3737FF9199748013977C"
+  },
+  {
+    "path": "cad/review/027_brush_window.png",
+    "sha256": "AD7BBB22D55C65EA5E36B5FDA52D4F7F0CBBED9F00041F71F6D8ACC2F863CF6A"
+  },
+  {
+    "path": "cad/review/027b_brush_window_below.png",
+    "sha256": "71FE55956995A053A310D3C41252A8BFF602D59F9A1032425704AC600F2645F7"
+  },
+  {
+    "path": "cad/review/028_brush_holders.png",
+    "sha256": "16126AB382C444850A35590BD898B29885CC475CB38511045660CDBD215394D4"
+  },
+  {
+    "path": "cad/review/029_colors.png",
+    "sha256": "9CDFBB4340CAF9D8D80995D1E46170123D23553FCF4955C55727FD65510D89AB"
+  },
+  {
+    "path": "cad/review/030_brush_iso.png",
+    "sha256": "115F595CF6438543AADC773BFA4DBF274392BB1166C70F3668D206E970D83165"
+  },
+  {
+    "path": "cad/review/031_head_holder.png",
+    "sha256": "77FE6197F5BF9138B3A605A40B3C15D1137EA3547D8826A6CF270287AAFF85A3"
+  },
+  {
+    "path": "cad/review/032_n20_end.png",
+    "sha256": "DD935A16AD4F8074FA69A893D73DB83EC1D302033065B1874EDC8D89D808F3C7"
+  },
+  {
+    "path": "cad/review/033_tray_from_below.png",
+    "sha256": "B42E3192834C557B8207A117C9A4B35F0E3E194A4AD8050DDCB610E6248DD797"
+  },
+  {
+    "path": "cad/review/034_tray_section.png",
+    "sha256": "B2EAD27AAE4E449B8C3F99086B3F61CF1058057DDAE8B4E209903CDA8F0ADE1E"
+  },
+  {
+    "path": "cad/review/035_guard_iso.png",
+    "sha256": "78B3FD08A86E719C000B229EEA08F9E22443B7BEA48100B13DE060EE5DE931B5"
+  },
+  {
+    "path": "cad/review/036_section_x125.png",
+    "sha256": "55352FD2680FB9D786EA4048703718797DFCE4D888B2B2FD7D0B34302355765F"
+  },
+  {
+    "path": "cad/review/037_imu.png",
+    "sha256": "7F875EC3B34966219BB6A3EB9DE677057B660E048F01F0770CADEFC6FA2A2361"
+  },
+  {
+    "path": "cad/review/038_cover_iso.png",
+    "sha256": "15518DADFA108EDA8BAD1F3B022D7FE2BFAE5C9BE700D603185E9AA25B359850"
+  },
+  {
+    "path": "cad/review/039_cover_side.png",
+    "sha256": "3363DCBFCCF38CCBF09A7E09249CFD8E3C1A0280B9186F9B0C5CFEDAFB069978"
+  },
+  {
+    "path": "cad/review/040_cover_top.png",
+    "sha256": "03BCFE5EBA1AFA47466E15413D4C2D5949953182F7C287624FF5C36C72406A0C"
+  },
+  {
+    "path": "cad/review/041_skirt_iso_front.png",
+    "sha256": "5AB5B75051F6B8829B9A30B4BA26F971882213DEA2CA14B2C42A5BE8A36A56C6"
+  },
+  {
+    "path": "cad/review/042_skirt_rear_door.png",
+    "sha256": "286A0B674272AD0C4BEB3C5059359FF52F2AB62377A720A6469DF123B70C90B8"
+  },
+  {
+    "path": "cad/review/043_skirt_side_right.png",
+    "sha256": "70D6C4DDBC127BFEC244705C5E0725EF4BDD841AF8D63D91308EF2D4A3A6E016"
+  },
+  {
+    "path": "cad/review/044_full_robot.png",
+    "sha256": "9E39DAE3ADB60F15E76502F8BB64ACC9FDED145FA67D0F61061D8D8BB49785C3"
+  },
+  {
+    "path": "cad/review/050_v2_front.png",
+    "sha256": "349A4357084EBD819E07653588AD2EBD0BDD5CDAC100F9C4E70C2BB0AA8084E4"
+  },
+  {
+    "path": "cad/review/051_v2_rear.png",
+    "sha256": "45302C801EE594A49FA5B36460D317297D5F4E076C5719C866F312F4F0BB7625"
+  },
+  {
+    "path": "cad/review/052_v2_side.png",
+    "sha256": "AD2835FF41EB4271686629AEC1EBA3BA1742BC3C99F631090272EC21BD23E60B"
+  },
+  {
+    "path": "cad/review/060_skirt_caps_rear.png",
+    "sha256": "C00716881BFB887B3F789C367847463D85DE7F01CADCFB21BD789E6A95F4A387"
+  },
+  {
+    "path": "cad/review/061_skirt_caps_front.png",
+    "sha256": "0DB0ACF95B0BCC4AF61E7F55594AE9FED281A34289F65EC6F4A8C69221ABD7C8"
+  },
+  {
+    "path": "cad/review/062_skirt_caps_rear_door.png",
+    "sha256": "73CA85AFB1C4CD71B506D5F80EC961BCB920A74164622C596B66C78E900E98B7"
+  },
+  {
+    "path": "cad/review/063_fan_louver.png",
+    "sha256": "87F184E56723F94432EF39FA052B96189D11D334F1EC068A0740FB7D0E0AA13A"
+  },
+  {
+    "path": "cad/review/064_fan_louver_side.png",
+    "sha256": "123271152C85E22797BAEA2379C60649B474287C93A7D3EB644172FCD4A8E62F"
+  },
+  {
+    "path": "cad/review/QUESTIONS_FOR_JOO_2026-11-24.md",
+    "sha256": "D1A3E1CA488AD06FFD736BD792FC78D58FFDAD42B0A2DDBFB1F89B25FA8324DF"
+  },
+  {
+    "path": "cad/review/SENSOR_VALUE_2026-11-23.md",
+    "sha256": "3423182439E2F026AA0C185D5C2D6C8BF910B4724F23D44718DB2AA992F767FC"
+  },
+  {
+    "path": "cad/review/SUMMARY_2026-11-20.md",
+    "sha256": "1C65EFE92FF4E55A8BE3CF6ABC7E6E2655F38E4550C9C5BEEDA6580F6FC42833"
+  },
+  {
+    "path": "cad/review/cube.png",
+    "sha256": "52381B1326C8B46057566DC461BD3DBC82C92E941A82D403931D27AF56416991"
   },
   {
     "path": "cad/wiring/autoDrommate_schematic_v1.scr",
@@ -1520,6 +2252,10 @@
     "sha256": "C3C25530AC0949D8A8EE92E0F29A20BA3A214B4120B38B47BEFADE4C93762A1F"
   },
   {
+    "path": "engineering_project/source/sensor_lookup_2026-11-19.md",
+    "sha256": "CAEDCB1144E597F9A0EE99E50D2D205AD159AFC522B18C46847F91F686D2DB2A"
+  },
+  {
     "path": "engineering_project/source/start_area_from_Joo.png",
     "sha256": "B61B0EE5D362D7BA5FE7A6BC035A2487C2A872397ACC2AE291212AF962427B0E"
   },
@@ -1682,6 +2418,14 @@
   {
     "path": "engineering_project/wiring/signal_v2.svg",
     "sha256": "65C20FA16BB7FA78E33FF8B2C942EF01BBE767EC405F2D11866EE2446B23BF2B"
+  },
+  {
+    "path": "reference/datasheets/MDD3A_Datasheet.pdf",
+    "sha256": "6AEDA8A1BFDE2FC2BC151D8B059B359260451C78CB4E9A198EB3908B5AE7D5BA"
+  },
+  {
+    "path": "reference/datasheets/MINI560_DE077-DE080.pdf",
+    "sha256": "65343933AC51C2DC15AA34886DD6FE49C5B026527C22C82589CCAED737E04C8D"
   },
   {
     "path": "reference/old_robot/README.md",
