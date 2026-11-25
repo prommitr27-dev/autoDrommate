@@ -1,0 +1,10 @@
+{
+	"autodeskProduct":	"Fusion360",
+	"type":	"script",
+	"author":	"",
+	"description":	{
+		"":	"autoDrommate: raise upper deck 5 mm + 3S 5200 battery bay + wider rear door"
+	},
+	"supportedOS":	"windows|mac",
+	"editEnabled":	true
+}
