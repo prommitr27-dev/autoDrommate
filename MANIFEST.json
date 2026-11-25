@@ -1,7 +1,7 @@
 [
   {
     "path": ".gitignore",
-    "sha256": "28C2411560AD72E137A3522E8A92785AB76A583E55F51ACD9ADCA21747AB8687"
+    "sha256": "C2A8ED435C3B0B526EE4123C0440BEDD11E5944D529FB29DBF831B82CAA71653"
   },
   {
     "path": "AI_CONTEXT.md",
@@ -750,6 +750,14 @@
   {
     "path": "cad/bridge/results/134_run_schematic_script_schematic.png",
     "sha256": "891F10CFEA4D81D515FC9E291A2C474F3FA9FA4BAEABB2F1C2A2C5D1703F7F38"
+  },
+  {
+    "path": "cad/bridge/results/135_redraw_schematic_routed.log",
+    "sha256": "54F82C3D62274CF74965ECD191E801E3CB7BF3A041B092DE73C5BDC3A71471EB"
+  },
+  {
+    "path": "cad/bridge/results/135_redraw_schematic_routed_schematic.png",
+    "sha256": "BA884A64D061B5E3A9D33FFECAC72D725F190D0596A728A7E34BCB91EFF1CB1D"
   },
   {
     "path": "cad/fusion_addins/ClaudeBridge/ClaudeBridge.manifest",
