@@ -107,3 +107,7 @@
 - robotics-design-patterns: เจอช่องโหว่ 6 ข้อ (ESP32 ค้างเอง, เงื่อนไข Pi ตัด EN, FAULT, เวลาในเฟรม, config, log) → 20 §8 ข้อเสนอรอ Joo/Sea
 - แก้ข้อมูลเก่า: แบต 5200 / Brio ติด 1 ตัว / Arduino ใน PROJECT_STATE, AI_CONTEXT, README
 - meter-ocr: ย้ายโค้ด OCR หุ่นเก่าตัวเต็ม + คำอธิบายเข้า reference/old_robot/ocr/
+
+## 2026-11-26 — กันเอกสารเก่าตกค้าง
+- Joo: เอกสารเก่าตกค้างเพราะลืมอัป → ทำ FACTS.md (ค่าปัจจุบันที่เดียว), tools/check_stale.py (หาค่าที่เลิกใช้), CLAUDE.md (กฎโหลดทุกเซสชัน), GitHub Action รันตัวเช็คทุก push
+- แก้ค่าเก่า 14 จุด: แบต 2200 → 5200 (05, 01, 04 §7 คำนวณเวลาใหม่ 46.2 Wh, 10, docs/, assets/), มอเตอร์ 220 → 280 rpm (docs/HARDWARE), Brio 2 → 1

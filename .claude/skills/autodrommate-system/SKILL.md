@@ -41,6 +41,7 @@ Docs in `engineering_project/` are the source of truth. If two docs disagree, th
 - Fusion CG is unusable → use `engineering_project/tools/cg_*.py`. STEP to SolidWorks only for drawings.
 
 ## 5. After any progress (Joo's standing rule)
+0. If a fact changed: update `engineering_project/FACTS.md`, add the old value to `tools/check_stale.py` RETIRED, fix every hit, and run `python engineering_project/tools/check_stale.py` until it prints OK (see CLAUDE.md).
 1. Commit + push to `main` right away.
 2. When a piece of work finishes: update `WORKLOG.md`, `PROJECT_STATE.md`/`NEXT_STEPS.md` if status changed, the Gantt (`plan/build_gantt.py` PROGRESS/ACTUAL → rebuild xlsx), and the notebook draft `21_ENGINEERING_NOTEBOOK_DRAFT.md`.
 3. Keep `04_CALC_COMPONENTS.md` in step with any component change.

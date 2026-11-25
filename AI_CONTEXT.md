@@ -42,7 +42,7 @@ Raspberry Pi 5, ESP32 และ buck converter ปรากฏในภาพ �
 ตัวเลขขนาดยาว 26–28 ซม. และแบตเตอรี่ Li-ion ในรูปขัดกับข้อกำหนดล่าสุด ให้ยึดข้อความข้อกำหนดด้านบน
 
 ## ยังไม่ทราบ
-จำนวนกล้อง (ไม่ใช้ LiDAR แล้ว 2026-11-19 → เคส B ใน engineering_project/02_SYSTEM_OPTIONS_LiDAR.md; Joo เลือก Brio 2 ตัว 2026-11-19) กำหนดส่ง น้ำหนัก ความสูง มอเตอร์ ล้อ controller ที่เลือกจริง และ internal layout เป็น TBD
+จำนวนกล้อง (ไม่ใช้ LiDAR แล้ว 2026-11-19 → เคส B ใน engineering_project/02_SYSTEM_OPTIONS_LiDAR.md; Joo เลือก Brio 2 ตัว 2026-11-19) กำหนดส่ง น้ำหนัก ความสูง มอเตอร์ ล้อ controller ที่เลือกจริง และ internal layout เป็น TBD (ปัจจุบันติด 1 ตัว ดู engineering_project/FACTS.md) <!--hist-->
 
 แยกข้อกำหนด ข้อเสนอ และผลทดสอบ ห้ามสร้างผลทดสอบหรืออ้างว่า CAD เสร็จ
 Repository เป็น Private ตั้งแต่ 2026-11-13 ต้นฉบับกติกาอยู่ที่ engineering_project/source/ ห้ามใส่ token หรือรหัสผ่าน

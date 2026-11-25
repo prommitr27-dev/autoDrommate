@@ -1,0 +1,13 @@
+# CLAUDE.md — autoDrommate
+
+Reply to Joo in Thai. Full working rules: skill `autodrommate-system` (.claude/skills/).
+
+## Keep docs current (Joo 2026-11-26 — old facts were left behind before)
+1. Current values live in `engineering_project/FACTS.md`. When any fact changes (part, size, count, pin, decision):
+   - update FACTS.md and the owner doc first;
+   - add the old value to `RETIRED` in `engineering_project/tools/check_stale.py`;
+   - `grep` the repo for the old value and fix every current-state mention (README.md, AI_CONTEXT.md, docs/, PROJECT_STATE.md, 04 calc, BOM, skills);
+   - lines that only record history may keep it if they end with `<!--hist-->`.
+2. Before every commit run `python engineering_project/tools/check_stale.py`; it must print `OK`. GitHub Actions runs it on every push too.
+3. Same push: WORKLOG.md, PROJECT_STATE.md / NEXT_STEPS.md if status changed, Gantt + notebook when a task finishes, copy changed docs to the project files folder (หุ่นตัวใหม่/).
+4. Commit + push right away after any progress.

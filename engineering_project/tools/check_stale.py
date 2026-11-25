@@ -1,0 +1,44 @@
+"""Find retired values still written as current facts in the repo docs.
+
+Usage: python engineering_project/tools/check_stale.py   (exit 1 if anything is found)
+Add a retired value to RETIRED whenever a fact in engineering_project/FACTS.md changes.
+A line that only records history may stay: end it with <!--hist--> (hidden on GitHub).
+"""
+import pathlib, re, sys
+
+ROOT = pathlib.Path(__file__).resolve().parents[2]
+
+# (regex, what replaced it)
+RETIRED = [
+    (r"2,?200 ?mAh|LiPo 3S 2200\b", "battery is 5,200 mAh (FACTS, doc 17)"),
+    (r"Brio (x2|สองตัว)|Brio 4K จำนวนสองตัว|Brio 2 ตัว", "1 Brio fitted on pan-tilt (FACTS, doc 18)"),
+    (r"\b220 rpm ที่ 6 V", "wheel motors are 280 rpm (FACTS)"),
+]
+
+# Files that are history by nature (logs, old options, superseded studies, upstream skills)
+SKIP = [
+    "engineering_project/WORKLOG.md", "PROJECT_LOG.md", "engineering_project/02_SYSTEM_OPTIONS_LiDAR.md",
+    "engineering_project/15_LIDAR_REEVAL.md", "engineering_project/17_BATTERY_5200_RAISE.md",
+    "engineering_project/21_ENGINEERING_NOTEBOOK_DRAFT.md", "engineering_project/23_AGENT_SKILLS_REVIEW.md",
+    "engineering_project/tools/check_stale.py", "cad/review/", "reference/", "course_deliverables/",
+    ".claude/skills/gpio-config/", ".claude/skills/robotics-design-patterns/",
+]
+
+def main() -> int:
+    hits = 0
+    for path in sorted(ROOT.rglob("*.md")):
+        rel = path.relative_to(ROOT).as_posix()
+        if rel.startswith(".git/") or any(rel == s or rel.startswith(s) for s in SKIP):
+            continue
+        for n, line in enumerate(path.read_text(encoding="utf-8", errors="ignore").splitlines(), 1):
+            if "<!--hist-->" in line:
+                continue
+            for rx, now in RETIRED:
+                if re.search(rx, line):
+                    hits += 1
+                    print(f"{rel}:{n}: '{re.search(rx, line).group(0)}' -> {now}")
+    print(f"{hits} stale line(s)" if hits else "OK: no stale facts")
+    return 1 if hits else 0
+
+if __name__ == "__main__":
+    sys.exit(main())
