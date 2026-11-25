@@ -144,6 +144,10 @@
     "sha256": "D4ADD57551B57CFD32FD91555664B6758A28F406977A048E4B0E5BE9786851F8"
   },
   {
+    "path": "cad/bridge/jobs/129_wiring_v1.py",
+    "sha256": "8DFCE65D79894089B947AC1504CC31A66822F19FAB3D60B6A9FC0FCDD14D6AFC"
+  },
+  {
     "path": "cad/fusion_addins/ClaudeBridge/ClaudeBridge.manifest",
     "sha256": "B721066D89FE774DC1182892C0AD6DAE4FD7310233756281A78B7B84EE541B26"
   },
@@ -462,6 +466,14 @@
   {
     "path": "cad/reference/old_pantilt_servo_frame.step",
     "sha256": "50477D9F38561148A2327C371DCC36BF91128D879852D727ACC6B4FB8ECE6335"
+  },
+  {
+    "path": "cad/wiring/make_job.py",
+    "sha256": "6972BE02248FA927D5EE4C265AE201B597A07F20D1AFD52925055147925C8A00"
+  },
+  {
+    "path": "cad/wiring/wiring_v1.py",
+    "sha256": "F91C459C60DA8EC7F4BE6E4BB48AA6BA5DBDD6A2F35E7CEE7466C7D39D9B9B65"
   },
   {
     "path": "course_deliverables/01_Proposal/README.md",
