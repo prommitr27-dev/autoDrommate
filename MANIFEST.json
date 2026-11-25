@@ -509,7 +509,7 @@
   },
   {
     "path": "engineering_project/PROJECT_STATE.md",
-    "sha256": "3E7AE1C46268C2A5FE8DCDD242D1C2A130D57FAE0799DB32AEEC9A83D1D99D44"
+    "sha256": "A67E466E890CE76ABB7BE8171EDEED01AF86E4581A46F7034E8FAB7322A7DE73"
   },
   {
     "path": "engineering_project/QUESTIONS_2026-11-24.md",
@@ -630,6 +630,10 @@
   {
     "path": "engineering_project/source/field_2026-11-25/field_6.jpg",
     "sha256": "25406C1EF6B64496FE6AA743AE996AE40059D09B8EDE5955913F71FDC231FF8D"
+  },
+  {
+    "path": "engineering_project/source/parts_2026-11-25/new_parts.png",
+    "sha256": "A75C64E92DB3187676B582E74DA6F84045019D9172EC3625F9C27083769BB42A"
   },
   {
     "path": "engineering_project/source/start_area_from_Joo.png",
