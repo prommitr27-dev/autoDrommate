@@ -1,0 +1,12 @@
+ok=True time=11.6s at=2026-11-26 20:37:40
+Cover_Front เดิม x 26.0..224.0 y 7.6..128.0 z 50.0..115.0  ปริมาตร 144741 mm3
+Cover_Front ใหม่ 131773 mm3 (ตัดเสา 2 ต้น + รู M3 Ø3.2 บนหลังคา)
+  Cover_Post_L (70,114) Ø12x58.6 magnet post, M3 nut top  x 64.0..76.0 y 108.0..120.0 z 54.0..112.6  6312 mm3
+  Cover_Post_R (175,114) Ø12x58.6 magnet post, M3 nut top  x 169.0..181.0 y 108.0..120.0 z 54.0..112.6  6312 mm3
+ชน: ['Cover post fasteners (dummy) / M3x8 socket head bolt head D5.5x3 [ISO 4762] @(70,114) x Old PanTilt SERVO BASE / Old PanTilt SERVO BASE: 62.7 mm3', 'Cover post fasteners (dummy) / M3x8 socket head bolt head D5.5x3 [ISO 4762] @(175,114) x Old PanTilt SERVO BASE / Old PanTilt SERVO BASE: 71.3 mm3']
+Traceback (most recent call last):
+  File "C:\Users\promm\Desktop\autoDrommate\cad\bridge\jobs\150_cover_posts_separate.py", line 163, in <module>
+    raise RuntimeError('ชน: ย้อนกลับ ไม่ save')
+RuntimeError: ชน: ย้อนกลับ ไม่ save
+
+[ย้อน timeline กลับ 602 แล้ว ไม่ save]
