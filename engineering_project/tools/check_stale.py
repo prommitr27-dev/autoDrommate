@@ -10,6 +10,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 
 # (regex, what replaced it)
 RETIRED = [
+    (r"แม่เหล็ก Ø6|Ø6 ?x ?3", "battery door uses 2 M3 thumb screws (job 168), no magnets (FACTS)"),
     (r"แม่เหล็ก Ø8|magnet Ø8|Ø8 ?x ?3", "cover is bolted with M3 (job 156), no Ø8 magnets (FACTS)"),
     (r"ระยะรู ~19\.3|ที่ยึดใน CAD ยังเป็นขนาด Pololu", "ToF board holes are 20 apart, mounts fixed in job 152 (FACTS)"),
     (r"VL53L1X x ?4|VL53L1X \| 4\b", "ToF = front VL53L0X x2 + side VL53L1X x2, Chinese 25 x 10.7 boards (FACTS, NEXT_STEPS J1b)"),

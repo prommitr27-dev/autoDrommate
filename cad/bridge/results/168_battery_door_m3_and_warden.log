@@ -1,0 +1,21 @@
+ok=True time=19.0s at=2026-11-26 22:04:44
+  x45 z30: Skirt_RL ['242.4..242.9']
+  x45 z30: Battery_Door ['249.1..250.0']
+  ฝาแบต y 246.0..250.0, บ่า Skirt_RL
+  x212 z30: Skirt_RR ['242.4..242.9']
+  x212 z30: Battery_Door ['249.1..250.0']
+  ฝาแบต y 246.0..250.0, บ่า Skirt_RR
+ข้อความ WARDEN กว้าง 67.3 สูง 10.0 mm
+  Fender_L ตัวอักษร x -1.2..-0.6 y 76.4..143.6 z 39.0..49.0
+  Fender_R ตัวอักษร x 250.6..251.2 y 76.4..143.6 z 39.0..49.0
+Battery_Door: 27512 → 27637 mm3
+Skirt_RL: 16233 → 17252 mm3
+Skirt_RR: 14890 → 15910 mm3
+Fender_L: 22992 → 22732 mm3
+Fender_R: 22992 → 22732 mm3
+ลบ dummy magnet skirt x212
+ลบ dummy magnet door x212
+ลบ dummy magnet skirt x45
+ลบ dummy magnet door x45
+ชน: ไม่มี
+saved
