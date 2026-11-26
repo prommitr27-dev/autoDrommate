@@ -13,6 +13,10 @@ RETIRED = [
     (r"2,?200 ?mAh|LiPo 3S 2200\b", "battery is 5,200 mAh (FACTS, doc 17)"),
     (r"Brio (x2|สองตัว)|Brio 4K จำนวนสองตัว|Brio 2 ตัว", "1 Brio fitted on pan-tilt (FACTS, doc 18)"),
     (r"\b220 rpm ที่ 6 V", "wheel motors are 280 rpm (FACTS)"),
+    (r"\(30, 7\.6\)|\(220, 7\.6\)", "IR now (34.4, 8.0)/(215.6, 8.0), long axis x (FACTS, job 141)"),
+    (r"หน้า x 34\.5 และ 215\.75|ToF.*x 34 / x 216", "front ToF now x 39 / 211 (FACTS, job 141)"),
+    (r"(แม่เหล็ก|magnet)[^|]*x ?221", "battery-door right magnet now x 212 (FACTS, job 141)"),
+    (r"กระจัง[^|]*43\.5–206\.5|grille[^|]*43\.5[–-]206\.5", "grille now x 49–201 (FACTS, job 141)"),
 ]
 
 # Files that are history by nature (logs, old options, superseded studies, upstream skills)
