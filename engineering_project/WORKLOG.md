@@ -127,3 +127,7 @@
 ## 2026-11-26 — ฐานล่างมุมโค้ง R15 (Joo เลือก "โค้ง 15 มม.")
 - job 139 ย้อนกลับ ไม่ save (ชน 0.5 mm³ ที่มุม IR + ตัวตรวจชนไม่ใส่ transform ของ occurrence) → job 141 ผ่าน save แล้ว; job 142 ดึง mesh ใหม่
 - ToF หน้า x 39 / 211, กระจัง x 49–201, IR หมุนแกน x ที่ (34.4, 8.0)/(215.6, 8.0), แม่เหล็กฝาแบตขวา x 212; FACTS + doc 18 + doc 24 อัปเดต, RETIRED เพิ่ม 4 แบบ
+
+## 2026-11-26 — โมเดลจริงแทน dummy (Joo: "โหลดได้")
+- job 146 (save แล้ว ไม่ชน): PCA9685 Adafruit 815, BNO055 Adafruit 2472, MDD3A, MG996R pan, พัดลม 40 จาก STEP ใน cad/imports/vendor (ที่มา/สัญญาอนุญาตใน SOURCES.md); 143–145 ย้อนกลับเองระหว่างแก้วิธีวางชิ้น
+- Pi 5 (raspberrypi.com) + VL53L1X Pololu โหลดแล้ว; job 147 ค้างใน Fusion (Pi STEP 77 MB) ไม่ได้ save → Joo จะใส่เอง ตำแหน่งที่คำนวณอยู่หัวไฟล์ job 147
