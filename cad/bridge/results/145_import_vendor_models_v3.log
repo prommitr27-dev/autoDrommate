@@ -1,0 +1,27 @@
+ok=False time=222.4s at=2026-11-26 15:26:43
+PCA9685 Adafruit 815 (vendor model, bought part)     bodies 100  x 0.0..0.0 y -0.0..-0.0 z 0.0..0.0
+   ลบ dummy: PCA9685 board, PCA9685 servo headers, PCA9685 V+ screw terminal
+BNO055 Adafruit 2472 (vendor model, bought part)     bodies  59  x 0.0..0.0 y -0.0..-0.0 z 0.0..0.0
+   ลบ dummy: BNO055 breakout
+MDD3A Cytron (community model, bought part)          bodies   1  x 0.0..0.0 y -0.0..-0.0 z 0.0..0.0
+   ลบ dummy: MDD3A motor driver board
+MG996R pan servo (community model, bought part)      bodies   1  x 0.0..0.0 y -0.0..-0.0 z 0.0..0.0
+   ลบ dummy: MG996R pan body, MG996R pan tab L, MG996R pan tab R
+Fan 40x40x10 (community model, bought part)          bodies   1  x 0.0..0.0 y -0.0..-0.0 z 0.0..0.0
+   ลบ dummy: Fan 40x40x10
+ชน: ['PCA9685 Adafruit 815 (vendor model, bought part) / Body99 x PCA9685 servo driver (dummy, Adafruit 815 size) / C1 1000uF D10x20 at V+ terminal [assumed]: 2.2 mm3']
+[ERROR]
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\robot\autoDrommate\cad\bridge\jobs\145_import_vendor_models_v3.py", line 161, in <module>
+    raise RuntimeError('มีชิ้นชนกัน: ย้อนกลับ ไม่ save')
+RuntimeError: มีชิ้นชนกัน: ย้อนกลับ ไม่ save
+
+[ย้อน timeline กลับ 569 แล้ว ไม่ save]
+
+Traceback (most recent call last):
+  File "C:/Users/admin/Desktop/robot/autoDrommate/cad/fusion_addins/ClaudeBridge/ClaudeBridge.py", line 44, in _run_job
+    exec(compile(src, path, 'exec'), g)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\robot\autoDrommate\cad\bridge\jobs\145_import_vendor_models_v3.py", line 161, in <module>
+    raise RuntimeError('มีชิ้นชนกัน: ย้อนกลับ ไม่ save')
+RuntimeError: มีชิ้นชนกัน: ย้อนกลับ ไม่ save
