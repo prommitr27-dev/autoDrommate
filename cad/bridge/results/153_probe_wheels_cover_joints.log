@@ -1,0 +1,33 @@
+ok=True time=6.6s at=2026-11-26 20:49:10
+--- นอกกรอบฐาน / ล้อ
+65mm蓝色轮胎总装-实际外径68mm:1+À¶É«ÂÖì±:1 / Body1 | x 222.8..247.8 y 74.0..146.0 z -12.0..60.0 | vol 11557 | vis 1
+65mm蓝色轮胎总装-实际外径68mm:1+ÂÖÌ¥:1 / Body1 | x 221.7..248.8 y 66.7..153.3 z -19.3..67.3 | vol 21824 | vis 1
+65mm蓝色轮胎总装-实际外径68mm:1+3MMÁªÖáÆ÷:1 / Body1 | x 217.0..235.2 y 100.9..119.1 z 15.1..32.9 | vol 1793 | vis 1
+65mm蓝色轮胎总装-实际外径68mm:2+À¶É«ÂÖì±:1 / Body1 | x 2.2..27.3 y 74.0..146.0 z -12.0..60.0 | vol 11557 | vis 1
+65mm蓝色轮胎总装-实际外径68mm:2+ÂÖÌ¥:1 / Body1 | x 1.2..28.3 y 66.7..153.3 z -19.3..67.3 | vol 21824 | vis 1
+65mm蓝色轮胎总装-实际外径68mm:2+3MMÁªÖáÆ÷:1 / Body1 | x 14.7..33.0 y 100.9..119.1 z 15.1..32.9 | vol 1793 | vis 1
+Motor_25GA370-20.4x (1):1+Motor_25GA370-20.4x:1 / Body1 | x 22.6..89.7 y 97.5..122.5 z 11.5..36.5 | vol 23190 | vis 1
+Motor_25GA370-20.4x (1):2+Motor_25GA370-20.4x:1 / Body1 | x 160.3..227.4 y 97.5..122.5 z 11.5..36.5 | vol 23190 | vis 1
+Brush_Motor_Holder_N20 v2:1 / Brush_Motor_Holder_N20 | x 204.0..232.0 y 13.0..47.0 z 2.0..18.2 | vol 4584 | vis 1
+Brush D40x150 + N20 (dummy) v2:1 / N20 body | x 204.0..230.0 y 24.0..36.0 z 5.0..15.0 | vol 3120 | vis 1
+Skirt_FL v1:1 / Skirt_FL | x 22.6..49.0 y -0.0..72.0 z 0.0..54.0 | vol 11606 | vis 1
+Skirt_FR v1:1 / Skirt_FR | x 201.0..235.4 y -0.0..72.0 z 0.0..54.0 | vol 12537 | vis 1
+Skirt_RL v1:1 / Skirt_RL | x 22.6..49.0 y 148.0..250.0 z 0.0..54.0 | vol 16233 | vis 0
+Skirt_RR v1:1 / Skirt_RR | x 207.0..227.4 y 148.0..246.0 z 0.0..54.0 | vol 14890 | vis 1
+Fender_L v1:1 / Fender_L | x 3.0..26.0 y 68.4..151.6 z 54.5..78.5 | vol 10700 | vis 1
+Fender_R v1:1 / Fender_R | x 224.0..247.0 y 68.4..151.6 z 54.5..78.5 | vol 10700 | vis 1
+Wheel_Liner_L v1:1 / Wheel_Liner_L | x 25.0..43.8 y 70.4..149.6 z 5.0..50.0 | vol 6410 | vis 1
+Wheel_Liner_R v1:1 / Wheel_Liner_R | x 206.2..225.0 y 70.4..149.6 z 5.0..50.0 | vol 6410 | vis 1
+Trim parts (dummy) v1:1 / heat-set fender L y100 | x 22.0..26.0 y 98.0..102.0 z 70.0..74.0 | vol 50 | vis 1
+Trim parts (dummy) v1:1 / heat-set fender R y100 | x 224.0..228.0 y 98.0..102.0 z 70.0..74.0 | vol 50 | vis 1
+Trim parts (dummy) v1:1 / heat-set fender L y120 | x 22.0..26.0 y 118.0..122.0 z 70.0..74.0 | vol 50 | vis 1
+Trim parts (dummy) v1:1 / heat-set fender R y120 | x 224.0..228.0 y 118.0..122.0 z 70.0..74.0 | vol 50 | vis 1
+--- ใต้/ที่จุดแม่เหล็ก (กระบอก Ø14 z 20–60)
+(31,17): Deck_Front [z 50.0..54.0, 450 mm3]; Skirt_FL [z 20.0..54.0, 242 mm3]; Cover_Front [z 54.0..60.0, 426 mm3]; magnet cover 0 [z 54.0..57.0, 135 mm3]; magnet deck 0 [z 51.0..54.0, 135 mm3]
+(219,17): Deck_Front [z 50.0..54.0, 451 mm3]; Skirt_FR [z 20.0..54.0, 240 mm3]; Cover_Front [z 54.0..60.0, 426 mm3]; magnet cover 1 [z 54.0..57.0, 135 mm3]; magnet deck 1 [z 51.0..54.0, 135 mm3]
+(70,114): Body1 [z 20.0..36.1, 2272 mm3]; Deck_Front [z 50.0..54.0, 442 mm3]; Deck_Rear [z 52.0..54.0, 10 mm3]; magnet cover 2 [z 54.0..57.0, 151 mm3]; magnet deck 2 [z 51.0..54.0, 151 mm3]; Cover_Post_L (70,114) D12x58.6 magnet post, M3 cross bolt [z 54.0..60.0, 515 mm3]
+(175,114): Body1 [z 20.0..36.1, 2272 mm3]; Deck_Front [z 50.0..54.0, 442 mm3]; Deck_Rear [z 52.0..54.0, 10 mm3]; magnet cover 3 [z 54.0..57.0, 151 mm3]; magnet deck 3 [z 51.0..54.0, 151 mm3]; Cover_Post_R (175,114) D12x58.6 magnet post, M3 cross bolt [z 54.0..60.0, 515 mm3]
+(31,212): Deck_Rear [z 50.0..54.0, 433 mm3]; Skirt_RL [z 20.0..54.0, 166 mm3]; Cover_Rear [z 54.0..60.0, 524 mm3]; magnet cover 4 [z 54.0..57.0, 151 mm3]; magnet deck 4 [z 51.0..54.0, 151 mm3]
+(219,165): Deck_Rear [z 50.0..54.0, 433 mm3]; Skirt_RR [z 20.0..54.0, 157 mm3]; ToF VL53L1X board 25x10.7 [shop drawing] side RIGHT low chip y168 z17.5 (finds water meter) [z 20.0..21.4, 29 mm3]; Cover_Rear [z 54.0..60.0, 524 mm3]; magnet cover 5 [z 54.0..57.0, 151 mm3]; magnet deck 5 [z 51.0..54.0, 151 mm3]
+(219,240): Deck_Rear [z 50.0..54.0, 458 mm3]; Skirt_RR [z 20.0..54.0, 1538 mm3]; magnet skirt x212 [z 27.1..32.9, 14 mm3]; Cover_Rear [z 54.0..60.0, 288 mm3]; magnet cover 6 [z 54.0..57.0, 24 mm3]; magnet deck 6 [z 51.0..54.0, 24 mm3]; Battery_Door [z 20.0..54.0, 180 mm3]
+(31,240): Deck_Rear [z 50.0..54.0, 458 mm3]; Skirt_RL [z 20.0..54.0, 892 mm3]; Cover_Rear [z 54.0..60.0, 288 mm3]; magnet cover 7 [z 54.0..57.0, 24 mm3]; magnet deck 7 [z 51.0..54.0, 24 mm3]
