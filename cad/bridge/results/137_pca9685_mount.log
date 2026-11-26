@@ -1,0 +1,13 @@
+ok=True time=12.6s at=2026-11-26 10:34:09
+Deck_Front z 50.0..59.0 (คาด 50..59)
+รู PCA9685: ['(134.53, 40.06)', '(115.47, 40.06)', '(134.53, 95.94)', '(115.47, 95.94)']
+Deck_Front: ตัดเสาเดิม -316 mm3, เสา PCA9685 + รู +328 mm3, bodies 1
+ลบชิ้นจำลองเดิม: Servo hub (dummy) v1
+ชิ้นจำลอง PCA9685: 5 ชิ้น, สี stand-in ใส่แล้ว
+  PCA9685 board 62.23x25.4 [spec Adafruit 815]                   x 112.3..137.7 y 36.9..99.1 z 59.0..60.6
+  PCA9685 servo headers 3x16 h8.5 [spec layout, height assumed]  x 130.0..137.6 y 42.6..93.4 z 60.6..69.1
+  PCA9685 V+ screw terminal 3.5mm 2-pin [assumed size]           x 112.4..120.0 y 64.5..71.5 z 60.6..69.1
+  C1 1000uF D10x20 at V+ terminal [assumed]                      x 111.7..121.7 y 47.8..57.8 z 60.6..80.6
+  servo plugs MG996R x2 on CH0/CH1 [assumed 15 high]             x 130.0..137.6 y 42.6..47.8 z 69.1..84.0
+ชน: ไม่มี
+saved
