@@ -2601,7 +2601,11 @@
   },
   {
     "path": "engineering_project/SHOPPING_LIST.md",
-    "sha256": "FEC4886C5725C004DB7BBFEEF11ECDF3916E41FBC44B4F1522FD14FA6F862494"
+    "sha256": "ACFDCB6FD08230851126086F78483D5E04AF4A99EBE491FF7E4C478276032A9D"
+  },
+  {
+    "path": "engineering_project/SHOPPING_LIST.xlsx",
+    "sha256": "2257FCA060D5DBE6B12623EA147FCF1BCDB500C0FB7330B3E054A2B2A649CA3C"
   },
   {
     "path": "engineering_project/WORKLOG.md",
@@ -2846,6 +2850,10 @@
   {
     "path": "engineering_project/source/start_area_from_Joo_2.png",
     "sha256": "71BBA5DF128B6CBF9C72B3E836808289E7122492E68BB392BF9E64C1F79DF79C"
+  },
+  {
+    "path": "engineering_project/tools/build_shopping_xlsx.py",
+    "sha256": "4B09B916F8E6EAEBE73B77DB60F955EE94275EE6F6C1440A7AB2DDC971AAC7D3"
   },
   {
     "path": "engineering_project/tools/calc_joints.py",

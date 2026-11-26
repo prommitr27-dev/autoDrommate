@@ -1,0 +1,79 @@
+# สร้าง SHOPPING_LIST.xlsx จาก SHOPPING_LIST.md (หมวด A, A2, B, ซื้อเมื่อทดสอบไม่ผ่าน) — รันใหม่ทุกครั้งที่แก้ .md
+import os, re
+from openpyxl import Workbook
+from openpyxl.styles import Font, PatternFill, Alignment, Border, Side
+from openpyxl.worksheet.datavalidation import DataValidation
+HERE = os.path.dirname(os.path.abspath(__file__))
+SRC = os.path.join(HERE, '..', 'SHOPPING_LIST.md')
+OUT = os.path.join(HERE, '..', 'SHOPPING_LIST.xlsx')
+F = 'Arial'
+lines = open(SRC, encoding='utf-8').read().splitlines()
+sec = None; rows = []; extra = []
+for ln in lines:
+    if ln.startswith('## '):
+        t = ln[3:].strip()
+        sec = ('A' if t.startswith('A.') else 'A2' if t.startswith('A2') else 'B' if t.startswith('B.') else
+               'IF' if t.startswith('ซื้อเฉพาะ') else None)
+        continue
+    if sec == 'IF' and ln.startswith('- '):
+        name, _, note = ln[2:].partition(':')
+        rows.append(('ซื้อเมื่อทดสอบไม่ผ่าน', name.strip(), '1', '', note.strip()))
+        continue
+    if sec and ln.startswith('| ☐'):
+        c = [x.strip() for x in ln.strip('|').split('|')]
+        if sec == 'B':
+            rows.append(('B มอเตอร์แปรง', c[1], c[2], '', c[3]))
+        else:
+            rows.append(({'A': 'A ชุดเซนเซอร์ (ซื้อแน่นอน)', 'A2': 'A2 ไฟฟ้า / น็อต / วัสดุ'}[sec], c[1], c[2], c[3], c[4]))
+def clean(s):
+    return re.sub(r'\*\*|`', '', s)
+def price_lo_hi(p):
+    nums = [float(x.replace(',', '')) for x in re.findall(r'(\d[\d,]*)', p)] if '฿' in p else []
+    if not nums: return None, None
+    return nums[0], nums[-1]
+wb = Workbook(); ws = wb.active; ws.title = 'ของที่ต้องซื้อ'
+ws['A1'] = 'รายการของที่ต้องซื้อ — autoDrommate'; ws['A1'].font = Font(name=F, bold=True, size=14)
+ws['A2'] = 'สร้างจาก engineering_project/SHOPPING_LIST.md · ราคา = ราคาเว็บ 23 พ.ย. 2026 [ต้องเช็กอีกครั้ง] · ช่องเหลือง = กรอกเองได้'
+ws['A2'].font = Font(name=F, size=9, italic=True)
+H = ['ซื้อแล้ว', 'หมวด', 'ของ', 'จำนวน', 'ราคาประมาณ (ข้อความ)', 'ราคาต่ำ ฿', 'ราคาสูง ฿', 'ราคาจริง ฿', 'ร้าน / ลิงก์', 'หมายเหตุ']
+for i, h in enumerate(H, 1):
+    c = ws.cell(4, i, h); c.font = Font(name=F, bold=True, color='FFFFFF'); c.fill = PatternFill('solid', fgColor='404040')
+    c.alignment = Alignment(horizontal='center', vertical='center', wrap_text=True)
+thin = Side(style='thin', color='BFBFBF'); bd = Border(left=thin, right=thin, top=thin, bottom=thin)
+yel = PatternFill('solid', fgColor='FFF2CC')
+dv = DataValidation(type='list', formula1='"☐,✔"', allow_blank=True); ws.add_data_validation(dv)
+r = 5; first = r
+colors = {'A': 'DDEBF7', 'A2': 'E2EFDA', 'B': 'FCE4D6', 'ซ': 'EDEDED'}
+for cat, name, qty, price, note in rows:
+    lo, hi = price_lo_hi(price)
+    vals = ['☐', cat, clean(name), clean(qty), clean(price), lo, hi, None, None, clean(note)]
+    for i, v in enumerate(vals, 1):
+        c = ws.cell(r, i, v); c.font = Font(name=F, size=10); c.border = bd
+        c.alignment = Alignment(wrap_text=True, vertical='top', horizontal='center' if i in (1, 4) else None)
+    ws.cell(r, 2).fill = PatternFill('solid', fgColor=colors.get(cat[:2].strip() if cat[0] != 'ซ' else 'ซ', 'FFFFFF'))
+    for i in (1, 8, 9): ws.cell(r, i).fill = yel
+    dv.add(ws.cell(r, 1))
+    for i in (6, 7, 8): ws.cell(r, i).number_format = '#,##0'
+    r += 1
+last = r - 1
+ws.cell(r + 1, 3, 'รวมเฉพาะรายการที่มีราคา (ไม่รวม "ซื้อเมื่อทดสอบไม่ผ่าน")').font = Font(name=F, bold=True)
+for col in (6, 7, 8):
+    L = 'FGH'[col - 6]
+    c = ws.cell(r + 1, col, f'=SUMIFS({L}{first}:{L}{last},B{first}:B{last},"<>ซื้อเมื่อทดสอบไม่ผ่าน")'); c.font = Font(name=F, bold=True); c.number_format = '#,##0'
+ws.cell(r + 2, 3, 'จำนวนรายการ / ซื้อแล้ว').font = Font(name=F, bold=True)
+ws.cell(r + 2, 6, f'=COUNTA(C{first}:C{last})'); ws.cell(r + 2, 7, f'=COUNTIF(A{first}:A{last},"✔")')
+ws.cell(r + 3, 3, 'งบรวมโครงการ ฿6,000 (ไม่รวม ESP32, Pi 5, กล้อง) [จริง Joo]').font = Font(name=F, size=9, italic=True)
+for k, w in zip('ABCDEFGHIJ', (8, 24, 46, 14, 16, 10, 10, 11, 22, 60)): ws.column_dimensions[k].width = w
+ws.freeze_panes = 'C5'
+ws.auto_filter.ref = f'A4:J{last}'
+ws.page_setup.orientation = 'landscape'; ws.page_setup.fitToWidth = 1; ws.page_setup.fitToHeight = 0
+ws.sheet_properties.pageSetUpPr.fitToPage = True
+# แผ่น 2: มีแล้ว
+w2 = wb.create_sheet('มีแล้ว')
+w2['A1'] = 'ของที่มีแล้ว (ไม่ต้องซื้อ)'; w2['A1'].font = Font(name=F, bold=True, size=13)
+txt = next((l for l in lines if l.startswith('Pi 5 (')), '')
+for i, it in enumerate([x.strip() for x in txt.split('·') if x.strip()], 3):
+    w2.cell(i, 1, clean(it)).font = Font(name=F, size=10)
+w2.column_dimensions['A'].width = 90
+wb.save(OUT)
+print('รายการ', len(rows), '→', OUT)
