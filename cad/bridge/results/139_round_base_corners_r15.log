@@ -1,0 +1,34 @@
+ok=False time=26.0s at=2026-11-26 13:01:06
+ชนเดิมก่อนแก้ (ไม่นับ): ['Body1 x Floor_A: 1639.8', 'Body1 x Body1: 6738.8', 'Body1 x Brush_Guard: 170.2', 'Body1 x Skirt_FL: 276.0', 'Body1 x TCRT5000 IR tape sensor FRONT LEFT (bare 5.8x10.2x7): 378.9']
+Front_Grille     -1038 mm3  x 49.0..201.0 y -0.0..18.0 z 15.0..50.0
+Skirt_FL           +52 mm3  x 22.6..49.0 y -0.0..72.0 z 0.0..54.0
+Skirt_FR           +46 mm3  x 201.0..235.4 y -0.0..72.0 z 0.0..54.0
+Skirt_RR          +287 mm3  x 207.0..227.4 y 148.0..246.0 z 0.0..54.0
+Battery_Door      -855 mm3  x 41.2..222.6 y 245.2..250.0 z 15.2..54.0
+Floor_A          -1365 mm3  x 25.0..225.0 y -0.0..200.0 z -2.0..15.0
+Floor_B           -547 mm3  x 25.0..225.0 y 180.0..250.0 z -0.0..30.0
+Deck_Front         -13 mm3  x 25.0..225.0 y 10.0..140.0 z 50.0..59.0
+Deck_Rear         -119 mm3  x 25.0..225.0 y 120.0..245.0 z 50.0..60.0
+Skirt_RL          -689 mm3  x 22.6..49.0 y 148.0..250.0 z 0.0..54.0
+dummy ToF VL53L1X front x39                                          x 30.1..47.9 y 5.4..7.0 z 29.1..41.8
+dummy ToF VL53L1X front x211                                         x 202.1..219.9 y 5.4..7.0 z 29.1..41.8
+dummy magnet door x212                                               x 209.0..215.0 y 246.0..249.0 z 27.0..33.0
+dummy magnet skirt x212                                              x 209.0..215.0 y 243.0..246.0 z 27.0..33.0
+dummy TCRT5000 IR tape sensor FRONT LEFT (bare 10.2x5.8x7, long axis x) x 29.3..39.5 y 5.1..10.9 z -2.0..5.0
+dummy TCRT5000 IR tape sensor FRONT RIGHT (bare 10.2x5.8x7, long axis x) x 210.5..220.7 y 5.1..10.9 z -2.0..5.0
+ชนใหม่: ['Body1 x Skirt_FL: 458.3 mm3', 'Body1 x TCRT5000 IR tape sensor FRONT LEFT (bare 10.2x5.8x7, long axis x): 414.1 mm3', 'Skirt_FL x TCRT5000 IR tape sensor FRONT LEFT (bare 10.2x5.8x7, long axis x): 0.5 mm3', 'Skirt_FR x TCRT5000 IR tape sensor FRONT RIGHT (bare 10.2x5.8x7, long axis x): 0.5 mm3']
+[ERROR]
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\robot\autoDrommate\cad\bridge\jobs\139_round_base_corners_r15.py", line 251, in <module>
+    raise RuntimeError('มีชิ้นชนกัน: ย้อนกลับ ไม่ save')
+RuntimeError: มีชิ้นชนกัน: ย้อนกลับ ไม่ save
+
+[ย้อน timeline กลับ 541 แล้ว ไม่ save]
+
+Traceback (most recent call last):
+  File "C:/Users/admin/Desktop/robot/autoDrommate/cad/fusion_addins/ClaudeBridge/ClaudeBridge.py", line 44, in _run_job
+    exec(compile(src, path, 'exec'), g)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\robot\autoDrommate\cad\bridge\jobs\139_round_base_corners_r15.py", line 251, in <module>
+    raise RuntimeError('มีชิ้นชนกัน: ย้อนกลับ ไม่ save')
+RuntimeError: มีชิ้นชนกัน: ย้อนกลับ ไม่ save

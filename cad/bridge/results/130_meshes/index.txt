@@ -14,8 +14,8 @@
 13|Motor_25GA370-20.4x (1):2+Motor_25GA370-20.4x:1|Motor_25GA370-20.4x|Body1|1|1210|1066
 14|Motor_25GA370-20.4x (1):2+M2.5 x 16:1|M2.5 x 16|Body1|1|237|212
 15|Motor_25GA370-20.4x (1):2+M2.5 x 16:2|M2.5 x 16|Body1|1|237|212
-16|Deck_Front (200x120) v1:1|Deck_Front (200x120) v1|Deck_Front|1|1856|1624
-17|Deck_Rear (200x115) v1:1|Deck_Rear (200x115) v1|Deck_Rear|0|1052|996
+16|Deck_Front (200x120) v1:1|Deck_Front (200x120) v1|Deck_Front|1|2112|1860
+17|Deck_Rear (200x115) v1:1|Deck_Rear (200x115) v1|Deck_Rear|1|1008|948
 18|Standoffs_M3x45 x6:1|Standoffs_M3x45 x6|standoff M3x45 brass F-F @(40,182)|1|42|36
 19|Standoffs_M3x45 x6:1|Standoffs_M3x45 x6|standoff M3x45 brass F-F @(32,60)|1|42|36
 20|Standoffs_M3x45 x6:1|Standoffs_M3x45 x6|standoff M3x45 brass F-F @(218,60)|1|42|36
@@ -62,16 +62,16 @@
 61|Skirt_FR v1:1|Skirt_FR v1|Skirt_FR|1|566|452
 62|Skirt_RL v1:1|Skirt_RL v1|Skirt_RL|1|442|352
 63|Skirt_RR v1:1|Skirt_RR v1|Skirt_RR|1|572|466
-64|Skirt parts (dummy):1|Skirt parts (dummy)|ToF VL53L1X front x34|1|24|12
-65|Skirt parts (dummy):1|Skirt parts (dummy)|ToF VL53L1X front x216|1|24|12
-66|Skirt parts (dummy):1|Skirt parts (dummy)|magnet door x45|1|86|80
-67|Skirt parts (dummy):1|Skirt parts (dummy)|magnet skirt x45|1|86|80
-68|Skirt parts (dummy):1|Skirt parts (dummy)|magnet door x221|1|86|80
-69|Skirt parts (dummy):1|Skirt parts (dummy)|magnet skirt x221|1|86|80
-70|Skirt parts (dummy):1|Skirt parts (dummy)|ToF VL53L1X side RIGHT low y168 (finds water meter)|1|24|12
-71|Skirt parts (dummy):1|Skirt parts (dummy)|ToF VL53L1X side LEFT low y168 (finds water meter)|1|24|12
-72|Cover_Front v2:1|Cover_Front v2|Cover_Front|0|1156|992
-73|Cover_Rear v2:1|Cover_Rear v2|Cover_Rear|0|734|636
+64|Skirt parts (dummy):1|Skirt parts (dummy)|magnet door x45|1|86|80
+65|Skirt parts (dummy):1|Skirt parts (dummy)|magnet skirt x45|1|86|80
+66|Skirt parts (dummy):1|Skirt parts (dummy)|ToF VL53L1X side RIGHT low y168 (finds water meter)|1|24|12
+67|Skirt parts (dummy):1|Skirt parts (dummy)|ToF VL53L1X side LEFT low y168 (finds water meter)|1|24|12
+68|Skirt parts (dummy):1|Skirt parts (dummy)|magnet skirt x221|1|86|80
+69|Skirt parts (dummy):1|Skirt parts (dummy)|magnet door x221|1|86|80
+70|Skirt parts (dummy):1|Skirt parts (dummy)|ToF VL53L1X front x216|1|24|12
+71|Skirt parts (dummy):1|Skirt parts (dummy)|ToF VL53L1X front x34|1|24|12
+72|Cover_Front v2:1|Cover_Front v2|Cover_Front|1|1156|992
+73|Cover_Rear v2:1|Cover_Rear v2|Cover_Rear|1|734|636
 74|Cover parts (dummy) v2:1|Cover parts (dummy) v2|Brio front camera 102x27x26.5 [optional 2nd camera, not fitted yet]|1|24|12
 75|Cover parts (dummy) v2:1|Cover parts (dummy) v2|Fan 40x40x10|1|24|12
 76|Cover parts (dummy) v2:1|Cover parts (dummy) v2|E-stop head 28x10 [assumed]|1|86|80
@@ -122,13 +122,15 @@
 121|Trim parts (dummy) v1:1|Trim parts (dummy) v1|heat-set fender R y100|1|82|76
 122|Trim parts (dummy) v1:1|Trim parts (dummy) v1|heat-set fender L y120|1|82|76
 123|Trim parts (dummy) v1:1|Trim parts (dummy) v1|heat-set fender R y120|1|82|76
-124|Servo hub (dummy) v1:1|Servo hub (dummy) v1|perfboard 40x60 [assumed]|1|112|108
-125|Servo hub (dummy) v1:1|Servo hub (dummy) v1|cap 1000uF D10x20 [assumed]|1|70|64
-126|Servo hub (dummy) v1:1|Servo hub (dummy) v1|servo headers 3x2 [assumed]|1|24|12
-127|Battery_Door v2:1|Battery_Door v2|Battery_Door|1|104|76
-128|LiPo_3S_5200 (140x44x30):1|LiPo_3S_5200 (140x44x30)|LiPo 3S 5200 140x44x30|1|24|12
-129|XT60 junction (dummy):1|XT60 junction (dummy)|XT60 pair + 12AWG loop [assumed]|1|24|12
-130|IR sensors (dummy): TCRT5000 x2:1|IR sensors (dummy): TCRT5000 x2|TCRT5000 IR tape sensor FRONT LEFT (bare 5.8x10.2x7)|1|24|12
-131|IR sensors (dummy): TCRT5000 x2:1|IR sensors (dummy): TCRT5000 x2|TCRT5000 IR tape sensor FRONT RIGHT (bare 5.8x10.2x7)|1|24|12
-132|IMU BNO055 board (dummy, largest common size):1|IMU BNO055 board (dummy, largest common size)|BNO055 breakout 27x20 (Adafruit size) on 1 mm foam tape|1|24|12
-133|IMU BNO055 board (dummy, largest common size):1|IMU BNO055 board (dummy, largest common size)|double-sided foam tape 1 mm|1|24|12
+124|Battery_Door v2:1|Battery_Door v2|Battery_Door|1|104|76
+125|LiPo_3S_5200 (140x44x30):1|LiPo_3S_5200 (140x44x30)|LiPo 3S 5200 140x44x30|1|24|12
+126|XT60 junction (dummy):1|XT60 junction (dummy)|XT60 pair + 12AWG loop [assumed]|1|24|12
+127|IR sensors (dummy): TCRT5000 x2:1|IR sensors (dummy): TCRT5000 x2|TCRT5000 IR tape sensor FRONT RIGHT (bare 5.8x10.2x7)|1|24|12
+128|IR sensors (dummy): TCRT5000 x2:1|IR sensors (dummy): TCRT5000 x2|TCRT5000 IR tape sensor FRONT LEFT (bare 5.8x10.2x7)|1|24|12
+129|IMU BNO055 board (dummy, largest common size):1|IMU BNO055 board (dummy, largest common size)|BNO055 breakout 27x20 (Adafruit size) on 1 mm foam tape|1|24|12
+130|IMU BNO055 board (dummy, largest common size):1|IMU BNO055 board (dummy, largest common size)|double-sided foam tape 1 mm|1|24|12
+131|PCA9685 servo driver (dummy, Adafruit 815 size):1|PCA9685 servo driver (dummy, Adafruit 815 size)|PCA9685 board 62.23x25.4 [spec Adafruit 815]|1|112|108
+132|PCA9685 servo driver (dummy, Adafruit 815 size):1|PCA9685 servo driver (dummy, Adafruit 815 size)|PCA9685 servo headers 3x16 h8.5 [spec layout, height assumed]|1|24|12
+133|PCA9685 servo driver (dummy, Adafruit 815 size):1|PCA9685 servo driver (dummy, Adafruit 815 size)|PCA9685 V+ screw terminal 3.5mm 2-pin [assumed size]|1|24|12
+134|PCA9685 servo driver (dummy, Adafruit 815 size):1|PCA9685 servo driver (dummy, Adafruit 815 size)|C1 1000uF D10x20 at V+ terminal [assumed]|1|70|64
+135|PCA9685 servo driver (dummy, Adafruit 815 size):1|PCA9685 servo driver (dummy, Adafruit 815 size)|servo plugs MG996R x2 on CH0/CH1 [assumed 15 high]|1|24|12
