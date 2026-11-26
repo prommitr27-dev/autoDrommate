@@ -1,0 +1,104 @@
+ok=True time=248.4s at=2026-11-25 13:59:13
+bodies ใกล้หน้า: 14
+  Floor_A (200x190) v1 / Floor_A | x 25.0-225.0 y -0.0-200.0 z 0.0-15.0
+  Brush_Head_Holder v2 / Brush_Head_Holder | x 34.5-48.0 y 11.5-48.5 z 1.1-18.8
+  Brush_Motor_Holder_N20 v2 / Brush_Motor_Holder_N20 | x 204.0-232.0 y 13.0-47.0 z 2.0-18.2
+  Brush_Adapter N20-D5 / Brush_Adapter | x 192.0-202.0 y 27.5-32.5 z 7.5-12.5
+  Brush D40x150 + N20 (dummy) v2 / brush | x 50.0-200.0 y 10.0-50.0 z -10.0-30.0
+  Brush D40x150 + N20 (dummy) v2 / bearing head 12.5x12.5x10 | x 38.0-48.0 y 23.8-36.2 z 3.8-16.2
+  Brush D40x150 + N20 (dummy) v2 / brush square end (to head) | x 48.0-50.0 y 26.0-34.0 z 6.0-14.0
+  Brush D40x150 + N20 (dummy) v2 / N20 shaft D3 | x 194.2-204.0 y 28.5-31.5 z 8.5-11.0
+  Brush D40x150 + N20 (dummy) v2 / N20 body | x 204.0-230.0 y 24.0-36.0 z 5.0-15.0
+  Debris_Tray v1 / Debris_Tray | x 38.0-212.0 y 37.8-91.5 z -9.5-13.0
+  Brush_Guard v1 / Brush_Guard | x 40.0-210.0 y 3.2-52.6 z 5.0-34.0
+  Skirt_FL v1 / Skirt_FL | x 22.6-43.5 y -0.0-72.0 z 0.0-54.0
+  Skirt_FR v1 / Skirt_FR | x 206.5-235.4 y -0.0-72.0 z 0.0-54.0
+  Front_Grille v1 / Front_Grille | x 43.5-206.5 y -0.0-18.0 z 15.0-50.0
+==== z -3.0   (แถว = y, คอลัมน์ x 20..230 ทุก 2)
+y  0 ..........................................................................................................
+y  2 ..........................................................................................................
+y  4 ..........................................................................................................
+y  6 ..........................................................................................................
+y  8 ..........................................................................................................
+y 10 ..........................................................................................................
+y 12 ..........................................................................................................
+y 14 ..........................................................................................................
+y 16 ...............ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo................
+y 18 ...............ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo................
+y 20 ...............ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo................
+y 22 ...............ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo................
+y 24 ...............ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo................
+y 26 ...............ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo................
+y 28 ...............ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo................
+y 30 ...............ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo................
+y 32 ...............ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo................
+y 34 ...............ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo................
+y 36 ...............ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo................
+y 38 ...............ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo................
+y 40 ...............ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo................
+==== z 2.5   (แถว = y, คอลัมน์ x 20..230 ทุก 2)
+y  0 ..o####################################################################################################o..
+y  2 ..o####################################################################################################o..
+y  4 ..o####################################################################################################o..
+y  6 ..o########..################################################################################.#########o..
+y  8 ..o###########..............................................................................###########o..
+y 10 ..o###########..............................................................................###########o..
+y 12 ..o###########.ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo..###########o..
+y 14 ..o###########.ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo..###########o..
+y 16 ..o#####..####.ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo..######.####o..
+y 18 ..o###########.ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo..######.####ooo
+y 20 ..o###########.ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo..###########...
+y 22 ..o####.oooooo.ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo..###########ooo
+y 24 ..o####.oooooo.ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo..###########ooo
+y 26 ..o####.oooooo.ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo..###########ooo
+y 28 ..o####.oooooo.ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo..###########ooo
+y 30 ..o####.oooooo.ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo..###########ooo
+y 32 ..o####.oooooo.ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo..###########ooo
+y 34 ..o####.oooooo.ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo..###########ooo
+y 36 ..o####.oooooo.ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo..###########ooo
+y 38 ..o####.oooooo.ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo..###########ooo
+y 40 ..o###########.ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo..###########ooo
+==== z 7.0   (แถว = y, คอลัมน์ x 20..230 ทุก 2)
+y  0 ..o####################################################################################################o..
+y  2 ..o####################################################################################################o..
+y  4 ..o.......ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo........o..
+y  6 ..o.......o..oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo.o........o..
+y  8 ..o.......ooooo...........................................................................ooooo........o..
+y 10 ..o............ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo.............o..
+y 12 ..o.....oooo...ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo.............o..
+y 14 ..o.....oooo...ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo...ooooooooooo..
+y 16 ..o.......oo...ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo...ooooo.ooooo..
+y 18 ..o.....oooo...ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo...ooooo.ooooooo
+y 20 ..o.....oooo...ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo...oooooooooo...
+y 22 ..o.....oooooo.ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo..oooooooooooooo
+y 24 ..o.....oooooo.ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo..oooooooooooooo
+y 26 ..o.....oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo..oooooooooooooo
+y 28 ..o.....oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo..ooooooooooooo.
+y 30 ..o.....oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo..ooooooooooooo.
+y 32 ..o.....oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo..ooooooooooooo.
+y 34 ..o.....oooooo.ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo..oooooooooooooo
+y 36 ..o.....oooooo.ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo..oooooooooooooo
+y 38 ..o.....oooooo.ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo..oooooooooooooo
+y 40 ..o.....oooo##.ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo..#ooooooooooooo
+==== z 12.0   (แถว = y, คอลัมน์ x 20..230 ทุก 2)
+y  0 ..o####################################################################################################o..
+y  2 ..o####################################################################################################o..
+y  4 ..o....................................................................................................o..
+y  6 ..o............ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo.............o..
+y  8 ..o....................................................................................................o..
+y 10 ..o............ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo.............o..
+y 12 ..o............ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo.............o..
+y 14 ..o............ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo.............o..
+y 16 ..o............ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo.............o..
+y 18 ..o............ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo.............ooo
+y 20 ..o............ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo................
+y 22 ..o.....oooooo.ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo..oooooooooooooo
+y 24 ..o.....oooooo.ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo..oooooooooooooo
+y 26 ..o.....oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo..oooooooooooooo
+y 28 ..o......oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo.......ooooooooooooo.
+y 30 ..o......oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo.ooooo.ooooooooooooo.
+y 32 ..o......ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo..ooooooooooooo.
+y 34 ..o.....oooooo.ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo..oooooooooooooo
+y 36 ..o.....oooooo.ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo..oooooooooooooo
+y 38 ..o.....oooooo.ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo..oooooooooooooo
+y 40 ..o.........##.ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo..#..........ooo

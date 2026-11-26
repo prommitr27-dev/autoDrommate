@@ -1,0 +1,80 @@
+ok=True time=47.8s at=2026-11-25 15:46:31
+สร้างสาย 37 เส้น + ชิ้นจำลอง 4
+Deck_Rear รู M3 x2: -64.3 mm3
+saved
+สาย/ชิ้นใหม่ ชนชิ้นอื่น 57 คู่
+  1019.5 mm3 | U2 Brio (บน Pan-Tilt) → Pi 5 USB-A  x  Old PanTilt parts (dummy) / Tilt group envelope 60x50x64 [assumed]
+  547.9 mm3 | Brush MOSFET module parts (MOSFET + terminals) [assumed]  x  Cover_Front v2 / Cover_Front
+  352.6 mm3 | U2 Brio (บน Pan-Tilt) → Pi 5 USB-A  x  Old PanTilt parts (dummy) / MG996R pan body 40.7x19.7x42.9
+  301.3 mm3 | V1 MINI560 (Pi) OUT → Pi 5 USB-C  x  Cover_Front v2 / Cover_Front
+  182.0 mm3 | Brush MOSFET module 34x17 [assumed size]  x  Cover_Front v2 / Cover_Front
+  173.7 mm3 | P2 แบต − → GND รวม (power board)  x  XT60 junction (dummy) / XT60 pair + 12AWG loop [assumed]
+  153.1 mm3 | P1 แบต + → ฟิวส์ 10 A  x  XT60 junction (dummy) / XT60 pair + 12AWG loop [assumed]
+  144.4 mm3 | V1 MINI560 (Pi) OUT → Pi 5 USB-C  x  Cover_Rear v2 / Cover_Rear
+  113.6 mm3 | M1 XL4005 OUT 6 V → MDD3A VIN (ผ่าน W1)  x  Cover_Front v2 / Cover_Front
+  100.4 mm3 | U3 แผงเซอร์โว → เซอร์โว Pan / Tilt (สายเดิมของ MG996R)  x  Old PanTilt SERVO FRAME / Old PanTilt SERVO FRAME
+  97.5 mm3 | U1 ESP32 USB → Pi 5 USB-A  x  Cover_Front v2 / Cover_Front
+  79.9 mm3 | S5 ESP32 → ไฟสถานะ LED แดง/เขียว (บนฝาท้าย)  x  Cover_Front v2 / Cover_Front
+  71.6 mm3 | U3 แผงเซอร์โว → เซอร์โว Pan / Tilt (สายเดิมของ MG996R)  x  Old PanTilt parts (dummy) / Tilt group envelope 60x50x64 [assumed]
+  63.6 mm3 | U2 Brio (บน Pan-Tilt) → Pi 5 USB-A  x  Old PanTilt SERVO BASE / Old PanTilt SERVO BASE
+  63.6 mm3 | U2 Brio (บน Pan-Tilt) → Pi 5 USB-A  x  Old PanTilt parts (dummy) / Brio OCR 102x26.5x27 [assumed position]
+  60.2 mm3 | M3 MDD3A M1A/M1B → มอเตอร์ล้อซ้าย  x  Motor_25GA370-20.4x / Body1
+  60.2 mm3 | M4 MDD3A M2A/M2B → มอเตอร์ล้อขวา  x  Motor_25GA370-20.4x / Body1
+  59.7 mm3 | E3 IMU BNO055 → ESP32 I2C (ผ่าน W1)  x  Upper deck boards v4 (dummy: XL4005, MINI560 x2, Mini360, ESP32) / ESP32 expansion board 53.4x68.2
+  43.9 mm3 | U1 ESP32 USB → Pi 5 USB-A  x  Upper deck boards v4 (dummy: XL4005, MINI560 x2, Mini360, ESP32) / ESP32 expansion board 53.4x68.2
+  43.7 mm3 | T3 ToF ข้างซ้าย (ต่ำ) → ESP32 (ผ่าน W1)  x  Upper deck boards v4 (dummy: XL4005, MINI560 x2, Mini360, ESP32) / ESP32 expansion board 53.4x68.2
+  43.4 mm3 | U2 Brio (บน Pan-Tilt) → Pi 5 USB-A  x  Old PanTilt SERVO FRAME / Old PanTilt SERVO FRAME
+  41.3 mm3 | S5 ESP32 → ไฟสถานะ LED แดง/เขียว (บนฝาท้าย)  x  Cover_Rear v2 / Cover_Rear
+  37.6 mm3 | E2 Encoder ล้อขวา → ESP32 (ผ่าน W1)  x  Upper deck boards v4 (dummy: XL4005, MINI560 x2, Mini360, ESP32) / ESP32 expansion board 53.4x68.2
+  37.4 mm3 | U3 แผงเซอร์โว → เซอร์โว Pan / Tilt (สายเดิมของ MG996R)  x  Old PanTilt parts (dummy) / MG996R pan body 40.7x19.7x42.9
+  34.9 mm3 | U2 Brio (บน Pan-Tilt) → Pi 5 USB-A  x  Old PanTilt parts (dummy) / MG996R pan tab L [assumed 2.5 thick]
+  34.1 mm3 | S1 ESP32 → MDD3A PWM (ผ่าน W1)  x  Upper deck boards v4 (dummy: XL4005, MINI560 x2, Mini360, ESP32) / ESP32 expansion board 53.4x68.2
+  31.4 mm3 | E1 Encoder ล้อซ้าย → ESP32 (ผ่าน W1)  x  Upper deck boards v4 (dummy: XL4005, MINI560 x2, Mini360, ESP32) / ESP32 expansion board 53.4x68.2
+  30.5 mm3 | U3 แผงเซอร์โว → เซอร์โว Pan / Tilt (สายเดิมของ MG996R)  x  Old PanTilt SERVO BASE / Old PanTilt SERVO BASE
+  21.9 mm3 | U3 แผงเซอร์โว → เซอร์โว Pan / Tilt (สายเดิมของ MG996R)  x  Servo hub (dummy) v1 / servo headers 3x2 [assumed]
+  17.7 mm3 | U3 แผงเซอร์โว → เซอร์โว Pan / Tilt (สายเดิมของ MG996R)  x  Old PanTilt parts (dummy) / MG996R pan tab R [assumed 2.5 thick]
+  14.9 mm3 | P5 BUS+ → ปุ่ม E-stop → MOT+ (ไปกลับ 2 เส้น)  x  Cover parts (dummy) v2 / E-stop base 33x30 [Joo] depth 35 [assumed]
+  14.2 mm3 | P3 ฟิวส์ → สวิตช์ KCD4  x  Power parts (dummy) v1 / Fuse holder ATO 40x20x12 [assumed]
+  13.4 mm3 | S4 ESP32 ↔ power board (EN, วัดแบต, อ่าน E-stop)  x  Upper deck boards v4 (dummy: XL4005, MINI560 x2, Mini360, ESP32) / ESP32 expansion board 53.4x68.2
+  9.1 mm3 | T1 ToF หน้าซ้าย + IR ซ้าย → ESP32 (ใต้ชั้น ผ่าน W3)  x  Upper deck boards v4 (dummy: XL4005, MINI560 x2, Mini360, ESP32) / ESP32 expansion board 53.4x68.2
+  8.8 mm3 | T1 ToF หน้าซ้าย + IR ซ้าย → ESP32 (ใต้ชั้น ผ่าน W3)  x  Front_Grille v1 / Front_Grille
+  8.0 mm3 | P6 ท่อไฟ power board → โซน buck (4 เส้น)  x  Cover_Front v2 / Cover_Front
+  7.9 mm3 | E2 Encoder ล้อขวา → ESP32 (ผ่าน W1)  x  Motor_25GA370-20.4x / Body1
+  7.8 mm3 | S4 ESP32 ↔ power board (EN, วัดแบต, อ่าน E-stop)  x  Cover_Front v2 / Cover_Front
+  6.7 mm3 | E1 Encoder ล้อซ้าย → ESP32 (ผ่าน W1)  x  Motor_25GA370-20.4x / Body1
+  4.0 mm3 | M4 MDD3A M2A/M2B → มอเตอร์ล้อขวา  x  MDD3A (dummy 48.26x41.66x13.6) / MDD3A motor driver board 48.3x41.7
+  4.0 mm3 | M3 MDD3A M1A/M1B → มอเตอร์ล้อซ้าย  x  MDD3A (dummy 48.26x41.66x13.6) / MDD3A motor driver board 48.3x41.7
+  3.6 mm3 | P3 ฟิวส์ → สวิตช์ KCD4  x  Power parts (dummy) v1 / KCD4 body 30x22x26 [assumed]
+  3.4 mm3 | V3 Mini360 OUT → ESP32 5V/VIN  x  Upper deck boards v4 (dummy: XL4005, MINI560 x2, Mini360, ESP32) / ESP32 expansion board 53.4x68.2
+  2.7 mm3 | S4 ESP32 ↔ power board (EN, วัดแบต, อ่าน E-stop)  x  Cover_Rear v2 / Cover_Rear
+  2.5 mm3 | P4 สวิตช์ KCD4 → power board BUS+  x  Power parts (dummy) v1 / KCD4 body 30x22x26 [assumed]
+  2.1 mm3 | S2 ESP32 → แผงเซอร์โว (สัญญาณ Pan/Tilt)  x  Upper deck boards v4 (dummy: XL4005, MINI560 x2, Mini360, ESP32) / ESP32 expansion board 53.4x68.2
+  1.6 mm3 | S5 ESP32 → ไฟสถานะ LED แดง/เขียว (บนฝาท้าย)  x  Upper deck boards v4 (dummy: XL4005, MINI560 x2, Mini360, ESP32) / ESP32 expansion board 53.4x68.2
+  1.0 mm3 | P1 แบต + → ฟิวส์ 10 A  x  Power parts (dummy) v1 / Fuse holder ATO 40x20x12 [assumed]
+  0.9 mm3 | M1 XL4005 OUT 6 V → MDD3A VIN (ผ่าน W1)  x  Upper deck boards v4 (dummy: XL4005, MINI560 x2, Mini360, ESP32) / XL4005 buck (6V motor rail) 43x21
+  0.8 mm3 | U2 Brio (บน Pan-Tilt) → Pi 5 USB-A  x  Cover_Front v2 / Cover_Front
+  0.1 mm3 | S3 ESP32 → โมดูล MOSFET แปรง  x  Upper deck boards v4 (dummy: XL4005, MINI560 x2, Mini360, ESP32) / ESP32 expansion board 53.4x68.2
+  0.1 mm3 | S2 ESP32 → แผงเซอร์โว (สัญญาณ Pan/Tilt)  x  Servo hub (dummy) v1 / servo headers 3x2 [assumed]
+  0.1 mm3 | T2 ToF หน้าขวา + IR ขวา → ESP32 (ผ่าน W3)  x  Skirt parts (dummy) / ToF VL53L1X front x216
+  0.1 mm3 | T1 ToF หน้าซ้าย + IR ซ้าย → ESP32 (ใต้ชั้น ผ่าน W3)  x  Skirt parts (dummy) / ToF VL53L1X front x34
+  0.0 mm3 | T2i IR ขวา → ขึ้นไปรวมสาย T2  x  IR sensors (dummy): TCRT5000 x2 / TCRT5000 IR tape sensor FRONT RIGHT (bare 5.8x10.2x7)
+  0.0 mm3 | T1i IR ซ้าย → ขึ้นไปรวมสาย T1  x  IR sensors (dummy): TCRT5000 x2 / TCRT5000 IR tape sensor FRONT LEFT (bare 5.8x10.2x7)
+  0.0 mm3 | V2 MINI560 (servo) OUT → แผงเซอร์โว  x  Servo hub (dummy) v1 / perfboard 40x60 [assumed]
+ภาพ all_iso_tr
+ภาพ all_iso_tl
+ภาพ all_top
+ภาพ lower_top
+ภาพ lower_iso_tr
+ภาพ grp_BAT_top
+ภาพ grp_BAT_iso
+ภาพ grp_MOT_top
+ภาพ grp_MOT_iso
+ภาพ grp_5V_top
+ภาพ grp_5V_iso
+ภาพ grp_SIG_top
+ภาพ grp_SIG_iso
+ภาพ grp_SENS_top
+ภาพ grp_SENS_iso
+ภาพ grp_USB_top
+ภาพ grp_USB_iso
+คืนการแสดงผลเดิมแล้ว (ไม่ save การซ่อน)

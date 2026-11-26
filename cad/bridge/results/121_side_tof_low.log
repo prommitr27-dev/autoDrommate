@@ -1,0 +1,27 @@
+ok=True time=21.1s at=2026-11-25 13:54:25
+==== AddSideToFLowV1
+Skirt_RR: 14658 → 14753 mm3
+Skirt_RL: 17303 → 17180 mm3
+Skirt_FR: 12484 → 12703 mm3
+ลบ dummy ToF VL53L1X right y48
+ToF ข้างติดต่ำ 2 ตัว ศูนย์ z 17.5 (สูงจากพื้น 27.5) y 168
+saved
+ซ่อน analysis 2 รายการ
+ตรวจชน 128 bodies
+ชนทั้งหมด 11 คู่
+  1604.1 mm3 | Caster_CY-15A (measured) / CY-15A cup D27  x  Caster_CY-15A (measured) / CY-15A ball D15.88
+  447.1 mm3 | À¶É«ÂÖì± / Body1  x  ÂÖÌ¥ / Body1
+  447.1 mm3 | À¶É«ÂÖì± / Body1  x  ÂÖÌ¥ / Body1
+  38.5 mm3 | 3MMÁªÖáÆ÷ / Body1  x  Motor_25GA370-20.4x / Body1
+  38.3 mm3 | 3MMÁªÖáÆ÷ / Body1  x  Motor_25GA370-20.4x / Body1
+  28.3 mm3 | Tray screws + inserts (dummy) / thumb screw M3x8 @x41  x  Tray screws + inserts (dummy) / heat-set M3 @x41
+  28.3 mm3 | Tray screws + inserts (dummy) / thumb screw M3x8 @x209  x  Tray screws + inserts (dummy) / heat-set M3 @x209
+  16.2 mm3 | Floor_A (200x190) v1 / Floor_A  x  Tray screws + inserts (dummy) / heat-set M3 @x209
+  16.2 mm3 | Floor_A (200x190) v1 / Floor_A  x  Tray screws + inserts (dummy) / heat-set M3 @x41
+  0.0 mm3 | À¶É«ÂÖì± / Body1  x  3MMÁªÖáÆ÷ / Body1
+  0.0 mm3 | À¶É«ÂÖì± / Body1  x  3MMÁªÖáÆ÷ / Body1
+ภาพ iso_tr
+ภาพ iso_tl
+ภาพ iso_br
+ภาพ right
+ภาพ front

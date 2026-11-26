@@ -1,0 +1,48 @@
+ok=True time=6.4s at=2026-11-25 14:07:50
+==== AddIMUPadV1
+[ERROR] หยุด ไม่ save
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\robot\autoDrommate\cad\fusion_scripts\AddIMUPadV1\AddIMUPadV1.py", line 57, in run
+    tbm.booleanOperation(pad, box(CX + 4 + i * 1.5, CY - oy + 0.3 + i * 0.15, PAD_Z1 + RIM_H - 0.01,
+                              ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                  CX + 5.5 + i * 1.5, CY - oy + 1.2 - i * 0.15, PAD_Z1 + RIM_H + 0.6), UNI)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\robot\autoDrommate\cad\fusion_scripts\AddIMUPadV1\AddIMUPadV1.py", line 41, in box
+    return tbm.createBox(obb)
+           ~~~~~~~~~~~~~^^^^^
+  File "C:\Users/admin/AppData/Local/Autodesk/webdeploy/production/39e8a3d5e919c70b05ef3ebfe9c6bfc8d9ee001e/Api/Python/packages\adsk\fusion.py", line 81171, in createBox
+    return _fusion.TemporaryBRepManager_createBox(self, box)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+RuntimeError: 3 : invalid argument box
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\robot\autoDrommate\cad\bridge\jobs\124_imu_pad.py", line 13, in <module>
+    g['run'](None)
+    ~~~~~~~~^^^^^^
+  File "C:\Users\admin\Desktop\robot\autoDrommate\cad\fusion_scripts\AddIMUPadV1\AddIMUPadV1.py", line 114, in run
+    raise RuntimeError(globals()['LAST_MSG'])
+RuntimeError: 
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\robot\autoDrommate\cad\fusion_scripts\AddIMUPadV1\AddIMUPadV1.py", line 57, in run
+    tbm.booleanOperation(pad, box(CX + 4 + i * 1.5, CY - oy + 0.3 + i * 0.15, PAD_Z1 + RIM_H - 0.01,
+                              ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                  CX + 5.5 + i * 1.5, CY - oy + 1.2 - i * 0.15, PAD_Z1 + RIM_H + 0.6), UNI)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\robot\autoDrommate\cad\fusion_scripts\AddIMUPadV1\AddIMUPadV1.py", line 41, in box
+    return tbm.createBox(obb)
+           ~~~~~~~~~~~~~^^^^^
+  File "C:\Users/admin/AppData/Local/Autodesk/webdeploy/production/39e8a3d5e919c70b05ef3ebfe9c6bfc8d9ee001e/Api/Python/packages\adsk\fusion.py", line 81171, in createBox
+    return _fusion.TemporaryBRepManager_createBox(self, box)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+RuntimeError: 3 : invalid argument box
+
+[ย้อน timeline กลับ 529 แล้ว]
+
+ซ่อน analysis 2 รายการ
+ภาพ iso_tr
+ภาพ iso_tl
+ภาพ iso_br
+ภาพ right
+ภาพ front

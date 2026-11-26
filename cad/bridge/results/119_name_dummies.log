@@ -1,0 +1,50 @@
+ok=True time=2.4s at=2026-11-25 13:49:09
+Standoffs_M3x45 x6 / Body1 → standoff M3x45 brass F-F @(40,182)
+Standoffs_M3x45 x6 / Body2 → standoff M3x45 brass F-F @(32,60)
+Standoffs_M3x45 x6 / Body3 → standoff M3x45 brass F-F @(218,60)
+Standoffs_M3x45 x6 / Body4 → standoff M3x45 brass F-F @(45,150)
+Standoffs_M3x45 x6 / Body5 → standoff M3x45 brass F-F @(205,150)
+Standoffs_M3x45 x6 / Body6 → standoff M3x45 brass F-F @(210,182)
+Caster_CY-15A (measured) / Body1 → CY-15A flange 50x35x0.8
+Caster_CY-15A (measured) / Body2 → CY-15A cup D27
+Caster_CY-15A (measured) / Body3 → CY-15A ball D15.88
+RPi5 board (dummy 85x56) / Body1 → Raspberry Pi 5 board 85x56
+RPi5 board (dummy 85x56) / Body2 → Pi 5 standoff M2.5 h6 @(28,202)
+RPi5 board (dummy 85x56) / Body3 → Pi 5 standoff M2.5 h6 @(86,154)
+RPi5 board (dummy 85x56) / Body4 → Pi 5 standoff M2.5 h6 @(28,154)
+RPi5 board (dummy 85x56) / Body5 → Pi 5 standoff M2.5 h6 @(86,202)
+MDD3A (dummy 48.26x41.66x13.6) / Body1 → MDD3A motor driver board 48.3x41.7
+MDD3A (dummy 48.26x41.66x13.6) / Body2 → MDD3A standoff M3 h6 @(147,139)
+MDD3A (dummy 48.26x41.66x13.6) / Body3 → MDD3A standoff M3 h6 @(103,175)
+MDD3A (dummy 48.26x41.66x13.6) / Body4 → MDD3A standoff M3 h6 @(103,139)
+MDD3A (dummy 48.26x41.66x13.6) / Body5 → MDD3A standoff M3 h6 @(147,175)
+Upper deck boards v4 (dummies) / Body1 → XL4005 buck (6V motor rail) 43x21
+Upper deck boards v4 (dummies) / Body2 → MINI560 buck (5V Pi 5) 33x18
+Upper deck boards v4 (dummies) / Body3 → MINI560 buck (5V servos) 33x18
+Upper deck boards v4 (dummies) / Body4 → Mini360 buck (ESP32) 17x11
+Upper deck boards v4 (dummies) / Body5 → ESP32 expansion board 53.4x68.2
+Upper deck boards v4 (dummies) / Body6 → ESP32 standoff M3 h8 @(166,78)
+Upper deck boards v4 (dummies) / Body7 → ESP32 standoff M3 h8 @(209,27)
+Upper deck boards v4 (dummies) / Body8 → ESP32 standoff M3 h8 @(160,26)
+Upper deck boards v4 (dummies) / Body9 → ESP32 standoff M3 h8 @(193,78)
+component → Upper deck boards v4 (dummy: XL4005, MINI560 x2, Mini360, ESP32)
+Cover parts (dummy) v2 / Brio nav → Brio front camera 102x27x26.5 [optional 2nd camera, not fitted yet]
+Old PanTilt SERVO BASE / Body1 → Old PanTilt SERVO BASE
+Old PanTilt SERVO FRAME / Body1 → Old PanTilt SERVO FRAME
+Old PanTilt BASE COVER A / Body1 → Old PanTilt BASE COVER A
+Old PanTilt BASE COVER B / Body1 → Old PanTilt BASE COVER B
+รวม 34 รายการ
+saved
+ยังชื่อ BodyN: 12
+  À¶É«ÂÖì± / Body1 (linked)
+  ÂÖÌ¥ / Body1 (linked)
+  3MMÁªÖáÆ÷ / Body1 (linked)
+  À¶É«ÂÖì± / Body1 (linked)
+  ÂÖÌ¥ / Body1 (linked)
+  3MMÁªÖáÆ÷ / Body1 (linked)
+  Motor_25GA370-20.4x / Body1 (linked)
+  M2.5 x 16 / Body1 (linked)
+  M2.5 x 16 / Body1 (linked)
+  Motor_25GA370-20.4x / Body1 (linked)
+  M2.5 x 16 / Body1 (linked)
+  M2.5 x 16 / Body1 (linked)

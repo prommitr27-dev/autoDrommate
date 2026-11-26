@@ -1,0 +1,39 @@
+ok=True time=58.3s at=2026-11-25 12:07:56
+==== RaiseDeckBattery5200V1
+ชิ้นเหนือชั้น 23: Deck_Front (200x120) v1, Deck_Rear (200x115) v1, RPi5 board (dummy 85x56), Upper deck boards v4 (dummies), Cover_Front v2, Cover_Rear v2, Cover parts (dummy) v2, Old PanTilt SERVO BASE, Old PanTilt SERVO FRAME, Old PanTilt BASE COVER A, Old PanTilt BASE COVER B, Old PanTilt parts (dummy), Power parts (dummy) v1, Face_Plate v1, Eye_L v1, Eye_R v1, Fender_L v1, Fender_R v1, Fan_Cover v1, Stripe_L v1, Stripe_R v1, Trim parts (dummy) v1, Servo hub (dummy) v1
+  Floor_B: แท่นแบตกว้าง+ผนังนำ+อุดรูเดิม +34605 mm3
+  Floor_B: ตัดผนังเดิม+ช่องสายรัด+หลุมน็อต+รูเสาใหม่ -6378 mm3
+  Floor_A: รูเสาใหม่+หัวจม -72 mm3
+  Deck_Rear: รูเสาใหม่+หัวจม -96 mm3
+เสา 6 ต้น → 45 mm, ย้าย (45,235)→(40,182), (205,235)→(210,182)
+  ยืด Skirt_FL: 10680 → 11766 mm3
+  ยืด Skirt_RL: 17935 → 17303 mm3
+  ยืด Skirt_RR: 17811 → 14658 mm3
+  ยืด Skirt_FR: 11398 → 12484 mm3
+  ยืด Wheel_Liner_L: 5592 → 6410 mm3
+  ยืด Wheel_Liner_R: 5592 → 6410 mm3
+  ยืด Front_Grille: 13465 → 15421 mm3
+Skirt parts: ลบ 5 (แม่เหล็กเดิม + ToF y235), ToF +5 3 ตัว, แม่เหล็กใหม่ 4
+เลื่อน +5: 23 component
+ลบ Battery_Door v1
+ลบ LiPo_3S_2200
+saved
+ซ่อน analysis 2 รายการ
+ตรวจชน 124 bodies
+ชนทั้งหมด 11 คู่
+  1604.1 mm3 | root / Body2  x  root / Body3
+  447.1 mm3 | root / Body1  x  root / Body1
+  447.1 mm3 | root / Body1  x  root / Body1
+  38.5 mm3 | root / Body1  x  root / Body1
+  38.3 mm3 | root / Body1  x  root / Body1
+  28.3 mm3 | root / thumb screw M3x8 @x41  x  root / heat-set M3 @x41
+  28.3 mm3 | root / thumb screw M3x8 @x209  x  root / heat-set M3 @x209
+  16.2 mm3 | root / Floor_A  x  root / heat-set M3 @x209
+  16.2 mm3 | root / Floor_A  x  root / heat-set M3 @x41
+  0.0 mm3 | root / Body1  x  root / Body1
+  0.0 mm3 | root / Body1  x  root / Body1
+ภาพ iso_tr
+ภาพ iso_tl
+ภาพ iso_br
+ภาพ right
+ภาพ front

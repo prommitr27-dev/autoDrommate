@@ -1,0 +1,27 @@
+ok=True time=2.2s at=2026-11-25 12:09:35
+B|Floor_B (200x60) v1|Floor_B|occ_on True|body_on True|vol 155230|x 25.0-225.0 y 180.0-250.0 z -0.0-30.0
+B|Deck_Front (200x120) v1|Deck_Front|occ_on True|body_on True|vol 88383|x 25.0-225.0 y 10.0-140.0 z 50.0-59.0
+B|Deck_Rear (200x115) v1|Deck_Rear|occ_on False|body_on True|vol 89504|x 25.0-225.0 y 120.0-245.0 z 50.0-60.0
+B|Standoffs_M3x45 x6|Body1|occ_on True|body_on True|vol 1426|x 36.8-43.2 y 178.8-185.2 z 5.0-50.0
+B|Standoffs_M3x45 x6|Body2|occ_on True|body_on True|vol 1426|x 28.8-35.2 y 56.8-63.2 z 5.0-50.0
+B|Standoffs_M3x45 x6|Body3|occ_on True|body_on True|vol 1426|x 214.8-221.2 y 56.8-63.2 z 5.0-50.0
+B|Standoffs_M3x45 x6|Body4|occ_on True|body_on True|vol 1426|x 41.8-48.2 y 146.8-153.2 z 5.0-50.0
+B|Standoffs_M3x45 x6|Body5|occ_on True|body_on True|vol 1426|x 201.8-208.2 y 146.8-153.2 z 5.0-50.0
+B|Standoffs_M3x45 x6|Body6|occ_on True|body_on True|vol 1426|x 206.8-213.2 y 178.8-185.2 z 5.0-50.0
+B|Skirt_FL v1|Skirt_FL|occ_on True|body_on True|vol 11766|x 22.6-43.5 y -0.0-72.0 z 0.0-54.0
+B|Skirt_FR v1|Skirt_FR|occ_on True|body_on True|vol 12484|x 206.5-235.4 y -0.0-72.0 z 0.0-54.0
+B|Skirt_RL v1|Skirt_RL|occ_on True|body_on True|vol 17303|x 22.6-49.0 y 148.0-250.0 z 0.0-54.0
+B|Skirt_RR v1|Skirt_RR|occ_on True|body_on True|vol 14658|x 217.0-227.4 y 148.0-250.0 z 0.0-54.0
+B|Cover_Front v2|Cover_Front|occ_on False|body_on True|vol 144741|x 26.0-224.0 y 7.6-128.0 z 50.0-115.0
+B|Cover_Rear v2|Cover_Rear|occ_on False|body_on True|vol 124379|x 26.0-224.0 y 120.0-245.0 z 54.0-115.0
+B|Old PanTilt SERVO BASE|Body1|occ_on True|body_on True|vol 53496|x 68.0-182.0 y 37.0-117.0 z 115.0-145.0
+B|Front_Grille v1|Front_Grille|occ_on True|body_on True|vol 15421|x 43.5-206.5 y -0.0-18.0 z 15.0-50.0
+B|Fan_Cover v1|Fan_Cover|occ_on True|body_on True|vol 4627|x 38.0-86.0 y 245.0-249.0 z 55.0-102.4
+B|Battery_Door v2|Battery_Door|occ_on True|body_on True|vol 28367|x 41.2-224.8 y 245.2-250.0 z 15.2-54.0
+B|LiPo_3S_5200 (140x44x30)|LiPo 3S 5200 140x44x30|occ_on True|body_on True|vol 184800|x 55.0-195.0 y 189.0-233.0 z 15.0-45.0
+B|XT60 junction (dummy)|XT60 pair + 12AWG loop [assumed]|occ_on True|body_on True|vol 8000|x 150.0-200.0 y 234.0-244.0 z 22.0-38.0
+HIDDEN occurrences: ['Deck_Rear (200x115) v1', 'Cover_Front v2', 'Cover_Rear v2']
+root bodies: []
+ภาพ rear_close
+ภาพ rear_low
+ภาพ front_close
