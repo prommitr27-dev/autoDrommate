@@ -1,5 +1,5 @@
-0|Floor_A (200x190) v1:1|Floor_A (200x190) v1|Floor_A|1|2278|2094
-1|Floor_B (200x60) v1:1|Floor_B (200x60) v1|Floor_B|1|920|802
+0|Floor_A (200x190) v1:1|Floor_A (200x190) v1|Floor_A|1|2336|2140
+1|Floor_B (200x60) v1:1|Floor_B (200x60) v1|Floor_B|1|952|830
 2|65mm蓝色轮胎总装-实际外径68mm:1+À¶É«ÂÖì±:1|À¶É«ÂÖì±|Body1|1|4444|3986
 3|65mm蓝色轮胎总装-实际外径68mm:1+ÂÖÌ¥:1|ÂÖÌ¥|Body1|1|29566|25768
 4|65mm蓝色轮胎总装-实际外径68mm:1+3MMÁªÖáÆ÷:1|3MMÁªÖáÆ÷|Body1|1|854|1088
@@ -14,8 +14,8 @@
 13|Motor_25GA370-20.4x (1):2+Motor_25GA370-20.4x:1|Motor_25GA370-20.4x|Body1|1|1210|1066
 14|Motor_25GA370-20.4x (1):2+M2.5 x 16:1|M2.5 x 16|Body1|1|237|212
 15|Motor_25GA370-20.4x (1):2+M2.5 x 16:2|M2.5 x 16|Body1|1|237|212
-16|Deck_Front (200x120) v1:1|Deck_Front (200x120) v1|Deck_Front|1|2112|1860
-17|Deck_Rear (200x115) v1:1|Deck_Rear (200x115) v1|Deck_Rear|1|1008|948
+16|Deck_Front (200x120) v1:1|Deck_Front (200x120) v1|Deck_Front|1|2146|1888
+17|Deck_Rear (200x115) v1:1|Deck_Rear (200x115) v1|Deck_Rear|1|1036|972
 18|Standoffs_M3x45 x6:1|Standoffs_M3x45 x6|standoff M3x45 brass F-F @(40,182)|1|42|36
 19|Standoffs_M3x45 x6:1|Standoffs_M3x45 x6|standoff M3x45 brass F-F @(32,60)|1|42|36
 20|Standoffs_M3x45 x6:1|Standoffs_M3x45 x6|standoff M3x45 brass F-F @(218,60)|1|42|36
@@ -58,18 +58,18 @@
 57|Tray screws + inserts (dummy):1|Tray screws + inserts (dummy)|thumb screw M3x8 @x209|1|124|116
 58|Tray screws + inserts (dummy):1|Tray screws + inserts (dummy)|heat-set M3 @x209|1|82|76
 59|Brush_Guard v1:1|Brush_Guard v1|Brush_Guard|1|156|132
-60|Skirt_FL v1:1|Skirt_FL v1|Skirt_FL|1|386|308
-61|Skirt_FR v1:1|Skirt_FR v1|Skirt_FR|1|566|452
-62|Skirt_RL v1:1|Skirt_RL v1|Skirt_RL|1|442|352
-63|Skirt_RR v1:1|Skirt_RR v1|Skirt_RR|1|572|466
+60|Skirt_FL v1:1|Skirt_FL v1|Skirt_FL|1|542|434
+61|Skirt_FR v1:1|Skirt_FR v1|Skirt_FR|1|720|574
+62|Skirt_RL v1:1|Skirt_RL v1|Skirt_RL|1|480|386
+63|Skirt_RR v1:1|Skirt_RR v1|Skirt_RR|1|576|472
 64|Skirt parts (dummy):1|Skirt parts (dummy)|magnet door x45|1|86|80
 65|Skirt parts (dummy):1|Skirt parts (dummy)|magnet skirt x45|1|86|80
 66|Skirt parts (dummy):1|Skirt parts (dummy)|ToF VL53L1X side RIGHT low y168 (finds water meter)|1|24|12
 67|Skirt parts (dummy):1|Skirt parts (dummy)|ToF VL53L1X side LEFT low y168 (finds water meter)|1|24|12
-68|Skirt parts (dummy):1|Skirt parts (dummy)|magnet skirt x221|1|86|80
-69|Skirt parts (dummy):1|Skirt parts (dummy)|magnet door x221|1|86|80
-70|Skirt parts (dummy):1|Skirt parts (dummy)|ToF VL53L1X front x216|1|24|12
-71|Skirt parts (dummy):1|Skirt parts (dummy)|ToF VL53L1X front x34|1|24|12
+68|Skirt parts (dummy):1|Skirt parts (dummy)|ToF VL53L1X front x39|1|24|12
+69|Skirt parts (dummy):1|Skirt parts (dummy)|ToF VL53L1X front x211|1|24|12
+70|Skirt parts (dummy):1|Skirt parts (dummy)|magnet door x212|1|86|80
+71|Skirt parts (dummy):1|Skirt parts (dummy)|magnet skirt x212|1|86|80
 72|Cover_Front v2:1|Cover_Front v2|Cover_Front|1|1156|992
 73|Cover_Rear v2:1|Cover_Rear v2|Cover_Rear|1|734|636
 74|Cover parts (dummy) v2:1|Cover parts (dummy) v2|Brio front camera 102x27x26.5 [optional 2nd camera, not fitted yet]|1|24|12
@@ -110,7 +110,7 @@
 109|Face_Plate v1:1|Face_Plate v1|Face_Plate|1|314|246
 110|Eye_L v1:1|Eye_L v1|Eye_L|1|48|28
 111|Eye_R v1:1|Eye_R v1|Eye_R|1|48|28
-112|Front_Grille v1:1|Front_Grille v1|Front_Grille|1|268|204
+112|Front_Grille v1:1|Front_Grille v1|Front_Grille|1|276|212
 113|Fender_L v1:1|Fender_L v1|Fender_L|1|172|152
 114|Fender_R v1:1|Fender_R v1|Fender_R|1|172|152
 115|Wheel_Liner_L v1:1|Wheel_Liner_L v1|Wheel_Liner_L|1|236|172
@@ -122,11 +122,11 @@
 121|Trim parts (dummy) v1:1|Trim parts (dummy) v1|heat-set fender R y100|1|82|76
 122|Trim parts (dummy) v1:1|Trim parts (dummy) v1|heat-set fender L y120|1|82|76
 123|Trim parts (dummy) v1:1|Trim parts (dummy) v1|heat-set fender R y120|1|82|76
-124|Battery_Door v2:1|Battery_Door v2|Battery_Door|1|104|76
+124|Battery_Door v2:1|Battery_Door v2|Battery_Door|1|126|96
 125|LiPo_3S_5200 (140x44x30):1|LiPo_3S_5200 (140x44x30)|LiPo 3S 5200 140x44x30|1|24|12
 126|XT60 junction (dummy):1|XT60 junction (dummy)|XT60 pair + 12AWG loop [assumed]|1|24|12
-127|IR sensors (dummy): TCRT5000 x2:1|IR sensors (dummy): TCRT5000 x2|TCRT5000 IR tape sensor FRONT RIGHT (bare 5.8x10.2x7)|1|24|12
-128|IR sensors (dummy): TCRT5000 x2:1|IR sensors (dummy): TCRT5000 x2|TCRT5000 IR tape sensor FRONT LEFT (bare 5.8x10.2x7)|1|24|12
+127|IR sensors (dummy): TCRT5000 x2:1|IR sensors (dummy): TCRT5000 x2|TCRT5000 IR tape sensor FRONT LEFT (bare 10.2x5.8x7, long axis x)|1|24|12
+128|IR sensors (dummy): TCRT5000 x2:1|IR sensors (dummy): TCRT5000 x2|TCRT5000 IR tape sensor FRONT RIGHT (bare 10.2x5.8x7, long axis x)|1|24|12
 129|IMU BNO055 board (dummy, largest common size):1|IMU BNO055 board (dummy, largest common size)|BNO055 breakout 27x20 (Adafruit size) on 1 mm foam tape|1|24|12
 130|IMU BNO055 board (dummy, largest common size):1|IMU BNO055 board (dummy, largest common size)|double-sided foam tape 1 mm|1|24|12
 131|PCA9685 servo driver (dummy, Adafruit 815 size):1|PCA9685 servo driver (dummy, Adafruit 815 size)|PCA9685 board 62.23x25.4 [spec Adafruit 815]|1|112|108
