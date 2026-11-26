@@ -1,0 +1,7 @@
+ok=True time=13.5s at=2026-11-26 20:40:15
+Cover_Front เดิม x 26.0..224.0 y 7.6..128.0 z 50.0..115.0  144741 mm3
+Cover_Front ใหม่ 134196 mm3 (ตัดเสา 2 ต้น + เบ้า Ø18 ลึก 12 + รู M3 แนวนอน)
+  Cover_Post_L (70,114) D12x58.6 magnet post, M3 cross bolt  x 64.0..76.0 y 108.0..120.0 z 54.0..112.6  6368 mm3
+  Cover_Post_R (175,114) D12x58.6 magnet post, M3 cross bolt  x 169.0..181.0 y 108.0..120.0 z 54.0..112.6  6368 mm3
+ชน: ไม่มี
+saved
