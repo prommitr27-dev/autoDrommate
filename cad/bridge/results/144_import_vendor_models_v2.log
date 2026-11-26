@@ -1,0 +1,22 @@
+ok=False time=12.9s at=2026-11-26 15:21:51
+[ERROR]
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\robot\autoDrommate\cad\bridge\jobs\144_import_vendor_models_v2.py", line 95, in <module>
+    mi = root.features.moveFeatures.createInput2(col)
+  File "C:\Users/admin/AppData/Local/Autodesk/webdeploy/production/39e8a3d5e919c70b05ef3ebfe9c6bfc8d9ee001e/Api/Python/packages\adsk\fusion.py", line 57146, in createInput2
+    return _fusion.MoveFeatures_createInput2(self, inputEntities)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: 3 : invalid argument inputEntities
+
+[ย้อน timeline กลับ 569 แล้ว ไม่ save]
+
+Traceback (most recent call last):
+  File "C:/Users/admin/Desktop/robot/autoDrommate/cad/fusion_addins/ClaudeBridge/ClaudeBridge.py", line 44, in _run_job
+    exec(compile(src, path, 'exec'), g)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\robot\autoDrommate\cad\bridge\jobs\144_import_vendor_models_v2.py", line 95, in <module>
+    mi = root.features.moveFeatures.createInput2(col)
+  File "C:\Users/admin/AppData/Local/Autodesk/webdeploy/production/39e8a3d5e919c70b05ef3ebfe9c6bfc8d9ee001e/Api/Python/packages\adsk\fusion.py", line 57146, in createInput2
+    return _fusion.MoveFeatures_createInput2(self, inputEntities)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: 3 : invalid argument inputEntities
