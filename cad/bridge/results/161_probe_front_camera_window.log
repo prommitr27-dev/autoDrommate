@@ -1,0 +1,102 @@
+ok=True time=4.8s at=2026-11-26 21:20:21
+--- body ที่อยู่หน้าฝา (y < 45, z > 60)
+Deck_Front (200x120) v1 / Deck_Front | x 25.0..225.0 y 10.0..140.0 z 50.0..64.0
+Upper deck boards v4 (dummy: XL4005, MINI560 x2, Mini360, ESP32) / XL4005 buck (6V motor rail) 43x21 | x 42.2..85.4 y 14.2..35.0 z 54.0..68.0
+Upper deck boards v4 (dummy: XL4005, MINI560 x2, Mini360, ESP32) / ESP32 expansion board 53.4x68.2 | x 158.0..211.4 y 12.0..80.2 z 62.0..63.5
+Upper deck boards v4 (dummy: XL4005, MINI560 x2, Mini360, ESP32) / ESP32 standoff M3 h8 @(209,27) | x 206.4..211.4 y 24.9..29.9 z 54.0..62.0
+Upper deck boards v4 (dummy: XL4005, MINI560 x2, Mini360, ESP32) / ESP32 standoff M3 h8 @(160,26) | x 158.0..163.0 y 23.2..28.2 z 54.0..62.0
+Cover_Front v2 / Cover_Front | x 26.0..224.0 y 7.6..128.0 z 50.0..115.0
+Cover parts (dummy) v2 / Brio front camera 102x27x26.5 [optional 2nd camera, not fitted yet] | x 74.0..176.0 y 10.0..36.5 z 82.0..109.0
+Old PanTilt SERVO BASE / Old PanTilt SERVO BASE | x 68.0..182.0 y 37.0..117.0 z 115.0..145.0
+Old PanTilt BASE COVER B / Old PanTilt BASE COVER B | x 80.0..170.0 y 35.0..37.0 z 115.0..145.0
+Face_Plate v1 / Face_Plate | x 40.0..210.0 y 2.0..7.6 z 57.0..108.0
+Eye_L v1 / Eye_L | x 45.0..73.0 y 2.0..5.6 z 90.0..98.0
+Eye_R v1 / Eye_R | x 177.0..205.0 y 2.0..5.6 z 90.0..98.0
+PCA9685 Adafruit 815 (vendor model, bought part) / Body1 | x 112.3..137.7 y 36.9..99.1 z 59.0..60.6
+PCA9685 Adafruit 815 (vendor model, bought part) / Body73 | x 130.9..131.5 y 43.5..44.2 z 57.6..69.0
+PCA9685 Adafruit 815 (vendor model, bought part) / Body77 | x 133.4..134.1 y 43.5..44.2 z 57.6..69.0
+PCA9685 Adafruit 815 (vendor model, bought part) / Body81 | x 136.0..136.6 y 43.5..44.2 z 57.6..69.0
+PCA9685 Adafruit 815 (vendor model, bought part) / Body82 | x 129.9..137.6 y 42.6..52.8 z 60.6..63.1
+PCA9685 Adafruit 815 (vendor model, bought part) / Body96 | x 126.2..127.8 y 44.5..47.6 z 60.6..61.1
+PCA9685 servo driver (dummy, Adafruit 815 size) / servo plugs MG996R x2 on CH0/CH1 [assumed 15 high] | x 130.0..137.6 y 42.6..47.8 z 69.1..84.0
+Cover M3 fasteners (dummy) / M3x10 countersunk bolt [ISO 10642] cover wall L36 | x 27.6..36.0 y 34.5..37.5 z 57.5..60.5
+Cover M3 fasteners (dummy) / M3 hex nut [ISO 4032, round approx] in deck block L36 | x 30.8..33.2 y 33.2..38.8 z 56.2..61.8
+Cover M3 fasteners (dummy) / M3x10 countersunk bolt [ISO 10642] cover wall R36 | x 214.0..222.4 y 34.5..37.5 z 57.5..60.5
+Cover M3 fasteners (dummy) / M3 hex nut [ISO 4032, round approx] in deck block R36 | x 216.8..219.2 y 33.2..38.8 z 56.2..61.8
+y-ray x70 z78: Cover_Front y 7.6..10.0; Face_Plate y 2.0..4.6
+y-ray x70 z82: Cover_Front y 7.6..10.0; Face_Plate y 2.0..4.6
+y-ray x70 z90: Cover_Front y 7.6..10.0; Face_Plate y 2.0..4.6; Eye_L y 4.6..5.6
+y-ray x70 z100: Cover_Front y 7.6..10.0; Face_Plate y 2.0..4.6
+y-ray x70 z104: Cover_Front y 7.6..10.0; Face_Plate y 2.0..4.6
+y-ray x70 z108: Cover_Front y 7.6..10.0; Face_Plate y 2.0..7.6
+y-ray x78 z78: Cover_Front y 7.6..10.0; Face_Plate y 2.0..4.6
+y-ray x78 z82: Cover_Front y 7.6..41.5; Brio front camera 102x27x26. y 10.0..36.5; Face_Plate y 2.0..7.6
+y-ray x78 z90: Cover_Front y 39.1..41.5; Cover_Front y 7.6..10.0; Brio front camera 102x27x26. y 10.0..36.5; Face_Plate y 2.0..7.6
+y-ray x78 z100: Cover_Front y 7.6..10.0; Brio front camera 102x27x26. y 10.0..36.5; Face_Plate y 2.0..7.6
+y-ray x78 z104: Cover_Front y 7.6..10.0; Brio front camera 102x27x26. y 10.0..36.5; Face_Plate y 2.0..7.6
+y-ray x78 z108: Cover_Front y 7.6..10.0; Brio front camera 102x27x26. y 10.0..36.5; Face_Plate y 2.0..7.6
+y-ray x85 z78: Cover_Front y 7.6..10.0; Face_Plate y 2.0..4.6
+y-ray x85 z82: Cover_Front y 7.6..41.5; Brio front camera 102x27x26. y 10.0..36.5; Face_Plate y 2.0..7.6
+y-ray x85 z90: Cover_Front y 39.1..41.5; Brio front camera 102x27x26. y 10.0..36.5
+y-ray x85 z100: Brio front camera 102x27x26. y 10.0..36.5
+y-ray x85 z104: Brio front camera 102x27x26. y 10.0..36.5
+y-ray x85 z108: Cover_Front y 7.6..10.0; Brio front camera 102x27x26. y 10.0..36.5; Face_Plate y 2.0..7.6
+y-ray x125 z78: Cover_Front y 7.6..10.0; Face_Plate y 2.0..4.6
+y-ray x125 z82: Cover_Front y 7.6..41.5; Brio front camera 102x27x26. y 10.0..36.5; Face_Plate y 2.0..7.6
+y-ray x125 z90: Cover_Front y 39.1..41.5; Brio front camera 102x27x26. y 10.0..36.5
+y-ray x125 z100: Brio front camera 102x27x26. y 10.0..36.5
+y-ray x125 z104: Brio front camera 102x27x26. y 10.0..36.5
+y-ray x125 z108: Cover_Front y 7.6..10.0; Brio front camera 102x27x26. y 10.0..36.5; Face_Plate y 2.0..7.6
+y-ray x165 z78: Cover_Front y 7.6..10.0; Face_Plate y 2.0..4.6
+y-ray x165 z82: Cover_Front y 7.6..41.5; Brio front camera 102x27x26. y 10.0..36.5; Face_Plate y 2.0..7.6
+y-ray x165 z90: Cover_Front y 39.1..41.5; Brio front camera 102x27x26. y 10.0..36.5
+y-ray x165 z100: Brio front camera 102x27x26. y 10.0..36.5
+y-ray x165 z104: Brio front camera 102x27x26. y 10.0..36.5
+y-ray x165 z108: Cover_Front y 7.6..10.0; Brio front camera 102x27x26. y 10.0..36.5; Face_Plate y 2.0..7.6
+y-ray x172 z78: Cover_Front y 7.6..10.0; Face_Plate y 2.0..4.6
+y-ray x172 z82: Cover_Front y 7.6..41.5; Brio front camera 102x27x26. y 10.0..36.5; Face_Plate y 2.0..7.6
+y-ray x172 z90: Cover_Front y 39.1..41.5; Cover_Front y 7.6..10.0; Brio front camera 102x27x26. y 10.0..36.5; Face_Plate y 2.0..7.6
+y-ray x172 z100: Cover_Front y 7.6..10.0; Brio front camera 102x27x26. y 10.0..36.5; Face_Plate y 2.0..7.6
+y-ray x172 z104: Cover_Front y 7.6..10.0; Brio front camera 102x27x26. y 10.0..36.5; Face_Plate y 2.0..7.6
+y-ray x172 z108: Cover_Front y 7.6..10.0; Brio front camera 102x27x26. y 10.0..36.5; Face_Plate y 2.0..7.6
+y-ray x180 z78: Cover_Front y 7.6..10.0; Face_Plate y 2.0..4.6
+y-ray x180 z82: Cover_Front y 7.6..10.0; Face_Plate y 2.0..4.6
+y-ray x180 z90: Cover_Front y 7.6..10.0; Face_Plate y 2.0..4.6; Eye_R y 4.6..5.6
+y-ray x180 z100: Cover_Front y 7.6..10.0; Face_Plate y 2.0..4.6
+y-ray x180 z104: Cover_Front y 7.6..10.0; Face_Plate y 2.0..4.6
+y-ray x180 z108: Cover_Front y 7.6..10.0; Face_Plate y 2.0..7.6
+x-ray y-2.0 z85: 
+x-ray y0.5 z85: 
+x-ray y3.0 z85: Face_Plate x 172.0..210.0; Face_Plate x 40.0..78.0
+x-ray y6.0 z85: Face_Plate x 172.0..174.4; Face_Plate x 207.6..210.0; Face_Plate x 40.0..42.4; Face_Plate x 75.6..78.0
+x-ray y8.5 z85: Cover_Front x 67.0..215.4; Cover_Front x 43.0..46.0; Cover_Front x 49.0..52.0; Cover_Front x 55.0..58.0; Cover_Front x 34.6..40.0; Cover_Front x 61.0..64.0
+x-ray y10.5 z85: Cover_Front x 213.0..217.4; Cover_Front x 176.0..178.4; Cover_Front x 71.6..74.0; Cover_Front x 32.6..37.0; Brio front camera 102x27x26. x 74.0..176.0
+x-ray y13.0 z85: Cover_Front x 215.5..219.9; Cover_Front x 176.0..178.4; Cover_Front x 71.6..74.0; Cover_Front x 30.1..34.5; Brio front camera 102x27x26. x 74.0..176.0
+x-ray y-2.0 z95: 
+x-ray y0.5 z95: 
+x-ray y3.0 z95: Face_Plate x 204.0..210.0; Face_Plate x 40.0..46.0; Face_Plate x 72.0..78.0; Face_Plate x 172.0..178.0; Eye_L x 46.2..71.8; Eye_R x 178.2..203.8
+x-ray y6.0 z95: Face_Plate x 172.0..174.4; Face_Plate x 207.6..210.0; Face_Plate x 40.0..42.4; Face_Plate x 75.6..78.0; Eye_L x 45.0..73.0; Eye_R x 177.0..205.0
+x-ray y8.5 z95: Cover_Front x 34.6..40.0; Cover_Front x 170.0..215.4; Cover_Front x 43.0..46.0; Cover_Front x 49.0..52.0; Cover_Front x 55.0..58.0; Cover_Front x 67.0..80.0; Cover_Front x 61.0..64.0
+x-ray y10.5 z95: Cover_Front x 176.0..178.4; Cover_Front x 213.0..217.4; Cover_Front x 71.6..74.0; Cover_Front x 32.6..37.0; Brio front camera 102x27x26. x 74.0..176.0
+x-ray y13.0 z95: Cover_Front x 71.6..74.0; Cover_Front x 215.5..219.9; Cover_Front x 176.0..178.4; Cover_Front x 30.1..34.5; Brio front camera 102x27x26. x 74.0..176.0
+z-ray x60 y-2.0: 
+z-ray x60 y0.5: 
+z-ray x60 y3.0: Face_Plate z 97.0..108.0; Face_Plate z 57.0..91.0; Eye_L z 91.2..96.8
+z-ray x60 y6.0: Face_Plate z 105.4..108.0; Eye_L z 90.0..98.0
+z-ray x60 y8.5: Cover_Front z 103.0..112.4; Cover_Front z 55.0..63.0
+z-ray x60 y10.5: Cover_Front z 110.0..114.4
+z-ray x60 y13.0: Deck_Front z 55.0..57.0; Cover_Front z 112.5..115.0
+z-ray x90 y-2.0: 
+z-ray x90 y0.5: 
+z-ray x90 y3.0: Face_Plate z 106.0..108.0; Face_Plate z 57.0..83.0
+z-ray x90 y6.0: Face_Plate z 106.0..108.0; Face_Plate z 57.0..59.4; Face_Plate z 80.6..83.0
+z-ray x90 y8.5: Cover_Front z 106.0..112.4; Cover_Front z 55.0..85.0
+z-ray x90 y10.5: Cover_Front z 79.0..82.0; Cover_Front z 110.0..114.4; Brio front camera 102x27x26. z 82.0..109.0
+z-ray x90 y13.0: Cover_Front z 112.5..115.0; Cover_Front z 79.0..82.0; Brio front camera 102x27x26. z 82.0..109.0
+z-ray x125 y-2.0: 
+z-ray x125 y0.5: 
+z-ray x125 y3.0: Face_Plate z 57.0..59.4; Face_Plate z 106.0..108.0; Face_Plate z 62.6..83.0
+z-ray x125 y6.0: Face_Plate z 57.0..59.5; Face_Plate z 106.0..108.0; Face_Plate z 62.5..64.5; Face_Plate z 80.6..83.0
+z-ray x125 y8.5: Cover_Front z 55.0..59.5; Cover_Front z 106.0..112.4; Cover_Front z 62.5..85.0
+z-ray x125 y10.5: Cover_Front z 79.0..82.0; Cover_Front z 110.0..114.4; Brio front camera 102x27x26. z 82.0..109.0
+z-ray x125 y13.0: Cover_Front z 112.5..115.0; Cover_Front z 79.0..82.0; Brio front camera 102x27x26. z 82.0..109.0
