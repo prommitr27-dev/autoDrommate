@@ -1,0 +1,167 @@
+ok=True time=77.9s at=2026-11-26 21:53:17
+=== หน้า: แนว y (จากหน้าเข้าใน) ที่ x ต่าง ๆ
+y x45 z8: Floor_A -0.0..3.0; Brush_Head_Holder 36.5..38.8; Brush_Head_Holder 21.2..23.6; bearing head 12.5x12.5x10 23.8..36.2; Brush_Guard 3.2..10.5
+y x45 z12: Floor_A -0.0..3.0; Brush_Head_Holder 36.5..38.8; Brush_Head_Holder 21.2..23.6; bearing head 12.5x12.5x10 23.8..36.2
+y x45 z16: Brush_Head_Holder 21.2..38.8; bearing head 12.5x12.5x10 23.8..36.2; Skirt_FL -0.0..2.4
+y x45 z20: Skirt_FL -0.0..2.4
+y x45 z25: Skirt_FL -0.0..2.4; ToF VL53L0X CJVL53L0XV2 board  5.4..7.0
+y x45 z30: Skirt_FL -0.0..2.4; ToF VL53L0X CJVL53L0XV2 board  5.4..7.0
+y x45 z40: Skirt_FL -0.0..5.0; ToF VL53L0X CJVL53L0XV2 board  5.4..7.0
+y x45 z48: Skirt_FL -0.0..7.6; ToF VL53L0X CJVL53L0XV2 board  5.4..7.0
+y x55 z8: Floor_A -0.0..3.0; brush 10.1..40.0; Brush_Guard 3.2..8.5
+y x55 z12: Floor_A -0.0..3.0; brush 10.1..40.0; Brush_Guard 6.0..8.1
+y x55 z16: brush 10.8..40.0; Brush_Guard 6.6..9.0; Front_Grille -0.0..2.4
+y x55 z20: brush 12.4..40.0; Brush_Guard 8.0..10.7; Front_Grille -0.0..2.4
+y x55 z25: brush 16.2..40.0; Brush_Guard 10.9..14.4; Front_Grille -0.0..2.4
+y x55 z30: brush 25.6..34.4; Brush_Guard 16.0..22.0; Brush_Guard 38.0..40.0; Front_Grille -0.0..2.4
+y x55 z40: Front_Grille -0.0..2.4
+y x55 z48: Front_Grille -0.0..7.6
+y x100 z8: Floor_A -0.0..3.0; brush 10.1..40.0; Brush_Guard 3.2..8.5
+y x100 z12: Floor_A -0.0..3.0; brush 10.1..40.0; Brush_Guard 6.0..8.1
+y x100 z16: brush 10.8..40.0; Brush_Guard 6.6..9.0; Front_Grille -0.0..2.4
+y x100 z20: brush 12.4..40.0; Brush_Guard 8.0..10.7; Front_Grille -0.0..2.4
+y x100 z25: brush 16.2..40.0; Brush_Guard 10.9..14.4; Front_Grille -0.0..2.4
+y x100 z30: brush 25.6..34.4; Brush_Guard 16.0..22.0; Brush_Guard 38.0..40.0; Front_Grille -0.0..2.4
+y x100 z40: Front_Grille -0.0..2.4
+y x100 z48: Front_Grille -0.0..10.8; Front_Grille 17.2..18.0
+y x125 z8: Floor_A -0.0..3.0; brush 10.1..40.0; Brush_Guard 3.2..8.5
+y x125 z12: Floor_A -0.0..3.0; brush 10.1..40.0; Brush_Guard 6.0..8.1
+y x125 z16: brush 10.8..40.0; Brush_Guard 6.6..9.0; Front_Grille -0.0..2.4
+y x125 z20: brush 12.4..40.0; Brush_Guard 8.0..10.7; Front_Grille -0.0..2.4
+y x125 z25: brush 16.2..40.0; Brush_Guard 10.9..14.4; Front_Grille -0.0..2.4
+y x125 z30: brush 25.6..34.4; Brush_Guard 16.0..22.0; Brush_Guard 38.0..40.0; Front_Grille -0.0..2.4
+y x125 z40: Front_Grille -0.0..2.4
+y x125 z48: Front_Grille -0.0..7.6
+y x150 z8: Floor_A -0.0..3.0; brush 10.1..40.0; Brush_Guard 3.2..8.5
+y x150 z12: Floor_A -0.0..3.0; brush 10.1..40.0; Brush_Guard 6.0..8.1
+y x150 z16: brush 10.8..40.0; Brush_Guard 6.6..9.0; Front_Grille -0.0..2.4
+y x150 z20: brush 12.4..40.0; Brush_Guard 8.0..10.7; Front_Grille -0.0..2.4
+y x150 z25: brush 16.2..40.0; Brush_Guard 10.9..14.4; Front_Grille -0.0..2.4
+y x150 z30: brush 25.6..34.4; Brush_Guard 16.0..22.0; Brush_Guard 38.0..40.0; Front_Grille -0.0..2.4
+y x150 z40: Front_Grille -0.0..2.4
+y x150 z48: Front_Grille -0.0..10.8; Front_Grille 17.2..18.0
+y x195 z8: Floor_A -0.0..3.0; Brush_Adapter 28.0..32.0; brush 10.1..40.0; Brush_Guard 3.2..8.5
+y x195 z12: Floor_A -0.0..3.0; Brush_Adapter 28.0..32.0; brush 10.1..40.0; Brush_Guard 6.0..8.1
+y x195 z16: brush 10.8..40.0; Brush_Guard 6.6..9.0; Front_Grille -0.0..2.4
+y x195 z20: brush 12.4..40.0; Brush_Guard 8.0..10.7; Front_Grille -0.0..2.4
+y x195 z25: brush 16.2..40.0; Brush_Guard 10.9..14.4; Front_Grille -0.0..2.4
+y x195 z30: brush 25.6..34.4; Brush_Guard 16.0..22.0; Brush_Guard 38.0..40.0; Front_Grille -0.0..2.4
+y x195 z40: Front_Grille -0.0..2.4
+y x195 z48: Front_Grille -0.0..7.6
+y x205 z8: Floor_A -0.0..3.0; Brush_Motor_Holder_N20 36.2..39.2; Brush_Motor_Holder_N20 20.8..23.8; N20 body 24.0..36.0; Brush_Guard 3.2..10.5
+y x205 z12: Floor_A -0.0..3.0; Brush_Motor_Holder_N20 36.2..39.2; Brush_Motor_Holder_N20 20.8..23.8; N20 body 24.0..36.0
+y x205 z16: Brush_Motor_Holder_N20 20.8..39.2; Skirt_FR -0.0..2.4
+y x205 z20: Skirt_FR -0.0..2.4
+y x205 z25: Skirt_FR -0.0..2.4; ToF VL53L0X CJVL53L0XV2 board  5.4..7.0
+y x205 z30: Skirt_FR -0.0..2.4; ToF VL53L0X CJVL53L0XV2 board  5.4..7.0
+y x205 z40: Skirt_FR -0.0..5.0; ToF VL53L0X CJVL53L0XV2 board  5.4..7.0
+y x205 z48: Skirt_FR -0.0..7.6; ToF VL53L0X CJVL53L0XV2 board  5.4..7.0
+=== หน้า: แนว z ที่ y -1 / 1 / 5
+z x55 y-1: โล่ง
+z x55 y1: Floor_A 0.0..15.0; Front_Grille 15.0..50.0
+z x55 y5: Floor_A 0.0..5.0; Brush_Guard 5.0..8.0; Face_Plate 57.0..60.0; Front_Grille 48.0..50.0
+z x125 y-1: โล่ง
+z x125 y1: Floor_A 0.0..15.0; Front_Grille 15.0..50.0
+z x125 y5: Floor_A 0.0..5.0; Brush_Guard 5.0..8.0; Face_Plate 57.0..59.5; Front_Grille 48.0..50.0
+z x195 y-1: โล่ง
+z x195 y1: Floor_A 0.0..15.0; Front_Grille 15.0..50.0
+z x195 y5: Floor_A 0.0..5.0; Brush_Guard 5.0..8.0; Face_Plate 57.0..60.0; Front_Grille 48.0..50.0
+=== Pan-Tilt ชิ้นทั้งหมด
+PT Motor_Bracket_L (25GA L)/Motor_Bracket_L (25GA L) x 33.0..65.5 y 96.8..123.2 z 3.0..37.0
+PT Motor_Bracket_R (25GA L)/Motor_Bracket_R (25GA L) x 184.5..217.0 y 96.8..123.2 z 3.0..37.0
+PT Old PanTilt SERVO BASE/Old PanTilt SERVO BASE x 68.0..182.0 y 37.0..117.0 z 115.0..145.0
+PT Old PanTilt SERVO FRAME/Old PanTilt SERVO FRAME x 93.0..158.0 y 53.5..104.5 z 145.0..183.0
+PT Old PanTilt BASE COVER A/Old PanTilt BASE COVER A x 80.0..170.0 y 117.0..119.0 z 115.0..145.0
+PT Old PanTilt BASE COVER B/Old PanTilt BASE COVER B x 80.0..170.0 y 35.0..37.0 z 115.0..145.0
+PT mg996R_v2/Body1 x 98.0..152.0 y 68.8..89.2 z 155.0..195.0
+PT mg996R_v2/Body2 x 112.0..118.0 y 76.0..82.0 z 183.0..198.5
+PT mg996R_v2/Body3 x 127.0..138.0 y 71.0..87.0 z 193.8..194.0
+PT mg996R_v2/Body4 x 141.6..144.8 y 69.2..72.4 z 154.7..164.0
+PT mg996R_v2/Body5 x 105.2..108.4 y 69.2..72.4 z 154.7..164.0
+PT mg996R_v2/Body6 x 141.6..144.8 y 85.6..88.8 z 154.7..164.0
+PT mg996R_v2/Body7 x 105.2..108.4 y 85.6..88.8 z 154.7..164.0
+PT mg996R_v2/Body8 x 99.0..104.8 y 75.3..82.7 z 158.7..163.3
+PT mg996R_v2/Body9 x 92.4..102.4 y 78.3..79.7 z 160.3..161.7
+PT mg996R_v2/Body10 x 92.4..102.4 y 79.7..81.1 z 160.3..161.7
+PT mg996R_v2/Body11 x 92.4..102.4 y 76.9..78.3 z 160.3..161.7
+PT Multi Purpose Bracket/Body1 x 103.4..140.9 y 50.0..108.0 z 200.5..227.5
+PT U Bracket/Body1 x 100.7..156.7 y 76.7..100.7 z 203.4..245.4
+PT mg996_arm_4pad/Body1 x 95.0..135.0 y 59.0..99.0 z 195.0..201.3
+PT mg996R_v2/Body1 x 108.4..148.4 y 51.7..105.7 z 205.1..225.6
+PT mg996R_v2/Body2 x 136.4..151.9 y 85.7..91.7 z 212.4..218.4
+PT mg996R_v2/Body3 x 147.2..147.4 y 65.7..76.7 z 207.4..223.4
+PT mg996R_v2/Body4 x 108.1..117.4 y 58.9..62.1 z 222.0..225.2
+PT mg996R_v2/Body5 x 108.1..117.4 y 95.3..98.5 z 222.0..225.2
+PT mg996R_v2/Body6 x 108.1..117.4 y 58.9..62.1 z 205.6..208.8
+PT mg996R_v2/Body7 x 108.1..117.4 y 95.3..98.5 z 205.6..208.8
+PT mg996R_v2/Body8 x 112.1..116.7 y 98.9..104.7 z 211.7..219.1
+PT mg996R_v2/Body9 x 113.7..115.1 y 101.3..111.3 z 214.7..216.1
+PT mg996R_v2/Body10 x 113.7..115.1 y 101.3..111.3 z 213.3..214.7
+PT mg996R_v2/Body11 x 113.7..115.1 y 101.3..111.3 z 216.1..217.5
+PT mg996_arm_4pad/Body1 x 148.4..154.7 y 68.7..108.7 z 195.4..235.4
+PT brio/Logitech Brio 4K x 80.2..182.2 y 76.1..103.1 z 245.4..272.4
+PT PCA9685 servo driver (dummy, Adafruit 815 size)/servo plugs MG996R x2 on CH0/CH1 [assumed 15 high] x 130.0..137.6 y 42.6..47.8 z 69.1..84.0
+=== Pan-Tilt หน้าตัด
+x y79 z118: Old PanTilt SERVO BASE 166.0..182.0; Old PanTilt SERVO BASE 68.0..84.0
+y x125 z118: Old PanTilt BASE COVER A 117.0..119.0; Old PanTilt BASE COVER B 35.0..37.0
+x y79 z130: Old PanTilt SERVO BASE 166.0..170.0; Old PanTilt SERVO BASE 80.0..84.0
+y x125 z130: Old PanTilt BASE COVER A 117.0..119.0; Old PanTilt BASE COVER B 35.0..37.0
+x y79 z142: Old PanTilt SERVO BASE 80.0..86.0; Old PanTilt SERVO BASE 93.0..170.0
+y x125 z142: Old PanTilt SERVO BASE 37.0..117.0; Old PanTilt BASE COVER A 117.0..119.0; Old PanTilt BASE COVER B 35.0..37.0
+x y79 z148: Old PanTilt SERVO FRAME 146.0..155.0
+y x125 z148: Old PanTilt SERVO FRAME 89.5..104.5; Old PanTilt SERVO FRAME 53.5..68.5
+x y79 z160: Old PanTilt SERVO FRAME 146.0..150.0; Body1 104.7..145.3; Body8 99.0..104.8; Body9 92.4..102.4
+y x125 z160: Old PanTilt SERVO FRAME 64.5..68.5; Old PanTilt SERVO FRAME 89.5..93.5; Body1 68.8..89.2
+x y79 z175: Body1 104.9..145.1
+y x125 z175: Old PanTilt SERVO FRAME 64.5..68.5; Old PanTilt SERVO FRAME 89.5..93.5; Body1 69.0..89.0
+x y79 z190: Body1 105.0..112.0; Body1 118.0..145.0; Body2 112.0..118.0
+y x125 z190: Body1 69.0..89.0
+x y79 z197: Body2 116.2..118.0; Body2 112.0..113.8; Body1 117.7..119.5; Body1 110.5..112.4
+y x125 z197: โล่ง
+=== หลังคาฝาหลัง (มือจับ): แนว z ที่ x 125
+z x90 y130: Cover_Rear 112.6..115.0
+z x125 y130: Cover_Rear 112.6..115.0
+z x160 y130: Cover_Rear 112.6..115.0
+z x90 y150: Raspberry Pi 5 board 85x56 60.0..61.6; Cover_Rear 112.6..115.0
+z x125 y150: Cover_Rear 112.6..115.0
+z x160 y150: Cover_Rear 112.6..115.0
+z x90 y170: Raspberry Pi 5 board 85x56 60.0..61.6; Cover_Rear 112.6..115.0
+z x125 y170: Cover_Rear 112.6..115.0
+z x160 y170: Cover_Rear 112.6..115.0
+z x90 y190: Raspberry Pi 5 board 85x56 60.0..61.6; Cover_Rear 112.6..115.0
+z x125 y190: Cover_Rear 112.6..115.0
+z x160 y190: Cover_Rear 112.6..115.0
+z x90 y210: Cover_Rear 112.6..115.0
+z x125 y210: Cover_Rear 112.6..115.0
+z x160 y210: green (flange 5.8) 111.6..112.6; green (body + dome) 112.6..120.2; Status LED leads x3 (bend + 3- 96.6..111.6
+z x90 y225: Cover_Rear 112.6..115.0
+z x125 y225: Cover_Rear 112.6..115.0; Body1 84.2..85.8
+z x160 y225: Cover_Rear 112.6..115.0
+z x90 y235: Deck_Rear 60.0..64.0; Cover_Rear 109.1..113.5
+z x125 y235: Cover_Rear 109.1..113.5; Body1 74.0..96.0
+z x160 y235: Cover_Rear 109.1..113.5
+=== ข้างฝา (เส้นแบ่งแผง): แนว x ที่ z 70/80/90/100
+x y30 z65: Cover_Front 26.0..28.4
+x y30 z80: Cover_Front 26.0..28.4
+x y30 z95: Cover_Front 26.0..28.4
+x y30 z105: Cover_Front 30.5..34.9
+x y60 z65: Cover_Front 26.0..28.4
+x y60 z80: Cover_Front 26.0..28.4
+x y60 z95: Cover_Front 26.0..28.4
+x y60 z105: Cover_Front 30.5..34.9
+x y100 z65: Cover_Front 34.6..37.0; Fender_L -1.2..0.4
+x y100 z80: Cover_Front 26.0..28.4
+x y100 z95: Cover_Front 26.0..28.4
+x y100 z105: Cover_Front 30.5..34.9
+x y160 z65: Cover_Rear 26.0..28.4
+x y160 z80: Cover_Rear 26.0..28.4
+x y160 z95: Cover_Rear 26.0..28.4
+x y160 z105: Cover_Rear 30.5..34.9
+x y200 z65: Cover_Rear 26.0..28.4
+x y200 z80: Cover_Rear 26.0..28.4
+x y200 z95: Cover_Rear 26.0..28.4; Stripe_L 25.8..27.0
+x y200 z105: Cover_Rear 30.5..34.9
+x y230 z65: Cover_Rear 26.0..37.5
+x y230 z80: Cover_Rear 26.0..37.5
+x y230 z95: Cover_Rear 26.0..37.5
+x y230 z105: Cover_Rear 30.5..37.5
