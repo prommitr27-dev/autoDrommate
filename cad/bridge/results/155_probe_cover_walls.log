@@ -1,0 +1,49 @@
+ok=True time=1.2s at=2026-11-26 21:05:26
+แนว x z56 y12: Deck_Fr x 66.3..85.6, Deck_Fr x 42.0..61.3, Cover_F x 31.1..35.5, Cover_F x 214.5..218.9
+แนว x z56 y17: Cover_F x 213.6..223.9, Cover_F x 26.1..36.4
+แนว x z56 y30: Cover_F x 26.0..28.4, Cover_F x 221.6..224.0
+แนว x z56 y165: Cover_R x 213.0..214.9, Cover_R x 26.0..28.4, Cover_R x 223.1..224.0
+แนว x z56 y214: Deck_Re x 94.0..140.0, Cover_R x 26.0..27.8, Cover_R x 34.2..36.8, Cover_R x 221.6..224.0
+แนว x z56 y230: Deck_Re x 94.0..96.0, Cover_R x 26.0..27.7, Cover_R x 35.3..37.5, Cover_R x 212.5..214.7, Cover_R x 222.3..224.0
+แนว x z56 y236: Deck_Re x 94.0..140.0, Cover_R x 26.5..35.5, Cover_R x 214.5..223.5
+แนว x z56 y240: Cover_R x 30.5..34.9, Cover_R x 215.1..219.5
+แนว x z60 y12: Cover_F x 31.1..35.5, Cover_F x 214.5..218.9
+แนว x z60 y17: Cover_F x 213.6..223.9, Cover_F x 26.1..36.4
+แนว x z60 y30: Cover_F x 26.0..28.4, Cover_F x 221.6..224.0
+แนว x z60 y165: Cover_R x 213.0..224.0, Cover_R x 26.0..28.4
+แนว x z60 y214: Deck_Re x 94.0..140.0, Cover_R x 221.6..224.0, Cover_R x 26.0..36.8
+แนว x z60 y230: Deck_Re x 94.0..96.0, Cover_R x 212.5..224.0, Cover_R x 26.0..37.5
+แนว x z60 y236: Deck_Re x 94.0..140.0, Cover_R x 26.5..35.5, Cover_R x 214.5..223.5
+แนว x z60 y240: Cover_R x 30.5..34.9, Cover_R x 215.1..219.5
+แนว x z64 y12: Cover_F x 31.1..35.5, Cover_F x 214.5..218.9
+แนว x z64 y17: Cover_F x 213.6..223.9, Cover_F x 26.1..36.4
+แนว x z64 y30: Cover_F x 26.0..28.4, Cover_F x 221.6..224.0
+แนว x z64 y165: Cover_R x 213.0..224.0, Cover_R x 26.0..28.4
+แนว x z64 y214: Cover_R x 221.6..224.0, Cover_R x 26.0..36.8
+แนว x z64 y230: Cover_R x 212.5..224.0, Cover_R x 26.0..37.5
+แนว x z64 y236: Cover_R x 26.5..35.5, Cover_R x 214.5..223.5
+แนว x z64 y240: Cover_R x 30.5..34.9, Cover_R x 215.1..219.5
+แนว x z90 y12: Cover_F x 71.6..74.0, Cover_F x 214.5..218.9, Cover_F x 31.1..35.5, Cover_F x 176.0..178.4
+แนว x z90 y17: Cover_F x 71.6..74.0, Cover_F x 26.1..36.4, Cover_F x 213.6..223.9, Cover_F x 176.0..178.4
+แนว x z90 y30: Cover_F x 26.0..28.4, Cover_F x 221.6..224.0, Cover_F x 71.6..74.0, Cover_F x 176.0..178.4
+แนว x z90 y165: Cover_R x 213.0..224.0, Cover_R x 26.0..28.4
+แนว x z90 y214: Cover_R x 221.6..224.0, Cover_R x 26.0..36.8
+แนว x z90 y230: Cover_R x 212.5..224.0, Cover_R x 26.0..37.5
+แนว x z90 y236: Cover_R x 26.5..35.5, Cover_R x 214.5..223.5
+แนว x z90 y240: Cover_R x 30.5..34.9, Cover_R x 215.1..219.5
+แนว y z56 x30: Cover_F y 13.1..17.4, Cover_F y 24.6..26.9, Cover_F y 71.6..74.0, Cover_R y 225.1..227.4, Cover_R y 234.6..239.5, Cover_R y 215.8..218.0, Cover_R y 206.0..208.2, Cover_R y 146.0..148.4
+แนว y z56 x34: Cover_F y 15.3..18.2, Cover_F y 9.1..13.5, Cover_F y 23.8..26.7, Cover_F y 71.6..74.0, Cover_R y 225.3..228.2, Cover_R y 239.1..243.5, Cover_R y 214.1..217.5, Cover_R y 233.8..236.7, Cover_R y 206.5..209.9, Cover_R y 146.0..148.4
+แนว y z56 x40: Cover_F y 7.6..10.0, Cover_R y 242.6..245.0
+แนว y z56 x60: Deck_Fr y 35.2..37.2, Deck_Fr y 12.0..14.0, Cover_F y 7.6..10.0, Cover_R y 242.6..245.0
+แนว y z56 x125: Deck_Re y 187.0..193.0, Deck_Re y 214.0..216.0, Deck_Re y 236.4..238.4, Deck_Re y 147.0..153.0, Cover_F y 7.6..10.0, Cover_R y 242.6..245.0
+แนว y z56 x210: Cover_F y 7.6..10.0, Cover_R y 242.6..245.0
+แนว y z56 x216: Cover_F y 15.3..18.2, Cover_F y 9.1..13.5, Cover_F y 23.8..26.7, Cover_F y 71.6..74.0, Cover_R y 225.3..228.2, Cover_R y 239.1..243.5, Cover_R y 167.1..170.5, Cover_R y 233.8..236.7, Cover_R y 159.5..162.9, Cover_R y 146.0..148.4
+แนว y z56 x220: Cover_F y 13.1..17.4, Cover_F y 24.6..26.9, Cover_F y 71.6..74.0, Cover_R y 225.1..227.4, Cover_R y 234.6..239.5, Cover_R y 168.8..171.0, Cover_R y 159.0..161.2, Cover_R y 146.0..148.4
+แนว y z60 x30: Cover_F y 71.6..74.0, Cover_F y 13.1..26.9, Cover_R y 206.0..218.0, Cover_R y 225.1..239.5, Cover_R y 146.0..148.4
+แนว y z60 x34: Cover_F y 15.3..26.7, Cover_F y 9.1..13.5, Cover_F y 71.6..74.0, Cover_R y 225.3..236.7, Cover_R y 239.1..243.5, Cover_R y 206.5..217.5, Cover_R y 146.0..148.4
+แนว y z60 x40: Cover_F y 7.6..10.0, Cover_R y 242.6..245.0
+แนว y z60 x60: Cover_F y 7.6..10.0, Cover_R y 242.6..245.0
+แนว y z60 x125: Deck_Re y 236.4..238.4, Deck_Re y 214.0..216.0, Cover_R y 242.6..245.0
+แนว y z60 x210: Cover_F y 7.6..10.0, Cover_R y 242.6..245.0
+แนว y z60 x216: Cover_F y 15.3..26.7, Cover_F y 9.1..13.5, Cover_F y 71.6..74.0, Cover_R y 225.3..236.7, Cover_R y 239.1..243.5, Cover_R y 159.5..170.5, Cover_R y 146.0..148.4
+แนว y z60 x220: Cover_F y 71.6..74.0, Cover_F y 13.1..26.9, Cover_R y 159.0..171.0, Cover_R y 225.1..239.5, Cover_R y 146.0..148.4

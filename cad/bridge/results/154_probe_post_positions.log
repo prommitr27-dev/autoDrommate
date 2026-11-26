@@ -1,0 +1,49 @@
+ok=True time=6.4s at=2026-11-26 21:04:19
+=== ใหม่ (35,17)  เดิม (31,17)
+   Deck_Front ที่ใหม่: z 50.00..54.00
+   Deck_Front ที่เดิม: z 50.00..54.00
+   Cover_Front ที่ใหม่: z 54.00..110.50
+   Cover_Front ที่เดิม: z 54.00..106.50
+   เสา Ø12 ชน: Cover_Front v2/Cover_Front 3469 mm3 z 54.0..112.6; Cover parts (dummy) v2/magnet cover 0 80 mm3 z 54.0..57.0
+=== ใหม่ (215,17)  เดิม (219,17)
+   Deck_Front ที่ใหม่: z 50.00..54.00
+   Deck_Front ที่เดิม: z 50.00..54.00
+   Cover_Front ที่ใหม่: z 54.00..110.50
+   Cover_Front ที่เดิม: z 54.00..106.50
+   เสา Ø12 ชน: Upper deck boards v4 (dummy: XL4005, MINI560 x2, Mini360, ESP32)/ESP32 expansion board 53.4x68.2 24 mm3 z 62.0..63.5; Cover_Front v2/Cover_Front 3469 mm3 z 54.0..112.6; Cover parts (dummy) v2/magnet cover 1 80 mm3 z 54.0..57.0
+=== ใหม่ (70,114)  เดิม (70,114)
+   Deck_Front ที่ใหม่: z 50.00..50.90
+   Deck_Front ที่เดิม: z 50.00..50.90
+   Cover_Front ที่ใหม่: z 112.60..115.00
+   Cover_Front ที่เดิม: z 112.60..115.00
+   เสา Ø12 ชน: Cover parts (dummy) v2/magnet cover 2 151 mm3 z 54.0..57.0; Cover_Posts (printed, separate) v1/Cover_Post_L (70,114) D12x58.6 magnet post, M3 cross bolt 6368 mm3 z 54.0..112.6; Cover post fasteners (dummy)/M3x25 bolt shank D3 [ISO 4762] @(70,114) 84 mm3 z 104.1..107.1
+=== ใหม่ (175,114)  เดิม (175,114)
+   Deck_Front ที่ใหม่: z 50.00..50.90
+   Deck_Front ที่เดิม: z 50.00..50.90
+   Cover_Front ที่ใหม่: z 112.60..115.00
+   Cover_Front ที่เดิม: z 112.60..115.00
+   เสา Ø12 ชน: Cover parts (dummy) v2/magnet cover 3 151 mm3 z 54.0..57.0; Cover_Posts (printed, separate) v1/Cover_Post_R (175,114) D12x58.6 magnet post, M3 cross bolt 6368 mm3 z 54.0..112.6; Cover post fasteners (dummy)/M3x25 bolt shank D3 [ISO 4762] @(175,114) 84 mm3 z 104.1..107.1
+=== ใหม่ (35,214)  เดิม (31,212)
+   Deck_Rear ที่ใหม่: z 50.00..54.00
+   Deck_Rear ที่เดิม: z 50.00..50.90
+   Cover_Rear ที่ใหม่: z 54.00..110.50
+   Cover_Rear ที่เดิม: z 57.10..106.50
+   เสา Ø12 ชน: Cover_Rear v2/Cover_Rear 3271 mm3 z 54.0..112.6; Cover parts (dummy) v2/magnet cover 4 101 mm3 z 54.0..57.0
+=== ใหม่ (215,165)  เดิม (219,165)
+   Deck_Rear ที่ใหม่: z 50.00..54.00
+   Deck_Rear ที่เดิม: z 50.00..50.90
+   Cover_Rear ที่ใหม่: z 54.00..110.50
+   Cover_Rear ที่เดิม: z 57.10..106.50
+   เสา Ø12 ชน: Cover_Rear v2/Cover_Rear 3522 mm3 z 54.0..112.6; Cover parts (dummy) v2/magnet cover 5 112 mm3 z 54.0..57.0
+=== ใหม่ (215,236)  เดิม (219,240)
+   Deck_Rear ที่ใหม่: z 50.00..54.00
+   Deck_Rear ที่เดิม: z 50.00..54.00
+   Cover_Rear ที่ใหม่: z 54.00..110.50
+   Cover_Rear ที่เดิม: z 54.00..106.50
+   เสา Ø12 ชน: Cover_Rear v2/Cover_Rear 3246 mm3 z 54.0..112.6; Cover parts (dummy) v2/magnet cover 6 62 mm3 z 54.0..57.0
+=== ใหม่ (35,236)  เดิม (31,240)
+   Deck_Rear ที่ใหม่: z 50.00..54.00
+   Deck_Rear ที่เดิม: z 50.00..54.00
+   Cover_Rear ที่ใหม่: z 54.00..110.50
+   Cover_Rear ที่เดิม: z 54.00..106.50
+   เสา Ø12 ชน: Cover_Rear v2/Cover_Rear 3246 mm3 z 54.0..112.6; Cover parts (dummy) v2/magnet cover 7 62 mm3 z 54.0..57.0

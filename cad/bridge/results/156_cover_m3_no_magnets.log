@@ -1,0 +1,11 @@
+ok=True time=31.4s at=2026-11-26 21:08:23
+Deck_Front: 88382 → 90483 mm3
+Deck_Rear: 89385 → 92313 mm3
+Cover_Front: 134196 → 134400 mm3
+Cover_Rear: 124436 → 124875 mm3
+  Cover_Post_L (70,114) D12x58.6 support post, M3 from under deck x 64.0..76.0 y 108.0..120.0 z 54.0..112.6
+  Cover_Post_R (175,114) D12x58.6 support post, M3 from under deck x 169.0..181.0 y 108.0..120.0 z 54.0..112.6
+ลบชิ้นจำลองน็อตงาน 151
+ลบชิ้นจำลองแม่เหล็ก 16 ก้อน
+ชน: ไม่มี
+saved
