@@ -2421,7 +2421,7 @@
   },
   {
     "path": "course_deliverables/01_Proposal/README.md",
-    "sha256": "390782027AB252E3B3A019C0E078EB56140F29E32D9659B5EC705807BD828EE9"
+    "sha256": "9E4F1D6F88226033B7D6CCA8CF8D8B2B5CCC3A2DA434243730113D75CB62E47F"
   },
   {
     "path": "course_deliverables/01_Proposal/TEMPLATE.md",
@@ -2437,7 +2437,7 @@
   },
   {
     "path": "course_deliverables/03_Engineering_Notebook/README.md",
-    "sha256": "880D61519DE7E98DCCE7CAA16AAE3FB6E6AC302681519A102826FA9D1E587E9C"
+    "sha256": "16ADDE216F5A06EFD0599B572A17B4CF87F849F98416D084B5EEBAFFB9075A91"
   },
   {
     "path": "course_deliverables/03_Engineering_Notebook/TEMPLATE.md",
@@ -2453,11 +2453,15 @@
   },
   {
     "path": "course_deliverables/05_Final_Gantt_Chart/README.md",
-    "sha256": "FAC7BB6DFF299D14230DCF5B7EE28C16FB658A0FAE34E533505A4D26A418EA03"
+    "sha256": "08A3295EAE8211449738AF472361441BF38C5773B3DC63D4E16A36CC1BF08CBB"
   },
   {
     "path": "course_deliverables/05_Final_Gantt_Chart/TEMPLATE.md",
     "sha256": "4DE01282FE39D40EF071BE5BD622B9DEA7607FC671E355FE2F1533A889BA8C52"
+  },
+  {
+    "path": "course_deliverables/05_Final_Gantt_Chart/autoDrommate_Gantt_14wk.xlsx",
+    "sha256": "9FCDF82BDC4B955C2B0C9FDEBC716907F977B62BDB0F2610061B275826B75000"
   },
   {
     "path": "docs/ARENA_AND_TEST_PLAN.md",
@@ -2685,11 +2689,11 @@
   },
   {
     "path": "engineering_project/plan/autoDrommate_Gantt_14wk.xlsx",
-    "sha256": "571C8D9CD98EBACCEB53E88E0AA4C5033CEF5AA3A2B27EB251A60B7031BC12FB"
+    "sha256": "B772F4ABC187CF2C386F7618912F956AE6EB44773FF17B9CD3F2AFE0D0355382"
   },
   {
     "path": "engineering_project/plan/build_gantt.py",
-    "sha256": "F03E007C27933B9059ACF80C5E8F9D5E43FCA61901F33D8402C1F9DEF25309E5"
+    "sha256": "3A14AF1AD16C5BE186B0F5B75156ED1E057F51380C458B7252BBA619182C9555"
   },
   {
     "path": "engineering_project/print/print_split_v1.png",

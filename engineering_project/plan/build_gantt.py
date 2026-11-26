@@ -212,5 +212,8 @@ for r,(x,y,z) in enumerate(rows,4):
     for i,v in enumerate((x,y,z),1):
         c=a.cell(r,i,v); c.font=Font(name=F,size=10); c.alignment=Alignment(wrap_text=True,vertical="top")
 a.column_dimensions["A"].width=16; a.column_dimensions["B"].width=90; a.column_dimensions["C"].width=26
+import os as _os
 wb.save("autoDrommate_Gantt_14wk.xlsx")
+_dst = _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "..", "course_deliverables", "05_Final_Gantt_Chart", "autoDrommate_Gantt_14wk.xlsx")
+wb.save(_dst)  # สำเนาในโฟลเดอร์งานส่ง (Joo 2026-11-26)
 print(last)
