@@ -1,0 +1,18 @@
+ok=True time=216.0s at=2026-11-26 15:31:43
+PCA9685 Adafruit 815 (vendor model, bought part)     bodies 100  x 112.3..137.7 y 36.9..99.1 z 57.0..69.1
+   ลบ dummy: PCA9685 board, PCA9685 servo headers, PCA9685 V+ screw terminal
+BNO055 Adafruit 2472 (vendor model, bought part)     bodies  59  x 111.7..138.3 y 101.8..122.2 z 11.0..15.2
+   ลบ dummy: BNO055 breakout
+MDD3A Cytron (community model, bought part)          bodies   1  x 100.9..149.1 y 136.2..177.8 z 11.0..22.5
+   ลบ dummy: MDD3A motor driver board
+MG996R pan servo (community model, bought part)      bodies   1  x 98.6..152.4 y 69.0..89.0 z 154.6..199.0
+   ลบ dummy: MG996R pan body, MG996R pan tab L, MG996R pan tab R
+Fan 40x40x10 (community model, bought part)          bodies   1  x 42.0..82.0 y 232.6..242.6 z 60.0..100.0
+   ลบ dummy: Fan 40x40x10
+C1 dummy ยก +0.6 mm (ขายืน เหนือชิ้น SMD)
+ชน: ไม่มี
+saved
+ภาพ deck
+ภาพ pantilt
+ภาพ low
+เปิดคืนแล้ว
