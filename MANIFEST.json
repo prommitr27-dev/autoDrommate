@@ -400,6 +400,10 @@
     "sha256": "A1449E8A2937E507038A63B75922B59A6B942071660E422A73D246C2248FFB55"
   },
   {
+    "path": "cad/bridge/jobs/138_view_pca9685.py",
+    "sha256": "77F2FD5FF8B3F4B2AB9EC346B0F6EBBC51DEA22368178736B969CA398D80CBF8"
+  },
+  {
     "path": "cad/bridge/results/101_shell_v2_all.log",
     "sha256": "C6936FA3FFC88A0690DB521D3A76AEA71C35077BA0D5351D9527D00C6EAA7818"
   },
@@ -1650,6 +1654,18 @@
   {
     "path": "cad/bridge/results/136_redraw_schematic_wider_schematic.png",
     "sha256": "02127A316490905A48241F9AFC8B9BA2339C4EFE30D70EFF07D909608A9A9180"
+  },
+  {
+    "path": "cad/bridge/results/137_pca9685_mount.log",
+    "sha256": "E87E22BBD3406FE7040E54F02310892BAA51A82DA424CB0284E0D28440B3DB31"
+  },
+  {
+    "path": "cad/bridge/results/137_pca9685_mount.png",
+    "sha256": "8B4898D776F90A1C712DA4B050C522B1B15EFF21B1F0C5F78D0ACDA9B78D58A1"
+  },
+  {
+    "path": "cad/bridge/results/137_pca9685_mount_pca.png",
+    "sha256": "8B4898D776F90A1C712DA4B050C522B1B15EFF21B1F0C5F78D0ACDA9B78D58A1"
   },
   {
     "path": "cad/bridge/results/201_local_dump_bodies.log",
