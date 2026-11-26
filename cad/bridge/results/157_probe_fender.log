@@ -1,0 +1,78 @@
+ok=True time=17.3s at=2026-11-26 21:13:58
+x-ray y70 z24: Skirt_FL x 22.6..25.0; Wheel_Liner_L x 25.0..38.1
+x-ray y70 z40: Skirt_FL x 22.6..25.0; Wheel_Liner_L x 25.0..38.1
+x-ray y70 z56: Cover_Front x 26.0..28.4; Fender_L x 18.0..26.0
+x-ray y70 z60: Cover_Front x 26.0..28.4
+x-ray y70 z66: Cover_Front x 26.0..28.4
+x-ray y70 z72: Cover_Front x 26.0..28.4
+x-ray y70 z76: Cover_Front x 26.0..28.4
+x-ray y80 z24: Wheel_Liner_L x 36.5..38.1
+x-ray y80 z40: Wheel_Liner_L x 36.5..38.1
+x-ray y80 z56: Cover_Front x 34.6..37.0; Fender_L x 3.0..26.0
+x-ray y80 z60: Cover_Front x 34.6..37.0; Fender_L x 18.0..26.0
+x-ray y80 z66: Cover_Front x 34.6..37.0; Fender_L x 18.0..26.0
+x-ray y80 z72: Cover_Front x 26.0..28.4
+x-ray y80 z76: Cover_Front x 26.0..28.4
+x-ray y110 z24: 
+x-ray y110 z40: Wheel_Liner_L x 36.5..38.1
+x-ray y110 z56: Cover_Front x 34.6..37.0
+x-ray y110 z60: Cover_Front x 34.6..37.0
+x-ray y110 z66: Cover_Front x 34.6..37.0
+x-ray y110 z72: Cover_Front x 26.0..28.4; Fender_L x 18.0..26.0
+x-ray y110 z76: Cover_Front x 26.0..28.4; Fender_L x 18.0..26.0
+x-ray y140 z24: Wheel_Liner_L x 36.5..38.1
+x-ray y140 z40: Wheel_Liner_L x 36.5..38.1
+x-ray y140 z56: Cover_Rear x 34.6..37.0; Fender_L x 3.0..26.0
+x-ray y140 z60: Cover_Rear x 34.6..37.0; Fender_L x 18.0..26.0
+x-ray y140 z66: Cover_Rear x 34.6..37.0; Fender_L x 18.0..26.0
+x-ray y140 z72: Cover_Rear x 26.0..28.4
+x-ray y140 z76: Cover_Rear x 26.0..28.4
+x-ray y150 z24: Skirt_RL x 22.6..25.0; Wheel_Liner_L x 25.0..38.1
+x-ray y150 z40: Skirt_RL x 22.6..25.0; Wheel_Liner_L x 25.0..38.1
+x-ray y150 z56: Cover_Rear x 26.0..28.4; Fender_L x 18.0..26.0
+x-ray y150 z60: Cover_Rear x 26.0..28.4
+x-ray y150 z66: Cover_Rear x 26.0..28.4
+x-ray y150 z72: Cover_Rear x 26.0..28.4
+x-ray y150 z76: Cover_Rear x 26.0..28.4
+z-ray x2 y70: 
+z-ray x2 y75: 
+z-ray x2 y90: 
+z-ray x2 y110: 
+z-ray x2 y145: 
+z-ray x2 y150: 
+z-ray x4 y70: 
+z-ray x4 y75: 
+z-ray x4 y90: Fender_L z 61.3..65.9
+z-ray x4 y110: Fender_L z 67.5..70.9
+z-ray x4 y145: 
+z-ray x4 y150: 
+z-ray x8 y70: 
+z-ray x8 y75: 
+z-ray x8 y90: Fender_L z 61.3..65.9
+z-ray x8 y110: Fender_L z 67.5..70.9
+z-ray x8 y145: 
+z-ray x8 y150: 
+z-ray x15 y70: 
+z-ray x15 y75: 
+z-ray x15 y90: Fender_L z 61.3..65.9
+z-ray x15 y110: Fender_L z 67.5..70.9
+z-ray x15 y145: 
+z-ray x15 y150: 
+z-ray x24 y70: Skirt_FL z 0.0..54.0; Fender_L z 54.5..57.8
+z-ray x24 y75: Fender_L z 54.5..63.9
+z-ray x24 y90: Fender_L z 61.3..74.4
+z-ray x24 y110: Fender_L z 67.5..78.5
+z-ray x24 y145: Fender_L z 54.5..63.9
+z-ray x24 y150: Skirt_RL z 0.0..54.0; Fender_L z 54.5..57.8
+y-ray x2 z24: 
+y-ray x2 z45: 
+y-ray x2 z57: 
+y-ray x2 z65: wheel ÂÖÌ¥:1 y 40.0..43.0
+y-ray x10 z24: 
+y-ray x10 z45: 
+y-ray x10 z57: Fender_L y 79.1..84.7; Fender_L y 135.3..140.9
+y-ray x10 z65: wheel ÂÖÌ¥:1 y 40.0..40.9; wheel ÂÖÌ¥:1 y 41.9..43.3; Fender_L y 88.2..98.0; Fender_L y 122.0..131.8
+y-ray x24 z24: Skirt_FL y 40.0..72.0; Skirt_RL y 148.0..180.0
+y-ray x24 z45: Skirt_FL y 40.0..72.0; Skirt_RL y 148.0..180.0
+y-ray x24 z57: Fender_L y 69.7..84.7; Fender_L y 135.3..150.3
+y-ray x24 z65: Fender_L y 76.1..98.0; Fender_L y 122.0..143.9

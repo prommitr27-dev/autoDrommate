@@ -31,7 +31,7 @@
 | 17 | Face_Plate (หน้ากาก) | AddStyleTrimV1 | 19.75 | เทาเข้ม, 10 % |
 | 18–19 | Eye_L, Eye_R | AddStyleTrimV1 | 0.60 x2 | PETG ใส/ขาว, 100 % |
 | 20 | Front_Grille | AddStyleTrimV1 | 13.47 | เทาเข้ม, 10 % |
-| 21–22 | Fender_L, Fender_R | AddStyleTrimV1 | 10.70 x2 | เทาเข้ม, 10 % (ส่วนหนามี heat-set) |
+| 21–22 | Fender_L, Fender_R (+ แผ่นปิดข้างล้อครึ่งบน, job 158) | AddStyleTrimV1 + job 158 | 17.81 x2 [จริง] | เทาเข้ม, 10 % (ส่วนหนามี heat-set) |
 | 23–24 | Wheel_Liner_L, Wheel_Liner_R | AddStyleTrimV1 | 5.72 x2 | เทาเข้ม, 10 % |
 | 25 | Fan_Cover v2 (บานเกล็ด 45° ลมเข้าได้ มองไม่ทะลุ) | AddStyleTrimV1 | 4.63 | เทาเข้ม, พิมพ์หน้านอกลงฐาน |
 | 26–27 | Stripe_L, Stripe_R | AddStyleTrimV1 | 0.29 x2 | น้ำเงิน, 100 % |
