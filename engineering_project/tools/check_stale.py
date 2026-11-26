@@ -10,6 +10,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 
 # (regex, what replaced it)
 RETIRED = [
+    (r"ระยะรู ~19\.3|ที่ยึดใน CAD ยังเป็นขนาด Pololu", "ToF board holes are 20 apart, mounts fixed in job 152 (FACTS)"),
     (r"VL53L1X x ?4|VL53L1X \| 4\b", "ToF = front VL53L0X x2 + side VL53L1X x2, Chinese 25 x 10.7 boards (FACTS, NEXT_STEPS J1b)"),
     (r"2,?200 ?mAh|LiPo 3S 2200\b", "battery is 5,200 mAh (FACTS, doc 17)"),
     (r"Brio (x2|สองตัว)|Brio 4K จำนวนสองตัว|Brio 2 ตัว", "1 Brio fitted on pan-tilt (FACTS, doc 18)"),

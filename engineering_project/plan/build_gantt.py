@@ -26,13 +26,14 @@ tm.column_dimensions["A"].width=8; tm.column_dimensions["B"].width=16; tm.column
 
 # ---------- Gantt ----------
 ws=wb.create_sheet("Gantt",0)
-PROGRESS={"3.1":2/3,"5.1":1.0,"1.2":1.0,"8.1":0.5}
+PROGRESS={"3.1":2/3,"5.1":1.0,"1.2":1.0,"8.1":0.5,"1.3":0.5}
 # 3.1: J7 done (shaft 3 mm, E-stop 33x30) 2026-11-25; J3 XT60 side pending. 5.1: schematic jobs 134-136. 1.2: BOM + CG v8 (doc 17)
 T25=(D(2026,11,25),D(2026,11,25))
 # ACTUAL = ช่วงวันที่ทำจริง [(เริ่ม, สิ้นสุด), ...] — เติมทุกครั้งที่ทำงานเสร็จ/คืบหน้า
 T26=(D(2026,11,26),D(2026,11,26))
+# 1.3: ToF mounts for bought 25x10.7 boards done in job 152 (2026-11-26); IR height waits for J4 test
 # 8.1: doc 20 v1 + safety G1-G6 accepted by Joo 2026-11-26 (FSM draft done, transitions/timings still to detail)
-ACTUAL={"1.1":[T25,T26],"1.2":[T25],"3.1":[T25],"5.1":[T25],"10.1":[T25],"8.1":[T25,T26]}
+ACTUAL={"1.1":[T25,T26],"1.2":[T25],"3.1":[T25],"5.1":[T25],"10.1":[T25],"8.1":[T25,T26],"1.3":[T26]}
 START=D(2026,11,25); NDAY=98; DC=11  # day columns start at K
 sections=[
  ("1. ออกแบบ / CAD","4472C4",[

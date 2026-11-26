@@ -1,0 +1,16 @@
+ok=True time=30.5s at=2026-11-26 20:44:15
+Skirt_FL: 11624 → 11606 mm3
+Skirt_FR: 12556 → 12537 mm3
+Skirt_RL: 16297 → 16233 mm3
+Skirt_RR: 14953 → 14890 mm3
+ลบ dummy เดิม: ToF VL53L1X front x211
+ลบ dummy เดิม: ToF VL53L1X front x39
+ลบ dummy เดิม: ToF VL53L1X side LEFT low y168 (finds water meter)
+ลบ dummy เดิม: ToF VL53L1X side RIGHT low y168 (finds water meter)
+  ToF VL53L0X CJVL53L0XV2 board 25x10.7 [shop drawing] front L chip x39 z35.5  x 35.1..45.9 y 5.4..7.0 z 23.0..48.0
+  ToF VL53L0X CJVL53L0XV2 board 25x10.7 [shop drawing] front R chip x211 z35.5  x 204.1..214.8 y 5.4..7.0 z 23.0..48.0
+  ToF VL53L1X board 25x10.7 [shop drawing] side LEFT low chip y168 z17.5 (finds water meter)  x 28.0..29.6 y 155.5..180.5 z 10.6..21.4
+  ToF VL53L1X board 25x10.7 [shop drawing] side RIGHT low chip y168 z17.5 (finds water meter)  x 220.4..222.0 y 155.5..180.5 z 10.6..21.4
+ปลั๊ก header (แค่รายงาน): ไม่ชน
+ชน: ไม่มี
+saved
