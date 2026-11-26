@@ -424,6 +424,10 @@
     "sha256": "136F8AE5DC56FF5C762734395C26C9B59C67D951E7CF7056F92AE093D69B1C0F"
   },
   {
+    "path": "cad/bridge/jobs/144_import_vendor_models_v2.py",
+    "sha256": "B68D169EC6034453A8E1FE1415AC510B9E61E1314B21ACA70B948CEE928B80FA"
+  },
+  {
     "path": "cad/bridge/results/101_shell_v2_all.log",
     "sha256": "C6936FA3FFC88A0690DB521D3A76AEA71C35077BA0D5351D9527D00C6EAA7818"
   },
@@ -1766,6 +1770,14 @@
   {
     "path": "cad/bridge/results/142_mesh_dump_after_r15.png",
     "sha256": "61760C1CB10AC93DBC3FDDD9AD21DDFFD3499C3EAAF3FB477849CC880EEFE913"
+  },
+  {
+    "path": "cad/bridge/results/143_import_vendor_models.log",
+    "sha256": "E1BFD22C79565BDD3D7481C3193538EE753D02080BD293368F298664B3ADA652"
+  },
+  {
+    "path": "cad/bridge/results/143_import_vendor_models.png",
+    "sha256": "870B9A80740865E5841CA513FAC6929AD6911843488BDBC8DBC754E61DD3983A"
   },
   {
     "path": "cad/bridge/results/201_local_dump_bodies.log",
