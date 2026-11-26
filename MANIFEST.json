@@ -1668,6 +1668,22 @@
     "sha256": "8B4898D776F90A1C712DA4B050C522B1B15EFF21B1F0C5F78D0ACDA9B78D58A1"
   },
   {
+    "path": "cad/bridge/results/138_view_pca9685.log",
+    "sha256": "EBC50037CE8677BA136BB82B26C41050FDDBB68363F1C197EE155DAB254F8CCE"
+  },
+  {
+    "path": "cad/bridge/results/138_view_pca9685.png",
+    "sha256": "7A8E5D7FF731BAEFDA116F641ED2FD313E7B383FDE9C01FE55648DD686BA8DBC"
+  },
+  {
+    "path": "cad/bridge/results/138_view_pca9685_iso.png",
+    "sha256": "03FDE6001F089B7687904DE0535A7249998793FA23FA1E1439F7E2887EDD2C4D"
+  },
+  {
+    "path": "cad/bridge/results/138_view_pca9685_top.png",
+    "sha256": "48FB463B70729FDC33E14571C48DF52697B21CA48C4F57C46F1D494FB0C25D29"
+  },
+  {
     "path": "cad/bridge/results/201_local_dump_bodies.log",
     "sha256": "276E841537E09088FE3089A19B35E6A95D210B10B8B9E9326103D94ACB900C9E"
   },
@@ -2549,7 +2565,7 @@
   },
   {
     "path": "engineering_project/21_ENGINEERING_NOTEBOOK_DRAFT.md",
-    "sha256": "D136B0910978AD226968658F7773893009EB688B795D65EBCCDA9F03847617B5"
+    "sha256": "99309BC6D99090564913F464C7F3DC04BA6AEFA753974A0A67E0723BAF59F8DB"
   },
   {
     "path": "engineering_project/22_WIRING_GUIDE.md",
@@ -2561,7 +2577,7 @@
   },
   {
     "path": "engineering_project/24_MODEL_REVIEW_2026-11-26.md",
-    "sha256": "EE9F51A85CB320FE1CD81DC3F6086D8A9F807E2181C0A3250A10696A51E00E9D"
+    "sha256": "FB7E1C3F88A6D1DFCB96A1E99C1CE6B040F734B039786FA61229EF5F5E5EAA50"
   },
   {
     "path": "engineering_project/FACTS.md",
@@ -2585,7 +2601,7 @@
   },
   {
     "path": "engineering_project/WORKLOG.md",
-    "sha256": "5CB73E0EC335F17E25EC32CE0AAA809579A989B603438D2C1A8B04B38ABBC6DB"
+    "sha256": "8AEB35FC5837DA6BB574DF495A588EF1460CCC43EDBD9A9AB67D10771FD1413E"
   },
   {
     "path": "engineering_project/layout/battery_5200_plan_v1.png",
@@ -2774,6 +2790,10 @@
   {
     "path": "engineering_project/renders/2026-11-25_wiring_v1/job129_log.txt",
     "sha256": "C00BF2F819FA2D269F535A2D9478921D7CA23A52F56BBCABD9462E3D322D5408"
+  },
+  {
+    "path": "engineering_project/renders/2026-11-26_job138/138_view_pca9685_iso.png",
+    "sha256": "03FDE6001F089B7687904DE0535A7249998793FA23FA1E1439F7E2887EDD2C4D"
   },
   {
     "path": "engineering_project/source/Mission_Specs_271391.pdf",
