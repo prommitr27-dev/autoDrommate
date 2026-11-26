@@ -1,0 +1,10 @@
+ok=False time=0.1s at=2026-11-22 02:06:01
+
+Traceback (most recent call last):
+  File "C:/Users/promm/Desktop/autoDrommate/cad/fusion_addins/ClaudeBridge/ClaudeBridge.py", line 44, in _run_job
+    exec(compile(src, path, 'exec'), g)
+         ~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\promm\Desktop\autoDrommate\cad\bridge\jobs\214_local_ping.py", line 1
+    ﻿# ping (read-only)
+    ^
+SyntaxError: invalid non-printable character U+FEFF

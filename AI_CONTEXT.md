@@ -4,9 +4,11 @@
 - autoDrommate อยู่ในขั้น Conceptual Design
 - กว้าง × ยาวรวมไม่เกิน 25 × 25 ซม.
 - โครง PETG แบบ Modular
-- Brio 4K จำนวนสองตัว
+- Brio 4K มี 2 ตัว ติดตั้ง 1 ตัวบน Pan-Tilt (2026-11-25, engineering_project/18)
 - แปรงลูกกลิ้ง V-Shape ด้านหน้าเพียงชุดเดียว ไม่มีแปรงข้างวงกลม
-- แบตเตอรี่ LiPo 3S 2,200mAh (ก้อนเดิมจากหุ่นตัวเก่า)
+- แบตเตอรี่ LiPo 3S 5,200mAh BEAT (เปลี่ยน 2026-11-25, engineering_project/17)
+- ESP32 firmware = Arduino; ไม่มี LiDAR/ROS (engineering_project/18–20)
+- Agent skills ของโปรเจกต์อยู่ที่ .claude/skills/ (engineering_project/23)
 - 25 × 25 ซม. เป็นเป้าหมายออกแบบที่ผู้ใช้ตั้งเอง ไม่ใช่กติกาสนาม
 - โครง PETG เพราะต้องการความแข็งแรง
 - หุ่นต้องทำงานอัตโนมัติทั้งหมด
@@ -40,7 +42,7 @@ Raspberry Pi 5, ESP32 และ buck converter ปรากฏในภาพ �
 ตัวเลขขนาดยาว 26–28 ซม. และแบตเตอรี่ Li-ion ในรูปขัดกับข้อกำหนดล่าสุด ให้ยึดข้อความข้อกำหนดด้านบน
 
 ## ยังไม่ทราบ
-จำนวนกล้อง (ไม่ใช้ LiDAR แล้ว 2026-11-19 → เคส B ใน engineering_project/02_SYSTEM_OPTIONS_LiDAR.md; Joo เลือก Brio 2 ตัว 2026-11-19) กำหนดส่ง น้ำหนัก ความสูง มอเตอร์ ล้อ controller ที่เลือกจริง และ internal layout เป็น TBD
+จำนวนกล้อง (ไม่ใช้ LiDAR แล้ว 2026-11-19 → เคส B ใน engineering_project/02_SYSTEM_OPTIONS_LiDAR.md; Joo เลือก Brio 2 ตัว 2026-11-19) กำหนดส่ง น้ำหนัก ความสูง มอเตอร์ ล้อ controller ที่เลือกจริง และ internal layout เป็น TBD (ปัจจุบันติด 1 ตัว ดู engineering_project/FACTS.md) <!--hist-->
 
 แยกข้อกำหนด ข้อเสนอ และผลทดสอบ ห้ามสร้างผลทดสอบหรืออ้างว่า CAD เสร็จ
 Repository เป็น Private ตั้งแต่ 2026-11-13 ต้นฉบับกติกาอยู่ที่ engineering_project/source/ ห้ามใส่ token หรือรหัสผ่าน

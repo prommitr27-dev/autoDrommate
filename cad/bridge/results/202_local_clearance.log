@@ -1,0 +1,55 @@
+ok=True time=19.3s at=2026-11-20 20:50:13
+== ล้อ กับชิ้นรอบ ๆ (เฉพาะ < 15 มม.)
+  L À¶É«ÂÖì±:1/Body1  ->  Floor_A (200x190) v1:1/Floor_A : 2.75 mm
+  L À¶É«ÂÖì±:1/Body1  ->  Motor_Bracket_L (25GA L):1/Motor_Bracket_L (25GA L) : 5.75 mm
+  L À¶É«ÂÖì±:1/Body1  ->  Deck_Front (200x120) v1:1/Deck_Front : 9.75 mm
+  L À¶É«ÂÖì±:1/Body1  ->  Deck_Rear (200x115) v1:1/Deck_Rear : 9.75 mm
+  L À¶É«ÂÖì±:1/Body1  ->  Skirt_FL v1:1/Skirt_FL : 12.25 mm
+  L À¶É«ÂÖì±:1/Body1  ->  Skirt_RL v1:1/Skirt_RL : 12.25 mm
+  L À¶É«ÂÖì±:1/Body1  ->  Cover_Front v2:1/Cover_Front : 7.35 mm
+  L À¶É«ÂÖì±:1/Body1  ->  Cover_Rear v2:1/Cover_Rear : 7.44 mm
+  L À¶É«ÂÖì±:1/Body1  ->  Fender_L v1:1/Fender_L : 12.24 mm
+  L À¶É«ÂÖì±:1/Body1  ->  Wheel_Liner_L v1:1/Wheel_Liner_L : 9.25 mm
+  L ÂÖÌ¥:1/Body1  ->  Floor_A (200x190) v1:1/Floor_A : 1.75 mm
+  L ÂÖÌ¥:1/Body1  ->  Motor_Bracket_L (25GA L):1/Motor_Bracket_L (25GA L) : 4.96 mm
+  L ÂÖÌ¥:1/Body1  ->  Deck_Front (200x120) v1:1/Deck_Front : 8.54 mm
+  L ÂÖÌ¥:1/Body1  ->  Deck_Rear (200x115) v1:1/Deck_Rear : 8.54 mm
+  L ÂÖÌ¥:1/Body1  ->  Skirt_FL v1:1/Skirt_FL : 4.00 mm
+  L ÂÖÌ¥:1/Body1  ->  Skirt_RL v1:1/Skirt_RL : 4.00 mm
+  L ÂÖÌ¥:1/Body1  ->  Cover_Front v2:1/Cover_Front : 4.00 mm
+  L ÂÖÌ¥:1/Body1  ->  Cover_Rear v2:1/Cover_Rear : 5.30 mm
+  L ÂÖÌ¥:1/Body1  ->  Fender_L v1:1/Fender_L : 3.99 mm
+  L ÂÖÌ¥:1/Body1  ->  Wheel_Liner_L v1:1/Wheel_Liner_L : 4.00 mm
+  R À¶É«ÂÖì±:1/Body1  ->  Floor_A (200x190) v1:1/Floor_A : 2.75 mm
+  R À¶É«ÂÖì±:1/Body1  ->  Motor_Bracket_R (25GA L):1/Motor_Bracket_R (25GA L) : 5.75 mm
+  R À¶É«ÂÖì±:1/Body1  ->  Deck_Front (200x120) v1:1/Deck_Front : 9.75 mm
+  R À¶É«ÂÖì±:1/Body1  ->  Deck_Rear (200x115) v1:1/Deck_Rear : 9.75 mm
+  R À¶É«ÂÖì±:1/Body1  ->  Skirt_FR v1:1/Skirt_FR : 12.25 mm
+  R À¶É«ÂÖì±:1/Body1  ->  Skirt_RR v1:1/Skirt_RR : 12.25 mm
+  R À¶É«ÂÖì±:1/Body1  ->  Cover_Front v2:1/Cover_Front : 7.35 mm
+  R À¶É«ÂÖì±:1/Body1  ->  Cover_Rear v2:1/Cover_Rear : 7.44 mm
+  R À¶É«ÂÖì±:1/Body1  ->  Fender_R v1:1/Fender_R : 12.24 mm
+  R À¶É«ÂÖì±:1/Body1  ->  Wheel_Liner_R v1:1/Wheel_Liner_R : 9.25 mm
+  R ÂÖÌ¥:1/Body1  ->  Floor_A (200x190) v1:1/Floor_A : 1.75 mm
+  R ÂÖÌ¥:1/Body1  ->  Motor_Bracket_R (25GA L):1/Motor_Bracket_R (25GA L) : 4.96 mm
+  R ÂÖÌ¥:1/Body1  ->  Deck_Front (200x120) v1:1/Deck_Front : 8.54 mm
+  R ÂÖÌ¥:1/Body1  ->  Deck_Rear (200x115) v1:1/Deck_Rear : 8.54 mm
+  R ÂÖÌ¥:1/Body1  ->  Skirt_FR v1:1/Skirt_FR : 4.00 mm
+  R ÂÖÌ¥:1/Body1  ->  Skirt_RR v1:1/Skirt_RR : 4.00 mm
+  R ÂÖÌ¥:1/Body1  ->  Cover_Front v2:1/Cover_Front : 4.00 mm
+  R ÂÖÌ¥:1/Body1  ->  Cover_Rear v2:1/Cover_Rear : 5.30 mm
+  R ÂÖÌ¥:1/Body1  ->  Fender_R v1:1/Fender_R : 3.99 mm
+  R ÂÖÌ¥:1/Body1  ->  Wheel_Liner_R v1:1/Wheel_Liner_R : 4.00 mm
+== Pan-Tilt กับฝาและชิ้นบนฝา
+  Old PanTilt SERVO BASE:1/Body1 -> ใกล้สุด Cover_Front v2:1/Cover_Front : 0.00 mm
+  Old PanTilt SERVO FRAME:1/Body1 -> ใกล้สุด Cover_Front v2:1/Cover_Front : 30.00 mm
+  Old PanTilt BASE COVER A:1/Body1 -> ใกล้สุด Cover_Front v2:1/Cover_Front : 0.00 mm
+  Old PanTilt BASE COVER B:1/Body1 -> ใกล้สุด Cover_Front v2:1/Cover_Front : 0.00 mm
+  Old PanTilt parts (dummy):1/MG996R pan body 40.7x19.7x42.9 -> ใกล้สุด Cover_Front v2:1/Cover_Front : 42.00 mm
+  Old PanTilt parts (dummy):1/MG996R pan tab L [assumed 2.5 thick] -> ใกล้สุด Cover_Front v2:1/Cover_Front : 68.00 mm
+  Old PanTilt parts (dummy):1/MG996R pan tab R [assumed 2.5 thick] -> ใกล้สุด Cover_Front v2:1/Cover_Front : 68.00 mm
+  Old PanTilt parts (dummy):1/Tilt group envelope 60x50x64 [assumed] -> ใกล้สุด Cover_Front v2:1/Cover_Front : 84.90 mm
+  Old PanTilt parts (dummy):1/Brio OCR 102x26.5x27 [assumed position] -> ใกล้สุด Cover_Front v2:1/Cover_Front : 149.00 mm
+  กวาดแพน Tilt group envelope 60x50x64 [assumed]: รัศมี 39.1 mm, z ต่ำสุด 194.9
+  กวาดแพน Brio OCR 102x26.5x27 [assumed position]: รัศมี 52.7 mm, z ต่ำสุด 259.0
+  ชิ้นอื่นที่สูงกว่า z 180: 0 []

@@ -7,3 +7,11 @@ __pycache__/
 Thumbs.db
 cad/fusion_scripts/*/stl/
 cad/fusion_scripts/_export/
+.claude/settings.local.json
+# firmware / pi build and runtime files
+firmware/**/build/
+.pio/
+pi/logs/
+.venv/
+venv/
+*.pyc

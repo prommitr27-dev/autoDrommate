@@ -96,3 +96,25 @@
 - Action: ร่าง 21_ENGINEERING_NOTEBOOK_DRAFT.md ตามโครงเล่ม DormMate (Week 0–1 เขียนแล้ว, Week 2–14 รวมสัปดาห์ตามงาน + ช่องรอผล, ภาคผนวก A คำนวณ A1–A16, ตารางทดสอบ T1–T14)
 - Found: เศษคาด ~26/30 < เป้า 27; เวลารวมประมาณ 162 s > เป้า 160 s (A12)
 - Open: ชื่อบนเอกสาร, วันส่ง, รูปแบบไฟล์ส่ง
+
+## 2026-11-25 — คัดเลือก Agent Skills
+- Action: ตรวจ 6 repo + PaddleOCR skills; ติดตั้ง gpio-config, robotics-design-patterns และสร้าง autodrommate-system, hardware-validation, meter-ocr ใน .claude/skills/ (Joo อนุมัติ, firmware = Arduino)
+- Report: 23_AGENT_SKILLS_REVIEW.md
+- Open: boundary-navigation skill เมื่อเริ่มเขียนโค้ดนำทาง
+
+## 2026-11-25 — เช็ค repo ซ้ำด้วย skill ที่ลงใหม่
+- gpio-config: validate ผังขา 19 → ผ่าน 0 error, 6 warning (มีใน 19 แล้ว); เพิ่มข้อเช็คแรงดันเส้น EN ก่อนต่อ GPIO12 (19)
+- robotics-design-patterns: เจอช่องโหว่ 6 ข้อ (ESP32 ค้างเอง, เงื่อนไข Pi ตัด EN, FAULT, เวลาในเฟรม, config, log) → 20 §8 ข้อเสนอรอ Joo/Sea
+- แก้ข้อมูลเก่า: แบต 5200 / Brio ติด 1 ตัว / Arduino ใน PROJECT_STATE, AI_CONTEXT, README
+- meter-ocr: ย้ายโค้ด OCR หุ่นเก่าตัวเต็ม + คำอธิบายเข้า reference/old_robot/ocr/
+
+## 2026-11-26 — กันเอกสารเก่าตกค้าง
+- Joo: เอกสารเก่าตกค้างเพราะลืมอัป → ทำ FACTS.md (ค่าปัจจุบันที่เดียว), tools/check_stale.py (หาค่าที่เลิกใช้), CLAUDE.md (กฎโหลดทุกเซสชัน), GitHub Action รันตัวเช็คทุก push
+- แก้ค่าเก่า 14 จุด: แบต 2200 → 5200 (05, 01, 04 §7 คำนวณเวลาใหม่ 46.2 Wh, 10, docs/, assets/), มอเตอร์ 220 → 280 rpm (docs/HARDWARE), Brio 2 → 1
+
+## 2026-11-26 — Joo รับข้อเสนอ safety G1–G6
+- doc 20 §1/§2/§4/§8: watchdog ESP32 0.5 s, Pi ตัด EN เมื่อ ESP32 เงียบ > 300 ms, FAULT ไม่ฟื้นเอง, t_ms ในเฟรม, config ไฟล์เดียว, log CSV
+- Gantt 8.1 (state machine) 50 %, notebook Week 1 เพิ่มบันทึก 26 NOV
+
+## 2026-11-26 — แยกโฟลเดอร์ Sea / Gun
+- เพิ่ม AGENTS.md (กฎสำหรับ AI ทุกตัว), firmware/ (Sea), pi/ (Gun) พร้อม AGENTS.md + README; CLAUDE.md ระบุว่า Claude ไม่แก้ 2 โฟลเดอร์นี้; ให้ทำงานบน branch sea/* gun/* แล้วเปิด PR

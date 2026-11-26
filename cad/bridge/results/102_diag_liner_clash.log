@@ -1,0 +1,16 @@
+ok=True time=0.2s at=2026-11-20 20:45:47
+Floor_A (200x190) v1 / Floor_A : x 25.00..225.00  y -0.00..200.00  z 0.00..15.00  (124.47 cm3)
+Wheel_Liner_L v1 / Wheel_Liner_L : x 25.00..44.10  y 70.40..149.60  z 5.00..45.00  (5.72 cm3)
+Wheel_Liner_R v1 / Wheel_Liner_R : x 205.90..225.00  y 70.40..149.60  z 5.00..45.00  (5.72 cm3)
+CLASH Floor_A x Wheel_Liner_L : 6.00 mm3 at x 44.00..44.10  y 74.00..94.00  z 5.00..8.00
+   lump 0: 6.00 mm3 at x 44.00..44.10  y 74.00..94.00  z 5.00..8.00
+CLASH Floor_A x Wheel_Liner_R : 6.00 mm3 at x 205.90..206.00  y 74.00..94.00  z 5.00..8.00
+   lump 0: 6.00 mm3 at x 205.90..206.00  y 74.00..94.00  z 5.00..8.00
+PT Old PanTilt SERVO BASE / Body1 : x 68.00..182.00  y 36.96..116.96  z 110.00..140.00
+PT Old PanTilt SERVO FRAME / Body1 : x 93.00..158.00  y 53.50..104.50  z 140.00..178.00
+PT Old PanTilt BASE COVER A / Body1 : x 80.00..170.00  y 116.96..118.96  z 110.00..140.00
+PT Old PanTilt BASE COVER B / Body1 : x 80.00..170.00  y 34.96..36.96  z 110.00..140.00
+PT Old PanTilt parts (dummy) / MG996R pan body 40.7x19.7x42.9 : x 105.15..145.85  y 69.15..88.85  z 152.00..194.90
+PT Old PanTilt parts (dummy) / MG996R pan tabs 54x19.7x2.5 [assumed] : x 98.50..152.50  y 69.15..88.85  z 178.00..180.50
+PT Old PanTilt parts (dummy) / Tilt group envelope 60x50x60 [assumed] : x 95.50..155.50  y 54.00..104.00  z 199.00..259.00
+PT Old PanTilt parts (dummy) / Brio OCR 102x26.5x27 [assumed position] : x 74.50..176.50  y 65.75..92.25  z 259.00..286.00

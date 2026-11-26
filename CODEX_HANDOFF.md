@@ -1,4 +1,6 @@
 # Codex handoff
+
+> **2026-11-26: อ่าน `AGENTS.md` ก่อน** — แต่ละคนแก้ได้เฉพาะโฟลเดอร์ของตัวเอง (Sea = `firmware/`, Gun = `pi/`) ที่เหลือเป็นของ Joo
 Repository เป้าหมาย: https://github.com/prommitr27-dev/autoDrommate
 
 1. อ่าน README.md, AI_CONTEXT.md และ PROJECT_LOG.md

@@ -1,0 +1,19 @@
+ok=False time=0.1s at=2026-11-23 01:10:13
+== component "Skirt_FL v1" (occ Skirt_FL v1:1) attr left_tof_v1=1
+   body "Skirt_FL" 10.550 cm3 visible=True
+   baseFeature[0] "Base Feature1" timelineIndex=322
+   baseFeature[1] "Base Feature2" timelineIndex=404
+   baseFeature[2] "Base Feature3" timelineIndex=456
+   baseFeature[3] "Base Feature4" timelineIndex=458
+
+Traceback (most recent call last):
+  File "C:/Users/promm/Desktop/autoDrommate/cad/fusion_addins/ClaudeBridge/ClaudeBridge.py", line 44, in _run_job
+    exec(compile(src, path, 'exec'), g)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\promm\Desktop\autoDrommate\cad\bridge\jobs\219_local_list_left_tof.py", line 20, in <module>
+    tools = ','.join(f.toolBodies.item(k).name for k in range(f.toolBodies.count)) if f.toolBodies else ''
+                                                                                      ^^^^^^^^^^^^
+  File "C:\Users/promm/AppData/Local/Autodesk/webdeploy/production/39e8a3d5e919c70b05ef3ebfe9c6bfc8d9ee001e/Api/Python/packages\adsk\fusion.py", line 96068, in _get_toolBodies
+    return _fusion.CombineFeature__get_toolBodies(self)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+RuntimeError: 3 : Didn't roll editing feature back.

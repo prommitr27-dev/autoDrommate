@@ -1,0 +1,24 @@
+ok=True time=16.8s at=2026-11-20 20:54:54
+==== AddWirePassV1
+Deck_Front: เจาะ 2 ช่อง, เนื้อลด 2114 mm3
+Deck_Rear: เจาะ 1 ช่อง, เนื้อลด 1169 mm3
+saved
+ซ่อน analysis 2 รายการ
+ตรวจชน 121 bodies
+ชนทั้งหมด 11 คู่
+  1604.1 mm3 | root / Body2  x  root / Body3
+  447.1 mm3 | root / Body1  x  root / Body1
+  447.1 mm3 | root / Body1  x  root / Body1
+  38.5 mm3 | root / Body1  x  root / Body1
+  38.3 mm3 | root / Body1  x  root / Body1
+  28.3 mm3 | root / thumb screw M3x8 @x41  x  root / heat-set M3 @x41
+  28.3 mm3 | root / thumb screw M3x8 @x209  x  root / heat-set M3 @x209
+  16.2 mm3 | root / Floor_A  x  root / heat-set M3 @x209
+  16.2 mm3 | root / Floor_A  x  root / heat-set M3 @x41
+  0.0 mm3 | root / Body1  x  root / Body1
+  0.0 mm3 | root / Body1  x  root / Body1
+ภาพ iso_tr
+ภาพ iso_tl
+ภาพ iso_br
+ภาพ right
+ภาพ front

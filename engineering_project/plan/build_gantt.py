@@ -26,7 +26,13 @@ tm.column_dimensions["A"].width=8; tm.column_dimensions["B"].width=16; tm.column
 
 # ---------- Gantt ----------
 ws=wb.create_sheet("Gantt",0)
-PROGRESS={"3.1":2/3}  # J7 done (shaft 3 mm, E-stop 33x30) 2026-11-25; J3 XT60 side pending
+PROGRESS={"3.1":2/3,"5.1":1.0,"1.2":1.0,"8.1":0.5}
+# 3.1: J7 done (shaft 3 mm, E-stop 33x30) 2026-11-25; J3 XT60 side pending. 5.1: schematic jobs 134-136. 1.2: BOM + CG v8 (doc 17)
+T25=(D(2026,11,25),D(2026,11,25))
+# ACTUAL = ช่วงวันที่ทำจริง [(เริ่ม, สิ้นสุด), ...] — เติมทุกครั้งที่ทำงานเสร็จ/คืบหน้า
+T26=(D(2026,11,26),D(2026,11,26))
+# 8.1: doc 20 v1 + safety G1-G6 accepted by Joo 2026-11-26 (FSM draft done, transitions/timings still to detail)
+ACTUAL={"1.1":[T25],"1.2":[T25],"3.1":[T25],"5.1":[T25],"10.1":[T25],"8.1":[T25,T26]}
 START=D(2026,11,25); NDAY=98; DC=11  # day columns start at K
 sections=[
  ("1. ออกแบบ / CAD","4472C4",[
@@ -59,7 +65,7 @@ sections=[
   ("พิมพ์ชิ้นตกแต่ง","P1","",D(2027,1,20),D(2027,1,26),"doc 14 ข้อ 7"),
  ]),
  ("5. ไฟฟ้า / เดินสาย","FFC000",[
-  ("ผังไฟ+สัญญาณ: ToF XSHUT, IR ADC, BNO055, ขา ESP32","P1","",D(2026,11,26),D(2026,12,1),"C2, doc 05/13"),
+  ("ผังไฟ+สัญญาณ: ToF XSHUT, IR ADC, BNO055, ขา ESP32 (ผังวงจร Fusion + PCA9685)","P1","",D(2026,11,26),D(2026,12,1),"doc 19, 22; job 134-136"),
   ("ประกอบชุดไฟบนโต๊ะ: ฟิวส์, E-stop, ตั้งแรงดัน buck","P1","",D(2026,12,2),D(2026,12,8),"doc 05"),
   ("เดินสายลงโครงจริง","P1","",D(2026,12,14),D(2026,12,20),"doc 13"),
   ("ตรวจไฟ: E-stop, ตัดไฟแรงดันต่ำ, ความร้อน","P1","",D(2026,12,21),D(2026,12,22),"R-S01"),
@@ -108,45 +114,43 @@ sections=[
  ]),
 ]
 thin=Side(style="thin",color="BFBFBF"); bd=Border(left=thin,right=thin,top=thin,bottom=thin)
-ws["A1"]="Gantt chart โครงการหุ่น autoDrommate (14 สัปดาห์)"; ws["A1"].font=Font(name=F,bold=True,size=14)
-ws["A2"]="วันเริ่มโครงการ"; ws["A2"].font=Font(name=F,bold=True)
-ws["F2"]=START; ws["F2"].number_format="d mmm yyyy"; ws["F2"].fill=yel; ws["F2"].font=Font(name=F,bold=True)
-ws["F2"].comment=Comment("แก้วันเริ่มได้ ตารางวันทั้งหมดเลื่อนตาม (แต่วันเริ่ม/สิ้นสุดของงานต้องแก้เอง)","Claude")
-ws["G2"]="วันนี้:"; ws["H2"]="=TODAY()"; ws["H2"].number_format="d mmm yyyy"
-ws["I2"]="ช่องเหลือง/คอลัมน์ C D F G I = แก้ได้"; 
-for c in ("G2","H2","I2"): ws[c].font=Font(name=F,size=9,italic=True)
-heads=["ลำดับ","งาน","หลัก","ช่วย","ผู้รับผิดชอบ","เริ่ม","สิ้นสุด","วัน","% เสร็จ","อ้างอิง"]
+NW=14; TODAY=dt.date.today(); CUR=(TODAY-START).days//7+1
+DC=12   # K = ป้าย แผน/จริง, วันเริ่มที่คอลัมน์ L
+TH=["ม.ค.","ก.พ.","มี.ค.","เม.ย.","พ.ค.","มิ.ย.","ก.ค.","ส.ค.","ก.ย.","ต.ค.","พ.ย.","ธ.ค."]
+TD=["จ","อ","พ","พฤ","ศ","ส","อา"]
+def th(d): return f"{d.day} {TH[d.month-1]}"
+# สี (แต้มสีลงช่องเอง ไม่ใช้สูตร): แผน = เขียว, ทำจริงตามแผน = ม่วง, ทำจริงเลยกำหนด = ส้ม, วันในแผนที่ผ่านไปแล้วไม่ได้ทำ = แดง
+C_PLAN="A9D08E"; C_ACT="B4A7D6"; C_LATE="F4B183"; C_MISS="FF5B5B"; C_MS="404040"; C_TODAY="FFC7CE"
+fill=lambda c: PatternFill("solid",fgColor=c)
+ws["A1"]="Gantt chart โครงการหุ่น autoDrommate (14 สัปดาห์ · งานละ 2 แถว: บน = แผน, ล่าง = ทำจริง)"; ws["A1"].font=Font(name=F,bold=True,size=14)
+ws["A2"]=f"อัปเดต {th(TODAY)} {TODAY.year} · สัปดาห์ปัจจุบัน = {CUR}"; ws["A2"].font=Font(name=F,size=10,italic=True)
+heads=["ลำดับ","งาน","หลัก","ช่วย","ผู้รับผิดชอบ","เริ่ม","สิ้นสุด","วัน","% เสร็จ","อ้างอิง",""]
 HR=6
 for i,h in enumerate(heads,1):
     ws.merge_cells(start_row=3,start_column=i,end_row=HR,end_column=i)
-    c=ws.cell(3,i,h); c.font=Font(name=F,bold=True,color="FFFFFF"); c.fill=PatternFill("solid",fgColor="404040")
+    c=ws.cell(3,i,h); c.font=Font(name=F,bold=True,color="FFFFFF"); c.fill=fill("404040")
     c.alignment=Alignment(horizontal="center",vertical="center",wrap_text=True)
-hfill=PatternFill("solid",fgColor="404040"); hfill2=PatternFill("solid",fgColor="D9D9D9")
-for w in range(14):
-    a=DC+w*7; b=a+6
-    ws.merge_cells(start_row=3,start_column=a,end_row=3,end_column=b)
-    c=ws.cell(3,a,f"สัปดาห์ {w+1}"); c.font=Font(name=F,bold=True,color="FFFFFF"); c.fill=hfill; c.alignment=Alignment(horizontal="center")
-    ws.merge_cells(start_row=4,start_column=a,end_row=4,end_column=b)
-    c=ws.cell(4,a,f"={L(a)}5"); c.number_format='d mmm yy'; c.font=Font(name=F,size=9); c.fill=hfill2; c.alignment=Alignment(horizontal="center")
+for w in range(NW):
+    a=DC+7*w; ws0=START+dt.timedelta(7*w); we=ws0+dt.timedelta(6)
+    ws.merge_cells(start_row=3,start_column=a,end_row=3,end_column=a+6)
+    c=ws.cell(3,a,f"สัปดาห์ {w+1}"); c.font=Font(name=F,bold=True,color="FFFFFF",size=9)
+    c.fill=fill("C00000" if w+1==CUR else "404040"); c.alignment=Alignment(horizontal="center")
+    ws.merge_cells(start_row=4,start_column=a,end_row=4,end_column=a+6)
+    c=ws.cell(4,a,f"{th(ws0)} – {th(we)}"); c.font=Font(name=F,size=8); c.fill=fill("D9D9D9"); c.alignment=Alignment(horizontal="center")
+NDAY=7*NW
 for d in range(NDAY):
-    col=DC+d; cl=L(col)
-    c=ws.cell(5,col,"=$F$2" if d==0 else f"={L(col-1)}5+1"); c.number_format="d"
-    c.font=Font(name=F,size=8,bold=True); c.alignment=Alignment(horizontal="center")
-    c=ws.cell(6,col,f'=CHOOSE(WEEKDAY({cl}5),"อา","จ","อ","พ","พฤ","ศ","ส")')
-    c.font=Font(name=F,size=7); c.alignment=Alignment(horizontal="center")
-    ws.column_dimensions[cl].width=3.2
-    if d%7==0:
-        for rr in (5,6): ws.cell(rr,col).border=Border(left=Side(style="medium",color="404040"))
-r=HR+1; first=r; secranges=[]; msrows=[]
-lastcol=L(DC+NDAY-1)
+    day=START+dt.timedelta(d); col=DC+d
+    c=ws.cell(5,col,day.day); c.font=Font(name=F,size=8,bold=True); c.alignment=Alignment(horizontal="center")
+    c=ws.cell(6,col,TD[day.weekday()]); c.font=Font(name=F,size=7); c.alignment=Alignment(horizontal="center")
+    if day==TODAY:
+        for rr in (5,6): ws.cell(rr,col).fill=fill(C_TODAY)
+    ws.column_dimensions[L(col)].width=3.0
+def inr(day,rngs): return any(a<=day<=b for a,b in rngs)
+r=HR+1; first=r
 for si,(sname,color,tasks) in enumerate(sections):
-    for col in range(1,DC+NDAY):
-        ws.cell(r,col).fill=PatternFill("solid",fgColor=color)
+    for col in range(1,DC+NDAY): ws.cell(r,col).fill=fill(color)
     c=ws.cell(r,1,sname); c.font=Font(name=F,bold=True,color="FFFFFF")
-    ws.cell(r,6,f"=MIN(F{r+1}:F{r+len(tasks)})").number_format="d mmm"
-    ws.cell(r,7,f"=MAX(G{r+1}:G{r+len(tasks)})").number_format="d mmm"
-    for cc in (6,7): ws.cell(r,cc).font=Font(name=F,bold=True,color="FFFFFF",size=9)
-    r+=1; s0=r
+    r+=1
     for ti,(name,main,help_,st,en,ref) in enumerate(tasks,1):
         ms= ref=="M"
         num = f"M{ti}" if sname.startswith("จุด") else f"{si+1}.{ti}"
@@ -154,47 +158,41 @@ for si,(sname,color,tasks) in enumerate(sections):
               f'=IFERROR(INDEX(ทีม!$B:$B,MATCH(C{r},ทีม!$A:$A,0)),C{r})&IF(D{r}="",""," / "&IFERROR(INDEX(ทีม!$B:$B,MATCH(D{r},ทีม!$A:$A,0)),D{r}))',
               st,en,f"=G{r}-F{r}+1",PROGRESS.get(num,0),"" if ms else ref]
         for i,v in enumerate(vals,1):
-            c=ws.cell(r,i,v); c.font=Font(name=F,size=9); c.border=bd
-        ws.cell(r,6).number_format="d mmm yy"; ws.cell(r,7).number_format="d mmm yy"
-        ws.cell(r,9).number_format="0%"
+            ws.merge_cells(start_row=r,start_column=i,end_row=r+1,end_column=i)
+            c=ws.cell(r,i,v); c.font=Font(name=F,size=9); c.alignment=Alignment(vertical="center",horizontal="center" if i in (1,3,4,8,9) else None)
+            for rr in (r,r+1): ws.cell(rr,i).border=bd
+        ws.cell(r,6).number_format="d mmm yy"; ws.cell(r,7).number_format="d mmm yy"; ws.cell(r,9).number_format="0%"
         ws.cell(r,10).font=Font(name=F,size=8,color="7F7F7F")
-        for i in (1,3,4,8,9): ws.cell(r,i).alignment=Alignment(horizontal="center")
-        if ms:
-            for d in range(NDAY):
-                cl=L(DC+d)
-                c=ws.cell(r,DC+d,f'=IF({cl}$5=$F{r},"◆","")'); c.font=Font(name=F,bold=True,color="C00000"); c.alignment=Alignment(horizontal="center")
-            msrows.append(r)
-        r+=1
-    secranges.append((s0,r-1,color))
+        for k,t in ((0,"แผน"),(1,"จริง")):
+            c=ws.cell(r+k,11,t); c.font=Font(name=F,size=7,color="595959"); c.alignment=Alignment(horizontal="center"); c.border=bd
+        act=ACTUAL.get(num,[]); done=PROGRESS.get(num,0)>=1
+        lastact=max([b for _,b in act],default=None)
+        for d in range(NDAY):
+            day=START+dt.timedelta(d); cp=ws.cell(r,DC+d); ca=ws.cell(r+1,DC+d)
+            if st<=day<=en:
+                if ms: cp.value="◆"; cp.font=Font(name=F,bold=True,color="FFFFFF",size=8); cp.fill=fill(C_MS); cp.alignment=Alignment(horizontal="center")
+                else: cp.fill=fill(C_PLAN)
+            if inr(day,act):
+                ca.fill=fill(C_LATE if day>en else C_ACT)
+                if ms: ca.value="◆"; ca.alignment=Alignment(horizontal="center")
+            elif st<=day<=en and day<TODAY and not done and not (lastact and lastact>=day):
+                ca.fill=fill(C_MISS)
+            wk_edge = d%7==0
+            cp.border=Border(left=Side(style="medium" if wk_edge else "hair",color="404040" if wk_edge else "D9D9D9"),top=Side(style="thin",color="808080"))
+            ca.border=Border(left=Side(style="medium" if wk_edge else "hair",color="404040" if wk_edge else "D9D9D9"),bottom=Side(style="thin",color="808080"),top=Side(style="hair",color="D9D9D9"))
+        r+=2
 last=r-1
-grid=f"{L(DC)}{first}:{lastcol}{last}"
-# conditional formats: progress (dark), bars per section, today, weekend
-for s0,s1,color in secranges:
-    rng=f"{L(DC)}{s0}:{lastcol}{s1}"
-    if color=="000000": continue
-    dark=PatternFill("solid",fgColor="262626",bgColor="262626")
-    ws.conditional_formatting.add(rng,FormulaRule(formula=[f"AND({L(DC)}$5>=$F{s0},{L(DC)}$5<$F{s0}+$I{s0}*$H{s0})"],fill=PatternFill("solid",fgColor=color,bgColor="595959"),stopIfTrue=True))
-    ws.conditional_formatting.add(rng,FormulaRule(formula=[f"AND({L(DC)}$5>=$F{s0},{L(DC)}$5<=$G{s0})"],fill=PatternFill("solid",fgColor=color,bgColor=color),stopIfTrue=True))
-ws.conditional_formatting.add(f"{L(DC)}3:{lastcol}{last}",FormulaRule(formula=[f"{L(DC)}$5=TODAY()"],fill=PatternFill("solid",bgColor="FFC7CE")))
-for s0,s1,_ in secranges:
-    ws.conditional_formatting.add(f"{L(DC)}{s0}:{lastcol}{s1}",FormulaRule(formula=[f"WEEKDAY({L(DC)}$5,2)>5"],fill=PatternFill("solid",bgColor="F2F2F2")))
-hdrrows={s0-1 for s0,_,_ in secranges}
-for rr in range(first,last+1):
-    if rr in hdrrows: continue
-    for d in range(NDAY):
-        c=ws.cell(rr,DC+d)
-        c.border=Border(left=Side(style="medium" if d%7==0 else "hair",color="404040" if d%7==0 else "D9D9D9"),bottom=Side(style="hair",color="D9D9D9"))
-widths={"A":6,"B":46,"C":5,"D":5,"E":16,"F":10,"G":10,"H":5,"I":7,"J":13}
+widths={"A":6,"B":46,"C":5,"D":5,"E":16,"F":10,"G":10,"H":5,"I":7,"J":13,"K":5}
 for k,v in widths.items(): ws.column_dimensions[k].width=v
 ws.freeze_panes=ws.cell(HR+1,DC)
 ws.sheet_view.zoomScale=85
 ws.page_setup.orientation="landscape"; ws.page_setup.fitToWidth=1; ws.page_setup.fitToHeight=0
 ws.sheet_properties.pageSetUpPr.fitToPage=True
-# legend
 lr=last+2
-ws.cell(lr,2,"วิธีอ่าน: แถบสี = ช่วงทำงาน, สีเข้มในแถบ = ส่วนที่เสร็จตาม % เสร็จ, ◆ = จุดสำคัญ, คอลัมน์ชมพู = วันนี้, เทาอ่อน = เสาร์-อาทิตย์").font=Font(name=F,size=9,italic=True)
-ws.cell(lr+1,2,"แก้วันเริ่ม/สิ้นสุด (F,G) หรือ % เสร็จ (I) แล้วแถบเลื่อนเอง; เปลี่ยนคนรับผิดชอบที่รหัส C/D หรือแก้ชื่อในแผ่น 'ทีม'").font=Font(name=F,size=9,italic=True)
-ws.cell(lr+2,2,"ตัวอย่างกรอก: งาน 2.1 ถ้าสั่งของเสร็จแล้ว ใส่ 100% ที่คอลัมน์ I").font=Font(name=F,size=9,italic=True)
+ws.cell(lr,2,"สี (แต้มสีลงช่อง):").font=Font(name=F,size=9,bold=True)
+for i,(col,t) in enumerate(((C_PLAN,"แผน (แถวบน)"),(C_ACT,"ทำจริง ตามแผน (แถวล่าง)"),(C_LATE,"ทำจริง เลยกำหนด"),(C_MISS,"วันในแผนที่ผ่านไปแล้ว ยังไม่ได้ทำ"),(C_MS,"◆ จุดสำคัญ"),(C_TODAY,"วันนี้ (หัวตาราง)"))):
+    ws.cell(lr+1+i,3).fill=fill(col); c=ws.cell(lr+1+i,4,t); c.font=Font(name=F,size=9)
+ws.cell(lr+8,2,"แต่ละงานมี 2 แถว: บน = แผน, ล่าง = ทำจริง · หัวสัปดาห์สีแดง = สัปดาห์ปัจจุบัน · แก้ได้โดยแต้มสีเองในช่อง").font=Font(name=F,size=9,italic=True)
 
 # ---------- Assumptions ----------
 a=wb.create_sheet("สมมติฐาน")

@@ -1,0 +1,39 @@
+ok=True time=28.8s at=2026-11-20 23:42:23
+==== WidenWheelNotchV1
+Floor_A: ขยายช่องล้อ เนื้อลด 1625 mm3, bodies ใน component 1
+saved
+==== AddFuseSwitchV1
+Cover_Rear: รู KCD4 30x22 เนื้อลด 1584 mm3, bodies 1
+Deck_Rear: รางฟิวส์ เนื้อเพิ่ม 1349 mm3, bodies 1
+ชิ้นจำลอง: KCD4 + กระบอกฟิวส์
+saved
+==== ColorPartsV1
+AD printed PETG: 22 body
+AD printed decor 10% infill: 4 body
+AD printed accent 10% infill: 4 body
+AD stand-in (not a made part): 81 body
+ไม่ได้ใส่สี: À¶É«ÂÖì± [linked], ÂÖÌ¥ [linked], 3MMÁªÖáÆ÷ [linked], À¶É«ÂÖì± [linked], ÂÖÌ¥ [linked], 3MMÁªÖáÆ÷ [linked], Motor_25GA370-20.4x [linked], M2.5 x 16 [linked], M2.5 x 16 [linked], Motor_25GA370-20.4x [linked], M2.5 x 16 [linked], M2.5 x 16 [linked]
+saved
+ซ่อน analysis 2 รายการ
+ตรวจชน 123 bodies
+ชนทั้งหมด 11 คู่
+  1604.1 mm3 | root / Body2  x  root / Body3
+  447.1 mm3 | root / Body1  x  root / Body1
+  447.1 mm3 | root / Body1  x  root / Body1
+  38.5 mm3 | root / Body1  x  root / Body1
+  38.3 mm3 | root / Body1  x  root / Body1
+  28.3 mm3 | root / thumb screw M3x8 @x41  x  root / heat-set M3 @x41
+  28.3 mm3 | root / thumb screw M3x8 @x209  x  root / heat-set M3 @x209
+  16.2 mm3 | root / Floor_A  x  root / heat-set M3 @x209
+  16.2 mm3 | root / Floor_A  x  root / heat-set M3 @x41
+  0.0 mm3 | root / Body1  x  root / Body1
+  0.0 mm3 | root / Body1  x  root / Body1
+ยาง→Floor_A 2.75 mm ที่ยาง (221.7, 125.0, 2.5) พื้น (219.0, 125.0, 2.5)
+ยาง→Floor_A 2.75 mm ที่ยาง (28.3, 95.0, 2.5) พื้น (31.0, 95.0, 2.5)
+Motor_Bracket_L (25GA L)→Floor_A 0.00 mm (0 = วางบนพื้นปกติ)
+Motor_Bracket_R (25GA L)→Floor_A 0.00 mm (0 = วางบนพื้นปกติ)
+ภาพ iso_tr
+ภาพ iso_tl
+ภาพ iso_br
+ภาพ right
+ภาพ front

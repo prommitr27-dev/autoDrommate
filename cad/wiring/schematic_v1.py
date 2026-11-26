@@ -21,7 +21,7 @@ NETS = {
     'GND':         ('GND',  'กราวด์รวม ทุกบอร์ดต้องถึงกัน', 'ดำ', 16),
     '6V_MOT':      ('MOT',  '6.0 V จาก XL4005 → MDD3A + แปรง', 'เหลือง', 20),
     '5V_PI':       ('5V',   '5.0 V จาก MINI560 #1 → Pi 5', 'แดง', 20),
-    '5V_SERVO':    ('5V',   '5.0 V จาก MINI560 #2 → เซอร์โว', 'ส้ม', 20),
+    '5V_SERVO':    ('5V',   '5.0 V จาก MINI560 #2 → ขั้วสกรู V+ ของ PCA9685 → เซอร์โว (ผ่านแถวขาบนบอร์ด)', 'ส้ม', 20),
     '5V_ESP':      ('5V',   '5.0 V จาก Mini360 → ESP32 + พัดลม', 'ส้ม', 22),
     '3V3':         ('5V',   '3.3 V จากขา 3V3 ของ ESP32 → เซนเซอร์ทุกตัว', 'แดง', 26),
     'EN':          ('SIG',  'เปิด/ปิด XL4005 + MINI560 #2 (HIGH = เปิด)', 'ม่วง', 26),
@@ -40,8 +40,8 @@ NETS = {
     'BRUSH_PWM':   ('SIG',  'สั่งมอเตอร์แปรง', 'เขียว', 26),
     'BRUSH+':      ('MOT',  'มอเตอร์แปรง +', 'เหลือง', 22),
     'BRUSH-':      ('MOT',  'มอเตอร์แปรง −', 'ดำ', 22),
-    'SERVO_PAN':   ('SIG',  'สัญญาณเซอร์โว Pan', 'เหลือง', 26),
-    'SERVO_TILT':  ('SIG',  'สัญญาณเซอร์โว Tilt', 'ขาว', 26),
+    'SERVO_PAN':   ('SIG',  'PCA9685 ช่อง 0 → เซอร์โว Pan (เสียบปลั๊กเซอร์โวเดิมที่แถวขา 0)', 'ปลั๊กเซอร์โว', 0),
+    'SERVO_TILT':  ('SIG',  'PCA9685 ช่อง 1 → เซอร์โว Tilt (เสียบปลั๊กเซอร์โวเดิมที่แถวขา 1)', 'ปลั๊กเซอร์โว', 0),
     'ENC_L_A':     ('SENS', 'encoder ซ้าย A', 'เหลือง', 26),
     'ENC_L_B':     ('SENS', 'encoder ซ้าย B', 'เขียว', 26),
     'ENC_R_A':     ('SENS', 'encoder ขวา A', 'เหลือง', 26),
@@ -90,13 +90,13 @@ part('U1', 'MINI560 #1 5V (Pi)', 'บัค MINI560 ตัวที่ 1 (5.0 V 
 part('U4', 'Mini360 set 5.0V (ESP32)', 'บัค Mini360 (ตั้ง 5.0 V)', 'โซน buck หน้าซ้าย', [('IN+', 'BUS+'), ('IN-', 'GND')], [('OUT+', '5V_ESP'), ('OUT-', 'GND')], 2)
 part('U3', 'XL4005 set 6.0V (motors)', 'บัค XL4005 (ตั้ง 6.0 V)', 'โซน buck หน้าซ้าย', [('IN+', 'MOT+'), ('IN-', 'GND'), ('EN', 'EN')], [('OUT+', '6V_MOT'), ('OUT-', 'GND')], 2)
 part('U2', 'MINI560 #2 5V (servo)', 'บัค MINI560 ตัวที่ 2 (5.0 V คงที่)', 'โซน buck หน้าซ้าย', [('IN+', 'MOT+'), ('IN-', 'GND'), ('EN', 'EN')], [('OUT+', '5V_SERVO'), ('OUT-', 'GND')], 2)
-part('C1', 'C1 1000uF 16V', 'ตัวเก็บประจุ 1000 µF (ที่แผงเซอร์โว)', 'แผงเซอร์โว', [('+', '5V_SERVO')], [('-', 'GND')], 2)
+part('C1', 'C1 1000uF 16V', 'ตัวเก็บประจุ 1000 µF (คร่อมขั้ว V+/GND ของ PCA9685)', 'ขั้วสกรู PCA9685', [('+', '5V_SERVO')], [('-', 'GND')], 2)
 part('C2', 'C2 470uF 16V', 'ตัวเก็บประจุ 470 µF (ที่ขา 5V ของ ESP32)', 'บอร์ดขยาย ESP32', [('+', '5V_ESP')], [('-', 'GND')], 2)
 part('FAN', 'FAN 40mm 5V', 'พัดลม 40 mm (หมุนตลอด)', 'ฝาท้าย', [('+', '5V_ESP'), ('-', 'GND')], [], 2)
 # คอลัมน์ 3: ESP32
 part('ESP', 'ESP32 DevKit (WROOM-32)', 'ESP32 DevKit บนบอร์ดขยาย', 'ชั้นบนหน้าขวา',
      [('5V/VIN', '5V_ESP'), ('GND', 'GND'), ('3V3', '3V3'), ('GPIO12', 'EN'), ('GPIO36', 'VBAT_SENSE'), ('GPIO39', 'ESTOP_SENSE'),
-      ('GPIO2', 'LED_G_DRV'), ('GPIO15', 'LED_R_DRV'), ('GPIO13', 'SERVO_PAN'), ('GPIO27', 'SERVO_TILT'), ('USB', 'USB_ESP')],
+      ('GPIO2', 'LED_G_DRV'), ('GPIO15', 'LED_R_DRV'), ('USB', 'USB_ESP')],
      [('GPIO16', 'PWM_L_A'), ('GPIO17', 'PWM_L_B'), ('GPIO18', 'PWM_R_A'), ('GPIO19', 'PWM_R_B'), ('GPIO4', 'BRUSH_PWM'),
       ('GPIO34', 'ENC_L_A'), ('GPIO35', 'ENC_L_B'), ('GPIO25', 'ENC_R_A'), ('GPIO26', 'ENC_R_B'),
       ('GPIO21', 'SDA'), ('GPIO22', 'SCL'), ('GPIO23', 'XSHUT_FL'), ('GPIO14', 'XSHUT_FR'), ('GPIO5', 'XSHUT_SL'),
@@ -130,6 +130,9 @@ part('R12', 'R12 10k', 'ตัวต้านทาน 10 kΩ (ดึงขึ�
 part('PI', 'RASPBERRY PI 5', 'Raspberry Pi 5', 'ชั้นบนหลังซ้าย',
      [('USB-C VBUS', '5V_PI'), ('USB-C GND', 'GND'), ('USB-A #1', 'USB_ESP'), ('USB-A #2', 'USB_BRIO'), ('pin11 GPIO17', 'PI_KILL'), ('pin9 GND', 'GND')], [], 7)
 part('CAM', 'LOGITECH BRIO (USB)', 'กล้อง Brio', 'บน Pan-Tilt', [('USB', 'USB_BRIO')], [], 7)
+part('PCA', 'PCA9685 16ch servo driver (I2C 0x40)', 'บอร์ดเซอร์โว PCA9685 (มีแล้ว)', 'ชั้นบนหน้า ใต้รูสาย Pan-Tilt',
+     [('VCC', '3V3'), ('GND', 'GND'), ('SDA', 'SDA'), ('SCL', 'SCL'), ('OE', 'GND'), ('V+ terminal', '5V_SERVO'), ('GND terminal', 'GND')],
+     [('CH0 PWM', 'SERVO_PAN'), ('CH1 PWM', 'SERVO_TILT')], 7)
 part('SV1', 'SERVO PAN MG996R', 'เซอร์โว Pan', 'Pan-Tilt', [('S orange', 'SERVO_PAN'), ('V+ red', '5V_SERVO'), ('GND brown', 'GND')], [], 7)
 part('SV2', 'SERVO TILT MG996R', 'เซอร์โว Tilt', 'Pan-Tilt', [('S orange', 'SERVO_TILT'), ('V+ red', '5V_SERVO'), ('GND brown', 'GND')], [], 7)
 part('R7', 'R7 150', 'ตัวต้านทาน 150 Ω (เขียว)', 'ที่ขา LED', [('1', 'LED_G_DRV')], [('2', 'LED_G')], 7)
@@ -137,11 +140,12 @@ part('R8', 'R8 150', 'ตัวต้านทาน 150 Ω (แดง)', 'ท�
 part('LED1', 'STATUS LED red/green (common K)', 'ไฟสถานะ 2 สี ขาร่วมแคโทด', 'หลังคาฝาท้าย ข้าง E-stop', [('G', 'LED_G'), ('R', 'LED_R'), ('K', 'GND')], [], 7)
 
 NOTES = [
-    'Same label = same wire. Disconnect battery before wiring.',
+    'Follow each wire down to its named bus at the bottom. Dot = joined, plain crossing = not joined. All GND labels are one net. Disconnect battery before wiring.',
     'Set XL4005 = 6.0V and Mini360 = 5.0V with a meter BEFORE connecting loads.',
     'ESP32 GPIO pins are 3.3V only. All GND must be common (power board).',
     'USB ESP32-Pi: data only (cut the 5V wire). Pi config.txt: usb_max_current_enable=1',
     'E-stop (NC) cuts MOT+ : wheels, brush, servos stop; Pi + ESP32 stay on.',
+    'Servos plug into PCA9685 CH0 (pan) / CH1 (tilt). ESP32 GPIO13 and GPIO27 are now spare.',
 ]
 
 # ---------- ตรวจตัวเอง ----------
@@ -157,7 +161,7 @@ def check():
             raise SystemExit('net %s มีปลายเดียว: %s' % (n, ends[n]))
     esp = {pin: n for pin, n in [x for p in P if p['ref'] == 'ESP' for x in p['left'] + p['right']]}
     gp = sorted(int(k[4:]) for k in esp if k.startswith('GPIO'))
-    assert gp == sorted([16, 17, 18, 19, 34, 35, 25, 26, 13, 27, 4, 21, 22, 23, 14, 5, 32, 33, 36, 39, 12, 2, 15]), gp
+    assert gp == sorted([16, 17, 18, 19, 34, 35, 25, 26, 4, 21, 22, 23, 14, 5, 32, 33, 36, 39, 12, 2, 15]), gp
     return ends
 
 # ---------- วางตำแหน่ง (หน่วย mm, y ขึ้นบน แบบ EAGLE; ทุกค่าเป็นทวีคูณของ 2.54) ----------
@@ -168,38 +172,93 @@ CH = 1.27 * 0.95       # ความกว้างตัวอักษรโ�
 def snap(v):
     return round(v / G) * G
 
-def layout():
-    cols = collections.defaultdict(list)
-    for p in P:
-        cols[p['col']].append(p)
-    x = 0.0
-    for c in sorted(cols):
-        ps = cols[c]
-        for p in ps:
-            ln = max([len(a) for a, _ in p['left']] or [0])
-            rn = max([len(a) for a, _ in p['right']] or [0])
-            p['w'] = snap(max((ln + rn) * CH + 4 * G, len(p['title']) * CH * 1.2 * 0.75 + 2 * G, 6 * G) + G)
-            p['h'] = (max(len(p['left']), len(p['right']), 1) + 1) * PITCH
-        lab_l = max([len(n) for p in ps for _, n in p['left']] or [0]) * CH + STUB + 4 * G
-        lab_r = max([len(n) for p in ps for _, n in p['right']] or [0]) * CH + STUB + 4 * G
-        w = max(p['w'] for p in ps)
-        x0 = snap(x + lab_l)
-        y = 0.0
-        for p in ps:
-            p['x'], p['y'] = x0, snap(y)      # มุมบนซ้ายของกล่อง (y ลบ = ลงล่าง)
-            y -= p['h'] + 4 * G
-        x = x0 + w + lab_r + 2 * G
-    return x
+LABEL_ONLY = {'GND'}     # กราวด์ใช้ป้ายชื่อ (เหมือนสัญลักษณ์กราวด์) นอกนั้นลากเส้นจริง
+TP = G                   # ระยะระหว่างเส้นแนวตั้งในช่องเดินสาย
+MARG = 5 * G             # ระยะจากขอบกล่องถึงเส้นแรก (มีที่ให้ป้าย GND)
+EXT = 0.635              # ต่อปลายเส้นแนวตั้งเลยแถวขา กันปลายไปแตะเส้นอื่น
+
 
 def pins_xy(p):
     out = []
     for i, (pin, n) in enumerate(p['left']):
-        yy = p['y'] - PITCH * (i + 1)
-        out.append(('L', pin, n, p['x'], yy))
+        out.append(('L', pin, n, p['x'], p['y'] - PITCH * (i + 1)))
     for i, (pin, n) in enumerate(p['right']):
-        yy = p['y'] - PITCH * (i + 1)
-        out.append(('R', pin, n, p['x'] + p['w'], yy))
+        out.append(('R', pin, n, p['x'] + p['w'], p['y'] - PITCH * (i + 1)))
     return out
+
+
+def layout():
+    """วางกล่องเป็นคอลัมน์ ระหว่างคอลัมน์เป็น "ช่องเดินสาย" (channel) ที่มีเส้นแนวตั้งของแต่ละสาย
+    ช่อง c อยู่ซ้ายคอลัมน์ c (ขาซ้ายของคอลัมน์ c และขาขวาของคอลัมน์ c-1 ใช้ช่องนี้)
+    คอลัมน์คู่/คี่ เลื่อนแถวขาห่างกันครึ่งระยะขา → ขาจาก 2 ฝั่งของช่องไม่อยู่แถวเดียวกัน (เส้นไม่ทับกัน)"""
+    cols = collections.defaultdict(list)
+    for p in P:
+        cols[p['col']].append(p)
+        ln = max([len(a) for a, _ in p['left']] or [0])
+        rn = max([len(a) for a, _ in p['right']] or [0])
+        p['w'] = snap(max((ln + rn) * CH + 4 * G, len(p['title']) * CH * 1.2 * 0.75 + 2 * G, 6 * G) + G)
+        p['h'] = (max(len(p['left']), len(p['right']), 1) + 1) * PITCH
+    ncol = max(cols) + 1
+    # ช่องที่แต่ละสายใช้
+    use = collections.defaultdict(list)            # ช่อง -> [net ...] (ตามลำดับที่พบ)
+    for c in range(ncol):
+        for p in cols[c]:
+            for side, pin, n in [('L', a, b) for a, b in p['left']] + [('R', a, b) for a, b in p['right']]:
+                if n in LABEL_ONLY:
+                    continue
+                ch = c if side == 'L' else c + 1
+                if n not in use[ch]:
+                    use[ch].append(n)
+    x = 0.0
+    chx = {}
+    for c in range(ncol + 1):
+        chx[c] = x + MARG
+        x += 2 * MARG + max(len(use[c]) - 1, 0) * TP
+        x = snap(x + G)
+        if c == ncol:
+            break
+        y = 0.0
+        for p in cols[c]:
+            p['x'] = x
+            p['y'] = round(y / PITCH) * PITCH - (0 if c % 2 == 0 else G)
+            y -= p['h'] + 2 * PITCH
+        x += max(p['w'] for p in cols[c])
+    width = x
+    # ตำแหน่งเส้นแนวตั้ง
+    track = {}
+    for c, nets in use.items():
+        for i, n in enumerate(nets):
+            track[(c, n)] = chx[c] + i * TP
+    # แถวขาของแต่ละสายในแต่ละช่อง
+    rows = collections.defaultdict(list)            # (ช่อง, net) -> [(pin x, pin y)]
+    for p in P:
+        for side, pin, n, px, py in pins_xy(p):
+            if n in LABEL_ONLY:
+                continue
+            ch = p['col'] if side == 'L' else p['col'] + 1
+            rows[(ch, n)].append((px, py))
+    multi = [n for n in NETS if n not in LABEL_ONLY and len({c for (c, nn) in rows if nn == n}) > 1]
+    ybox = min(p['y'] - p['h'] for p in P)
+    busy = {n: ybox - 4 * G - i * G for i, n in enumerate(multi)}
+    segs, dots, labels = [], [], []                  # segs: (net, x1, y1, x2, y2, kind)
+    for (ch, n), pts in rows.items():
+        tx = track[(ch, n)]
+        ys = [py for _, py in pts]
+        top = max(ys) + EXT
+        bot = busy[n] if n in busy else min(ys) - EXT
+        segs.append((n, tx, top, tx, bot, 'v'))
+        for px, py in pts:
+            segs.append((n, px, py, tx, py, 'h'))
+            dots.append((n, tx, py))
+        if n in busy:
+            dots.append((n, tx, busy[n]))
+    for n, yb in busy.items():
+        xs = [track[(c, nn)] for (c, nn) in rows if nn == n]
+        segs.append((n, min(xs), yb, max(xs), yb, 'b'))
+        labels.append((n, min(xs) + 1.0, yb))
+    globals().update(SEGS=segs, DOTS=dots, BUSLAB=labels, YBUS=(min(busy.values()) if busy else ybox))
+    return width
+
 
 # ---------- ไฟล์ .scr สำหรับ Fusion Electronics ----------
 def f(v):
@@ -228,20 +287,28 @@ def write_scr(path):
         if p['frame']:
             frames[p['frame']].append(p)
     for name, ps in frames.items():
-        x0 = min(p['x'] for p in ps) - 13 * G
-        x1 = max(p['x'] + p['w'] for p in ps) + 13 * G
+        x0 = min(p['x'] for p in ps) - 4 * G
+        x1 = max(p['x'] + p['w'] for p in ps) + 4 * G
         y0 = max(p['y'] for p in ps) + 3 * G
         y1 = min(p['y'] - p['h'] for p in ps) - 2 * G
         L += ['LAYER 97;', 'CHANGE STYLE SHORTDASH;',
               'WIRE 0.254 (%s %s) (%s %s) (%s %s) (%s %s) (%s %s);' % (f(x0), f(y0), f(x1), f(y0), f(x1), f(y1), f(x0), f(y1), f(x0), f(y0)),
               'CHANGE STYLE CONTINUOUS;', 'CHANGE SIZE 1.778;', "TEXT '%s' R0 (%s %s);" % (name, f(x0), f(y0 + 0.8))]
     L.append('CHANGE SIZE 1.27;')
-    for p in P:
+    for p in P:                                   # GND: สายสั้น + ป้าย
         for side, pin, n, x, y in pins_xy(p):
+            if n not in LABEL_ONLY:
+                continue
             xe = x - STUB if side == 'L' else x + STUB
             L.append("NET '%s' (%s %s) (%s %s);" % (n, f(x), f(y), f(xe), f(y)))
             L.append('LABEL %s (%s %s) (%s %s);' % ('R180' if side == 'L' else 'R0', f((x + xe) / 2), f(y), f(xe), f(y)))
-    ytxt = min(p['y'] - p['h'] for p in P) - 8 * G
+    for kind in ('v', 'b', 'h'):                  # เส้นแนวตั้งก่อน แล้วรางล่าง แล้วเส้นจากขา (ปลายไปจบบนเส้นของสายตัวเอง = ต่อกัน)
+        for n, x1, y1, x2, y2, k in SEGS:
+            if k == kind:
+                L.append("NET '%s' (%s %s) (%s %s);" % (n, f(x1), f(y1), f(x2), f(y2)))
+    for n, x, y in BUSLAB:
+        L.append('LABEL R0 (%s %s) (%s %s);' % (f(x), f(y), f(x), f(y + 0.3)))
+    ytxt = YBUS - 6 * G
     L += ['LAYER 97;', 'CHANGE SIZE 2.54;', "TEXT 'NOTES' R0 (0 %s);" % f(ytxt), 'CHANGE SIZE 1.778;']
     for i, t in enumerate(NOTES):
         L.append("TEXT '%d. %s' R0 (0 %s);" % (i + 1, t, f(ytxt - (i + 1) * 2 * G)))
@@ -252,7 +319,7 @@ def write_scr(path):
 # ---------- SVG สี (ใช้ในเอกสาร/PDF) ----------
 def write_svg(path, width):
     S = 4.0   # px ต่อ mm
-    ymin = min(p['y'] - p['h'] for p in P) - 6 * G
+    ymin = YBUS - 6 * G
     ymax = max(p['y'] for p in P) + 12 * G
     W, H = width * S + 40, (ymax - ymin) * S + 40
     X = lambda x: 20 + x * S
@@ -264,8 +331,8 @@ def write_svg(path, width):
         if p['frame']:
             frames[p['frame']].append(p)
     for name, ps in frames.items():
-        x0 = min(p['x'] for p in ps) - 13 * G
-        x1 = max(p['x'] + p['w'] for p in ps) + 13 * G
+        x0 = min(p['x'] for p in ps) - 4 * G
+        x1 = max(p['x'] + p['w'] for p in ps) + 4 * G
         y0 = max(p['y'] for p in ps) + 3 * G
         y1 = min(p['y'] - p['h'] for p in ps) - 2 * G
         o.append('<rect x="%.1f" y="%.1f" width="%.1f" height="%.1f" fill="#f4f4f8" stroke="#667" stroke-dasharray="8 5" stroke-width="1.5"/>' % (X(x0), Y(y0), (x1 - x0) * S, (y0 - y1) * S))
@@ -277,15 +344,21 @@ def write_svg(path, width):
         o.append('<text x="%.1f" y="%.1f" font-size="12" fill="#555">%s · %s</text>' % (x0, y0 - 4, html.escape(p['th']), html.escape(p['where'])))
         for side, pin, n, x, y in pins_xy(p):
             c = GROUP_RGB[NETS[n][0]]
-            xe = x - STUB if side == 'L' else x + STUB
-            o.append('<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="%s" stroke-width="3"/>' % (X(x), Y(y), X(xe), Y(y), c))
             o.append('<circle cx="%.1f" cy="%.1f" r="3" fill="%s"/>' % (X(x), Y(y), c))
             if side == 'L':
                 o.append('<text x="%.1f" y="%.1f" font-size="12" fill="#222">%s</text>' % (X(x) + 4, Y(y) + 4, html.escape(pin)))
-                o.append('<text x="%.1f" y="%.1f" font-size="12.5" font-weight="bold" fill="%s" text-anchor="end">%s</text>' % (X(xe) - 3, Y(y) + 4, c, html.escape(n)))
             else:
                 o.append('<text x="%.1f" y="%.1f" font-size="12" fill="#222" text-anchor="end">%s</text>' % (X(x) - 4, Y(y) + 4, html.escape(pin)))
-                o.append('<text x="%.1f" y="%.1f" font-size="12.5" font-weight="bold" fill="%s">%s</text>' % (X(xe) + 3, Y(y) + 4, c, html.escape(n)))
+            if n in LABEL_ONLY:
+                xe = x - STUB if side == 'L' else x + STUB
+                o.append('<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="%s" stroke-width="2.5"/>' % (X(x), Y(y), X(xe), Y(y), c))
+                o.append('<text x="%.1f" y="%.1f" font-size="12" font-weight="bold" fill="%s" text-anchor="%s">%s</text>' % (X(xe) + (-3 if side == 'L' else 3), Y(y) + 4, c, 'end' if side == 'L' else 'start', html.escape(n)))
+    for n, x1, y1, x2, y2, k in SEGS:
+        o.append('<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="%s" stroke-width="2"/>' % (X(x1), Y(y1), X(x2), Y(y2), GROUP_RGB[NETS[n][0]]))
+    for n, x, y in DOTS:
+        o.append('<circle cx="%.1f" cy="%.1f" r="2.6" fill="%s"/>' % (X(x), Y(y), GROUP_RGB[NETS[n][0]]))
+    for n, x, y in BUSLAB:
+        o.append('<text x="%.1f" y="%.1f" font-size="11" font-weight="bold" fill="%s">%s</text>' % (X(x), Y(y) - 2, GROUP_RGB[NETS[n][0]], html.escape(n)))
     # คำอธิบายสี
     lx, ly = X(0), Y(ymin + 4 * G)
     for i, (g, c) in enumerate(GROUP_RGB.items()):
@@ -320,7 +393,7 @@ tr.grp td { color: #fff; font-weight: bold; font-size: 14px; } td.net { font-wei
 .pin { color:#0a4; font-weight:bold; } .where { color:#777; font-size: 11px; } tr { page-break-inside: auto; } td:nth-child(2) { width: 22%%; } td:nth-child(3) { width: 9%%; white-space: nowrap; }
 </style></head><body>
 <div class="sheet"><h1>autoDrommate ผังวงจร v1 (2026-11-25)</h1>
-<p>อ่านแบบนี้: <b>ป้ายชื่อเดียวกัน = สายเส้นเดียวกัน</b> เช่น ป้าย PWM_L_A ที่ ESP32 GPIO16 ต่อไปที่ป้าย PWM_L_A ที่ MDD3A IN M1A · ถอดแบตก่อนต่อทุกครั้ง · ตั้ง XL4005 = 6.0 V, Mini360 = 5.0 V ด้วยมิเตอร์ก่อนต่อโหลด · เส้นทางเดินสายในตัวหุ่นดู 22_WIRING_GUIDE</p>
+<p>อ่านแบบนี้: <b>เดินตามเส้นจากขา</b> ลงไปที่รางด้านล่าง (ชื่อสายเขียนไว้บนราง) แล้วตามรางไปขาปลายทาง · จุดกลม = จุดต่อ เส้นไขว้กันโดยไม่มีจุด = ไม่ต่อ · <b>GND ใช้ป้ายชื่อ</b> ทุกป้าย GND ต่อถึงกันหมด · ถอดแบตก่อนต่อทุกครั้ง · ตั้ง XL4005 = 6.0 V, Mini360 = 5.0 V ด้วยมิเตอร์ก่อนต่อโหลด · เส้นทางเดินสายในตัวหุ่นดู 22_WIRING_GUIDE</p>
 %s</div>
 <h1>ตารางต่อสาย: สายแต่ละเส้นต้องไปถึงขาไหนบ้าง (ติ๊ก ☐ เมื่อต่อแล้ว)</h1>
 <p>สายที่มีหลายปลาย (เช่น GND, 3V3, SDA, SCL) ให้ต่อพ่วงหรือแยกกิ่งจากจุดเดียวกัน · ช่องสีสายเป็นสีที่แนะนำ ใช้สีอื่นได้แต่ต้องจดไว้ · "—" = บัดกรีตรงที่ตัวอุปกรณ์ ไม่ต้องเดินสายยาว</p>

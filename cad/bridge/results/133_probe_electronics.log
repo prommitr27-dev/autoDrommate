@@ -1,0 +1,212 @@
+ok=True time=0.0s at=2026-11-25 22:03:46
+activeDocument: Untitled
+activeProduct: adsk::electron::Schematic
+DocumentTypes: ['FusionDesignDocumentType', 'thisown']
+TextCommands.List /hidden -> 5791 บรรทัดทั้งหมด, ที่เกี่ยว 227:
+     APIDebug.EventHandlers                           - [<Script ID/Path>] Get all the connected EventHandlers, optionally only for the specified script.
+     APIDebug.loadScript                              - <script|addin path> [/run] Load and or run the script or addin
+     APIDebug.ReleaseEventHandlers                    - <Script ID/Path> Release all the connected EventHandlers for a script.
+     APIDebug.ScriptsDataModel                        - Toggle the creation of the scripts data model
+     APIDebug.ScriptsDialog                           - Show Scripts and Add-Ins dialog
+     APIDebug.ScriptsQML                              - Show scripts dialog
+     APIDebug.stopScript                              - <script|addin path> [/unload] stop and or unload the script or addin
+     CloudBrowser.WaitForCloudPath                    - <timeout in seconds> <CBNP cloud path> Poll until CBNP path resolves in WIP (not async job completion). Uses Transcript::Object::toObject, same resolution as Dashboard.OpenAttachmentCmd. Supports CBNP file, folder, project, and version paths. Returns success when resolvable, or error after the wall-clock timeout elapses.
+     Commands.CreateCallout                           - Create a callout from script.
+     Commands.DragCallout                             - Drag a callout from script.
+     Commands.DragTrail                               - Drag a trail from script.
+     Commands.EditCallout                             - Edit a callout from script.
+     Commands.SimSetUnitsOverride                     - Set a Simulation units override value in a transcript
+     Commands.StartClippingPlaneXform                 - Parse the transcription string for the Create Slice Plane start command
+     DebugCommands.ListTranscriptedCommandDefinitionClassName - [/PredefinedOnly] [/CloseAfterDone] Lists all the transcripted command definitions 
+     DebugCommands.ListTranscriptedCommands           - [/PredefinedOnly] [/CloseAfterDone] Lists all the transcripted command definitions 
+   Electron
+     Electron.addvariant                              - Add new variant. Usage: addvariant variantname. Use addvariant without parameters for more information.
+     Electron.AutoCrossSelection                      - Usage: Electron.AutoCrossSelection [/enable] [/disable]
+     Electron.AvnetResetTnc                           - Calls adsk/v0/tnc/reset for the current user (dev/testing only). Usage: Electron.AvnetResetTnc
+     Electron.AvnetSetDebugApiKey                     - Override the Avnet API X-Api-Key for debugging. Empty clears the override. Usage: Electron.AvnetSetDebugApiKey <apiKey>
+     Electron.AvnetSetDebugBaseUrl                    - Override the Avnet API base URL for debugging. Empty clears the override. Usage: Electron.AvnetSetDebugBaseUrl <baseUrl>
+     Electron.AvnetSetDebugUserId                     - Override the Avnet auth userId/userEmail for debugging. Empty clears the override. Usage: Electron.AvnetSetDebugUserId <userId> <userEmail>
+     Electron.AvnetToggleAddinCheck                   - Toggle skipping the Avnet Fusion add-in install check. Usage: Electron.AvnetToggleAddinCheck
+     Electron.CancelAllHubLibrariesScansCmd           - Cancel all current hub scans searching for libraries.  Usage: Electron.CancelAllHubLibrariesScans 
+     Electron.CancelThisHubLibrariesScanCmd           - Cancel the current hub scan searching for libraries.  Usage: Electron.CancelThisHubLibrariesScan 
+     Electron.ClearUserAgreement                      - Clear stored user agreement acceptance. Usage: Electron.ClearUserAgreement <agreementId>
+     Electron.ContinueSelect                          - Automate EAGLE ContinueSelect. Usage: Electron.ContinueSelect valueX valueY modifiers
+     Electron.Create3DPackage                         - Create a new 3D package. Usage: Electron.Create3DPackage footprintXmlFilePath [optional]
+     Electron.EndSelect                               - Automate EAGLE EndSelect. Usage: Electron.EndSelect valueX valueY modifiers
+     Electron.getCloudPath                            - Text command: Electron.getCloudPath, for display the path in Fusion Hub.
+     Electron.getCloudPathFromUrn                     - Text command: Electron.getCloudPathFromUrn, for display the path in Fusion Hub via file urn.
+     Electron.GraphicsBackend                         - Usage: Electron.GraphicsBackend [qt|skia|skia_cpu|skia_gpu]
+     Electron.grid                                    - Edit grid settings. Usage: grid {on|off} {dots|lines} multiplier size. Use grid without parameters for more information.
+     Electron.ImmediateRepaint                        - Usage: Electron.ImmediateRepaint [/reset] [/full] [Count]
+     Electron.importSchAndBrd                         - Import sch and brd
+     Electron.input                                   - Change EAGLE commands inputs in Electron. Usage: Electron.input key value
+     Electron.KeyPressed                              - Automate EAGLE KeyPressed. Usage: Electron.KeyPressed keyCode modifiers
+     Electron.layer                                   - Edit layer settings. Usage: layer {number|name|reservedAliasName} Use layer without parameters for more information.
+     Electron.layerFilter_addLayers                   - Add layer(s) to layer filter. Usage: addLayers layer1 ...layern. Use addLayers without parameters for more information.
+     Electron.layerFilter_iteratecomponents           - Iterate board components that have primitives on the specified layer. Usage: layerFilter_iteratecomponents layer expectedexpectedcount. Use layerFilter_iteratecomponents without parameters for more information.
+     Electron.layerfilter_iteratesignal               - Iterate board signal children and filter them based on a layer. Usage: layerfilter_iteratesignal name layer all expected. Use layerfilter_iteratesignal without parameters for more information.
+     Electron.LayersPanel                             - Automate Display Layers panel. Usage: Electron.LayersPanel key value
+     Electron.LeftButtonDown                          - Automate EAGLE LeftButtonDown. Usage: Electron.LeftButtonDown valueX valueY modifiers
+     Electron.mfgexport                               - Generate CAM (Gerber/NCDrill/Assembly/Drawing) output. Usage: Electron.mfgexport <outputDir> <camJobFile>
+     Electron.mfgodb                                  - Generate ODB++ output. Usage: Electron.mfgodb <outputDir> <camJobFile>
+     Electron.placecircle                             - Place circle object. Usage: placecircle unit x y radius width layer setall. Use placecircle without parameters for more information.
+     Electron.placetext                               - Place text object. Usage: placetext string unit x y height layer font [fontfamily] setall. Use placetext without parameters for more information.
+     Electron.querypartvariants                       - Query part variants. Usage: querypartvariants.
+     Electron.queryvariant                            - Query variant by name and get part list. Usage: queryvariant variantname. Use queryvariant without parameters for more information.
+     Electron.queryvariants                           - Query all schematic variants. Usage: queryvariants.
+     Electron.removevariant                           - Remove existing variant. Usage: removevariant variantname. Use removevariant without parameters for more information.
+     Electron.run                                     - Run EAGLE commands in Electron. Usage: Electron.run command
+     Electron.runScript                               - Run EAGLE script file (.scr) in Electron. Usage: Electron.runScript <path_to_script_file>
+     Electron.SaveShortcuts                           - Assign short cut to an electron command
+     Electron.ScanCurrentHubLibrariesCmd              - Scans current hub folders for libraries not present in Eagle index. Usage: Electron.ScanCurrentHubLibraries 
+     Electron.sch_get_deviceinfo                      - Get selected device-set / device information: library / name / value and check device / deviceSet properties. Usage: sch_get_deviceinfo library deviceset technology [device] [checkdeviceset] [checkdevice] [displayunit]. Use sch_get_deviceinfo without parameters for more information.
+     Electron.sch_iterate_partinstances               - Iterate schematic document part instances that are placed on specifc sheet. Usage: sch_iterate_partinstances sheetid partname [gatename] [displayunit] [expectedinstancecount] [attrname] Use sch_iterate_partinstances without parameters for more information.
+     Electron.sch_placeframe                          - Place a frame instance in current schematic document. Usage: sch_placeframe fromx fromy tox toy [unit] [layer] [cols] [rows] [border]. Use sch_placeframe without parameters for more information.
+     Electron.sch_placerectangle                      - Place a rectangle instance in current schematic sheet. Usage: sch_placerectangle fromx fromy tox toy [unit] [layer] [angle] [mirror]. Use sch_placerectangle without parameters for more information.
+     Electron.sch_sheet_changedescription             - Change schematic sheet description. Usage: sch_sheet_changedescription sheetid newdescription [usechange]. Use sch_sheet_changedescription without parameters for more information.
+     Electron.sch_sheet_placeinstance                 - Place part instance in schematic sheet. Usage: sch_sheet_placeinstance sheetid sourcepartname partname gatename unit x y [attrname1] [attrname2] [removeattr] [verify]. Use sch_sheet_placeinstance without parameters for more information.
+     Electron.sch_testaliasnamevalidator              - Test Alias Name Validator implementation. Usage: sch_testaliasnamevalidator name. Use sch_testaliasnamevalidator without parameters for more information.
+     Electron.sch_testcoordinatevalidator             - Test Unit Coordinate Validator implementation. Usage: sch_testcoordinatevalidator min max value [unit]. Use sch_testcoordinatevalidator without parameters for more information.
+     Electron.sch_testintegervalidator                - Test Integer Validator implementation. Usage: sch_testintegervalidator min max value. Use sch_testintegervalidator without parameters for more information.
+     Electron.sch_testnamevalidator                   - Test Name Validator implementation. Usage: sch_testnamevalidator name [type]. Use sch_testnamevalidator without parameters for more information.
+     Electron.sch_testrealnumbervalidator             - Test Real Number Validator implementation. Usage: sch_testrealnumbervalidator min max value [decimals] [unit] [unitfactor]. Use sch_testrealnumbervalidator without parameters for more information.
+     Electron.sch_testsizevalidator                   - Test Unit Size Validator implementation. Usage: sch_testsizevalidator validatortype unit value. Use sch_testsizevalidator without parameters for more information.
+     Electron.Select                                  - Automate EAGLE select. Usage: Electron.select valueX valueY modifiers
+     Electron.SelectbyName                            - Select body and component by name. Usage: Electron.SelectbyName name
+     Electron.showBom                                 - In electronics design, show bom table. Usage: Electron.showBom [/show]/[/hide]
+     Electron.ShowDiagnostic                          - Usage: Electron.ShowDiagnostic [/on|/off]
+     Electron.SupplierLibraryTriggerAutosave          - Trigger an immediate autosave of all supplier libraries (dev/testing only). Usage: Electron.SupplierLibraryTriggerAutosave
+     Electron.ToggleTabbedPlacePartMode               - Toggle tabbed schematic place part panel mode. Usage: Electron.ToggleTabbedPlacePartMode
+     Electron.translateToDxf                          - Select body and component by name. Usage: Electron.SelectbyName name
+     Electron.UpdateLbrPackagesCmd                    - Checks for updates of all Fusion 3D Packages in the library. Usage: Electron.UpdateLbrPackages 
+     Electron.UserAgreementStatus                     - Show stored user agreement acceptance. Usage: Electron.UserAgreementStatus <agreementId>
+     Electron.version                                 - Check libeagle version
+             | Start Extent    | Regular Extent   | Description                            |
+           - comment (string, optional): Parameter comment/description - defaults to ""
+     MCP.ElectronicsEntityTypes                       - entity_type values for ElectronicsRead; per-class fields/filters/pagination: resource://mcp.electronics_schema_{class}.
+     MCP.ElectronicsRead                              - Read Fusion Electronics design data (schematic, board, library). Requires an active Electronics document.
+     electronics.Attribute - A name/value attribute attached to a part, instance, element, or other parent object.
+     electronics.Board - The PCB board design for a product.
+     electronics.Bus - A multi-bit bus on a schematic sheet.
+     electronics.Circle - A circle on a schematic sheet, board, library symbol, or package.
+     electronics.Contact - A pad, pin, or contact point on a package footprint.
+     electronics.ContactRef - Links a contact to a board signal in the package editor / connectivity.
+     electronics.Device - A device in a library (symbol and package association).
+     electronics.DeviceSet - A set of related devices in a library (name, description, and defaults).
+     electronics.Dimension - A linear or angular dimension on a board or schematic.
+     electronics.Element - A board component element: placement, name, and links to its package and 3D model.
+     electronics.Error - A design check (ERC or DRC) error or warning in a board or schematic.
+     electronics.Frame - Title block / frame on a sheet or board: grid, border, and bounds.
+     electronics.Gate - A logical gate in a device set linking a symbol to the schematic.
+     electronics.Grid - The drawing grid: spacing, style, and unit settings.
+     electronics.Hole - A non-plated or drilled feature on a board or in a package footprint.
+     electronics.Instance - A placed gate of a part on a schematic: position, name, and attributes.
+     electronics.Junction - A wire tee junction in a net segment or sheet context.
+     electronics.Label - A net name label on a wire segment in the connectivity.
+     electronics.Layer - A drawing, signal, or user layer in a board or schematic.
+     electronics.Library - A library of symbols, devices, and footprints used in a design.
+     electronics.Module - A reusable schematic block (hierarchical module with sheets and ports).
+     electronics.ModuleInstance - A placed module instance on a schematic: name, position, and variant.
+     electronics.Net - A net on a schematic sheet.
+     electronics.NetClass - Design rules for a net class: name, default trace width, and minimum drill.
+     electronics.Package - 2D land-pattern (footprint) definition in a device library, including bounds and description.
+     electronics.Package3D - 3D package model in a device library, linked to a 2D footprint and described for placement.
+     electronics.Pad - A through-hole pad (or long pad) on a board, including drill, shape, and signal.
+     electronics.Part - A placed device instance (component) on a schematic.
+     electronics.Pin - A pin on a library symbol, including name, position, and electrical mapping.
+     electronics.PinRef - A logical connection from a net segment to an instance pin.
+     electronics.PolyCutout - A polygonal cutout region in a board, package, or symbol.
+     electronics.PolyPour - A copper or metal pour (filled polygon) with isolation, rank, and hatch options.
+     electronics.PolyShape - A polygon outline or fill region in a board, package, or schematic context.
+     electronics.Port - A module block interface pin (hierarchical port definition).
+     electronics.PortNetMappingEntry - One entry in a bus port instance net mapping: an internal bus spec paired with its external bus spec.
+     electronics.PortRef - Connects a module block port to a net or bus wire segment in the design.
+     electronics.Rectangle - A rectangle shape on a schematic sheet, board, library symbol, or package.
+     electronics.Schematic - Schematic design content.
+     electronics.Segment - A line segment in a net or bus: connects junctions, wires, and ports.
+     electronics.Sheet - A single page of schematic circuitry within a design or module.
+     electronics.Signal - A copper signal (net) on a board with routing and DRC state.
+     electronics.Smd - A surface-mount pad (SMD) on a board or package footprint, with size and mask options.
+     electronics.Spline - A smooth curved board trace (spline) on a copper layer.
+     electronics.Symbol - Schematic symbol definition in a device library, including pin layout and appearance.
+     electronics.Technology - A technology string on a device (BOM/assembly build option).
+     electronics.Text - A text or label on a board, symbol, or sheet.
+     electronics.Variant - A part build variant: technology, value, and population.
+     electronics.VariantDef - Defines a part variant in a design (name and parent design container).
+     electronics.Via - A plated through-hole via on a board stack.
+     electronics.Wire - A wire segment on a schematic sheet or board signal trace.
+     { "entity_type": "electronics.<Class>",
+       { "entity_type": "electronics.Wire" }
+       { "entity_type": "electronics.Net", "object": { "fields": ["name"] } }
+       { "entity_type": "electronics.Net", "object": { "filters": [{"property": "name", "op": "eq", "value": "GND"}] } }
+     resource://mcp.electronics_entity_types       - all types with active-workspace hints
+     resource://mcp.electronics_schema_<class>     - properties and filter operators for one type
+     MCP.ElectronicsSchemaAttribute                   - electronics.Attribute fields, filters, and operators for read queries.
+     MCP.ElectronicsSchemaBoard                       - electronics.Board fields, filters, and operators for read queries.
+     MCP.ElectronicsSchemaBus                         - electronics.Bus fields, filters, and operators for read queries.
+     MCP.ElectronicsSchemaCircle                      - electronics.Circle fields, filters, and operators for read queries.
+     MCP.ElectronicsSchemaContact                     - electronics.Contact fields, filters, and operators for read queries.
+     MCP.ElectronicsSchemaContactRef                  - electronics.ContactRef fields, filters, and operators for read queries.
+     MCP.ElectronicsSchemaDevice                      - electronics.Device fields, filters, and operators for read queries.
+     MCP.ElectronicsSchemaDeviceSet                   - electronics.DeviceSet fields, filters, and operators for read queries.
+     MCP.ElectronicsSchemaDimension                   - electronics.Dimension fields, filters, and operators for read queries.
+     MCP.ElectronicsSchemaElement                     - electronics.Element fields, filters, and operators for read queries.
+     MCP.ElectronicsSchemaError                       - electronics.Error fields, filters, and operators for read queries.
+     MCP.ElectronicsSchemaFrame                       - electronics.Frame fields, filters, and operators for read queries.
+     MCP.ElectronicsSchemaGate                        - electronics.Gate fields, filters, and operators for read queries.
+     MCP.ElectronicsSchemaGrid                        - electronics.Grid fields, filters, and operators for read queries.
+     MCP.ElectronicsSchemaHole                        - electronics.Hole fields, filters, and operators for read queries.
+     MCP.ElectronicsSchemaInstance                    - electronics.Instance fields, filters, and operators for read queries.
+     MCP.ElectronicsSchemaJunction                    - electronics.Junction fields, filters, and operators for read queries.
+     MCP.ElectronicsSchemaLabel                       - electronics.Label fields, filters, and operators for read queries.
+     MCP.ElectronicsSchemaLayer                       - electronics.Layer fields, filters, and operators for read queries.
+     MCP.ElectronicsSchemaLibrary                     - electronics.Library fields, filters, and operators for read queries.
+     MCP.ElectronicsSchemaModule                      - electronics.Module fields, filters, and operators for read queries.
+     MCP.ElectronicsSchemaModuleInstance              - electronics.ModuleInstance fields, filters, and operators for read queries.
+     MCP.ElectronicsSchemaNet                         - electronics.Net fields, filters, and operators for read queries.
+     MCP.ElectronicsSchemaNetClass                    - electronics.NetClass fields, filters, and operators for read queries.
+     MCP.ElectronicsSchemaPackage                     - electronics.Package fields, filters, and operators for read queries.
+     MCP.ElectronicsSchemaPackage3D                   - electronics.Package3D fields, filters, and operators for read queries.
+     MCP.ElectronicsSchemaPad                         - electronics.Pad fields, filters, and operators for read queries.
+     MCP.ElectronicsSchemaPart                        - electronics.Part fields, filters, and operators for read queries.
+     MCP.ElectronicsSchemaPin                         - electronics.Pin fields, filters, and operators for read queries.
+     MCP.ElectronicsSchemaPinRef                      - electronics.PinRef fields, filters, and operators for read queries.
+     MCP.ElectronicsSchemaPolyCutout                  - electronics.PolyCutout fields, filters, and operators for read queries.
+     MCP.ElectronicsSchemaPolyPour                    - electronics.PolyPour fields, filters, and operators for read queries.
+     MCP.ElectronicsSchemaPolyShape                   - electronics.PolyShape fields, filters, and operators for read queries.
+     MCP.ElectronicsSchemaPort                        - electronics.Port fields, filters, and operators for read queries.
+     MCP.ElectronicsSchemaPortNetMappingEntry         - electronics.PortNetMappingEntry fields, filters, and operators for read queries.
+     MCP.ElectronicsSchemaPortRef                     - electronics.PortRef fields, filters, and operators for read queries.
+     MCP.ElectronicsSchemaRectangle                   - electronics.Rectangle fields, filters, and operators for read queries.
+     MCP.ElectronicsSchemaSchematic                   - electronics.Schematic fields, filters, and operators for read queries.
+     MCP.ElectronicsSchemaSegment                     - electronics.Segment fields, filters, and operators for read queries.
+     MCP.ElectronicsSchemaSheet                       - electronics.Sheet fields, filters, and operators for read queries.
+     MCP.ElectronicsSchemaSignal                      - electronics.Signal fields, filters, and operators for read queries.
+     MCP.ElectronicsSchemaSmd                         - electronics.Smd fields, filters, and operators for read queries.
+     MCP.ElectronicsSchemaSpline                      - electronics.Spline fields, filters, and operators for read queries.
+     MCP.ElectronicsSchemaSymbol                      - electronics.Symbol fields, filters, and operators for read queries.
+     MCP.ElectronicsSchemaTechnology                  - electronics.Technology fields, filters, and operators for read queries.
+     MCP.ElectronicsSchemaText                        - electronics.Text fields, filters, and operators for read queries.
+     MCP.ElectronicsSchemaVariant                     - electronics.Variant fields, filters, and operators for read queries.
+     MCP.ElectronicsSchemaVariantDef                  - electronics.VariantDef fields, filters, and operators for read queries.
+     MCP.ElectronicsSchemaVia                         - electronics.Via fields, filters, and operators for read queries.
+     MCP.ElectronicsSchemaWire                        - electronics.Wire fields, filters, and operators for read queries.
+     MCP.ExecuteScript                                - [/on] [/off] Enable the script executing tool internally
+     MCP.GeneratePowerpointSchema                     - 
+   Get slide layout definitions and placeholder schema for a PowerPoint theme.
+   Each layout also includes a 'description' (what the layout is for - use it at the STRUCTURE step to
+   2) Use each layout's 'description' to choose appropriate slide_number values for your presentation.
+         | Start Extent     | Regular Extent    | Description                              |
+           - comment (string, optional): New parameter comment/description
+   NuElectronCommands
+     NuElectronCommands.PCBLinkToBrdCmd               - PCB3d link to a board file.
+   Usage: NuElectronCommands.PCBLinkToBrdCmd <filename>
+     NuElectronCommands.ReferenceToPCBCmd             - Reference a board file.
+   Usage: NuElectronCommands.ReferenceToPCBCmd <filename>
+
+[screenshot failed]
+Traceback (most recent call last):
+  File "C:/Users/promm/Desktop/autoDrommate/cad/fusion_addins/ClaudeBridge/ClaudeBridge.py", line 53, in _run_job
+    vp.refresh()
+    ^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'refresh'
