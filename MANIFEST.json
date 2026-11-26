@@ -213,7 +213,7 @@
   },
   {
     "path": ".gitignore",
-    "sha256": "56F4A33B8C03BBEC7B7F26A7B356EF3146FF788F3A0ED5F87C7CA9D5B0B5DB3D"
+    "sha256": "1C3698ABA4A69455F034879B9EA2A589F04F22F8D62D1D4092877FCAE8CA644B"
   },
   {
     "path": "AGENTS.md",
@@ -434,6 +434,10 @@
   {
     "path": "cad/bridge/jobs/146_import_vendor_models_v4.py",
     "sha256": "B827691AB68D05A104D43A6DEA31ED5575DD53833485B05D50AB0236B7C5C891"
+  },
+  {
+    "path": "cad/bridge/jobs/147_import_pi5_tof.py",
+    "sha256": "92128565329A3CAB0F26F68C94617FDCB686441C9302912198BB0F87DA7B25FD"
   },
   {
     "path": "cad/bridge/results/101_shell_v2_all.log",
@@ -1804,6 +1808,26 @@
     "sha256": "97FCCA363EA995BFC18C8C029CE3DB41E7B594D9BCC594D22B5800FC4FCCFAEB"
   },
   {
+    "path": "cad/bridge/results/146_import_vendor_models_v4.log",
+    "sha256": "2A312EAE88FA8AD9342B431DD32AF36344908A99A209752FC2334A993A4B3D39"
+  },
+  {
+    "path": "cad/bridge/results/146_import_vendor_models_v4.png",
+    "sha256": "030DCBA7CEF1FF8D08C9A815CC25221F97DC6BF32D8234DC7BBFFCFCAC555BA3"
+  },
+  {
+    "path": "cad/bridge/results/146_import_vendor_models_v4_deck.png",
+    "sha256": "FC225CA935F32992917E0665E60A4A89BC179EA324B8F57ECB2E4EBE495274D1"
+  },
+  {
+    "path": "cad/bridge/results/146_import_vendor_models_v4_low.png",
+    "sha256": "EB4DF7B3CA50FBE8C70C3E9F2BFADB01FEB73C0BAD5FA8CFB21D3D96AFCD6DE9"
+  },
+  {
+    "path": "cad/bridge/results/146_import_vendor_models_v4_pantilt.png",
+    "sha256": "D144EA41BFC902C866EA09BE0AC7899E6E167BE6DD451197C506712EB6BA3373"
+  },
+  {
     "path": "cad/bridge/results/201_local_dump_bodies.log",
     "sha256": "276E841537E09088FE3089A19B35E6A95D210B10B8B9E9326103D94ACB900C9E"
   },
@@ -2284,8 +2308,20 @@
     "sha256": "A1E28DA557199729974C41EC4DCDFE8DB7808788BB89B2DD7499D84346A189F6"
   },
   {
+    "path": "cad/imports/vendor/Pololu_VL53L1X_carrier.step",
+    "sha256": "BE2E6EEFFA924E959C67EB4C5E4479B143E45FB6FAC6F982C2A0604EDD66CF32"
+  },
+  {
+    "path": "cad/imports/vendor/RaspberryPi5-step.zip",
+    "sha256": "6841637B4CFA97637BF34B529BFE896F24D9634B2C40B57A156781F55D88F06F"
+  },
+  {
+    "path": "cad/imports/vendor/RaspberryPi5_LICENSE.txt",
+    "sha256": "B8C5FF8793639891FF6A3102F0E7BFE6DD94C9DF1892072E4DB2D9E9884E1854"
+  },
+  {
     "path": "cad/imports/vendor/SOURCES.md",
-    "sha256": "2854A1F414BEE73218CD0A2EDF2BD0CADBFD65177371CD46B3EE1A47EE93005C"
+    "sha256": "7B6A1C4573589476EC140F542971AE0E34FB4A6CA00B486BF2201AE6551BFEA1"
   },
   {
     "path": "cad/reference/old_pantilt_base_cover_a.step",

@@ -19,3 +19,4 @@ venv/
 # Pi 5 STEP is 77 MB: keep only the 13 MB zip in git, jobs extract it
 cad/imports/vendor/RaspberryPi5.step
 cad/imports/vendor/*_extracted/
+!cad/imports/vendor/RaspberryPi5-step.zip
