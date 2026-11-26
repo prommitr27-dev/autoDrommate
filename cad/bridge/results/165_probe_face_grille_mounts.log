@@ -1,0 +1,38 @@
+ok=True time=0.8s at=2026-11-26 21:38:44
+BODY Floor_A x 25.0..225.0 y -0.0..200.0 z -2.0..15.0
+BODY Deck_Front x 25.0..225.0 y 10.0..140.0 z 50.0..64.0
+BODY Skirt_FL x 22.6..49.0 y -0.0..72.0 z 0.0..54.0
+BODY Skirt_FR x 201.0..235.4 y -0.0..72.0 z 0.0..54.0
+DUMMY Skirt parts (dummy) / M3x10 countersunk bolt shank D3 [ISO 10642] front L z25.5 x 39.0..42.0 y 1.6..10.0 z 24.0..27.0
+DUMMY Skirt parts (dummy) / M3 hex nut AF5.5x2.4 [ISO 4032, round approx] front L z25.5 x 37.8..43.2 y 7.0..9.4 z 22.8..28.2
+DUMMY Skirt parts (dummy) / M3x10 countersunk bolt shank D3 [ISO 10642] front L z45.5 x 39.0..42.0 y 1.6..10.0 z 44.0..47.0
+DUMMY Skirt parts (dummy) / M3 hex nut AF5.5x2.4 [ISO 4032, round approx] front L z45.5 x 37.8..43.2 y 7.0..9.4 z 42.7..48.2
+DUMMY Skirt parts (dummy) / M3x10 countersunk bolt shank D3 [ISO 10642] front R z25.5 x 208.0..211.0 y 1.6..10.0 z 24.0..27.0
+DUMMY Skirt parts (dummy) / M3 hex nut AF5.5x2.4 [ISO 4032, round approx] front R z25.5 x 206.8..212.2 y 7.0..9.4 z 22.8..28.2
+DUMMY Skirt parts (dummy) / M3x10 countersunk bolt shank D3 [ISO 10642] front R z45.5 x 208.0..211.0 y 1.6..10.0 z 44.0..47.0
+DUMMY Skirt parts (dummy) / M3 hex nut AF5.5x2.4 [ISO 4032, round approx] front R z45.5 x 206.8..212.2 y 7.0..9.4 z 42.7..48.2
+BODY Cover_Front x 26.0..224.0 y 7.6..128.0 z 50.0..115.0
+BODY Face_Plate x 40.0..210.0 y 2.0..7.6 z 57.0..108.0
+BODY Front_Grille x 49.0..201.0 y -0.0..18.0 z 15.0..50.0
+DUMMY Window cap fasteners (dummy) / M3x10 countersunk bolt [ISO 10642] window cap @(95,20) x 93.5..96.5 y 18.5..21.5 z 74.4..82.8
+DUMMY Window cap fasteners (dummy) / M3 hex nut [ISO 4032, round approx] under camera shelf @(95,20) x 92.2..97.8 y 17.2..22.8 z 76.5..79.0
+DUMMY Window cap fasteners (dummy) / M3x10 countersunk bolt [ISO 10642] window cap @(155,20) x 153.5..156.5 y 18.5..21.5 z 74.4..82.8
+DUMMY Window cap fasteners (dummy) / M3 hex nut [ISO 4032, round approx] under camera shelf @(155,20) x 152.2..157.8 y 17.2..22.8 z 76.5..79.0
+--- หน้ากาก: แนว y ผ่านรูยึด (เดิม z+0 และ z+5)
+  (45, z100) dx0.0: Cover_Front 7.6..10.0; Face_Plate 2.0..4.6
+  (45, z100) dx2.5: Face_Plate 2.0..4.6
+  (45, z105) dx0.0: โล่ง
+  (45, z105) dx2.5: Cover_Front 7.6..10.0; Face_Plate 2.1..7.6
+  (205, z100) dx0.0: Cover_Front 7.6..10.0; Face_Plate 2.0..4.6
+  (205, z100) dx2.5: Cover_Front 7.6..10.0; Face_Plate 2.0..7.6
+  (205, z105) dx0.0: โล่ง
+  (205, z105) dx2.5: Cover_Front 7.6..10.0
+  (125, z56) dx0.0: Cover_Front 7.6..10.0
+  (125, z56) dx2.5: Cover_Front 7.6..10.0
+  (125, z61) dx0.0: โล่ง
+  (125, z61) dx2.5: Cover_Front 7.6..10.0; Face_Plate 2.1..7.6
+--- กระจัง: แนว z ผ่านรูยึด (100,14) (150,14)
+  (100,14) dx0.0: โล่ง
+  (100,14) dx2.5: Deck_Front 50.0..53.9; Front_Grille 48.5..50.0
+  (150,14) dx0.0: โล่ง
+  (150,14) dx2.5: Deck_Front 50.0..53.9; Front_Grille 48.5..50.0
