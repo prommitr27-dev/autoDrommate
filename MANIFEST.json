@@ -420,6 +420,10 @@
     "sha256": "B1C32DDCB556E5EBBAD114BE0F9E84FA363ABDE897989A6D3C20CE7E78FEE558"
   },
   {
+    "path": "cad/bridge/jobs/143_import_vendor_models.py",
+    "sha256": "136F8AE5DC56FF5C762734395C26C9B59C67D951E7CF7056F92AE093D69B1C0F"
+  },
+  {
     "path": "cad/bridge/results/101_shell_v2_all.log",
     "sha256": "C6936FA3FFC88A0690DB521D3A76AEA71C35077BA0D5351D9527D00C6EAA7818"
   },
@@ -2222,6 +2226,30 @@
   {
     "path": "cad/fusion_scripts/_tmp/WheelTool/mode.txt",
     "sha256": "EC2ED7376D454537E41E7E894AEF8A22E6367D4C1AA9EAC69830E6F0CF3DA96F"
+  },
+  {
+    "path": "cad/imports/vendor/Adafruit_2472_BNO055.step",
+    "sha256": "70CD0B8E0FCB54DD01F6DA0ED0C91D1D9DC466B675E35889F6D711304164871D"
+  },
+  {
+    "path": "cad/imports/vendor/Adafruit_815_PCA9685.step",
+    "sha256": "71200CD8D6E03F5CD99293314124CA0F2C97DED824D0ACDA33F065FA140C3F6A"
+  },
+  {
+    "path": "cad/imports/vendor/Cytron_MDD3A.step",
+    "sha256": "DFFEB3C190B4DAA7F5DEFE3F339461F75CB9D1DA5FEA669267C8AB1AF2C196F2"
+  },
+  {
+    "path": "cad/imports/vendor/Fan_40x40x10.step",
+    "sha256": "9AC84C635C82E15D7A424A65A6BC446690CD76C8A21BCC2FE7391EA8511C6ABF"
+  },
+  {
+    "path": "cad/imports/vendor/MG996R.step",
+    "sha256": "A1E28DA557199729974C41EC4DCDFE8DB7808788BB89B2DD7499D84346A189F6"
+  },
+  {
+    "path": "cad/imports/vendor/SOURCES.md",
+    "sha256": "2854A1F414BEE73218CD0A2EDF2BD0CADBFD65177371CD46B3EE1A47EE93005C"
   },
   {
     "path": "cad/reference/old_pantilt_base_cover_a.step",
