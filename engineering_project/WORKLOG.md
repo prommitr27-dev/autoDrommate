@@ -118,3 +118,7 @@
 
 ## 2026-11-26 — แยกโฟลเดอร์ Sea / Gun
 - เพิ่ม AGENTS.md (กฎสำหรับ AI ทุกตัว), firmware/ (Sea), pi/ (Gun) พร้อม AGENTS.md + README; CLAUDE.md ระบุว่า Claude ไม่แก้ 2 โฟลเดอร์นี้; ให้ทำงานบน branch sea/* gun/* แล้วเปิด PR
+
+## 2026-11-26 — ตรวจโมเดลด้วย skill ใหม่ (doc 24)
+- ตรวจชนทุกคู่ (tools/check_model_clash.py): ไม่มีจุดชนที่ไม่ตั้งใจ; ขนาด/ความสูงเซนเซอร์ตรงแบบ
+- ต้องทำต่อ: ตั้งชื่อชิ้นนำเข้า 6 ชิ้น, ใส่ที่ยึด MOSFET แปรง + power board + C2, PCA9685 จาก datasheet
