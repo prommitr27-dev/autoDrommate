@@ -432,6 +432,10 @@
     "sha256": "60029CC88AD0F38B7DF185055884003B24C4E944534FED59EE4944B7741AAA4B"
   },
   {
+    "path": "cad/bridge/jobs/146_import_vendor_models_v4.py",
+    "sha256": "B827691AB68D05A104D43A6DEA31ED5575DD53833485B05D50AB0236B7C5C891"
+  },
+  {
     "path": "cad/bridge/results/101_shell_v2_all.log",
     "sha256": "C6936FA3FFC88A0690DB521D3A76AEA71C35077BA0D5351D9527D00C6EAA7818"
   },
@@ -1790,6 +1794,14 @@
   {
     "path": "cad/bridge/results/144_import_vendor_models_v2.png",
     "sha256": "870B9A80740865E5841CA513FAC6929AD6911843488BDBC8DBC754E61DD3983A"
+  },
+  {
+    "path": "cad/bridge/results/145_import_vendor_models_v3.log",
+    "sha256": "D38FC0E6C33083B956D21CBF24A2BD0BDFE86B83F1C2904C05135ADDFFED81DC"
+  },
+  {
+    "path": "cad/bridge/results/145_import_vendor_models_v3.png",
+    "sha256": "97FCCA363EA995BFC18C8C029CE3DB41E7B594D9BCC594D22B5800FC4FCCFAEB"
   },
   {
     "path": "cad/bridge/results/201_local_dump_bodies.log",
