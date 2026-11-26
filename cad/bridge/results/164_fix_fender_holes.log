@@ -1,0 +1,22 @@
+ok=True time=5.6s at=2026-11-26 21:23:58
+Fender_L: 22983 → 22992 mm3
+Cover_Front: 134323 → 134371 mm3
+Cover_Rear: 124838 → 124856 mm3
+Fender_R: 22981 → 22992 mm3
+ศูนย์รูใหม่ y100 z74: โล่ง
+   ข้างรู z71.5: Fender_L 18.0..26.0; Cover_Front 26.0..28.4
+   ข้างรู z76.5: Fender_L 18.0..26.0; Cover_Front 26.0..28.4
+ศูนย์รูใหม่ y122 z74: โล่ง
+   ข้างรู z71.5: Fender_L 18.0..26.0; Cover_Rear 26.0..28.4
+   ข้างรู z76.5: Fender_L 18.0..26.0; Cover_Rear 26.0..28.4
+รูเดิม y100 z71: Fender_L 18.0..26.0; Cover_Front 26.0..28.4
+รูเดิม y120 z71: Fender_L 18.0..26.0; Cover_Front 26.0..28.4; Cover_Rear 26.0..28.4
+ศูนย์รูใหม่ y100 z74: โล่ง
+   ข้างรู z71.5: Fender_R 224.0..232.0; Cover_Front 221.6..224.0
+   ข้างรู z76.5: Fender_R 224.0..232.0; Cover_Front 221.6..224.0
+ศูนย์รูใหม่ y122 z74: โล่ง
+   ข้างรู z71.5: Fender_R 224.0..232.0; Cover_Rear 221.6..224.0
+   ข้างรู z76.5: Fender_R 224.0..232.0; Cover_Rear 221.6..224.0
+รูเดิม y100 z71: Fender_R 224.0..232.0; Cover_Front 221.6..224.0
+รูเดิม y120 z71: Fender_R 224.0..232.0; Cover_Front 221.6..224.0; Cover_Rear 221.6..224.0
+saved

@@ -1,0 +1,65 @@
+ok=True time=1.5s at=2026-11-26 21:23:09
+x-ray y100.0 z74.0: M3x14 button head bolt head D5.7x1.65 [I 16.4..18.0; M3x14 bolt shank D3 fender L y100 18.0..32.0; M3 hex nut [ISO 4032, round approx] insi 28.4..30.9
+x-ray y100.0 z76.5: Cover_Front 26.0..28.4; Fender_L 18.0..26.0; M3x14 button head bolt head D5.7x1.65 [I 16.4..18.0; M3 hex nut [ISO 4032, round approx] insi 28.4..30.9
+x-ray y100.0 z71.5: Fender_L 18.0..21.5; Fender_L 21.9..26.0; M3x14 button head bolt head D5.7x1.65 [I 16.4..18.0; M3 hex nut [ISO 4032, round approx] insi 28.4..30.9
+x-ray y102.5 z74.0: Cover_Front 26.0..28.4; Fender_L 18.0..26.0; M3x14 button head bolt head D5.7x1.65 [I 16.4..18.0; M3 hex nut [ISO 4032, round approx] insi 28.4..30.9
+x-ray y97.5 z74.0: Cover_Front 26.0..28.4; Fender_L 18.0..26.0; M3x14 button head bolt head D5.7x1.65 [I 16.4..18.0; M3 hex nut [ISO 4032, round approx] insi 28.4..30.9
+x-ray y100.0 z78.0: Cover_Front 26.0..28.4
+x-ray y100.0 z70.0: Cover_Front 26.0..28.4; Fender_L 5.0..26.0
+x-ray y122.0 z74.0: M3x14 button head bolt head D5.7x1.65 [I 16.4..18.0; M3x14 bolt shank D3 fender L y122 18.0..32.0; M3 hex nut [ISO 4032, round approx] insi 28.4..30.9
+x-ray y122.0 z76.5: Cover_Rear 26.0..28.4; Fender_L 18.0..26.0; M3x14 button head bolt head D5.7x1.65 [I 16.4..18.0; M3 hex nut [ISO 4032, round approx] insi 28.4..30.9
+x-ray y122.0 z71.5: Cover_Rear 26.0..28.4; Fender_L 18.0..26.0; M3x14 button head bolt head D5.7x1.65 [I 16.4..18.0; M3 hex nut [ISO 4032, round approx] insi 28.4..30.9
+x-ray y124.5 z74.0: Cover_Rear 26.0..28.4; Fender_L 18.0..26.0; M3x14 button head bolt head D5.7x1.65 [I 16.4..18.0; M3 hex nut [ISO 4032, round approx] insi 28.4..30.9
+x-ray y119.5 z74.0: Cover_Front 26.0..28.4; Fender_L 18.0..26.0; M3x14 button head bolt head D5.7x1.65 [I 16.4..18.0; M3 hex nut [ISO 4032, round approx] insi 28.4..30.9
+x-ray y122.0 z78.0: Cover_Rear 26.0..28.4
+x-ray y122.0 z70.0: Cover_Rear 26.0..28.4; Fender_L 18.0..26.0
+x-ray y100.0 z74.0: M3x14 button head bolt head D5.7x1.65 [I 232.0..233.7; M3x14 bolt shank D3 fender R y100 218.0..232.0; M3 hex nut [ISO 4032, round approx] insi 219.1..221.5
+x-ray y100.0 z76.5: Cover_Front 221.6..224.0; Fender_R 224.0..232.0; M3x14 button head bolt head D5.7x1.65 [I 232.0..233.7; M3 hex nut [ISO 4032, round approx] insi 219.1..221.5
+x-ray y100.0 z71.5: Fender_R 228.5..232.0; Fender_R 224.0..228.0; M3x14 button head bolt head D5.7x1.65 [I 232.0..233.7; M3 hex nut [ISO 4032, round approx] insi 219.1..221.5
+x-ray y102.5 z74.0: Cover_Front 221.6..224.0; Fender_R 224.0..232.0; M3x14 button head bolt head D5.7x1.65 [I 232.0..233.7; M3 hex nut [ISO 4032, round approx] insi 219.1..221.5
+x-ray y97.5 z74.0: Cover_Front 221.6..224.0; Fender_R 224.0..232.0; M3x14 button head bolt head D5.7x1.65 [I 232.0..233.7; M3 hex nut [ISO 4032, round approx] insi 219.1..221.5
+x-ray y100.0 z78.0: Cover_Front 221.6..224.0
+x-ray y100.0 z70.0: Cover_Front 221.6..224.0; Fender_R 224.0..245.0
+x-ray y122.0 z74.0: M3x14 button head bolt head D5.7x1.65 [I 232.0..233.7; M3x14 bolt shank D3 fender R y122 218.0..232.0; M3 hex nut [ISO 4032, round approx] insi 219.1..221.5
+x-ray y122.0 z76.5: Cover_Rear 221.6..224.0; Fender_R 224.0..232.0; M3x14 button head bolt head D5.7x1.65 [I 232.0..233.7; M3 hex nut [ISO 4032, round approx] insi 219.1..221.5
+x-ray y122.0 z71.5: Cover_Rear 221.6..224.0; Fender_R 224.0..232.0; M3x14 button head bolt head D5.7x1.65 [I 232.0..233.7; M3 hex nut [ISO 4032, round approx] insi 219.1..221.5
+x-ray y124.5 z74.0: Cover_Rear 221.6..224.0; Fender_R 224.0..232.0; M3x14 button head bolt head D5.7x1.65 [I 232.0..233.7; M3 hex nut [ISO 4032, round approx] insi 219.1..221.5
+x-ray y119.5 z74.0: Cover_Front 221.6..224.0; Fender_R 224.0..232.0; M3x14 button head bolt head D5.7x1.65 [I 232.0..233.7; M3 hex nut [ISO 4032, round approx] insi 219.1..221.5
+x-ray y122.0 z78.0: Cover_Rear 221.6..224.0
+x-ray y122.0 z70.0: Cover_Rear 221.6..224.0; Fender_R 224.0..232.0
+z-ray x20 y100: Fender_L 66.0..72.5; Fender_L 75.5..77.6; M3x14 bolt shank D3 fender L y100 72.5..75.5
+z-ray x20 y122: Fender_L 65.3..72.5; Fender_L 75.5..77.1; M3x14 bolt shank D3 fender L y122 72.5..75.5
+y-ray x20 z72: Fender_L 85.0..135.0
+y-ray x20 z74: Fender_L 101.5..120.5; Fender_L 88.7..98.5; Fender_L 123.5..131.3; M3x14 bolt shank D3 fender L y100 98.5..101.5; M3x14 bolt shank D3 fender L y122 120.5..123.5
+y-ray x20 z76: Fender_L 93.3..126.7
+z-ray x25 y100: Fender_L 66.0..72.5; Fender_L 75.5..77.6; M3x14 bolt shank D3 fender L y100 72.5..75.5
+z-ray x25 y122: Fender_L 65.3..72.5; Fender_L 75.5..77.1; M3x14 bolt shank D3 fender L y122 72.5..75.5
+y-ray x25 z72: Fender_L 85.0..135.0
+y-ray x25 z74: Fender_L 101.5..120.5; Fender_L 88.7..98.5; Fender_L 123.5..131.3; M3x14 bolt shank D3 fender L y100 98.5..101.5; M3x14 bolt shank D3 fender L y122 120.5..123.5
+y-ray x25 z76: Fender_L 93.3..126.7
+z-ray x225 y100: Fender_R 66.0..72.5; Fender_R 75.5..77.6; M3x14 bolt shank D3 fender R y100 72.5..75.5
+z-ray x225 y122: Fender_R 65.3..72.5; Fender_R 75.5..77.1; M3x14 bolt shank D3 fender R y122 72.5..75.5
+y-ray x225 z72: Fender_R 85.0..135.0
+y-ray x225 z74: Fender_R 101.5..120.5; Fender_R 88.7..98.5; Fender_R 123.5..131.3; M3x14 bolt shank D3 fender R y100 98.5..101.5; M3x14 bolt shank D3 fender R y122 120.5..123.5
+y-ray x225 z76: Fender_R 93.3..126.7
+z-ray x230 y100: Fender_R 66.0..72.5; Fender_R 75.5..77.6; M3x14 bolt shank D3 fender R y100 72.5..75.5
+z-ray x230 y122: Fender_R 65.3..72.5; Fender_R 75.5..77.1; M3x14 bolt shank D3 fender R y122 72.5..75.5
+y-ray x230 z72: Fender_R 85.0..135.0
+y-ray x230 z74: Fender_R 101.5..120.5; Fender_R 88.7..98.5; Fender_R 123.5..131.3; M3x14 bolt shank D3 fender R y100 98.5..101.5; M3x14 bolt shank D3 fender R y122 120.5..123.5
+y-ray x230 z76: Fender_R 93.3..126.7
+BODY Cover_Front x 26.0..224.0 y 7.6..128.0 z 50.0..115.0
+BODY Cover_Rear x 26.0..224.0 y 120.0..245.0 z 54.0..115.0
+BODY Fender_L x -1.2..26.0 y 63.0..157.0 z 24.0..78.5
+BODY Fender_R x 224.0..251.2 y 63.0..157.0 z 24.0..78.5
+BODY M3x14 button head bolt head D5.7x1.65 [I x 16.4..18.0 y 97.2..102.8 z 71.2..76.9
+BODY M3x14 bolt shank D3 fender L y100 x 18.0..32.0 y 98.5..101.5 z 72.5..75.5
+BODY M3 hex nut [ISO 4032, round approx] insi x 28.4..30.9 y 97.2..102.8 z 71.2..76.8
+BODY M3x14 button head bolt head D5.7x1.65 [I x 16.4..18.0 y 119.1..124.8 z 71.2..76.9
+BODY M3x14 bolt shank D3 fender L y122 x 18.0..32.0 y 120.5..123.5 z 72.5..75.5
+BODY M3 hex nut [ISO 4032, round approx] insi x 28.4..30.9 y 119.2..124.8 z 71.2..76.8
+BODY M3x14 button head bolt head D5.7x1.65 [I x 232.0..233.7 y 97.2..102.8 z 71.2..76.9
+BODY M3x14 bolt shank D3 fender R y100 x 218.0..232.0 y 98.5..101.5 z 72.5..75.5
+BODY M3 hex nut [ISO 4032, round approx] insi x 219.1..221.5 y 97.2..102.8 z 71.2..76.8
+BODY M3x14 button head bolt head D5.7x1.65 [I x 232.0..233.7 y 119.1..124.8 z 71.2..76.9
+BODY M3x14 bolt shank D3 fender R y122 x 218.0..232.0 y 120.5..123.5 z 72.5..75.5
+BODY M3 hex nut [ISO 4032, round approx] insi x 219.1..221.5 y 119.2..124.8 z 71.2..76.8
