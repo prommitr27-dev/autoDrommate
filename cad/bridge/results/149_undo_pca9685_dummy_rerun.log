@@ -1,0 +1,9 @@
+ok=True time=4.6s at=2026-11-26 20:22:35
+เลือกอยู่ 1 ชิ้น
+SEL adsk::fusion::BRepFace |  | comp  | path Cover_Front v2:1 | x 64.0..76.0 y 108.0..120.0 z 54.0..112.6
+ลบ dummy: PCA9685 V+ screw terminal 3.5mm 2-pin [assumed size], PCA9685 servo headers 3x16 h8.5 [spec layout, height assumed], PCA9685 board 62.23x25.4 [spec Adafruit 815]
+C1 dummy ยก +0.6 mm (ขายืน เหนือชิ้น SMD)
+  เหลือ: PCA9685 servo driver (dummy, Adafruit 815 size) / C1 1000uF D10x20 at V+ terminal [assumed]  x 111.7..121.7 y 47.8..57.8 z 61.2..81.2
+  เหลือ: PCA9685 servo driver (dummy, Adafruit 815 size) / servo plugs MG996R x2 on CH0/CH1 [assumed 15 high]  x 130.0..137.6 y 42.6..47.8 z 69.1..84.0
+ชน: ไม่มี
+saved

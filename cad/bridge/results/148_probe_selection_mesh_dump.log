@@ -1,0 +1,17 @@
+ok=False time=0.0s at=2026-11-26 20:18:00
+
+Traceback (most recent call last):
+  File "C:/Users/promm/Desktop/autoDrommate/cad/fusion_addins/ClaudeBridge/ClaudeBridge.py", line 44, in _run_job
+    exec(compile(src, path, 'exec'), g)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\promm\Desktop\autoDrommate\cad\bridge\jobs\148_probe_selection_mesh_dump.py", line 8, in <module>
+    root = design.rootComponent
+           ^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'rootComponent'
+
+[screenshot failed]
+Traceback (most recent call last):
+  File "C:/Users/promm/Desktop/autoDrommate/cad/fusion_addins/ClaudeBridge/ClaudeBridge.py", line 53, in _run_job
+    vp.refresh()
+    ^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'refresh'
