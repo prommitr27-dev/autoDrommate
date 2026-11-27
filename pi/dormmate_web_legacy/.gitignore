@@ -1,0 +1,23 @@
+.env
+.env.demo
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+.coverage
+htmlcov/
+.local/
+storage/
+frontend/dist/
+frontend/node_modules/
+# added when copied into autoDrommate
+.env
+.env.demo
+.venv/
+node_modules/
+dist/
+storage/
+__pycache__/
+*.egg-info/
