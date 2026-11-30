@@ -6,6 +6,7 @@
 - ที่มา: เครื่อง DESKTOP-QSI1HTA `C:\Users\promm\Downloads\dormitory management system\dormitory management system\`
   (ไฟล์แก้ล่าสุดราว 2026-09-11) — **โค้ดชุดนี้ไม่เคยอยู่บน GitHub** (repo `dormmate-robot` เก่ามีแค่ OCR บน Pi กับเอกสาร)
 - คัดลอกเมื่อ 2026-11-27 โดย Claude ตามที่ Joo สั่ง
+- 2026-11-30: เทียบกับสำเนาบนเครื่อง JOOO `C:\Users\admin\Downloads\dormitory management system\dormitory management system\` แล้ว โค้ดตรงกันทุกไฟล์ (134 ไฟล์) เพิ่มเฉพาะ `.env.demo.example` และ `frontend/.env.demo.example` ที่ตกไปรอบแรก (เป็นค่าตัวอย่าง ไม่มีความลับ)
 - README เดิมของโปรเจกต์ (ภาษาอังกฤษ วิธีรันละเอียด): [`README_ORIGINAL.md`](README_ORIGINAL.md), คู่มือ demo: [`docs/local-demo.md`](docs/local-demo.md)
 
 ## ข้างในมีอะไร
