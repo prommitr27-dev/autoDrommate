@@ -1,0 +1,17 @@
+ok=True time=156.8s at=2026-12-01 14:02:30
+Deck_Front z0 50.0
+Deck_Rear z0 50.0
+Deck_Front: 90483 → 90320 mm3
+Deck_Rear: 92313 → 92567 mm3
+Cover_Front: 134303 → 131556 mm3
+Camera_Window_Cap: 23622 → 23395 mm3
+ย้าย PCA9685 Adafruit 815 (vendor model, bought part) +13.0 mm x
+ย้าย PCA9685 servo driver (dummy, Adafruit 815 size) +13.0 mm x
+ลบชิ้นจำลองเดิม: ['XL4005 buck (6V motor rail) 43x21', 'MINI560 buck (5V servos) 33x18', 'MINI560 buck (5V Pi 5) 33x18', 'Mini360 buck (ESP32) 17x11']
+ชน: ['XL4015 #1 (6V motor rail) parts envelope (caps, coil, display) top z+18 [assumed] x Window cap fasteners (dummy)/M3x10 countersunk bolt [ISO 10642] window cap @(95,20): 18.4 mm3', 'XL4015 #1 (6V motor rail) parts envelope (caps, coil, display) top z+18 [assumed] x Window cap fasteners (dummy)/M3 hex nut [ISO 4032, round approx] under camera shelf @(95,20): 10.7 mm3', 'XL4015 #2 (5V servo rail) PCB 61x37 [spec tinytronics] x Cover_Front v2/Cover_Front: 80.4 mm3', 'XL4015 #2 (5V servo rail) parts envelope (caps, coil, display) top z+18 [assumed] x Cover_Front v2/Cover_Front: 824.4 mm3', 'XL4015 #2 (5V servo rail) OUT screw terminal 10x8 h10 overhang 2.5 [assumed] x PCA9685 Adafruit 815 (vendor model, bought part)/Body33: 9.0 mm3']
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\robot\autoDrommate\cad\bridge\jobs\178_deck_v5_xl4015.py", line 256, in <module>
+    raise RuntimeError('ชน: ย้อนกลับ ไม่ save')
+RuntimeError: ชน: ย้อนกลับ ไม่ save
+
+[ย้อน timeline กลับ 733 แล้ว ไม่ save]
