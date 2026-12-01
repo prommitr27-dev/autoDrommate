@@ -173,3 +173,8 @@
 ## 2026-12-01 — ผังชั้นบน v5c + ผังวงจรตรง v100
 - Action: วาด layout/layout_upper_v5c_xl4015.png; schematic_v1 ตัด EN/Q1/R5/R6/PI_KILL, XL4005 → XL4015 #1 (6 V), MINI560 #2 → XL4015 #2 (5 V), ToF หน้า = VL53L0X; ขา ESP32 ใช้ 20 ว่าง GPIO12/13/27; 05 ชี้ผังล่าสุด
 - ยังไม่ได้: วาดผังใน Fusion Electronics ใหม่ (ไฟล์ .scr อัปเดตแล้ว รันได้เมื่อจำเป็น), เส้นทางสาย 3D ยังเป็นตำแหน่ง v4
+
+## 2026-12-01 — CG v9 (Fusion v100)
+- Action: job 202 dump 364 body (อ่านอย่างเดียว); tools/cg_v9.py: 2,593 g (ทึบ 2,954), CG หลังแกน 24.7 mm, สูง 70.2, หน้าทิ่มที่ 3.46 m/s², ล้อขับ 79 %
+- 04 §1: กรณีหนักสุด 2.95 kg → แรงบิดเร่ง 0.51 kg·cm/ล้อ (2.5 เท่า ✓), วิ่งคงที่ SF 2.0
+- Files: FACTS, 04, 06, 20, NEXT_STEPS C3, notebook 21, proposal, check_stale

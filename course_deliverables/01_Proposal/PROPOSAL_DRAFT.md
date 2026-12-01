@@ -28,7 +28,7 @@ autoDrommate — หุ่นยนต์กวาดพื้นและอ่
 ยกตาราง R-F01–R-F17 และ R-P01–R-P05 จาก `01_REQUIREMENTS.md` (มีวิธีทดสอบครบแล้ว) เป้าหลัก: ภารกิจ ≤ 2:40 นาที, OCR ≥ 95 %, เศษ ≥ 27/30, ถอดแบต ≤ 30 s
 
 ## 7. แนวคิดการออกแบบ
-- 7.1 โครงสร้างและขับเคลื่อน: ≤ 25 x 25 cm, 2 ชั้น, differential drive GA370 6 V 280 rpm x2, ล้อประคอง CY-15A; CG v8 มวล 2.43 kg อยู่หลังแกนล้อ 25.8 mm [คำนวณ] (`06_LAYOUT_V3_ANALYSIS.md`, `17_BATTERY_5200_RAISE.md`)
+- 7.1 โครงสร้างและขับเคลื่อน: ≤ 25 x 25 cm, 2 ชั้น, differential drive GA370 6 V 280 rpm x2, ล้อประคองลูกบอล (หน้าแปลน 50 x 31, รูห่าง 37.5); CG v9 มวล 2.59 kg อยู่หลังแกนล้อ 24.7 mm [คำนวณ] (`06_LAYOUT_V3_ANALYSIS.md`, `17_BATTERY_5200_RAISE.md`)
 - 7.2 กวาดพื้น: แปรงลูกกลิ้ง 160 x 40 mm มอเตอร์ 360–400 rpm (`04_CALC_COMPONENTS.md` A4)
 - 7.3 กล้องและอ่านมิเตอร์: Logitech Brio บน Pan-Tilt (MG996R x2 ผ่าน PCA9685) ใช้ทั้งดูเทปล่วงหน้าและ OCR (`18_SENSORS_AGV_2026-11-25.md`)
 - 7.4 ระบบไฟฟ้า: LiPo 3S 5200 mAh, ฟิวส์ 10 A, E-stop ตัดไฟมอเตอร์, buck แยก Pi/ESP32/มอเตอร์/เซอร์โว; ผังวงจรเต็มใน Fusion Electronics (`engineering_project/wiring/schematic_v1.pdf`, `22_WIRING_GUIDE.md`)

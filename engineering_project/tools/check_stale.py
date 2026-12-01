@@ -10,6 +10,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 
 # (regex, what replaced it)
 RETIRED = [
+    (r"CG หลังแกน 25\.8|2,427 g|2\.43 kg", "CG v9: 2,593 g, 24.7 mm behind axle (FACTS, 06)"),
     (r"heat-set M4|เม็ดฝังร้อน M4|M4x8 x2", "caster: M3x6 + heat-set M3, holes 37.5 apart (job 196, FACTS)"),
     (r"แม่เหล็ก Ø6|Ø6 ?x ?3", "battery door uses 2 M3 thumb screws (job 168), no magnets (FACTS)"),
     (r"แม่เหล็ก Ø8|magnet Ø8|Ø8 ?x ?3", "cover is bolted with M3 (job 156), no Ø8 magnets (FACTS)"),
