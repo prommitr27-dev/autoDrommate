@@ -1,0 +1,149 @@
+ok=True time=22.7s at=2026-12-01 23:56:19
+ตรวจชน 374 bodies
+ชนทั้งหมด 127 คู่
+  5500.0 mm3 | ESP32 expansion board HW-777 (dummy, ports rear) / ESP32 DevKit 30P + female headers envelope h13.5, module +2 past front edge [assumed, overhang Joo]  x  ESP32 expansion board HW-777 (dummy, ports rear) / ESP32 board port-edge parts incl DC jack +1.5 [assumed, overhang Joo]
+  1604.1 mm3 | Caster ball 50x31 p37.5 (measured Joo) / caster cup D27.5 [measured Joo, depth assumed]  x  Caster ball 50x31 p37.5 (measured Joo) / caster ball D15.88 [assumed] bottom = ground
+  447.1 mm3 | À¶É«ÂÖì± / Body1  x  ÂÖÌ¥ / Body1
+  447.1 mm3 | À¶É«ÂÖì± / Body1  x  ÂÖÌ¥ / Body1
+  200.0 mm3 | Upper deck boards v5e (dummy: XL4015, MINI560 x2, Mini360, power board, MOSFET) / XL4015 (6V motor rail) parts envelope top z+16 [measured Joo]  x  Upper deck boards v5e (dummy: XL4015, MINI560 x2, Mini360, power board, MOSFET) / XL4015 (6V motor rail) IN screw terminal 10x8 h10 overhang 1 [assumed]
+  200.0 mm3 | Upper deck boards v5e (dummy: XL4015, MINI560 x2, Mini360, power board, MOSFET) / XL4015 (6V motor rail) parts envelope top z+16 [measured Joo]  x  Upper deck boards v5e (dummy: XL4015, MINI560 x2, Mini360, power board, MOSFET) / XL4015 (6V motor rail) OUT screw terminal 10x8 h10 overhang 1 [assumed]
+  54.2 mm3 | Old PanTilt SERVO FRAME / Old PanTilt SERVO FRAME  x  mg996R_v2 / Body1
+  38.5 mm3 | 3MMÁªÖáÆ÷ / Body1  x  Motor_25GA370-20.4x / Body1
+  38.3 mm3 | 3MMÁªÖáÆ÷ / Body1  x  Motor_25GA370-20.4x / Body1
+  28.3 mm3 | Tray screws + inserts (dummy) / thumb screw M3x8 @x41  x  Tray screws + inserts (dummy) / heat-set M3 @x41
+  28.3 mm3 | Tray screws + inserts (dummy) / thumb screw M3x8 @x209  x  Tray screws + inserts (dummy) / heat-set M3 @x209
+  17.0 mm3 | Style parts fasteners (dummy) / M3x10 bolt from under roof [ISO 4762] handle x86  x  Style parts fasteners (dummy) / M3 hex nut [ISO 4032, round approx] in handle foot x86
+  17.0 mm3 | Battery door fasteners (dummy) / M3x10 thumb screw shank D3 battery door x45  x  Battery door fasteners (dummy) / M3 hex nut [ISO 4032, round approx] captive in shoulder x45
+  17.0 mm3 | Window cap fasteners (dummy) / M3x8 countersunk bolt [ISO 10642] window cap @(95,20)  x  Window cap fasteners (dummy) / M3 hex nut [ISO 4032, round approx] under camera shelf @(95,20)
+  17.0 mm3 | Window cap fasteners (dummy) / M3x8 countersunk bolt [ISO 10642] window cap @(155,20)  x  Window cap fasteners (dummy) / M3 hex nut [ISO 4032, round approx] under camera shelf @(155,20)
+  17.0 mm3 | Style parts fasteners (dummy) / M3x10 bolt from under roof [ISO 4762] handle x164  x  Style parts fasteners (dummy) / M3 hex nut [ISO 4032, round approx] in handle foot x164
+  17.0 mm3 | Battery door fasteners (dummy) / M3x10 thumb screw shank D3 battery door x212  x  Battery door fasteners (dummy) / M3 hex nut [ISO 4032, round approx] captive in shoulder x212
+  17.0 mm3 | Skirt parts (dummy) / M3x10 countersunk bolt shank D3 [ISO 10642] front L z45.5  x  Skirt parts (dummy) / M3 hex nut AF5.5x2.4 [ISO 4032, round approx] front L z45.5
+  17.0 mm3 | Skirt parts (dummy) / M3x10 countersunk bolt shank D3 [ISO 10642] front L z25.5  x  Skirt parts (dummy) / M3 hex nut AF5.5x2.4 [ISO 4032, round approx] front L z25.5
+  17.0 mm3 | Fender M3 fasteners (dummy) / M3x14 bolt shank D3 fender L y122  x  Fender M3 fasteners (dummy) / M3 hex nut [ISO 4032, round approx] inside cover fender L y122
+  17.0 mm3 | Fender M3 fasteners (dummy) / M3x14 bolt shank D3 fender L y100  x  Fender M3 fasteners (dummy) / M3 hex nut [ISO 4032, round approx] inside cover fender L y100
+  17.0 mm3 | Cover M3 fasteners (dummy) / M3x10 countersunk bolt [ISO 10642] under deck @(70,114)  x  Cover M3 fasteners (dummy) / M3 hex nut [ISO 4032, round approx] post foot @(70,114)
+  17.0 mm3 | Cover M3 fasteners (dummy) / M3x10 countersunk bolt [ISO 10642] cover wall L36  x  Cover M3 fasteners (dummy) / M3 hex nut [ISO 4032, round approx] in deck block L36
+  17.0 mm3 | Skirt parts (dummy) / M3x10 countersunk bolt shank D3 [ISO 10642] side LEFT y178  x  Skirt parts (dummy) / M3 hex nut AF5.5x2.4 [ISO 4032, round approx] side LEFT y178
+  17.0 mm3 | Skirt parts (dummy) / M3x10 countersunk bolt shank D3 [ISO 10642] side LEFT y158  x  Skirt parts (dummy) / M3 hex nut AF5.5x2.4 [ISO 4032, round approx] side LEFT y158
+  17.0 mm3 | Style parts fasteners (dummy) / M3x10 countersunk bolt [ISO 10642] bumper x85  x  Style parts fasteners (dummy) / M3 hex nut [ISO 4032, round approx] behind grille x85
+  17.0 mm3 | Skirt parts (dummy) / M3x10 countersunk bolt shank D3 [ISO 10642] front R z45.5  x  Skirt parts (dummy) / M3 hex nut AF5.5x2.4 [ISO 4032, round approx] front R z45.5
+  17.0 mm3 | Skirt parts (dummy) / M3x10 countersunk bolt shank D3 [ISO 10642] front R z25.5  x  Skirt parts (dummy) / M3 hex nut AF5.5x2.4 [ISO 4032, round approx] front R z25.5
+  17.0 mm3 | Cover M3 fasteners (dummy) / M3x10 countersunk bolt [ISO 10642] under deck @(175,114)  x  Cover M3 fasteners (dummy) / M3 hex nut [ISO 4032, round approx] post foot @(175,114)
+  17.0 mm3 | Style parts fasteners (dummy) / M3x10 countersunk bolt [ISO 10642] bumper x165  x  Style parts fasteners (dummy) / M3 hex nut [ISO 4032, round approx] behind grille x165
+  17.0 mm3 | Fender M3 fasteners (dummy) / M3x14 bolt shank D3 fender R y122  x  Fender M3 fasteners (dummy) / M3 hex nut [ISO 4032, round approx] inside cover fender R y122
+  17.0 mm3 | Fender M3 fasteners (dummy) / M3x14 bolt shank D3 fender R y100  x  Fender M3 fasteners (dummy) / M3 hex nut [ISO 4032, round approx] inside cover fender R y100
+  17.0 mm3 | Cover M3 fasteners (dummy) / M3x10 countersunk bolt [ISO 10642] cover wall R36  x  Cover M3 fasteners (dummy) / M3 hex nut [ISO 4032, round approx] in deck block R36
+  17.0 mm3 | Cover M3 fasteners (dummy) / M3x10 countersunk bolt [ISO 10642] cover wall R185  x  Cover M3 fasteners (dummy) / M3 hex nut [ISO 4032, round approx] in deck block R185
+  17.0 mm3 | Skirt parts (dummy) / M3x10 countersunk bolt shank D3 [ISO 10642] side RIGHT y178  x  Skirt parts (dummy) / M3 hex nut AF5.5x2.4 [ISO 4032, round approx] side RIGHT y178
+  17.0 mm3 | Skirt parts (dummy) / M3x10 countersunk bolt shank D3 [ISO 10642] side RIGHT y158  x  Skirt parts (dummy) / M3 hex nut AF5.5x2.4 [ISO 4032, round approx] side RIGHT y158
+  17.0 mm3 | Style parts fasteners (dummy) / M3 bolt shank D3 shroud @(125,45) [need M3x12]  x  Style parts fasteners (dummy) / M3 hex nut [ISO 4032, round approx] under pan-tilt base top @(125,45)
+  17.0 mm3 | Style parts fasteners (dummy) / M3 bolt shank D3 shroud @(125,113) [need M3x12]  x  Style parts fasteners (dummy) / M3 hex nut [ISO 4032, round approx] under pan-tilt base top @(125,113)
+  17.0 mm3 | Cover M3 fasteners (dummy) / M3x10 countersunk bolt [ISO 10642] cover wall B88  x  Cover M3 fasteners (dummy) / M3 hex nut [ISO 4032, round approx] in deck block B88
+  17.0 mm3 | Cover M3 fasteners (dummy) / M3x10 countersunk bolt [ISO 10642] cover wall B190  x  Cover M3 fasteners (dummy) / M3 hex nut [ISO 4032, round approx] in deck block B190
+  16.2 mm3 | Floor_A (200x190) v1 / Floor_A  x  Tray screws + inserts (dummy) / heat-set M3 @x209
+  16.2 mm3 | Floor_A (200x190) v1 / Floor_A  x  Tray screws + inserts (dummy) / heat-set M3 @x41
+  11.3 mm3 | Skirt parts (dummy) / M3x10 countersunk bolt shank D3 [ISO 10642] side LEFT y178  x  Skirt parts (dummy) / ToF VL53L1X board 25x10.7 [shop drawing] side LEFT low chip y168 z17.5 (finds water meter)
+  11.3 mm3 | Skirt parts (dummy) / M3x10 countersunk bolt shank D3 [ISO 10642] side LEFT y158  x  Skirt parts (dummy) / ToF VL53L1X board 25x10.7 [shop drawing] side LEFT low chip y168 z17.5 (finds water meter)
+  11.3 mm3 | Skirt parts (dummy) / M3x10 countersunk bolt shank D3 [ISO 10642] side RIGHT y178  x  Skirt parts (dummy) / ToF VL53L1X board 25x10.7 [shop drawing] side RIGHT low chip y168 z17.5 (finds water meter)
+  11.3 mm3 | Skirt parts (dummy) / M3x10 countersunk bolt shank D3 [ISO 10642] side RIGHT y158  x  Skirt parts (dummy) / ToF VL53L1X board 25x10.7 [shop drawing] side RIGHT low chip y168 z17.5 (finds water meter)
+  11.3 mm3 | Skirt parts (dummy) / M3x10 countersunk bolt shank D3 [ISO 10642] front R z45.5  x  Skirt parts (dummy) / ToF VL53L0X CJVL53L0XV2 board 25x10.7 [shop drawing] front R chip x211 z35.5
+  11.3 mm3 | Skirt parts (dummy) / M3x10 countersunk bolt shank D3 [ISO 10642] front L z45.5  x  Skirt parts (dummy) / ToF VL53L0X CJVL53L0XV2 board 25x10.7 [shop drawing] front L chip x39 z35.5
+  11.3 mm3 | Skirt parts (dummy) / M3x10 countersunk bolt shank D3 [ISO 10642] front R z25.5  x  Skirt parts (dummy) / ToF VL53L0X CJVL53L0XV2 board 25x10.7 [shop drawing] front R chip x211 z35.5
+  11.3 mm3 | Skirt parts (dummy) / M3x10 countersunk bolt shank D3 [ISO 10642] front L z25.5  x  Skirt parts (dummy) / ToF VL53L0X CJVL53L0XV2 board 25x10.7 [shop drawing] front L chip x39 z35.5
+  9.9 mm3 | Upper deck boards v5e (dummy: XL4015, MINI560 x2, Mini360, power board, MOSFET) / M3x12 countersunk bolt [ISO 10642] power board @(159,200)  x  Upper deck boards v5e (dummy: XL4015, MINI560 x2, Mini360, power board, MOSFET) / M3 hex nut [ISO 4032, round approx] power board @(159,200)
+  9.9 mm3 | Upper deck boards v5e (dummy: XL4015, MINI560 x2, Mini360, power board, MOSFET) / M3x12 countersunk bolt [ISO 10642] power board @(201,178)  x  Upper deck boards v5e (dummy: XL4015, MINI560 x2, Mini360, power board, MOSFET) / M3 hex nut [ISO 4032, round approx] power board @(201,178)
+  5.5 mm3 | mg996R_v2 / Body2  x  mg996_arm_4pad / Body1
+  5.2 mm3 | mg996R_v2 / Body8  x  mg996R_v2 / Body9
+  5.2 mm3 | mg996R_v2 / Body8  x  mg996R_v2 / Body11
+  5.2 mm3 | mg996R_v2 / Body8  x  mg996R_v2 / Body10
+  5.2 mm3 | mg996R_v2 / Body8  x  mg996R_v2 / Body9
+  5.2 mm3 | mg996R_v2 / Body8  x  mg996R_v2 / Body11
+  5.2 mm3 | mg996R_v2 / Body8  x  mg996R_v2 / Body10
+  5.0 mm3 | mg996R_v2 / Body1  x  mg996R_v2 / Body8
+  5.0 mm3 | mg996R_v2 / Body1  x  mg996R_v2 / Body8
+  3.8 mm3 | mg996R_v2 / Body1  x  mg996R_v2 / Body4
+  3.8 mm3 | mg996R_v2 / Body1  x  mg996R_v2 / Body4
+  3.8 mm3 | mg996R_v2 / Body1  x  mg996R_v2 / Body5
+  3.8 mm3 | mg996R_v2 / Body1  x  mg996R_v2 / Body5
+  3.8 mm3 | mg996R_v2 / Body1  x  mg996R_v2 / Body7
+  3.8 mm3 | mg996R_v2 / Body1  x  mg996R_v2 / Body7
+  3.8 mm3 | mg996R_v2 / Body1  x  mg996R_v2 / Body6
+  3.8 mm3 | mg996R_v2 / Body1  x  mg996R_v2 / Body6
+  3.7 mm3 | mg996R_v2 / Body2  x  mg996_arm_4pad / Body1
+  3.5 mm3 | Cover_Rear v2 / Cover_Rear  x  KCD4_ROCKET_SWITCH / Body1
+  1.6 mm3 | Multi Purpose Bracket / Body1  x  mg996_arm_4pad / Body1
+  1.2 mm3 | Skirt_RR v1 / Skirt_RR  x  Battery_Door v2 / Battery_Door
+  1.2 mm3 | Skirt_RL v1 / Skirt_RL  x  Battery_Door v2 / Battery_Door
+  1.1 mm3 | Deck_Front (200x120) v1 / Deck_Front  x  Upper deck boards v5e (dummy: XL4015, MINI560 x2, Mini360, power board, MOSFET) / MINI560 buck (5V Pi 5) 33x18 [datasheet drawing]
+  1.0 mm3 | PCA9685 Adafruit 815 (vendor model, bought part) / Body92  x  PCA9685 Adafruit 815 (vendor model, bought part) / Body95
+  1.0 mm3 | PCA9685 Adafruit 815 (vendor model, bought part) / Body88  x  PCA9685 Adafruit 815 (vendor model, bought part) / Body95
+  1.0 mm3 | PCA9685 Adafruit 815 (vendor model, bought part) / Body79  x  PCA9685 Adafruit 815 (vendor model, bought part) / Body82
+  1.0 mm3 | PCA9685 Adafruit 815 (vendor model, bought part) / Body75  x  PCA9685 Adafruit 815 (vendor model, bought part) / Body82
+  1.0 mm3 | PCA9685 Adafruit 815 (vendor model, bought part) / Body71  x  PCA9685 Adafruit 815 (vendor model, bought part) / Body82
+  1.0 mm3 | PCA9685 Adafruit 815 (vendor model, bought part) / Body51  x  PCA9685 Adafruit 815 (vendor model, bought part) / Body54
+  1.0 mm3 | PCA9685 Adafruit 815 (vendor model, bought part) / Body43  x  PCA9685 Adafruit 815 (vendor model, bought part) / Body54
+  1.0 mm3 | PCA9685 Adafruit 815 (vendor model, bought part) / Body94  x  PCA9685 Adafruit 815 (vendor model, bought part) / Body95
+  1.0 mm3 | PCA9685 Adafruit 815 (vendor model, bought part) / Body93  x  PCA9685 Adafruit 815 (vendor model, bought part) / Body95
+  1.0 mm3 | PCA9685 Adafruit 815 (vendor model, bought part) / Body91  x  PCA9685 Adafruit 815 (vendor model, bought part) / Body95
+  1.0 mm3 | PCA9685 Adafruit 815 (vendor model, bought part) / Body90  x  PCA9685 Adafruit 815 (vendor model, bought part) / Body95
+  1.0 mm3 | PCA9685 Adafruit 815 (vendor model, bought part) / Body89  x  PCA9685 Adafruit 815 (vendor model, bought part) / Body95
+  1.0 mm3 | PCA9685 Adafruit 815 (vendor model, bought part) / Body86  x  PCA9685 Adafruit 815 (vendor model, bought part) / Body95
+  1.0 mm3 | PCA9685 Adafruit 815 (vendor model, bought part) / Body85  x  PCA9685 Adafruit 815 (vendor model, bought part) / Body95
+  1.0 mm3 | PCA9685 Adafruit 815 (vendor model, bought part) / Body84  x  PCA9685 Adafruit 815 (vendor model, bought part) / Body95
+  1.0 mm3 | PCA9685 Adafruit 815 (vendor model, bought part) / Body80  x  PCA9685 Adafruit 815 (vendor model, bought part) / Body82
+  1.0 mm3 | PCA9685 Adafruit 815 (vendor model, bought part) / Body78  x  PCA9685 Adafruit 815 (vendor model, bought part) / Body82
+  1.0 mm3 | PCA9685 Adafruit 815 (vendor model, bought part) / Body76  x  PCA9685 Adafruit 815 (vendor model, bought part) / Body82
+  1.0 mm3 | PCA9685 Adafruit 815 (vendor model, bought part) / Body72  x  PCA9685 Adafruit 815 (vendor model, bought part) / Body82
+  1.0 mm3 | PCA9685 Adafruit 815 (vendor model, bought part) / Body70  x  PCA9685 Adafruit 815 (vendor model, bought part) / Body82
+  1.0 mm3 | PCA9685 Adafruit 815 (vendor model, bought part) / Body68  x  PCA9685 Adafruit 815 (vendor model, bought part) / Body69
+  1.0 mm3 | PCA9685 Adafruit 815 (vendor model, bought part) / Body66  x  PCA9685 Adafruit 815 (vendor model, bought part) / Body69
+  1.0 mm3 | PCA9685 Adafruit 815 (vendor model, bought part) / Body65  x  PCA9685 Adafruit 815 (vendor model, bought part) / Body69
+  1.0 mm3 | PCA9685 Adafruit 815 (vendor model, bought part) / Body64  x  PCA9685 Adafruit 815 (vendor model, bought part) / Body69
+  1.0 mm3 | PCA9685 Adafruit 815 (vendor model, bought part) / Body62  x  PCA9685 Adafruit 815 (vendor model, bought part) / Body69
+  1.0 mm3 | PCA9685 Adafruit 815 (vendor model, bought part) / Body60  x  PCA9685 Adafruit 815 (vendor model, bought part) / Body69
+  1.0 mm3 | PCA9685 Adafruit 815 (vendor model, bought part) / Body58  x  PCA9685 Adafruit 815 (vendor model, bought part) / Body69
+  1.0 mm3 | PCA9685 Adafruit 815 (vendor model, bought part) / Body57  x  PCA9685 Adafruit 815 (vendor model, bought part) / Body69
+  1.0 mm3 | PCA9685 Adafruit 815 (vendor model, bought part) / Body53  x  PCA9685 Adafruit 815 (vendor model, bought part) / Body54
+  1.0 mm3 | PCA9685 Adafruit 815 (vendor model, bought part) / Body49  x  PCA9685 Adafruit 815 (vendor model, bought part) / Body54
+  1.0 mm3 | PCA9685 Adafruit 815 (vendor model, bought part) / Body45  x  PCA9685 Adafruit 815 (vendor model, bought part) / Body54
+  1.0 mm3 | PCA9685 Adafruit 815 (vendor model, bought part) / Body44  x  PCA9685 Adafruit 815 (vendor model, bought part) / Body54
+  1.0 mm3 | PCA9685 Adafruit 815 (vendor model, bought part) / Body83  x  PCA9685 Adafruit 815 (vendor model, bought part) / Body95
+  1.0 mm3 | PCA9685 Adafruit 815 (vendor model, bought part) / Body81  x  PCA9685 Adafruit 815 (vendor model, bought part) / Body82
+  1.0 mm3 | PCA9685 Adafruit 815 (vendor model, bought part) / Body77  x  PCA9685 Adafruit 815 (vendor model, bought part) / Body82
+  1.0 mm3 | PCA9685 Adafruit 815 (vendor model, bought part) / Body73  x  PCA9685 Adafruit 815 (vendor model, bought part) / Body82
+  1.0 mm3 | PCA9685 Adafruit 815 (vendor model, bought part) / Body50  x  PCA9685 Adafruit 815 (vendor model, bought part) / Body54
+  1.0 mm3 | PCA9685 Adafruit 815 (vendor model, bought part) / Body47  x  PCA9685 Adafruit 815 (vendor model, bought part) / Body54
+  1.0 mm3 | PCA9685 Adafruit 815 (vendor model, bought part) / Body42  x  PCA9685 Adafruit 815 (vendor model, bought part) / Body54
+  1.0 mm3 | PCA9685 Adafruit 815 (vendor model, bought part) / Body52  x  PCA9685 Adafruit 815 (vendor model, bought part) / Body54
+  1.0 mm3 | PCA9685 Adafruit 815 (vendor model, bought part) / Body48  x  PCA9685 Adafruit 815 (vendor model, bought part) / Body54
+  1.0 mm3 | PCA9685 Adafruit 815 (vendor model, bought part) / Body74  x  PCA9685 Adafruit 815 (vendor model, bought part) / Body82
+  1.0 mm3 | PCA9685 Adafruit 815 (vendor model, bought part) / Body67  x  PCA9685 Adafruit 815 (vendor model, bought part) / Body69
+  1.0 mm3 | PCA9685 Adafruit 815 (vendor model, bought part) / Body63  x  PCA9685 Adafruit 815 (vendor model, bought part) / Body69
+  1.0 mm3 | PCA9685 Adafruit 815 (vendor model, bought part) / Body61  x  PCA9685 Adafruit 815 (vendor model, bought part) / Body69
+  1.0 mm3 | PCA9685 Adafruit 815 (vendor model, bought part) / Body59  x  PCA9685 Adafruit 815 (vendor model, bought part) / Body69
+  1.0 mm3 | PCA9685 Adafruit 815 (vendor model, bought part) / Body46  x  PCA9685 Adafruit 815 (vendor model, bought part) / Body54
+  1.0 mm3 | PCA9685 Adafruit 815 (vendor model, bought part) / Body87  x  PCA9685 Adafruit 815 (vendor model, bought part) / Body95
+  0.4 mm3 | Deck_Rear (200x115) v1 / Deck_Rear  x  Upper deck boards v5e (dummy: XL4015, MINI560 x2, Mini360, power board, MOSFET) / Brush MOSFET module 34x17x12 [seller spec, model not bought]
+  0.0 mm3 | PCA9685 Adafruit 815 (vendor model, bought part) / Body1  x  PCA9685 Adafruit 815 (vendor model, bought part) / Body32
+  0.0 mm3 | À¶É«ÂÖì± / Body1  x  3MMÁªÖáÆ÷ / Body1
+  0.0 mm3 | À¶É«ÂÖì± / Body1  x  3MMÁªÖáÆ÷ / Body1
+version 104
+KEEP ESP32 USB-C plug L-shape 17x12x10          ว่าง
+KEEP Pi USB-C plug straight 12x25x8 front       ['Cover_Rear 358 mm3 x 35.2..37.0 y 125.0..148.4 z 58.5..67.0']
+KEEP Pi USB-A pair 35 long (y190-204)           ว่าง
+KEEP Pi LAN side body                           ว่าง
+KEEP XL4015 IN wires 8                          ['Deck_Front 5 mm3 x 37.0..37.3 y 30.0..35.0 z 60.6..64.0']
+KEEP XL4015 OUT wires 8                         ว่าง
+KEEP MINI560 servo IN wires 10                  ว่าง
+KEEP MINI560 servo OUT wires up                 ว่าง
+KEEP MINI560 Pi IN wires 10                     ['Cover_Front 86 mm3 x 32.2..37.0 y 71.6..74.0 z 54.5..62.0']
+KEEP MINI560 Pi OUT wires 10                    ว่าง
+KEEP Mini360 IN wires 8                         ['Deck_Front 47 mm3 x 152.0..158.0 y 91.0..94.0 z 54.5..58.0']
+KEEP Mini360 OUT wires 8                        ว่าง
+KEEP PCA9685 rear 6-pin Dupont h14              ว่าง
+KEEP Power board terminal wires front 9+8       ['M3x12 countersunk bolt [ISO 10642] power boar 10 mm3 x 199.5..202.5 y 176.5..179.5 z 60.6..62.0', 'M3 hex nut [ISO 4032, round approx] power boa 47 mm3 x 198.3..202.5 y 175.3..180.8 z 60.6..63.0']
+KEEP MOSFET wires front 8                       ว่าง
+KEEP MOSFET wires rear 6                        ว่าง
+KEEP ESP32 top Dupont rows L                    ว่าง
+KEEP ESP32 top Dupont rows R                    ว่าง
