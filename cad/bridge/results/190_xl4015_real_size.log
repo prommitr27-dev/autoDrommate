@@ -1,0 +1,9 @@
+ok=True time=24.3s at=2026-12-01 15:24:21
+สกรูฝาปิดช่องกล้องเปลี่ยนเป็น M3x8: 0 ตัว
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\robot\autoDrommate\cad\bridge\jobs\190_xl4015_real_size.py", line 170, in <module>
+    raise RuntimeError('ต้องเจอสกรู M3x10 ฝาปิดช่องกล้อง 2 ตัว แต่เจอ %d' % nb)
+RuntimeError: ต้องเจอสกรู M3x10 ฝาปิดช่องกล้อง 2 ตัว แต่เจอ 0
+
+[ย้อน timeline กลับ 768 แล้ว ไม่ save]
+ไม่ถ่ายภาพ (ไม่ได้แก้แบบ)
