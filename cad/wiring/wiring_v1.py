@@ -10,7 +10,7 @@
 # ---------- ชิ้นจำลองใหม่ที่ต้องเพิ่มในแบบ ----------
 # (ชื่อ, x0,y0,z0, x1,y1,z1)
 NEW_DUMMIES = [
-    ('Power board (perfboard 50x30): BUS+/MOT+/GND terminals, 2 dividers, EN pull-down, Pi-kill NPN', 150, 150, 60.0, 200, 180, 61.6),
+    ('Power board (perfboard 50x30): BUS+/MOT+/GND terminals, 2 dividers, EN pull-down, Pi-kill NPN (EN line drives the kill MOSFET module)', 150, 150, 60.0, 200, 180, 61.6),
     ('Power board screw terminals x9 (5 mm pitch) [assumed]', 152, 151, 61.6, 198, 159, 71.6),
     ('Brush MOSFET module 34x17 [assumed size]', 160, 100, 59.0, 194, 117, 61.0),
     ('Brush MOSFET module parts (MOSFET + terminals) [assumed]', 162, 102, 61.0, 192, 115, 69.0),
@@ -51,24 +51,24 @@ cable('P5', 'BAT', 'BUS+ → ปุ่ม E-stop → MOT+ (ไปกลับ 2 
       [('แดง', 18, 'Power board BUS+ OUT-E', 'E-stop ขา NC 1'),
        ('แดง-ขาว', 18, 'E-stop ขา NC 2', 'Power board ขั้ว MOT+ IN')],
       [(172, 158, 66), (178, 185, 70), (185, 200, 76), (185, 205, 78)], d=3.5,
-      note='E-stop ปกติปิด (NC): กดแล้ว MOT+ ไม่มีไฟ → XL4005 และ MINI560 servo ดับทันที')
+      note='E-stop ปกติปิด (NC): กดแล้ว MOT+ ไม่มีไฟ → XL4015 ทั้ง 2 ตัว (มอเตอร์ + เซอร์โว) ดับทันที')
 
 # ===== 2 ท่อไฟหลักไปโซน buck (หน้าซ้าย) =====
 cable('P6', 'BAT', 'ท่อไฟ power board → โซน buck (4 เส้น)', 'ขั้วสกรู / บัดกรีที่ขา IN ของ buck',
       [('แดง', 18, 'BUS+ OUT', 'MINI560 (Pi) IN+ และ Mini360 IN+ (แยกกิ่ง)'),
-       ('แดง-ขาว', 18, 'MOT+ OUT', 'XL4005 IN+ และ MINI560 (servo) IN+ (แยกกิ่ง)'),
+       ('แดง-ขาว', 18, 'MOT+ OUT → โมดูลตัดไฟ MOSFET (ฝั่งบวก) → MOT_SW+', 'XL4015 #1 IN+ และ XL4015 #2 IN+ (แยกกิ่ง)'),
        ('ดำ', 18, 'GND', 'IN− ของ buck ทั้ง 4 ตัว (แยกกิ่ง)'),
-       ('ม่วง', 26, 'EN (ESP32 GPIO12 ผ่าน power board)', 'ขา EN ของ XL4005 และ MINI560 (servo)')],
+       ('ม่วง', 26, 'EN (ESP32 GPIO12 ผ่าน power board)', 'ขา SIG ของโมดูลตัดไฟ MOSFET (XL4015 ไม่มีขา EN)')],
       [(160, 158, 66), (150, 130, 64), (95, 128, 64), (95, 25, 64)], d=4.0,
-      note='กิ่งแยกที่ y 97 (Mini360), y 76 (MINI560 servo), y 51 (MINI560 Pi), y 25 (XL4005)')
+      note='เส้นทาง 3D ยังเป็นผังชั้นบน v4 — ต้องเดินใหม่ตามผัง v5 (XL4015 #1 y 13–50, #2 y 56–93, MINI560 Pi ย้ายไปชั้นหลัง) หลังงาน 178 ผ่าน')
 cable('P6a', 'BAT', 'กิ่ง → MINI560 (Pi) IN', 'บัดกรี', [('แดง+ดำ', 18, 'ท่อ P6', 'MINI560 (Pi) IN+/IN−')], [(95, 51, 64), (76, 51, 61)], d=2.5)
-cable('P6b', 'BAT', 'กิ่ง → MINI560 (servo) IN + EN', 'บัดกรี', [('แดง-ขาว+ดำ+ม่วง', 18, 'ท่อ P6', 'MINI560 (servo) IN+/IN−/EN')], [(95, 76, 64), (76, 76, 61)], d=2.5)
+cable('P6b', 'BAT', 'กิ่ง → XL4015 #2 (5 V เซอร์โว) IN', 'ขั้วสกรูบนบอร์ด', [('แดง-ขาว+ดำ', 18, 'ท่อ P6 (MOT_SW+)', 'XL4015 #2 IN+/IN−')], [(95, 76, 64), (76, 76, 61)], d=2.5)
 cable('P6c', 'BAT', 'กิ่ง → Mini360 IN', 'บัดกรี', [('แดง+ดำ', 22, 'ท่อ P6', 'Mini360 IN+/IN−')], [(95, 97, 64), (60, 97, 60)], d=2.0)
-cable('P6d', 'BAT', 'กิ่ง → XL4005 IN + EN', 'ขั้วสกรูบนบอร์ด', [('แดง-ขาว+ดำ+ม่วง', 18, 'ท่อ P6', 'XL4005 IN+/IN−/EN')], [(95, 25, 64), (86, 25, 66)], d=2.5)
+cable('P6d', 'BAT', 'กิ่ง → XL4015 #1 (6 V มอเตอร์) IN', 'ขั้วสกรูบนบอร์ด', [('แดง-ขาว+ดำ', 18, 'ท่อ P6 (MOT_SW+)', 'XL4015 #1 IN+/IN−')], [(95, 25, 64), (86, 25, 66)], d=2.5)
 
 # ===== 3 ราง 6 V มอเตอร์ =====
-cable('M1', 'MOT', 'XL4005 OUT 6 V → MDD3A VIN (ผ่าน W1)', 'ขั้วสกรู MDD3A',
-      [('เหลือง', 20, 'XL4005 OUT+', 'MDD3A VB+'), ('ดำ', 20, 'XL4005 OUT−', 'MDD3A VB−')],
+cable('M1', 'MOT', 'XL4015 #1 OUT 6 V → MDD3A VIN (ผ่าน W1)', 'ขั้วสกรู MDD3A',
+      [('เหลือง', 20, 'XL4015 #1 OUT+', 'MDD3A VB+'), ('ดำ', 20, 'XL4015 #1 OUT−', 'MDD3A VB−')],
       [(42, 30, 64), (34, 34, 64), (34, 100, 64), (115, 104, 64), (115, 104, 42), (110, 136, 26)], d=3.5)
 cable('M2', 'MOT', '6 V → โมดูล MOSFET แปรง (กิ่งจาก W1)', 'ขั้วสกรูโมดูล',
       [('เหลือง', 22, 'กิ่งจาก M1 ที่ W1', 'MOSFET VIN+'), ('ดำ', 22, 'กิ่งจาก M1', 'MOSFET VIN−')],
@@ -89,8 +89,8 @@ cable('V1', '5V', 'MINI560 (Pi) OUT → Pi 5 USB-C', 'สาย USB-C ตัด�
       [('แดง', 20, 'MINI560 OUT+', 'USB-C VBUS'), ('ดำ', 20, 'MINI560 OUT−', 'USB-C GND')],
       [(42, 51, 61), (36, 51, 64), (36, 140, 64), (40, 150, 66)], d=3.0,
       note='ใส่ usb_max_current_enable=1 ใน config.txt ของ Pi ไม่งั้น USB จ่ายแค่ 600 mA (MINI560 คุย USB-PD ไม่ได้) [06]')
-cable('V2', '5V', 'MINI560 (servo) OUT → PCA9685 ขั้วสกรู V+', 'ขั้วสกรูสีเขียวบน PCA9685 (ใส่ C 1000 µF คร่อมขั้วเดียวกัน แถบ − ไป GND)',
-      [('ส้ม', 20, 'MINI560 OUT+', 'PCA9685 ขั้วสกรู V+'), ('ดำ', 20, 'MINI560 OUT−', 'PCA9685 ขั้วสกรู GND')],
+cable('V2', '5V', 'XL4015 #2 OUT 5 V → PCA9685 ขั้วสกรู V+', 'ขั้วสกรูสีเขียวบน PCA9685 (ใส่ C 1000 µF คร่อมขั้วเดียวกัน แถบ − ไป GND)',
+      [('ส้ม', 20, 'XL4015 #2 OUT+', 'PCA9685 ขั้วสกรู V+'), ('ดำ', 20, 'XL4015 #2 OUT−', 'PCA9685 ขั้วสกรู GND')],
       [(75, 76, 61), (105, 70, 62)], d=3.0)
 cable('V3', '5V', 'Mini360 OUT → ESP32 5V/VIN', 'Dupont 2 ขา ที่บอร์ดขยาย ESP32',
       [('ส้ม', 22, 'Mini360 OUT+', 'ESP32 5V (VIN)'), ('ดำ', 22, 'Mini360 OUT−', 'ESP32 GND')],
@@ -114,7 +114,7 @@ cable('S3', 'SIG', 'ESP32 → โมดูล MOSFET แปรง', 'Dupont',
       [('เขียว', 26, 'GPIO4', 'MOSFET SIG/PWM'), ('ดำ', 26, 'GND', 'MOSFET GND')],
       [(185, 80, 64), (185, 100, 64)], d=1.8)
 cable('S4', 'SIG', 'ESP32 ↔ power board (EN, วัดแบต, อ่าน E-stop)', 'Dupont 4 ขา / หัวเข็มบน power board',
-      [('ม่วง', 26, 'GPIO12', 'Power board EN (มี 10 kΩ ดึงลง GND)'),
+      [('ม่วง', 26, 'GPIO12', 'Power board EN (มี 10 kΩ ดึงลง GND) → SIG โมดูลตัดไฟ'),
        ('ฟ้า', 26, 'GPIO36', 'Power board จุดกลางตัวแบ่ง BUS (30k/10k)'),
        ('เทา', 26, 'GPIO39', 'Power board จุดกลางตัวแบ่ง MOT+ (30k/10k)'),
        ('ดำ', 26, 'GND', 'Power board GND')],
@@ -127,7 +127,7 @@ cable('S5', 'SIG', 'ESP32 → ไฟสถานะ LED แดง/เขีย�
 cable('S6', 'SIG', 'Pi GPIO → power board (ตัด EN สำรอง)', 'Dupont 2 ขา',
       [('ม่วง-ขาว', 26, 'Pi GPIO17 (ขา 11)', 'Power board ขา B ของ NPN (ผ่าน 10 kΩ)'), ('ดำ', 26, 'Pi GND (ขา 9)', 'Power board GND')],
       [(105, 200, 64), (130, 185, 66), (152, 172, 66)], d=1.8,
-      note='NPN 2N3904: C ต่อเส้น EN, E ต่อ GND → Pi สั่ง HIGH = ดึง EN ลง = มอเตอร์/เซอร์โวดับ แม้ ESP32 ค้าง [05 §2b]')
+      note='NPN 2N3904: C ต่อเส้น EN, E ต่อ GND → Pi สั่ง HIGH = ดึง EN ลง = โมดูลตัดไฟปิด = มอเตอร์/เซอร์โวดับ แม้ ESP32 ค้าง [05 §2b]')
 
 # ===== 6 เซนเซอร์ =====
 cable('E1', 'SENS', 'Encoder ล้อซ้าย → ESP32 (ผ่าน W1)', 'JST-XH 4 ขา ที่มอเตอร์',

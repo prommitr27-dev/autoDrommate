@@ -20,6 +20,9 @@ RETIRED = [
     (r"\(30, 7\.6\)|\(220, 7\.6\)", "IR now (34.4, 8.0)/(215.6, 8.0), long axis x (FACTS, job 141)"),
     (r"หน้า x 34\.5 และ 215\.75|ToF.*x 34 / x 216", "front ToF now x 39 / 211 (FACTS, job 141)"),
     (r"(แม่เหล็ก|magnet)[^|]*x ?221", "battery-door right magnet now x 212 (FACTS, job 141)"),
+    (r"XL4005", "6 V motor rail is now XL4015 #1 with display (FACTS, doc 25, job 178)"),
+    (r"MINI560 ?x ?2|MINI560 servo|MINI560 \(servo|MINI560 เซอร์โว|MINI560 \(เซอร์โว", "5 V servo rail is now XL4015 #2; one MINI560 left, for the Pi (FACTS, doc 25, job 178)"),
+    (r"MINI560 #2|ขา EN ของ buck|ตัดระบบด้วยขา EN", "software kill is a high-side MOSFET module before both XL4015 (FACTS, 05 §2b, Joo 2026-12-01)"),
     (r"กระจัง[^|]*43\.5–206\.5|grille[^|]*43\.5[–-]206\.5", "grille now x 49–201 (FACTS, job 141)"),
 ]
 
