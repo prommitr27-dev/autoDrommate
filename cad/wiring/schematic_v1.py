@@ -19,9 +19,9 @@ NETS = {
     'BUS+':        ('BAT',  'ไฟ 11.1 V หลังสวิตช์ (ไฟเลี้ยง Pi/ESP32)', 'แดง', 16),
     'MOT+':        ('BAT',  'ไฟ 11.1 V หลัง E-stop (ไฟเลี้ยงมอเตอร์/เซอร์โว)', 'แดง-ขาว', 18),
     'GND':         ('GND',  'กราวด์รวม ทุกบอร์ดต้องถึงกัน', 'ดำ', 16),
-    '6V_MOT':      ('MOT',  '6.0 V จาก XL4015 #1 → MDD3A + แปรง', 'เหลือง', 20),
-    '5V_PI':       ('5V',   '5.0 V จาก MINI560 #1 → Pi 5', 'แดง', 20),
-    '5V_SERVO':    ('5V',   '5.0 V จาก XL4015 #2 → ขั้วสกรู V+ ของ PCA9685 → เซอร์โว (ผ่านแถวขาบนบอร์ด)', 'ส้ม', 20),
+    '6V_MOT':      ('MOT',  '6.0 V จาก XL4015 → MDD3A + แปรง', 'เหลือง', 20),
+    '5V_PI':       ('5V',   '5.0 V จาก MINI560 (Pi) → Pi 5', 'แดง', 20),
+    '5V_SERVO':    ('5V',   '5.0 V จาก MINI560 (เซอร์โว) → ขั้วสกรู V+ ของ PCA9685 → เซอร์โว (ผ่านแถวขาบนบอร์ด)', 'ส้ม', 20),
     '5V_ESP':      ('5V',   '5.0 V จาก Mini360 → ESP32 + พัดลม', 'ส้ม', 22),
     '3V3':         ('5V',   '3.3 V จากขา 3V3 ของ ESP32 → เซนเซอร์ทุกตัว', 'แดง', 26),
     'VBAT_SENSE':  ('SIG',  'แรงดันแบต /4 → ADC', 'ฟ้า', 26),
@@ -80,10 +80,10 @@ part('R2', 'R2 10k', 'ตัวต้านทาน 10 kΩ', 'power board', [('
 part('R3', 'R3 30k', 'ตัวต้านทาน 30 kΩ', 'power board', [('1', 'MOT+')], [('2', 'ESTOP_SENSE')], 1, PB)
 part('R4', 'R4 10k', 'ตัวต้านทาน 10 kΩ', 'power board', [('1', 'ESTOP_SENSE')], [('2', 'GND')], 1, PB)
 # คอลัมน์ 2: buck
-part('U1', 'MINI560 #1 5V (Pi)', 'บัค MINI560 ตัวที่ 1 (5.0 V คงที่)', 'โซน buck หน้าซ้าย', [('IN+', 'BUS+'), ('IN-', 'GND')], [('OUT+', '5V_PI'), ('OUT-', 'GND')], 2)
+part('U1', 'MINI560 5V (Pi)', 'บัค MINI560 Pi (5.0 V คงที่)', 'โซน buck หน้าซ้าย', [('IN+', 'BUS+'), ('IN-', 'GND')], [('OUT+', '5V_PI'), ('OUT-', 'GND')], 2)
 part('U4', 'Mini360 set 5.0V (ESP32)', 'บัค Mini360 (ตั้ง 5.0 V)', 'โซน buck หน้าซ้าย', [('IN+', 'BUS+'), ('IN-', 'GND')], [('OUT+', '5V_ESP'), ('OUT-', 'GND')], 2)
-part('U3', 'XL4015 #1 set 6.0V (motors)', 'บัค XL4015 #1 มีจอ (ตั้ง 6.0 V)', 'ชั้นบนหน้าซ้าย', [('IN+', 'MOT+'), ('IN-', 'GND')], [('OUT+', '6V_MOT'), ('OUT-', 'GND')], 2)
-part('U2', 'XL4015 #2 set 5.0V (servo)', 'บัค XL4015 #2 มีจอ (ตั้ง 5.0 V)', 'ชั้นบนหลัง', [('IN+', 'MOT+'), ('IN-', 'GND')], [('OUT+', '5V_SERVO'), ('OUT-', 'GND')], 2)
+part('U3', 'XL4015 set 6.0V (motors)', 'บัค XL4015 มีจอ (ตั้ง 6.0 V)', 'ชั้นบนหน้าซ้าย', [('IN+', 'MOT+'), ('IN-', 'GND')], [('OUT+', '6V_MOT'), ('OUT-', 'GND')], 2)
+part('U2', 'MINI560 5V (servo)', 'บัค MINI560 เซอร์โว (5.0 V คงที่)', 'ชั้นบนหลัง', [('IN+', 'MOT+'), ('IN-', 'GND')], [('OUT+', '5V_SERVO'), ('OUT-', 'GND')], 2)
 part('C1', 'C1 1000uF 16V', 'ตัวเก็บประจุ 1000 µF (คร่อมขั้ว V+/GND ของ PCA9685)', 'ขั้วสกรู PCA9685', [('+', '5V_SERVO')], [('-', 'GND')], 2)
 part('C2', 'C2 470uF 16V', 'ตัวเก็บประจุ 470 µF (ที่ขา 5V ของ ESP32)', 'บอร์ดขยาย ESP32', [('+', '5V_ESP')], [('-', 'GND')], 2)
 part('FAN', 'FAN 40mm 5V', 'พัดลม 40 mm (หมุนตลอด)', 'ฝาท้าย', [('+', '5V_ESP'), ('-', 'GND')], [], 2)
@@ -135,7 +135,7 @@ part('LED1', 'STATUS LED red/green (common K)', 'ไฟสถานะ 2 สี 
 
 NOTES = [
     'Follow each wire down to its named bus at the bottom. Dot = joined, plain crossing = not joined. All GND labels are one net. Disconnect battery before wiring.',
-    'Set XL4015 #1 = 6.0V, XL4015 #2 = 5.0V and Mini360 = 5.0V with a meter BEFORE connecting loads.',
+    'Set XL4015 = 6.0V and Mini360 = 5.0V with a meter BEFORE connecting loads; check both MINI560 = 5.0V (fixed).',
     'ESP32 GPIO pins are 3.3V only. All GND must be common (power board).',
     'USB ESP32-Pi: data only (cut the 5V wire). Pi config.txt: usb_max_current_enable=1',
     'E-stop (NC) cuts MOT+ : wheels, brush, servos stop; Pi + ESP32 stay on. No software power cut (stop = PWM 0).',
@@ -318,7 +318,7 @@ def write_svg(path, width):
     W, H = width * S + 40, (ymax - ymin) * S + 40
     X = lambda x: 20 + x * S
     Y = lambda y: 20 + (ymax - y) * S
-    o = ['<svg xmlns="http://www.w3.org/2000/svg" width="%d" height="%d" viewBox="0 0 %d %d" font-family="Loma, Noto Sans Thai, sans-serif">' % (W, H, W, H),
+    o = ['<svg xmlns="http://www.w3.org/2000/svg" width="%d" height="%d" viewBox="0 0 %d %d" font-family="Loma, Noto Sans Thai, Leelawadee UI, sans-serif">' % (W, H, W, H),
          '<rect width="100%" height="100%" fill="#ffffff"/>']
     frames = collections.defaultdict(list)
     for p in P:
@@ -379,7 +379,7 @@ def write_pdf(svg_path, pdf_path, ends, W, H):
     svg = open(svg_path, encoding='utf-8').read()
     doc = '''<!doctype html><html><head><meta charset="utf-8"><style>
 @page { size: A3 landscape; margin: 8mm; }
-body { font-family: Loma, "Noto Sans Thai", sans-serif; color:#111; }
+body { font-family: Loma, "Noto Sans Thai", "Leelawadee UI", sans-serif; color:#111; }
 .sheet { page-break-after: always; } .sheet svg { width: 100%%; height: auto; }
 h1 { font-size: 20px; margin: 0 0 4px 0; } p { margin: 2px 0 6px 0; font-size: 13px; }
 table { border-collapse: collapse; width: 100%%; font-size: 12.5px; } td, th { border: 1px solid #aaa; padding: 3px 6px; vertical-align: top; }
@@ -387,7 +387,7 @@ tr.grp td { color: #fff; font-weight: bold; font-size: 14px; } td.net { font-wei
 .pin { color:#0a4; font-weight:bold; } .where { color:#777; font-size: 11px; } tr { page-break-inside: auto; } td:nth-child(2) { width: 22%%; } td:nth-child(3) { width: 9%%; white-space: nowrap; }
 </style></head><body>
 <div class="sheet"><h1>autoDrommate ผังวงจร v1 (2026-11-25)</h1>
-<p>อ่านแบบนี้: <b>เดินตามเส้นจากขา</b> ลงไปที่รางด้านล่าง (ชื่อสายเขียนไว้บนราง) แล้วตามรางไปขาปลายทาง · จุดกลม = จุดต่อ เส้นไขว้กันโดยไม่มีจุด = ไม่ต่อ · <b>GND ใช้ป้ายชื่อ</b> ทุกป้าย GND ต่อถึงกันหมด · ถอดแบตก่อนต่อทุกครั้ง · ตั้ง XL4015 #1 = 6.0 V, XL4015 #2 = 5.0 V, Mini360 = 5.0 V ด้วยมิเตอร์ก่อนต่อโหลด · เส้นทางเดินสายในตัวหุ่นดู 22_WIRING_GUIDE</p>
+<p>อ่านแบบนี้: <b>เดินตามเส้นจากขา</b> ลงไปที่รางด้านล่าง (ชื่อสายเขียนไว้บนราง) แล้วตามรางไปขาปลายทาง · จุดกลม = จุดต่อ เส้นไขว้กันโดยไม่มีจุด = ไม่ต่อ · <b>GND ใช้ป้ายชื่อ</b> ทุกป้าย GND ต่อถึงกันหมด · ถอดแบตก่อนต่อทุกครั้ง · ตั้ง XL4015 = 6.0 V, Mini360 = 5.0 V ด้วยมิเตอร์ และวัดว่า MINI560 ทั้ง 2 ตัวได้ 5.0 V ก่อนต่อโหลด · เส้นทางเดินสายในตัวหุ่นดู 22_WIRING_GUIDE</p>
 %s</div>
 <h1>ตารางต่อสาย: สายแต่ละเส้นต้องไปถึงขาไหนบ้าง (ติ๊ก ☐ เมื่อต่อแล้ว)</h1>
 <p>สายที่มีหลายปลาย (เช่น GND, 3V3, SDA, SCL) ให้ต่อพ่วงหรือแยกกิ่งจากจุดเดียวกัน · ช่องสีสายเป็นสีที่แนะนำ ใช้สีอื่นได้แต่ต้องจดไว้ · "—" = บัดกรีตรงที่ตัวอุปกรณ์ ไม่ต้องเดินสายยาว</p>
@@ -396,7 +396,12 @@ tr.grp td { color: #fff; font-weight: bold; font-size: 14px; } td.net { font-wei
     hp = pdf_path[:-4] + '.html'
     open(hp, 'w', encoding='utf-8').write(doc)
     js = "const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage();await p.goto('file://%s');await p.pdf({path:'%s',format:'A3',landscape:true,printBackground:true});await b.close();})();" % (hp, pdf_path)
-    subprocess.run(['node', '-e', js], check=True)
+    edge = r'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe'
+    if os.name == 'nt' and os.path.exists(edge):   # Windows ไม่มี playwright → ใช้ Edge headless
+        import pathlib
+        subprocess.run([edge, '--headless', '--disable-gpu', '--no-pdf-header-footer', '--print-to-pdf=' + os.path.abspath(pdf_path), pathlib.Path(hp).resolve().as_uri()], check=True, timeout=90)
+    else:
+        subprocess.run(['node', '-e', js], check=True)
     os.remove(hp)
 
 

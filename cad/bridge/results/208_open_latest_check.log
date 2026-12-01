@@ -1,0 +1,28 @@
+ok=False time=15.3s at=2026-12-01 23:42:17
+docs []
+hub Robotic project d
+file autoDrommate chassis v1 v 101 latest 101
+
+Traceback (most recent call last):
+  File "C:/Users/promm/Desktop/autoDrommate/cad/fusion_addins/ClaudeBridge/ClaudeBridge.py", line 44, in _run_job
+    exec(compile(src, path, 'exec'), g)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\promm\Desktop\autoDrommate\cad\bridge\jobs\208_open_latest_check.py", line 30, in <module>
+    cur = app.documents.open(hit.latestVersion if hasattr(hit, 'latestVersion') and hit.latestVersion else hit, True)
+  File "C:\Users/promm/AppData/Local/Autodesk/webdeploy/production/39e8a3d5e919c70b05ef3ebfe9c6bfc8d9ee001e/Api/Python/packages\adsk\core.py", line 13970, in open
+    return _core.Documents_open(self, dataFile, visible)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: 3 : Forward compatibility is not supported:2707.1.23 - The file you are trying to open was last saved in a newer version of the software. It cannot be opened!
+
+Meta Type: PMISettingsMetaType
+Persisted Meta Type version: 5
+Current Meta Type version: 4
+Persisted Software version: 2707.1.23
+Current Software version: 2706.1.17
+
+[screenshot failed]
+Traceback (most recent call last):
+  File "C:/Users/promm/Desktop/autoDrommate/cad/fusion_addins/ClaudeBridge/ClaudeBridge.py", line 53, in _run_job
+    vp.refresh()
+    ^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'refresh'
