@@ -1,0 +1,9 @@
+ok=True time=3.0s at=2026-12-01 16:19:40
+active autoDrommate chassis v1 | version 100 latest 100 | modified True | timeline 827 / 827 | pending snapshot False
+tag caster_real_50x31_m3_p37_5 True
+tag esp32_turn_180_hw777 False
+V 99 1796113735 | autoDrommate: XL4015 real size 65x35x16 holes 61x31 (Joo measured), posts moved, PCA9685 +7x, camera cap screws M3x8 (190)
+V 100 1796114267 | autoDrommate: caster real size 50x31x1, holes 37.5 M3 heat-set, seat z10.0 (Joo measured) (196)
+bodies now 364 v100 dump 364
+geometry differences 0
+visibility differences 2 [('Cover_Front v2:1', 'Cover_Front'), ('Cover_Rear v2:1', 'Cover_Rear')]

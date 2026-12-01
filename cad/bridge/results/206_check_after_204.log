@@ -1,0 +1,22 @@
+ok=True time=3.0s at=2026-12-01 16:21:03
+active autoDrommate chassis v1 | version 100 latest 100 | modified True | timeline 827 / 827 | pending snapshot False
+tag caster_real_50x31_m3_p37_5 True
+tag esp32_turn_180_hw777 False
+V 99 1796113735 | autoDrommate: XL4015 real size 65x35x16 holes 61x31 (Joo measured), posts moved, PCA9685 +7x, camera cap screws M3x8 (190)
+V 100 1796114267 | autoDrommate: caster real size 50x31x1, holes 37.5 M3 heat-set, seat z10.0 (Joo measured) (196)
+bodies now 364 v100 dump 364
+geometry differences 10
+   (('ESP32 expansion board HW-777 (dummy, ports rear):1', 'ESP32 expansion board 53.4x68.2'), [('5.463', '184.7', '46.1', '62.8', '158.0', '211.4', '1')], [])
+   (('ESP32 expansion board HW-777 (dummy, ports rear):1', 'ESP32 standoff M3 h8 @(160,26)'), [('0.157', '160.5', '25.7', '58.0', '158.0', '163.0', '1')], [])
+   (('ESP32 expansion board HW-777 (dummy, ports rear):1', 'ESP32 standoff M3 h8 @(166,78)'), [('0.157', '165.5', '78.2', '58.0', '163.0', '168.0', '1')], [])
+   (('ESP32 expansion board HW-777 (dummy, ports rear):1', 'ESP32 standoff M3 h8 @(193,78)'), [('0.157', '193.5', '78.2', '58.0', '191.0', '196.0', '1')], [])
+   (('ESP32 expansion board HW-777 (dummy, ports rear):1', 'ESP32 standoff M3 h8 @(209,27)'), [('0.157', '208.9', '27.4', '58.0', '206.4', '211.4', '1')], [])
+   (('Upper deck boards v4 (dummy: XL4005, MINI560 x2, Mini360, ESP32):1', 'ESP32 expansion board 53.4x68.2'), [], [('5.463', '184.7', '46.1', '62.8', '158.0', '211.4', '1')])
+   (('Upper deck boards v4 (dummy: XL4005, MINI560 x2, Mini360, ESP32):1', 'ESP32 standoff M3 h8 @(160,26)'), [], [('0.157', '160.5', '25.7', '58.0', '158.0', '163.0', '1')])
+   (('Upper deck boards v4 (dummy: XL4005, MINI560 x2, Mini360, ESP32):1', 'ESP32 standoff M3 h8 @(166,78)'), [], [('0.157', '165.5', '78.2', '58.0', '163.0', '168.0', '1')])
+   (('Upper deck boards v4 (dummy: XL4005, MINI560 x2, Mini360, ESP32):1', 'ESP32 standoff M3 h8 @(193,78)'), [], [('0.157', '193.5', '78.2', '58.0', '191.0', '196.0', '1')])
+   (('Upper deck boards v4 (dummy: XL4005, MINI560 x2, Mini360, ESP32):1', 'ESP32 standoff M3 h8 @(209,27)'), [], [('0.157', '208.9', '27.4', '58.0', '206.4', '211.4', '1')])
+visibility differences 2 [('Cover_Front v2:1', 'Cover_Front'), ('Cover_Rear v2:1', 'Cover_Rear')]
+upper comps ['ESP32 expansion board HW-777 (dummy, ports rear)', 'Upper deck boards v5b (dummy: XL4015 x2, MINI560 Pi, Mini360)']
+deck above z54 in x140-162 y80-110: x 140.0..144.5 y 92.9..98.9 z 54.0..59.0
+deck above z54 in x140-162 y80-110: x 152.0..158.0 y 91.0..99.0 z 54.0..58.0

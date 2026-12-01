@@ -1,0 +1,11 @@
+ok=True time=46.2s at=2026-12-01 16:20:42
+version 100 timeline 827 / 827
+รูใหม่: ['(161.5, 68.3)', '(207.5, 68.3)', '(174.4, 20.3)', '(201.4, 20.3)'] บอร์ด x 159.5..209.5 y 18.0..82.0
+ชน: ['Mini360 buck (ESP32) 17x11 [assumed] x Deck_Front (200x120) v1/Deck_Front: 13.4 mm3 x 157.2..158.0 y 91.0..95.2 z 54.0..58.0', 'Mini360 buck (ESP32) 17x11 [assumed] x Upper deck boards v5b (dummy: /Mini360 buck (ESP32) 17x11 [assumed] (1): 748.0 mm3 x 157.2..174.2 y 84.2..95.2 z 54.0..58.0']
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\robot\autoDrommate\cad\bridge\jobs\204_esp32_turn_180.py", line 199, in <module>
+    raise RuntimeError('ชน: ย้อนกลับ ไม่ save')
+RuntimeError: ชน: ย้อนกลับ ไม่ save
+
+[ย้อน timeline กลับ 827 แล้ว ไม่ save]
+ไม่ถ่ายภาพ (ไม่ได้แก้แบบ)
