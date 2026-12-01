@@ -135,7 +135,7 @@ else:
         if v > 1.0:
             raise RuntimeError('รูถ้วยแคบไป: หยุด')
         # ---- 5) ชิ้นจำลองใหม่ ----
-        co.deleteMe()
+        old_cname = co.component.name   # ลบชิ้นเดิมหลังตรวจชนผ่าน (ถ้าล้ม ย้อน timeline ได้ครบ)
         occ = root.occurrences.addNewComponent(adsk.core.Matrix3D.create())
         dc = occ.component
         dc.name = 'Caster ball 50x31 p37.5 (measured Joo)'
@@ -169,7 +169,10 @@ else:
         hard = []
         for nm, ta in dums:
             for o in root.allOccurrences:
-                if o.component == dc:
+                top = o
+                while top.assemblyContext:
+                    top = top.assemblyContext
+                if o.component == dc or top.component.name == old_cname:
                     continue
                 for j in range(o.bRepBodies.count):
                     ob = o.bRepBodies.item(j)
@@ -184,6 +187,8 @@ else:
         for i in range(dc.bRepBodies.count):
             print('  %-55s %s' % (dc.bRepBodies.item(i).name, rng(dc.bRepBodies.item(i).boundingBox)))
         print('Floor_B หลังแก้ %.1f mm3' % (fc.bRepBodies.itemByName('Floor_B').volume * 1000))
+        rf = root.features.removeFeatures.add(co)   # เอาล้อประคองจำลองเดิมออก (เป็น feature ใน timeline)
+        print('เอาชิ้นจำลองเดิมออก:', old_cname, rf is not None)
         design.attributes.add('autoDrommate', TAG, '1')
         app.activeDocument.save('autoDrommate: caster real size 50x31x1, holes 37.5 M3 heat-set, seat z%.1f (Joo measured) (196)' % seat)
         print('saved')
