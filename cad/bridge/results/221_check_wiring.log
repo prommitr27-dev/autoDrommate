@@ -1,0 +1,30 @@
+ok=True time=25.3s at=2026-12-02 00:12:28
+version 106
+P1:
+    XT60 junction (dummy)/XT60 pair + 12AWG loop [assumed]  ['83 mm3 x 155..167 y 235..239 z 30..35', '28 mm3 x 154..156 y 234..237 z 34..38']
+P2:
+    XT60 junction (dummy)/XT60 pair + 12AWG loop [assumed]  ['103 mm3 x 158..173 y 235..240 z 30..35', '29 mm3 x 156..160 y 234..237 z 34..38']
+M3:
+    Motor_25GA370-20.4x/Body1  ['18 mm3 x 82..85 y 118..121 z 28..32']
+M4:
+    Motor_25GA370-20.4x/Body1  ['18 mm3 x 165..168 y 118..121 z 28..32']
+S3:
+    Upper deck boards v5e /Brush MOSFET module 34x17x12 [seller spe  ['1 mm3 x 198..201 y 159..160 z 65..66']
+S4:
+    Cover_Front v2/Cover_Front  ['12 mm3 x 213..214 y 111..120 z 67..69']
+    Cover_Rear v2/Cover_Rear  ['16 mm3 x 213..214 y 120..135 z 67..69']
+T1:
+    Front_Grille v1/Front_Grille  ['9 mm3 x 94..156 y 13..15 z 46..46']
+U2:
+    Cover_Front v2/Cover_Front  ['1 mm3 x 110..110 y 76..78 z 113..115']
+    Old PanTilt SERVO BASE/Old PanTilt SERVO BASE  ['64 mm3 x 110..114 y 75..79 z 141..145']
+    Old PanTilt SERVO FRAM/Old PanTilt SERVO FRAME  ['43 mm3 x 102..105 y 76..81 z 170..183']
+    mg996R_v2/Body1  ['435 mm3 x 101..113 y 75..81 z 155..189']
+    mg996_arm_4pad/Body1  ['28 mm3 x 98..103 y 77..81 z 198..201', '7 mm3 x 98..102 y 77..81 z 200..201']
+    U Bracket/Body1  ['176 mm3 x 101..102 y 77..81 z 206..245']
+    brio/Logitech Brio 4K  ['264 mm3 x 98..102 y 77..81 z 245..262']
+U3:
+    Old PanTilt SERVO BASE/Old PanTilt SERVO BASE  ['30 mm3 x 137..142 y 77..80 z 141..145']
+    Old PanTilt SERVO FRAM/Old PanTilt SERVO FRAME  ['6 mm3 x 146..147 y 77..80 z 156..160', '94 mm3 x 146..149 y 78..80 z 160..183']
+    mg996R_v2/Body1  ['19 mm3 x 142..145 y 77..80 z 155..161', '25 mm3 x 145..150 y 78..80 z 160..186']
+สาย 36 เส้น ชน 9 เส้น

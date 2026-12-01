@@ -1,0 +1,11 @@
+ok=True time=28.0s at=2026-12-02 00:21:41
+version 106
+P1:
+    XT60 junction (dummy)/XT60 pair + 12AWG loop [assumed]  ['83 mm3 x 155..167 y 235..239 z 30..35', '28 mm3 x 154..156 y 234..237 z 34..38']
+P2:
+    XT60 junction (dummy)/XT60 pair + 12AWG loop [assumed]  ['103 mm3 x 158..173 y 235..240 z 30..35', '29 mm3 x 156..160 y 234..237 z 34..38']
+M3:
+    Motor_25GA370-20.4x/Body1  ['18 mm3 x 82..85 y 118..121 z 28..32']
+M4:
+    Motor_25GA370-20.4x/Body1  ['18 mm3 x 165..168 y 118..121 z 28..32']
+สาย 36 เส้น ชน 4 เส้น

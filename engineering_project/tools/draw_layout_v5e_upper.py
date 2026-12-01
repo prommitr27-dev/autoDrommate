@@ -13,7 +13,7 @@ def R(x0,y0,x1,y1,fill=None,outline="black",w=2,dash=False):
         if fill: pass
     else: d.rectangle(a,fill=fill,outline=outline,width=w)
 def T(x,y,t,font=f,c="black",anchor="mm"): d.text((OX+x*S,OY+y*S),t,font=font,fill=c,anchor=anchor)
-d.text((20,15),"WARDEN ชั้นบน v5e (Fusion v105)  มองจากบน หน้าหุ่นอยู่ด้านบน  หน่วย mm",font=fb,fill="black")
+d.text((20,15),"WARDEN ชั้นบน v5e (Fusion v106)  มองจากบน หน้าหุ่นอยู่ด้านบน  หน่วย mm",font=fb,fill="black")
 d.text((20,55),"ส้ม = ย้าย/ใหม่   เทา = คงที่เดิม   แดงขีด = ห้ามวางของสูง/สิ่งกีดขวาง   ฟ้าอ่อน = พื้นที่เสียบสายที่เว้นไว้",font=f,fill="#444")
 d.text((20,85),"XL4015 65x35 รู 61x31 สูง 16 [จริง Joo วัด 2026-12-01] รูเสา Ø3.6 เผื่อ; สกรูฝาปิดช่องกล้อง M3x8",font=f,fill="#444")
 # shell inner
@@ -51,7 +51,7 @@ R(155,174,205,204,fill=O); R(157.5,183,202.5,193,fill="#e59866"); T(180,179,"pow
 T(138,197,"USB-A",fs,"#2471a3"); T(44,137,"USB-C",fs,"#2471a3")
 # notes
 nx=OX+250*S+10; ny=OY
-notes=["v5e = Fusion v105 (งาน 204, 209, 214, 217)",
+notes=["v5e = Fusion v106 (งาน 204, 209, 214, 217, 220)",
 "1 ESP32 หมุน 180 พอร์ตหันหลัง y 82 (งาน 204)",
 "2 XL4015 เหลือ 1 ตัว (6 V มอเตอร์)",
 "3 MINI560 เซอร์โว 5 V x 146-179 y 145-163 (งาน 209)",
@@ -61,7 +61,7 @@ notes=["v5e = Fusion v105 (งาน 204, 209, 214, 217)",
 "   1.0 mm (งาน 217)",
 "7 ตัดไฟ = E-stop อย่างเดียว",
 "",
-"ตรวจแล้ว (งาน 215): 374 ชิ้น + ที่เสียบสาย 18 จุด",
+"ตรวจแล้ว (งาน 226): 374 ชิ้น + ที่เสียบสาย 18 จุด",
 "ระวัง: ปลั๊ก USB-A ยาวเกิน 35 ใช้หัวงอฉาก"]
 for i,t in enumerate(notes): d.text((nx,ny+i*30),t,font=f,fill="black")
 im.save("engineering_project/layout/layout_upper_v5e.png")
