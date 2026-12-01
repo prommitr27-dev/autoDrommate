@@ -10,7 +10,8 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 
 # (regex, what replaced it)
 RETIRED = [
-    (r"CG หลังแกน 25\.8|2,427 g|2\.43 kg", "CG v9: 2,593 g, 24.7 mm behind axle (FACTS, 06)"),
+    (r"CG หลังแกน 25\.8|2,427 g|2\.43 kg|2,593 g|2\.59 kg|CG v9", "CG v10: 2,582 g, 24.8 mm behind axle (FACTS, 06)"),
+    (r"Pi 5?[^|\n]{0,12}x 30[–-]115|ESP32[^|\n]{0,30}53\.4 ?x ?68\.2|68\.2 ?x ?53\.4", "Pi 5 is at x 33-118, ESP32 expansion board is 64 x 50 turned 180 (jobs 204/217, FACTS)"),
     (r"heat-set M4|เม็ดฝังร้อน M4|M4x8 x2", "caster: M3x6 + heat-set M3, holes 37.5 apart (job 196, FACTS)"),
     (r"แม่เหล็ก Ø6|Ø6 ?x ?3", "battery door uses 2 M3 thumb screws (job 168), no magnets (FACTS)"),
     (r"แม่เหล็ก Ø8|magnet Ø8|Ø8 ?x ?3", "cover is bolted with M3 (job 156), no Ø8 magnets (FACTS)"),
