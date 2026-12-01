@@ -1,17 +1,17 @@
 # งาน 196 (2026-12-01): ล้อประคองให้ตรงของจริง (Joo วัด 2026-12-01)
-#   หน้าแปลนทรงข้าวหลามตัด 50 x 31 หนา 1, รู Ø3.5 ห่าง 36 (ศูนย์ถึงศูนย์), ถ้วย Ø27.5, ผิวยึด→ก้นลูกบอล 20  [จริง]
+#   หน้าแปลนทรงข้าวหลามตัด 50 x 31 หนา 1, รู Ø4.0 ห่าง 37.5 (Joo วัดขอบนอก 41.5 / ขอบใน 33.5 → ศูนย์ (41.5+33.5)/2 = 37.5, รู (41.5−33.5)/2 = 4.0), ถ้วย Ø27.5, ผิวยึด→ก้นลูกบอล 20  [จริง]
 #   แบบเดิม: CY-15A 50x35x0.8, รูห่าง 40 (M4), ผิวยึด z 11, สูง 21
 # บน Floor_B: 1) อุดรู M4 เดิมทั้งหมด (heat-set Ø5.6 หรือ รูทะลุ+ช่อง nyloc ที่ x 105/145) ด้วยการเติมเฉพาะช่องว่างในกล่อง
 #             2) เบ้าหน้าแปลนลึกลงจาก z 11 → ผิวยึดใหม่ (= ดิน + 20; ดินอ่านจากก้นลูกบอลเดิม ควรได้ z 10)
-#             3) รู heat-set M3 Ø4.0 ลึก 6 ที่ x 107/143 (ใช้ M3 heat-set แบบเดียวกับครอบล้อ/ถาด; สกรู M3x6 หัวกลม)
-#                ไม่ใช้น็อต M3 ใต้พื้น เพราะช่องน็อต (AF 5.7) จะห่างรูถ้วย Ø29 แค่ ~0.15 mm
+#             3) รู heat-set M3 Ø4.0 ลึก 6 ที่ x 106.25/143.75 (ใช้ M3 heat-set แบบเดียวกับครอบล้อ/ถาด; สกรู M3x6 หัวกลม)
+#                ไม่ใช้น็อต M3 ใต้พื้น เพราะช่องน็อต (AF 5.7) จะห่างรูถ้วย Ø29 น้อยมาก; รู heat-set Ø4 เหลือผนังถึงรูถ้วย 2.25 mm
 #             4) รูถ้วย Ø29 เดิมคงไว้ (ถ้วย 27.5 → เผื่อข้างละ 0.75)
 # 5) แทนชิ้นจำลองล้อประคองเดิมด้วยชิ้นใหม่ตามขนาดจริง (ลบ occurrence เดิม)
 # ตรวจก่อนแก้ทุกอย่าง; ตรวจชนชิ้นจำลองใหม่ > 1 mm3 = ย้อน timeline ไม่ save
 import traceback
-TAG = 'caster_real_50x31_m3_p36'
+TAG = 'caster_real_50x31_m3_p37_5'
 CX, CY = 125.0, 230.0
-OLD_PITCH, NEW_PITCH = 40.0, 36.0
+OLD_PITCH, NEW_PITCH = 40.0, 37.5   # [จริง Joo]
 CAST_H = 20.0                         # [จริง Joo] ผิวยึด→ก้นลูกบอล
 FL_L, FL_W, FL_T = 50.0, 31.0, 1.0    # [จริง Joo]
 CUP_D = 27.5                          # [จริง Joo]
@@ -125,10 +125,10 @@ else:
         for (x, y) in holes:
             v = vol_int(cyl(x, y, seat - INS_L, seat, INS_D), fc.bRepBodies.itemByName('Floor_B'))
             full = 3.14159 * (INS_D / 2) ** 2 * INS_L
-            print('ตรวจ: เนื้อที่รู heat-set (%.0f,%.0f) = %.1f / %.1f mm3' % (x, y, v, full))
+            print('ตรวจ: เนื้อที่รู heat-set (%.2f,%.0f) = %.1f / %.1f mm3' % (x, y, v, full))
             if v < 0.97 * full:
                 raise RuntimeError('ตำแหน่งรู heat-set ใหม่มีช่องว่างอยู่แล้ว: หยุด')
-        combine(fc, 'Floor_B', union([cyl(x, y, seat - INS_L, seat + 0.1, INS_D) for (x, y) in holes]), FO.CutFeatureOperation, 'caster M3 heat-set holes p36')
+        combine(fc, 'Floor_B', union([cyl(x, y, seat - INS_L, seat + 0.1, INS_D) for (x, y) in holes]), FO.CutFeatureOperation, 'caster M3 heat-set holes p37.5')
         # ---- 4) ตรวจรูถ้วยยังพอ ----
         v = vol_int(cyl(CX, CY, ground, seat, CUP_D + 0.4), fc.bRepBodies.itemByName('Floor_B'))
         print('ตรวจ: เนื้อชนถ้วย Ø%.1f(+0.4) = %.1f mm3 (ควร 0)' % (CUP_D, v))
@@ -138,18 +138,18 @@ else:
         co.deleteMe()
         occ = root.occurrences.addNewComponent(adsk.core.Matrix3D.create())
         dc = occ.component
-        dc.name = 'Caster ball 50x31 p36 (measured Joo)'
+        dc.name = 'Caster ball 50x31 p37.5 (measured Joo)'
         hx = FL_L / 2
         flange = union([box(CX - 10.0, CY - FL_W / 2, seat, CX + 10.0, CY + FL_W / 2, seat + FL_T),
                         box(CX - hx, CY - 6.0, seat, CX + hx, CY + 6.0, seat + FL_T),
                         box(CX - 17.5, CY - 11.0, seat, CX + 17.5, CY + 11.0, seat + FL_T)])
         for (x, y) in holes:
-            tbm.booleanOperation(flange, cyl(x, y, seat - 1, seat + 2, 3.5), DIF)
+            tbm.booleanOperation(flange, cyl(x, y, seat - 1, seat + 2, 4.0), DIF)
         dums = [('caster flange 50x31x1 diamond approx [measured Joo]', flange),
                 ('caster cup D27.5 [measured Joo, depth assumed]', cyl(CX, CY, seat - CUP_DEPTH, seat, CUP_D)),
                 ('caster ball D15.88 [assumed] bottom = ground', tbm.createSphere(M(CX, CY, ground + BALL_D / 2), BALL_D / 20.0))]
         for (x, y) in holes:
-            dums.append(('M3x6 pan head bolt caster @(%.0f,%.0f)' % (x, y), union([cyl(x, y, seat + FL_T, seat + FL_T + 1.8, 5.5), cyl(x, y, seat + FL_T - 6.0, seat + FL_T, 2.9)])))
+            dums.append(('M3x6 pan head bolt caster @(%.2f,%.0f)' % (x, y), union([cyl(x, y, seat + FL_T, seat + FL_T + 1.8, 5.5), cyl(x, y, seat + FL_T - 6.0, seat + FL_T, 2.9)])))
         bf = dc.features.baseFeatures.add()
         bf.startEdit()
         try:
@@ -185,7 +185,7 @@ else:
             print('  %-55s %s' % (dc.bRepBodies.item(i).name, rng(dc.bRepBodies.item(i).boundingBox)))
         print('Floor_B หลังแก้ %.1f mm3' % (fc.bRepBodies.itemByName('Floor_B').volume * 1000))
         design.attributes.add('autoDrommate', TAG, '1')
-        app.activeDocument.save('autoDrommate: caster real size 50x31x1, holes 36 M3 heat-set, seat z%.1f (Joo measured) (196)' % seat)
+        app.activeDocument.save('autoDrommate: caster real size 50x31x1, holes 37.5 M3 heat-set, seat z%.1f (Joo measured) (196)' % seat)
         print('saved')
         ok = True
     except Exception:
