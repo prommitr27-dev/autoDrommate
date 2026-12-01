@@ -186,3 +186,4 @@
 - schematic_v1 / pinout / 22: ไฟเซอร์โว = MINI560, XL4015 ตัวเดียว; ผัง v5e; CG v10 2,582 g
 - Files: cad/bridge/jobs/204, 208–218; tools/cg_v10.py, draw_layout_v5e_upper.py; FACTS, 04, 06, 10, 20, 21, 22, 25, NEXT_STEPS, SHOPPING
 - Next: export STL ชุดพิมพ์ (รอ Joo), เดินเส้นทางสาย 3D ใหม่
+- 2026-12-02 งาน 219: ตรวจชน + ที่เสียบสายซ้ำบน v105 (25)
