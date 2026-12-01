@@ -1,22 +1,23 @@
+# งาน 187 (2026-12-01) = 185 รอบ 2 (185 หยุดที่ตรวจพื้น: เสา (104.5,15.5) ทับหัวจมสกรูกระจัง (100,14))
 # งาน 185 (2026-12-01): ผังชั้นบน v5b — แทนงาน 178 (ชนเสาฝา (100,77)/(150,77), งาน 181/183) ผังรูป engineering_project/layout/layout_upper_v5b_xl4015.png
 # Joo ยืนยัน XL4015 x2 ("1.ถูก 2.จัดมา"); v5b รอ Joo OK ก่อนรัน
 # XL4015 มีจอ (HW-316E): PCB 61 x 37, รู Ø3.2 [สเปก tinytronics]; ระยะรู 54 x 30 [สมมติ ต้องวัด]; ความสูงชิ้นจำลอง 15 [สมมติ: ใต้สกรูฝาปิดช่องกล้อง (95,20) ได้ไม่เกิน 15.4]
-# Deck_Front: ลบรางสวม buck v4 + อุดช่องสายรัดเดิม; เสา XL4015 #1 (บอร์ด x 47–108 y 12–49); รางสวม MINI560 Pi (x 42–75.4 y 56–74.4); รางสวม Mini360 (x 162–179.4 y 84–95.4)
+# Deck_Front: ลบรางสวม buck v4 + อุดช่องสายรัดเดิม; เสา XL4015 #1 (บอร์ด x 47–108 y 16–53, รอบ 2: พ้นหัวจมสกรูกระจัง (100,14)); รางสวม MINI560 Pi (x 42–75.4 y 58–76.4); รางสวม Mini360 (x 162–179.4 y 84–95.4)
 # Deck_Rear: เสา XL4015 #2 (บอร์ด x 130–191 y 123–160); รูที่ y < 140 ทะลุ Deck_Front ที่ซ้อนอยู่ใต้ (z 50–52) ด้วย หัวจมอยู่ใต้ Deck_Front
 # Cover_Front + Camera_Window_Cap: ตัดแท่นกล้องส่วน x ≥ 158 เหนือ ESP32 (เหมือน 178)
 # PCA9685 อยู่ที่เดิม (ไม่ย้าย) · power board + โมดูลตัดไฟ ยังไม่ใส่ในแบบ (รอรุ่น)
 # ตรวจชนชิ้นใหม่ทุกชิ้น > 1 mm3 = ย้อน timeline ไม่ save
 import traceback
-TAG = 'deck_v5b_xl4015_v1'
+TAG = 'deck_v5b_xl4015_v2'
 DECK_Z, DECK_TOP = 50.0, 54.0
 RAIL_T, RAIL_H, CLR = 2.0, 3.0, 0.2
 OLD_BUCKS = [(42.0, 14.0, 43.18, 20.8), (42.0, 42.0, 33.0, 18.0), (42.0, 66.6, 33.0, 18.0), (42.0, 91.2, 17.0, 11.0)]
-XL = [('XL4015 #1 (6V motor rail)', 47.0, 12.0, 'F'), ('XL4015 #2 (5V servo rail)', 130.0, 123.0, 'R')]
+XL = [('XL4015 #1 (6V motor rail)', 47.0, 16.0, 'F'), ('XL4015 #2 (5V servo rail)', 130.0, 123.0, 'R')]
 DOUBLE_Y = 140.0   # Deck_Front ซ้อนใต้ Deck_Rear ถึง y 140 (งาน 183)
 XL_L, XL_W, XL_HX, XL_HY, XL_H = 61.0, 37.0, 54.0, 30.0, 15.0
 POST_D, POST_H, M3, CSK_D, CSK_DEP = 7.0, 5.0, 3.2, 6.5, 1.8
 MINI360 = (162.0, 84.0, 17.0, 11.0)
-MINI560PI = (42.0, 56.0, 33.0, 18.0)
+MINI560PI = (42.0, 58.0, 33.0, 18.0)
 design = adsk.fusion.Design.cast(app.activeProduct)
 if design is None:
     raise RuntimeError('ไม่ใช่แบบหุ่น')
@@ -252,7 +253,7 @@ else:
             print('  %-75s x %.1f..%.1f y %.1f..%.1f z %.1f..%.1f' % (docc.component.bRepBodies.item(i).name, k.minPoint.x * 10, k.maxPoint.x * 10, -k.maxPoint.y * 10, -k.minPoint.y * 10, k.minPoint.z * 10, k.maxPoint.z * 10))
         print('รู XL4015 #1:', ['(%.1f, %.1f)' % p for p in f_pts], ' #2:', ['(%.1f, %.1f)' % p for p in r_pts])
         design.attributes.add('autoDrommate', TAG, '1')
-        app.activeDocument.save('autoDrommate: upper deck v5b - XL4015 #1 6V front-left, XL4015 #2 5V servo on rear deck, MINI560 Pi front-left, Mini360 behind ESP32, PCA9685 unchanged, camera shelf trimmed over ESP32 (185)')
+        app.activeDocument.save('autoDrommate: upper deck v5b - XL4015 #1 6V front-left, XL4015 #2 5V servo on rear deck, MINI560 Pi front-left, Mini360 behind ESP32, PCA9685 unchanged, camera shelf trimmed over ESP32 (187)')
         print('saved')
     except Exception:
         print(traceback.format_exc())
