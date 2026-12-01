@@ -154,7 +154,7 @@ else:
             c = o.component
             for j in range(c.bRepBodies.count):
                 nm = c.bRepBodies.item(j).name
-                if nm.startswith('M3x10 countersunk bolt window cap @(') and (c.name, nm) not in seen:
+                if nm.startswith('M3x10 countersunk bolt') and 'window cap @(' in nm and (c.name, nm) not in seen:
                     seen.add((c.name, nm))
                     if not o.transform2.isEqualTo(adsk.core.Matrix3D.create()):
                         raise RuntimeError('component ของสกรูฝาปิดมี transform ไม่ใช่ identity: ' + o.fullPathName)
