@@ -1,0 +1,106 @@
+ok=True time=133.9s at=2026-12-01 14:36:35
+design type 1 timeline 733 / 733
+--- XL4015 #1 zone x 47.5..113.5 y 13.0..50.0 z 59.0..77.0
+  PCA9685 Adafruit 815 (vendor model, bought part):1 / Body1: 22.0 mm3
+      lump x 112.3..137.7 y 36.9..99.1 z 59.0..60.6
+  PCA9685 servo driver (dummy, Adafruit 815 size):1 / C1 1000uF D10x20 at V+ terminal [assumed]: 8.3 mm3
+      lump x 112.6..113.5 y 49.0..50.0 z 61.2..77.0
+  Window cap fasteners (dummy):1 / M3x10 countersunk bolt [ISO 10642] window cap @(95,20): 18.4 mm3
+      lump x 93.5..96.5 y 18.5..21.5 z 74.4..77.0
+  Window cap fasteners (dummy):1 / M3 hex nut [ISO 4032, round approx] under camera shelf @(95,20): 10.7 mm3
+      lump x 92.2..97.8 y 17.2..22.8 z 76.5..77.0
+--- XL4015 #2 zone x 47.5..113.5 y 56.0..93.0 z 59.0..77.0
+  Cover_Front v2:1 / Cover_Front: 904.8 mm3
+      lump x 96.0..104.0 y 73.0..81.0 z 59.0..77.0
+  PCA9685 Adafruit 815 (vendor model, bought part):1 / Body1: 69.7 mm3
+      lump x 112.3..113.5 y 56.0..93.0 z 59.0..60.6
+  PCA9685 Adafruit 815 (vendor model, bought part):1 / Body32: 17.2 mm3
+      lump x 112.5..113.5 y 64.5..71.5 z 60.6..66.7
+  PCA9685 Adafruit 815 (vendor model, bought part):1 / Body33: 9.0 mm3
+      lump x 112.8..113.5 y 74.7..80.8 z 60.8..63.2
+  PCA9685 servo driver (dummy, Adafruit 815 size):1 / C1 1000uF D10x20 at V+ terminal [assumed]: 3.1 mm3
+      lump x 112.9..113.5 y 56.0..56.6 z 61.2..77.0
+--- x-ray รอบโซน #2 (จากผนังซ้ายเข้าไป)
+x-ray y56 z62: Cover_Front x 26.0..28.4; C1 1000uF D10x20 at V+ termi x 112.5..120.9
+x-ray y56 z70: Cover_Front x 26.0..28.4; C1 1000uF D10x20 at V+ termi x 112.5..120.9
+x-ray y56 z76: Cover_Front x 26.0..28.4; C1 1000uF D10x20 at V+ termi x 112.5..120.9
+x-ray y60 z62: Cover_Front x 26.0..28.4
+x-ray y60 z70: 
+x-ray y60 z76: 
+x-ray y65 z62: Cover_Front x 26.0..28.4; Body32 x 112.5..119.8
+x-ray y65 z70: 
+x-ray y65 z76: 
+x-ray y70 z62: Cover_Front x 26.0..28.4; Body2 x 119.9..125.0; Body32 x 113.1..119.8
+x-ray y70 z70: Cover_Front x 26.0..28.4
+x-ray y70 z76: Cover_Front x 26.0..28.4
+x-ray y75 z62: Cover_Front x 96.3..103.7; Cover_Front x 34.6..37.0; Fender_L x 20.0..26.0; Body33 x 112.8..119.4
+x-ray y75 z70: Cover_Front x 26.0..28.4; Cover_Front x 96.3..103.7
+x-ray y75 z76: Cover_Front x 26.0..28.4; Cover_Front x 96.3..103.7
+x-ray y80 z62: Cover_Front x 96.9..103.1; Cover_Front x 34.6..37.0; Fender_L x 20.0..26.0; Body33 x 112.8..119.4
+x-ray y80 z70: Cover_Front x 26.0..28.4; Cover_Front x 96.9..103.1
+x-ray y80 z76: Cover_Front x 26.0..28.4; Cover_Front x 96.9..103.1
+x-ray y85 z62: Cover_Front x 34.6..37.0; Fender_L x 20.0..26.0
+x-ray y85 z70: Cover_Front x 26.0..28.4; Fender_L x 20.0..26.0
+x-ray y85 z76: Cover_Front x 26.0..28.4
+x-ray y90 z62: Cover_Front x 34.6..37.0; Fender_L x 20.0..26.0; Body31 x 122.3..124.3
+x-ray y90 z70: Cover_Front x 26.0..28.4; Fender_L x 20.0..26.0
+x-ray y90 z76: Cover_Front x 26.0..28.4
+x-ray y93 z62: Cover_Front x 34.6..37.0; Body56 x 115.9..117.9
+x-ray y93 z70: Cover_Front x 26.0..28.4; Fender_L x 20.0..26.0
+x-ray y93 z76: Cover_Front x 26.0..28.4
+x-ray y98 z62: Cover_Front x 34.6..37.0
+x-ray y98 z70: Cover_Front x 26.0..28.4; Fender_L x 20.0..26.0
+x-ray y98 z76: Cover_Front x 26.0..28.4; Fender_L x 20.0..26.0; M3 hex nut [ISO 4032, round  x 28.4..30.9
+--- y-ray ที่ x ของบอร์ด
+y-ray x48 z62: Cover_Front y 7.6..10.0
+y-ray x48 z70: Cover_Front y 7.6..10.0
+y-ray x48 z76: Cover_Front y 7.6..10.0
+y-ray x52 z62: Cover_Front y 7.6..10.0
+y-ray x52 z70: Cover_Front y 7.6..10.0
+y-ray x52 z76: Cover_Front y 7.6..10.0
+y-ray x60 z62: Cover_Front y 7.6..10.0
+y-ray x60 z70: Cover_Front y 7.6..10.0
+y-ray x60 z76: Cover_Front y 7.6..10.0
+y-ray x80 z62: Cover_Front y 7.6..10.0
+y-ray x80 z70: Cover_Front y 7.6..10.0
+y-ray x80 z76: Cover_Front y 7.6..10.0
+y-ray x100 z62: Cover_Front y 73.0..81.0; Cover_Front y 7.6..10.0
+y-ray x100 z70: Cover_Front y 73.0..81.0; Cover_Front y 7.6..10.0
+y-ray x100 z76: Cover_Front y 73.0..81.0; Cover_Front y 7.6..10.0
+y-ray x112 z62: Cover_Front y 7.6..10.0; C1 1000uF D10x20 at V+ termi y 50.1..55.5
+y-ray x112 z70: Cover_Front y 7.6..10.0; C1 1000uF D10x20 at V+ termi y 50.1..55.5
+y-ray x112 z76: Cover_Front y 7.6..10.0; C1 1000uF D10x20 at V+ termi y 50.1..55.5
+--- z-ray เหนือ #1 (น็อตฝาปิดช่องกล้อง/พื้นแท่น)
+z-ray x55 y15: 
+z-ray x55 y20: 
+z-ray x55 y30: 
+z-ray x55 y45: 
+z-ray x70 y15: 
+z-ray x70 y20: 
+z-ray x70 y30: 
+z-ray x70 y45: 
+z-ray x85 y15: Cover_Front z 79.0..82.0; Camera_Window_Cap z 82.0..84.4
+z-ray x85 y20: Cover_Front z 79.0..82.0; Camera_Window_Cap z 82.0..84.4
+z-ray x85 y30: Cover_Front z 79.0..82.0
+z-ray x85 y45: 
+z-ray x90 y15: Cover_Front z 79.0..82.0; Camera_Window_Cap z 82.0..84.4
+z-ray x90 y20: Cover_Front z 79.0..82.0; Camera_Window_Cap z 82.0..84.4
+z-ray x90 y30: Cover_Front z 79.0..82.0
+z-ray x90 y45: 
+z-ray x95 y15: Cover_Front z 79.0..82.0; Camera_Window_Cap z 82.0..84.4
+z-ray x95 y20: M3x10 countersunk bolt [ISO  z 74.4..82.8; M3 hex nut [ISO 4032, round  z 76.5..79.0
+z-ray x95 y30: Cover_Front z 79.0..82.0
+z-ray x95 y45: 
+z-ray x100 y15: Cover_Front z 79.0..82.0; Camera_Window_Cap z 82.0..84.4
+z-ray x100 y20: Cover_Front z 79.0..82.0; Camera_Window_Cap z 82.0..84.4
+z-ray x100 y30: Cover_Front z 79.0..82.0
+z-ray x100 y45: 
+z-ray x106 y15: Cover_Front z 79.0..82.0; Camera_Window_Cap z 82.0..84.4
+z-ray x106 y20: Cover_Front z 79.0..82.0; Camera_Window_Cap z 82.0..84.4
+z-ray x106 y30: Cover_Front z 79.0..82.0
+z-ray x106 y45: 
+--- PCA9685 ทุก occurrence
+PCA9685 Adafruit 815 (vendor model, bought part):1 | ground True | tr 0.00 -0.00 0.00 mm
+    Body1 x 112.3..137.7 y 36.9..99.1 z 59.0..60.6
+    Body33 x 112.8..119.4 y 74.7..80.8 z 60.8..63.2
+PCA9685 servo driver (dummy, Adafruit 815 size):1 | ground False | tr 0.00 -0.00 0.00 mm

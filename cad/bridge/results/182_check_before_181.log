@@ -1,0 +1,16 @@
+ok=True time=1.4s at=2026-12-01 14:34:10
+docs: [('U Bracket', False), ('brio', False), ('Multi Purpose Bracket', False), ('Motor_25GA370-20.4x', False), ('mg996_arm_4pad', False), ('KCD4_ROCKET_SWITCH', False), ('mg996R_v2', False), ('65mm蓝色轮胎总装-实际外径68mm', False), ('autoDrommate chassis v1', False)]
+active autoDrommate chassis v1 | version 96 latest 96 | modified False
+Camera_Window_Cap ['Camera_Window_Cap v1'] ['Camera_Window_Cap']
+Cover_Post ['Cover_Posts (printed, separate) v1'] ['Cover_Post_L (70,114) D12x58.6 support post, M3 from under deck', 'Cover_Post_R (175,114) D12x58.6 support post, M3 from under deck']
+Top_Handle ['Top_Handle v1'] ['Top_Handle']
+Front_Bumper ['Front_Bumper v1'] ['Front_Bumper']
+magnet []
+brio []
+V 96 1796097087 | User Saved
+V 95 1796096617 | autoDrommate: front vents moved to cover side walls (170)
+V 94 1796095800 | User Saved
+V 93 1795705698 | autoDrommate: front vents moved to cover side walls (170)
+timeline 733
+tag False
+decks [('Deck_Front (200x120) v1', 90483), ('Deck_Rear (200x115) v1', 92313), ('Cover_Front v2', 134303), ('Camera_Window_Cap v1', 23622)]
