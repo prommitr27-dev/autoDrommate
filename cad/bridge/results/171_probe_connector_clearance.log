@@ -1,0 +1,238 @@
+ok=True time=54.4s at=2026-12-01 10:45:20
+--- body เหนือชั้นบน (z max > 56, z min < 115, ในกรอบ x 20..230 y 0..250)
+À¶É«ÂÖì± / Body1 | x 222.8..247.8 y 74.0..146.0 z -12.0..60.0
+ÂÖÌ¥ / Body1 | x 221.7..248.8 y 66.7..153.3 z -19.3..67.3
+À¶É«ÂÖì± / Body1 | x 2.2..27.3 y 74.0..146.0 z -12.0..60.0
+ÂÖÌ¥ / Body1 | x 1.2..28.3 y 66.7..153.3 z -19.3..67.3
+Deck_Front (200x120) v1 / Deck_Front | x 25.0..225.0 y 10.0..140.0 z 50.0..64.0
+Deck_Rear (200x115) v1 / Deck_Rear | x 25.0..225.0 y 120.0..245.0 z 50.0..64.0
+RPi5 board (dummy 85x56) / Raspberry Pi 5 board 85x56 | x 30.0..115.0 y 150.0..206.0 z 60.0..61.6
+RPi5 board (dummy 85x56) / Pi 5 standoff M2.5 h6 @(28,202) | x 31.0..36.0 y 200.0..205.0 z 54.0..60.0
+RPi5 board (dummy 85x56) / Pi 5 standoff M2.5 h6 @(86,154) | x 89.0..94.0 y 151.0..156.0 z 54.0..60.0
+RPi5 board (dummy 85x56) / Pi 5 standoff M2.5 h6 @(28,154) | x 31.0..36.0 y 151.0..156.0 z 54.0..60.0
+RPi5 board (dummy 85x56) / Pi 5 standoff M2.5 h6 @(86,202) | x 89.0..94.0 y 200.0..205.0 z 54.0..60.0
+Upper deck boards v4 (dummy: XL4005, MINI560 x2, Mini360, ESP32) / XL4005 buck (6V motor rail) 43x21 | x 42.2..85.4 y 14.2..35.0 z 54.0..68.0
+Upper deck boards v4 (dummy: XL4005, MINI560 x2, Mini360, ESP32) / MINI560 buck (5V Pi 5) 33x18 | x 42.2..75.2 y 42.2..60.2 z 54.0..59.4
+Upper deck boards v4 (dummy: XL4005, MINI560 x2, Mini360, ESP32) / MINI560 buck (5V servos) 33x18 | x 42.2..75.2 y 66.8..84.8 z 54.0..59.4
+Upper deck boards v4 (dummy: XL4005, MINI560 x2, Mini360, ESP32) / Mini360 buck (ESP32) 17x11 | x 42.2..59.2 y 91.4..102.4 z 54.0..58.0
+Upper deck boards v4 (dummy: XL4005, MINI560 x2, Mini360, ESP32) / ESP32 expansion board 53.4x68.2 | x 158.0..211.4 y 12.0..80.2 z 62.0..63.5
+Upper deck boards v4 (dummy: XL4005, MINI560 x2, Mini360, ESP32) / ESP32 standoff M3 h8 @(166,78) | x 163.0..168.0 y 75.7..80.7 z 54.0..62.0
+Upper deck boards v4 (dummy: XL4005, MINI560 x2, Mini360, ESP32) / ESP32 standoff M3 h8 @(209,27) | x 206.4..211.4 y 24.9..29.9 z 54.0..62.0
+Upper deck boards v4 (dummy: XL4005, MINI560 x2, Mini360, ESP32) / ESP32 standoff M3 h8 @(160,26) | x 158.0..163.0 y 23.2..28.2 z 54.0..62.0
+Upper deck boards v4 (dummy: XL4005, MINI560 x2, Mini360, ESP32) / ESP32 standoff M3 h8 @(193,78) | x 191.0..196.0 y 75.7..80.7 z 54.0..62.0
+Cover_Front v2 / Cover_Front | x 26.0..224.0 y 7.6..128.0 z 50.0..115.0
+Cover_Rear v2 / Cover_Rear | x 26.0..224.0 y 120.0..245.0 z 54.0..115.0
+Cover parts (dummy) v2 / E-stop base 33x30 [Joo] depth 35 [assumed] | x 168.5..201.5 y 195.0..225.0 z 77.6..112.6
+Cover parts (dummy) v2 / Status LED 5mm bicolor red/green (flange 5.8) | x 157.1..162.9 y 207.1..212.9 z 111.6..112.6
+Cover parts (dummy) v2 / Status LED 5mm bicolor red/green (body + dome) | x 157.5..162.5 y 207.5..212.5 z 112.6..120.2
+Cover parts (dummy) v2 / Status LED leads x3 (bend + 3-pin plug) | x 157.0..163.0 y 209.2..210.8 z 96.6..111.6
+Face_Plate v1 / Face_Plate | x 40.0..210.0 y 2.0..7.6 z 57.0..108.0
+Eye_L v1 / Eye_L | x 45.0..73.0 y 2.0..5.6 z 90.0..98.0
+Eye_R v1 / Eye_R | x 177.0..205.0 y 2.0..5.6 z 90.0..98.0
+Fender_L v1 / Fender_L | x -1.2..26.0 y 63.0..157.0 z 24.0..78.5
+Fender_R v1 / Fender_R | x 224.0..251.2 y 63.0..157.0 z 24.0..78.5
+Fan_Cover v1 / Fan_Cover | x 38.0..86.0 y 245.0..249.0 z 55.0..102.4
+Stripe_L v1 / Stripe_L | x 25.8..27.0 y 151.2..205.8 z 65.3..96.7
+Stripe_R v1 / Stripe_R | x 223.0..224.2 y 151.2..205.8 z 65.3..96.7
+PCA9685 Adafruit 815 (vendor model, bought part) / Body1 | x 112.3..137.7 y 36.9..99.1 z 59.0..60.6
+PCA9685 Adafruit 815 (vendor model, bought part) / Body2 | x 119.8..129.6 y 65.8..70.2 z 60.8..61.6
+PCA9685 Adafruit 815 (vendor model, bought part) / Body32 | x 112.5..119.8 y 64.5..71.5 z 57.0..69.1
+PCA9685 Adafruit 815 (vendor model, bought part) / Body33 | x 112.8..119.4 y 74.7..80.8 z 60.8..63.2
+PCA9685 Adafruit 815 (vendor model, bought part) / Body34 | x 113.4..118.8 y 73.7..78.9 z 60.8..61.3
+PCA9685 Adafruit 815 (vendor model, bought part) / Body54 | x 129.9..137.6 y 70.5..80.7 z 60.6..63.1
+PCA9685 Adafruit 815 (vendor model, bought part) / Body55 | x 126.1..127.7 y 79.8..82.9 z 60.6..61.1
+PCA9685 Adafruit 815 (vendor model, bought part) / Body69 | x 129.9..137.6 y 83.2..93.4 z 60.6..63.1
+PCA9685 Adafruit 815 (vendor model, bought part) / Body82 | x 129.9..137.6 y 42.6..52.8 z 60.6..63.1
+PCA9685 Adafruit 815 (vendor model, bought part) / Body95 | x 129.9..137.6 y 55.3..65.5 z 60.6..63.1
+PCA9685 Adafruit 815 (vendor model, bought part) / Body96 | x 126.2..127.8 y 44.5..47.6 z 60.6..61.1
+PCA9685 Adafruit 815 (vendor model, bought part) / Body97 | x 126.1..127.7 y 86.2..89.2 z 60.6..61.1
+PCA9685 Adafruit 815 (vendor model, bought part) / Body98 | x 126.2..127.8 y 52.1..55.2 z 60.6..61.1
+PCA9685 Adafruit 815 (vendor model, bought part) / Body99 | x 118.7..120.3 y 53.5..56.6 z 60.6..61.1
+PCA9685 Adafruit 815 (vendor model, bought part) / Body100 | x 118.7..120.3 y 46.5..49.6 z 60.6..61.1
+Fan 40x40x10 (community model, bought part) / Body1 | x 42.0..82.0 y 232.6..242.6 z 60.0..100.0
+KCD4_ROCKET_SWITCH / Body1 | x 106.4..139.6 y 217.3..254.8 z 72.5..97.5
+PCA9685 servo driver (dummy, Adafruit 815 size) / C1 1000uF D10x20 at V+ terminal [assumed] | x 111.7..121.7 y 47.8..57.8 z 61.2..81.2
+PCA9685 servo driver (dummy, Adafruit 815 size) / servo plugs MG996R x2 on CH0/CH1 [assumed 15 high] | x 130.0..137.6 y 42.6..47.8 z 69.1..84.0
+Cover_Posts (printed, separate) v1 / Cover_Post_L (70,114) D12x58.6 support post, M3 from under deck | x 64.0..76.0 y 108.0..120.0 z 54.0..112.6
+Cover_Posts (printed, separate) v1 / Cover_Post_R (175,114) D12x58.6 support post, M3 from under deck | x 169.0..181.0 y 108.0..120.0 z 54.0..112.6
+Cover M3 fasteners (dummy) / M3 hex nut [ISO 4032, round approx] post foot @(70,114) | x 67.2..72.8 y 111.2..116.8 z 54.1..56.5
+Cover M3 fasteners (dummy) / M3 hex nut [ISO 4032, round approx] post foot @(175,114) | x 172.2..177.8 y 111.2..116.8 z 54.1..56.5
+Cover M3 fasteners (dummy) / M3x10 countersunk bolt [ISO 10642] cover wall L36 | x 27.6..36.0 y 34.5..37.5 z 57.5..60.5
+Cover M3 fasteners (dummy) / M3 hex nut [ISO 4032, round approx] in deck block L36 | x 30.8..33.2 y 33.2..38.8 z 56.2..61.8
+Cover M3 fasteners (dummy) / M3x10 countersunk bolt [ISO 10642] cover wall R36 | x 214.0..222.4 y 34.5..37.5 z 57.5..60.5
+Cover M3 fasteners (dummy) / M3 hex nut [ISO 4032, round approx] in deck block R36 | x 216.8..219.2 y 33.2..38.8 z 56.2..61.8
+Cover M3 fasteners (dummy) / M3x10 countersunk bolt [ISO 10642] cover wall R185 | x 214.0..222.4 y 183.5..186.5 z 57.5..60.5
+Cover M3 fasteners (dummy) / M3 hex nut [ISO 4032, round approx] in deck block R185 | x 216.8..219.2 y 182.2..187.8 z 56.2..61.8
+Cover M3 fasteners (dummy) / M3x10 countersunk bolt [ISO 10642] cover wall B88 | x 86.5..89.5 y 235.0..243.4 z 57.5..60.5
+Cover M3 fasteners (dummy) / M3 hex nut [ISO 4032, round approx] in deck block B88 | x 85.2..90.8 y 237.8..240.2 z 56.2..61.8
+Cover M3 fasteners (dummy) / M3x10 countersunk bolt [ISO 10642] cover wall B190 | x 188.5..191.5 y 235.0..243.4 z 57.5..60.5
+Cover M3 fasteners (dummy) / M3 hex nut [ISO 4032, round approx] in deck block B190 | x 187.2..192.8 y 237.8..240.2 z 56.2..61.8
+Fender M3 fasteners (dummy) / M3x14 bolt shank D3 fender L y100 | x 18.0..32.0 y 98.5..101.5 z 72.5..75.5
+Fender M3 fasteners (dummy) / M3 hex nut [ISO 4032, round approx] inside cover fender L y100 | x 28.4..30.9 y 97.2..102.8 z 71.2..76.8
+Fender M3 fasteners (dummy) / M3x14 bolt shank D3 fender L y122 | x 18.0..32.0 y 120.5..123.5 z 72.5..75.5
+Fender M3 fasteners (dummy) / M3 hex nut [ISO 4032, round approx] inside cover fender L y122 | x 28.4..30.9 y 119.2..124.8 z 71.2..76.8
+Fender M3 fasteners (dummy) / M3x14 bolt shank D3 fender R y100 | x 218.0..232.0 y 98.5..101.5 z 72.5..75.5
+Fender M3 fasteners (dummy) / M3 hex nut [ISO 4032, round approx] inside cover fender R y100 | x 219.1..221.5 y 97.2..102.8 z 71.2..76.8
+Fender M3 fasteners (dummy) / M3x14 bolt shank D3 fender R y122 | x 218.0..232.0 y 120.5..123.5 z 72.5..75.5
+Fender M3 fasteners (dummy) / M3 hex nut [ISO 4032, round approx] inside cover fender R y122 | x 219.1..221.5 y 119.2..124.8 z 71.2..76.8
+Camera_Window_Cap v1 / Camera_Window_Cap | x 74.4..175.6 y 2.0..26.0 z 82.0..108.0
+Window cap fasteners (dummy) / M3 hex nut [ISO 4032, round approx] under camera shelf @(95,20) | x 92.2..97.8 y 17.2..22.8 z 76.5..79.0
+Window cap fasteners (dummy) / M3 hex nut [ISO 4032, round approx] under camera shelf @(155,20) | x 152.2..157.8 y 17.2..22.8 z 76.5..79.0
+--- A: เพดานเหนือ ESP32 / PCA9685 / แท่นกล้อง (z-ray จาก z 55 ถึง 120)
+z-ray x115 y15: Cover_Front z 112.6..115.0; Cover_Front z 79.0..82.0; Camera_Window_Cap z 82.0..84.4
+z-ray x115 y25: Cover_Front z 112.6..115.0; Cover_Front z 79.0..82.0; Camera_Window_Cap z 82.0..84.4
+z-ray x115 y35: Cover_Front z 112.6..115.0; Cover_Front z 79.0..82.0
+z-ray x115 y40: Cover_Front z 112.6..115.0; Cover_Front z 79.0..90.0
+z-ray x115 y45: Cover_Front z 112.6..115.0; Body1 z 59.0..60.6
+z-ray x115 y60: Cover_Front z 112.6..115.0; Body1 z 59.0..60.6
+z-ray x115 y78: Body1 z 59.0..60.6; Body33 z 61.3..63.2; Body34 z 60.8..61.3
+z-ray x125 y15: Cover_Front z 112.6..115.0; Cover_Front z 79.0..82.0; Camera_Window_Cap z 82.0..84.4
+z-ray x125 y25: Cover_Front z 112.6..115.0; Cover_Front z 79.0..82.0; Camera_Window_Cap z 82.0..84.4
+z-ray x125 y35: Cover_Front z 112.6..115.0; Cover_Front z 79.0..82.0
+z-ray x125 y40: Cover_Front z 112.6..115.0; Cover_Front z 79.0..90.0; Body1 z 59.0..60.6
+z-ray x125 y45: Cover_Front z 112.6..115.0; Body1 z 59.0..60.6
+z-ray x125 y60: Cover_Front z 112.6..115.0; Body1 z 59.0..60.6
+z-ray x125 y78: Body1 z 59.0..60.6
+z-ray x135 y15: Cover_Front z 112.6..115.0; Cover_Front z 79.0..82.0; Camera_Window_Cap z 82.0..84.4
+z-ray x135 y25: Cover_Front z 112.6..115.0; Cover_Front z 79.0..82.0; Camera_Window_Cap z 82.0..84.4
+z-ray x135 y35: Cover_Front z 112.6..115.0; Cover_Front z 79.0..82.0
+z-ray x135 y40: Cover_Front z 112.6..115.0; Cover_Front z 79.0..90.0
+z-ray x135 y45: Cover_Front z 112.6..115.0; Body1 z 59.0..60.6; Body82 z 60.6..63.1; CH1 [assumed 15 high] z 69.1..84.0
+z-ray x135 y60: Cover_Front z 112.6..115.0; Body1 z 59.0..60.6; Body95 z 60.6..63.1
+z-ray x135 y78: Body1 z 59.0..60.6; Body54 z 60.6..63.1
+z-ray x160 y15: ESP32 expansion board 53.4x68. z 62.0..63.5; Cover_Front z 112.6..115.0; Cover_Front z 79.0..82.0; Camera_Window_Cap z 82.0..84.4
+z-ray x160 y25: ESP32 expansion board 53.4x68. z 62.0..63.5; ESP32 standoff M3 h8 @(160,26) z 55.0..62.0; Cover_Front z 112.6..115.0; Cover_Front z 79.0..82.0; Camera_Window_Cap z 82.0..84.4
+z-ray x160 y35: ESP32 expansion board 53.4x68. z 62.0..63.5; Cover_Front z 112.6..115.0; Cover_Front z 79.0..82.0
+z-ray x160 y40: ESP32 expansion board 53.4x68. z 62.0..63.5; Cover_Front z 112.6..115.0; Cover_Front z 79.0..90.0
+z-ray x160 y45: ESP32 expansion board 53.4x68. z 62.0..63.5; Cover_Front z 112.6..115.0
+z-ray x160 y60: ESP32 expansion board 53.4x68. z 62.0..63.5; Cover_Front z 112.6..115.0
+z-ray x160 y78: ESP32 expansion board 53.4x68. z 62.0..63.5; Cover_Front z 112.6..115.0
+z-ray x165 y15: ESP32 expansion board 53.4x68. z 62.0..63.5; Cover_Front z 112.6..115.0; Cover_Front z 79.0..82.0; Camera_Window_Cap z 82.0..84.4
+z-ray x165 y25: ESP32 expansion board 53.4x68. z 62.0..63.5; Cover_Front z 112.6..115.0; Cover_Front z 79.0..82.0; Camera_Window_Cap z 82.0..84.4
+z-ray x165 y35: ESP32 expansion board 53.4x68. z 62.0..63.5; Cover_Front z 112.6..115.0; Cover_Front z 79.0..82.0
+z-ray x165 y40: ESP32 expansion board 53.4x68. z 62.0..63.5; Cover_Front z 112.6..115.0; Cover_Front z 79.0..90.0
+z-ray x165 y45: ESP32 expansion board 53.4x68. z 62.0..63.5; Cover_Front z 112.6..115.0
+z-ray x165 y60: ESP32 expansion board 53.4x68. z 62.0..63.5; Cover_Front z 112.6..115.0
+z-ray x165 y78: ESP32 expansion board 53.4x68. z 62.0..63.5; ESP32 standoff M3 h8 @(166,78) z 55.0..62.0; Cover_Front z 112.6..115.0
+z-ray x170 y15: ESP32 expansion board 53.4x68. z 62.0..63.5; Cover_Front z 112.6..115.0; Cover_Front z 79.0..82.0
+z-ray x170 y25: ESP32 expansion board 53.4x68. z 62.0..63.5; Cover_Front z 112.6..115.0; Cover_Front z 79.0..82.0
+z-ray x170 y35: ESP32 expansion board 53.4x68. z 62.0..63.5; Cover_Front z 112.6..115.0; Cover_Front z 79.0..82.0
+z-ray x170 y40: ESP32 expansion board 53.4x68. z 62.0..63.5; Cover_Front z 112.6..115.0; Cover_Front z 79.0..90.0
+z-ray x170 y45: ESP32 expansion board 53.4x68. z 62.0..63.5; Cover_Front z 112.6..115.0
+z-ray x170 y60: ESP32 expansion board 53.4x68. z 62.0..63.5; Cover_Front z 112.6..115.0
+z-ray x170 y78: ESP32 expansion board 53.4x68. z 62.0..63.5; Cover_Front z 112.6..115.0
+z-ray x175 y15: ESP32 expansion board 53.4x68. z 62.0..63.5; Cover_Front z 112.6..115.0; Cover_Front z 79.0..82.0
+z-ray x175 y25: ESP32 expansion board 53.4x68. z 62.0..63.5; Cover_Front z 112.6..115.0; Cover_Front z 79.0..82.0
+z-ray x175 y35: ESP32 expansion board 53.4x68. z 62.0..63.5; Cover_Front z 112.6..115.0; Cover_Front z 79.0..82.0
+z-ray x175 y40: ESP32 expansion board 53.4x68. z 62.0..63.5; Cover_Front z 112.6..115.0; Cover_Front z 79.0..90.0
+z-ray x175 y45: ESP32 expansion board 53.4x68. z 62.0..63.5; Cover_Front z 112.6..115.0
+z-ray x175 y60: ESP32 expansion board 53.4x68. z 62.0..63.5; Cover_Front z 109.6..115.0
+z-ray x175 y78: ESP32 expansion board 53.4x68. z 62.0..63.5; Cover_Front z 112.6..115.0
+z-ray x180 y15: ESP32 expansion board 53.4x68. z 62.0..63.5; Cover_Front z 112.6..115.0
+z-ray x180 y25: ESP32 expansion board 53.4x68. z 62.0..63.5; Cover_Front z 112.6..115.0
+z-ray x180 y35: ESP32 expansion board 53.4x68. z 62.0..63.5; Cover_Front z 112.6..115.0
+z-ray x180 y40: ESP32 expansion board 53.4x68. z 62.0..63.5; Cover_Front z 112.6..115.0
+z-ray x180 y45: ESP32 expansion board 53.4x68. z 62.0..63.5; Cover_Front z 112.6..115.0
+z-ray x180 y60: ESP32 expansion board 53.4x68. z 62.0..63.5; Cover_Front z 112.6..115.0
+z-ray x180 y78: ESP32 expansion board 53.4x68. z 62.0..63.5; Cover_Front z 112.6..115.0
+z-ray x190 y15: ESP32 expansion board 53.4x68. z 62.0..63.5; Cover_Front z 112.6..115.0
+z-ray x190 y25: ESP32 expansion board 53.4x68. z 62.0..63.5; Cover_Front z 112.6..115.0
+z-ray x190 y35: ESP32 expansion board 53.4x68. z 62.0..63.5; Cover_Front z 112.6..115.0
+z-ray x190 y40: ESP32 expansion board 53.4x68. z 62.0..63.5; Cover_Front z 112.6..115.0
+z-ray x190 y45: ESP32 expansion board 53.4x68. z 62.0..63.5; Cover_Front z 112.6..115.0
+z-ray x190 y60: ESP32 expansion board 53.4x68. z 62.0..63.5; Cover_Front z 112.6..115.0
+z-ray x190 y78: ESP32 expansion board 53.4x68. z 62.0..63.5; Cover_Front z 112.6..115.0
+z-ray x205 y15: ESP32 expansion board 53.4x68. z 62.0..63.5; Cover_Front z 112.6..115.0
+z-ray x205 y25: ESP32 expansion board 53.4x68. z 62.0..63.5; Cover_Front z 112.6..115.0
+z-ray x205 y35: ESP32 expansion board 53.4x68. z 62.0..63.5; Cover_Front z 112.6..115.0
+z-ray x205 y40: ESP32 expansion board 53.4x68. z 62.0..63.5; Cover_Front z 112.6..115.0
+z-ray x205 y45: ESP32 expansion board 53.4x68. z 62.0..63.5; Cover_Front z 112.6..115.0
+z-ray x205 y60: ESP32 expansion board 53.4x68. z 62.0..63.5; Cover_Front z 112.6..115.0
+z-ray x205 y78: ESP32 expansion board 53.4x68. z 62.0..63.5; Cover_Front z 112.6..115.0
+--- B: แท่นกล้องแนว x (หาขอบซ้ายขวา) และแนว y (หาขอบหลัง)
+x-ray y25 z76: Cover_Front x 213.6..223.2; Cover_Front x 26.8..36.4
+y-ray x170 z76: Cover_Front y 7.6..10.0; Face_Plate y 2.0..4.6; Cover_Post_R (175,114) D12x58. y 110.0..118.0
+x-ray y25 z78: Cover_Front x 213.6..223.2; Cover_Front x 26.8..36.4
+y-ray x170 z78: Cover_Front y 7.6..10.0; Face_Plate y 2.0..4.6; Cover_Post_R (175,114) D12x58. y 110.0..118.0
+x-ray y25 z79: Cover_Front x 71.6..178.4; Cover_Front x 26.8..36.4; Cover_Front x 213.6..223.2
+y-ray x170 z79: Cover_Front y 7.6..41.5; Face_Plate y 2.0..4.6; Cover_Post_R (175,114) D12x58. y 110.0..118.0
+x-ray y25 z80: Cover_Front x 213.6..223.2; Cover_Front x 26.8..36.4; Cover_Front x 71.6..178.4
+y-ray x170 z80: Cover_Front y 7.6..41.5; Face_Plate y 2.0..4.6; Cover_Post_R (175,114) D12x58. y 110.0..118.0
+x-ray y25 z81: Cover_Front x 213.6..223.2; Cover_Front x 26.8..36.4; Cover_Front x 71.6..178.4
+y-ray x170 z81: Cover_Front y 7.6..41.5; Face_Plate y 2.0..7.6; Cover_Post_R (175,114) D12x58. y 110.0..118.0
+x-ray y25 z82: Cover_Front x 71.6..178.4; Cover_Front x 26.8..36.4; Cover_Front x 213.6..223.2; Camera_Window_Cap x 85.0..165.0
+y-ray x170 z82: Cover_Front y 7.6..41.5; Face_Plate y 2.0..7.6; Cover_Post_R (175,114) D12x58. y 110.0..118.0; Camera_Window_Cap y 10.0..12.4
+x-ray y25 z84: Cover_Front x 213.6..223.2; Cover_Front x 71.6..74.0; Cover_Front x 26.8..36.4; Cover_Front x 176.0..178.4; Camera_Window_Cap x 85.0..165.0
+y-ray x170 z84: Cover_Front y 39.1..41.5; Cover_Front y 7.6..10.0; Cover_Post_R (175,114) D12x58. y 110.0..118.0; Camera_Window_Cap y 10.0..12.4
+--- C: ด้านหน้า ESP32 (y-ray ที่ x ของบอร์ด) และด้านขวา
+y-ray x165 z64: Cover_Front y 7.6..10.0; Face_Plate y 2.0..4.6
+y-ray x165 z68: Cover_Front y 7.6..10.0; Face_Plate y 2.0..4.6
+y-ray x165 z72: Cover_Front y 7.6..10.0; Face_Plate y 2.0..4.6
+y-ray x185 z64: Cover_Front y 7.6..10.0; Face_Plate y 2.0..4.6
+y-ray x185 z68: Cover_Front y 7.6..10.0; Face_Plate y 2.0..4.6
+y-ray x185 z72: Cover_Front y 7.6..10.0; Face_Plate y 2.0..4.6
+y-ray x205 z64: Cover_Front y 7.6..10.0; Face_Plate y 2.0..4.6
+y-ray x205 z68: Cover_Front y 7.6..10.0; Face_Plate y 2.0..4.6
+y-ray x205 z72: Cover_Front y 7.6..10.0; Face_Plate y 2.0..4.6
+x-ray y20 z64: Cover_Front x 212.5..224.0
+x-ray y20 z70: Cover_Front x 212.5..224.0
+x-ray y45 z64: Cover_Front x 221.6..224.0
+x-ray y45 z70: Cover_Front x 221.6..224.0
+x-ray y70 z64: Cover_Front x 221.6..224.0
+x-ray y70 z70: Cover_Front x 221.6..224.0
+--- D: มุมหน้าซ้าย / XL4005 / น็อตยึดฝา
+x-ray y14 z58: XL4005 buck (6V motor rail) 43 x 42.2..85.4; Cover_Front x 29.1..33.5
+x-ray y14 z64: XL4005 buck (6V motor rail) 43 x 42.2..85.4; Cover_Front x 29.1..33.5
+x-ray y20 z58: XL4005 buck (6V motor rail) 43 x 42.2..85.4; Cover_Front x 26.0..37.5
+x-ray y20 z64: XL4005 buck (6V motor rail) 43 x 42.2..85.4; Cover_Front x 26.0..37.5
+x-ray y27 z58: XL4005 buck (6V motor rail) 43 x 42.2..85.4; Cover_Front x 26.0..28.4; Cover_Front x 29.1..33.9
+x-ray y27 z64: XL4005 buck (6V motor rail) 43 x 42.2..85.4; Cover_Front x 26.0..28.4; Cover_Front x 29.1..33.9
+x-ray y30 z58: Deck_Front x 28.7..37.3; XL4005 buck (6V motor rail) 43 x 42.2..85.4; Cover_Front x 26.0..28.4
+x-ray y30 z64: Deck_Front x 28.7..37.3; XL4005 buck (6V motor rail) 43 x 42.2..85.4; Cover_Front x 26.0..28.4
+x-ray y33 z58: Deck_Front x 28.7..37.3; XL4005 buck (6V motor rail) 43 x 42.2..85.4; Cover_Front x 26.0..28.4; M3 hex nut [ISO 4032, round ap x 30.8..33.2
+x-ray y33 z64: Deck_Front x 28.7..37.3; XL4005 buck (6V motor rail) 43 x 42.2..85.4; Cover_Front x 26.0..28.4
+x-ray y38 z58: Deck_Front x 33.3..37.3; Deck_Front x 28.7..30.7; Cover_Front x 26.4..28.4; M3 hex nut [ISO 4032, round ap x 30.8..33.2
+x-ray y38 z64: Deck_Front x 33.3..37.3; Deck_Front x 28.7..30.7; Cover_Front x 26.0..28.4
+x-ray y45 z58: MINI560 buck (5V Pi 5) 33x18 x 42.2..75.2; Cover_Front x 26.0..28.4
+x-ray y45 z64: Cover_Front x 26.0..28.4
+--- E: รอบ Pi 5 (ด้านหน้า y 120..150, ด้านหลัง y 206..245, ด้าน +x)
+y-ray x35 z62: Raspberry Pi 5 board 85x56 y 150.0..206.0; Cover_Front y 110.0..120.0; Cover_Rear y 120.0..148.4; Cover_Rear y 240.1..244.5; Cover_Rear y 207.1..216.9; Cover_Rear y 225.8..236.2
+y-ray x35 z66: Cover_Front y 110.0..120.0; Cover_Rear y 120.0..148.4; Cover_Rear y 240.1..244.5; Cover_Rear y 207.1..216.9; Cover_Rear y 225.8..236.2
+y-ray x38 z62: Raspberry Pi 5 board 85x56 y 150.0..206.0; Cover_Rear y 242.6..245.0; Fan_Cover y 245.0..248.0
+y-ray x38 z66: Cover_Rear y 242.6..245.0; Fan_Cover y 245.0..248.0
+y-ray x41 z62: Raspberry Pi 5 board 85x56 y 150.0..206.0; Cover_Rear y 242.6..245.0; Fan_Cover y 245.3..247.9
+y-ray x41 z66: Cover_Rear y 242.6..245.0; Fan_Cover y 245.3..247.9
+y-ray x44 z62: Raspberry Pi 5 board 85x56 y 150.0..206.0; Cover_Rear y 242.6..245.0; Fan_Cover y 245.3..247.9; Body1 y 232.6..242.6
+y-ray x44 z66: Cover_Rear y 242.6..245.0; Fan_Cover y 245.3..247.9; Body1 y 232.6..242.6
+y-ray x47 z62: Raspberry Pi 5 board 85x56 y 150.0..206.0; Cover_Rear y 242.6..245.0; Fan_Cover y 245.3..247.9; Body1 y 232.6..239.6
+y-ray x47 z66: Cover_Rear y 242.6..245.0; Fan_Cover y 245.3..247.9; Body1 y 232.6..239.6
+y-ray x60 z62: Raspberry Pi 5 board 85x56 y 150.0..206.0; Cover_Rear y 242.6..245.0; Fan_Cover y 245.3..247.9; Body1 y 232.6..242.6
+y-ray x60 z66: Fan_Cover y 245.3..247.9; Body1 y 232.6..242.6
+y-ray x80 z62: Raspberry Pi 5 board 85x56 y 150.0..206.0; Cover_Rear y 242.6..245.0; Fan_Cover y 245.3..247.9; Body1 y 232.6..242.6
+y-ray x80 z66: Cover_Rear y 242.6..245.0; Fan_Cover y 245.3..247.9; Body1 y 232.6..242.6
+x-ray y150 z63: Cover_Rear x 221.6..224.0; Cover_Rear x 26.0..28.4
+x-ray y150 z70: Cover_Rear x 221.6..224.0; Cover_Rear x 26.0..28.4
+x-ray y150 z76: Cover_Rear x 221.6..224.0; Cover_Rear x 26.0..28.4
+x-ray y155 z63: Cover_Rear x 221.6..224.0; Cover_Rear x 26.0..28.4
+x-ray y155 z70: Cover_Rear x 27.0..28.4; Cover_Rear x 221.6..223.0; Stripe_L x 25.8..27.0; Stripe_R x 223.0..224.2
+x-ray y155 z76: Cover_Rear x 221.6..224.0; Cover_Rear x 26.0..28.4
+x-ray y165 z63: Cover_Rear x 213.0..224.0; Cover_Rear x 26.0..28.4
+x-ray y165 z70: Cover_Rear x 213.0..224.0; Cover_Rear x 26.0..28.4
+x-ray y165 z76: Cover_Rear x 213.0..224.0; Cover_Rear x 26.0..28.4; Stripe_L x 25.8..27.0; Stripe_R x 223.0..224.2
+x-ray y175 z63: Cover_Rear x 221.6..224.0; Cover_Rear x 26.0..28.4
+x-ray y175 z70: Cover_Rear x 221.6..224.0; Cover_Rear x 26.0..28.4
+x-ray y175 z76: Cover_Rear x 221.6..224.0; Cover_Rear x 26.0..28.4
+x-ray y185 z63: Deck_Rear x 219.3..221.3; Deck_Rear x 212.7..216.7; Cover_Rear x 221.6..224.0; Cover_Rear x 26.0..28.4
+x-ray y185 z70: Cover_Rear x 221.6..224.0; Cover_Rear x 26.0..28.4
+x-ray y185 z76: Cover_Rear x 221.6..224.0; Cover_Rear x 26.0..28.4
+x-ray y195 z63: Cover_Rear x 221.6..223.2; Cover_Rear x 26.8..28.4
+x-ray y195 z70: Cover_Rear x 221.6..223.2; Cover_Rear x 26.8..28.4
+x-ray y195 z76: Cover_Rear x 221.6..223.2; Cover_Rear x 26.8..28.4
+x-ray y205 z63: Cover_Rear x 221.6..224.0; Cover_Rear x 26.0..28.4
+x-ray y205 z70: Cover_Rear x 221.6..224.0; Cover_Rear x 26.0..28.4
+x-ray y205 z76: Cover_Rear x 221.6..224.0; Cover_Rear x 26.0..28.4
+ซ่อนชั่วคราว 20 ชิ้น
+ภาพ top
+ภาพ iso_front
+ภาพ iso_rear
+เปิดคืนแล้ว, ไม่ได้ save

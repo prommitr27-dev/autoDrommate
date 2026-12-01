@@ -1,0 +1,9 @@
+ok=True time=0.2s at=2026-12-01 10:44:14
+docs: [('Motor_25GA370-20.4x', False), ('U Bracket', False), ('brio', False), ('mg996_arm_4pad', False), ('Multi Purpose Bracket', False), ('KCD4_ROCKET_SWITCH', False), ('mg996R_v2', False), ('65mm蓝色轮胎总装-实际外径68mm', False), ('autoDrommate chassis v1', False)]
+active autoDrommate chassis v1 | version 95 latest 95 | modified False
+Camera_Window_Cap ['Camera_Window_Cap v1'] ['Camera_Window_Cap']
+Cover_Post ['Cover_Posts (printed, separate) v1'] ['Cover_Post_L (70,114) D12x58.6 support post, M3 from under deck', 'Cover_Post_R (175,114) D12x58.6 support post, M3 from under deck']
+Top_Handle ['Top_Handle v1'] ['Top_Handle']
+Front_Bumper ['Front_Bumper v1'] ['Front_Bumper']
+magnet []
+brio []

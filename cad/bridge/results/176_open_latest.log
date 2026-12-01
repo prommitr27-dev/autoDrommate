@@ -1,0 +1,12 @@
+ok=True time=11.5s at=2026-12-01 10:44:02
+closing without save: v94 | latest 95
+opened autoDrommate chassis v1 version 95 latest 95 | modified False
+Camera_Window_Cap ['Camera_Window_Cap v1'] ['Camera_Window_Cap']
+Cover_Post ['Cover_Posts (printed, separate) v1'] ['Cover_Post_L (70,114) D12x58.6 support post, M3 from under deck', 'Cover_Post_R (175,114) D12x58.6 support post, M3 from under deck']
+Top_Handle ['Top_Handle v1'] ['Top_Handle']
+Front_Bumper ['Front_Bumper v1'] ['Front_Bumper']
+PanTilt_Shroud ['PanTilt_Shroud v1'] ['PanTilt_Shroud']
+RPi5 ['RPi5 board (dummy 85x56)'] []
+Raspberry [] ['Raspberry Pi 5 board 85x56']
+magnet []
+brio []
