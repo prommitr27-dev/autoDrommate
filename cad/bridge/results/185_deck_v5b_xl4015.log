@@ -1,0 +1,8 @@
+ok=True time=4.1s at=2026-12-01 14:43:34
+Deck_Front z0 50.0
+Deck_Rear z0 50.0
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\robot\autoDrommate\cad\bridge\jobs\185_deck_v5b_xl4015.py", line 117, in <module>
+    raise RuntimeError('พื้นชั้นไม่เต็มตรงรู XL4015 (อาจมีรู/น็อตรอยต่อ): %s' % bad)
+RuntimeError: พื้นชั้นไม่เต็มตรงรู XL4015 (อาจมีรู/น็อตรอยต่อ): ['(101.0, 15.5) 3.0']
+
