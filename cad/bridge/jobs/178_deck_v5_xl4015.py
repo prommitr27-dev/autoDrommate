@@ -68,9 +68,9 @@ def rails_and_slots(x0, y0, L, W):
     il, iw = L + 2 * CLR, W + 2 * CLR
     xa, xb, ya, yb = x0, x0 + il, y0, y0 + iw
     xm = (xa + xb) / 2
-    rails = [box(xa, ya - RAIL_T, xb, ya, DECK_TOP - 0.3, DECK_TOP + RAIL_H), box(xa, yb, xb, yb + RAIL_T, DECK_TOP - 0.3, DECK_TOP + RAIL_H)]
-    slots = [box(xm - 2.5, ya - RAIL_T - 0.25, xm + 2.5, ya + 0.25, DECK_Z - 1, DECK_TOP + RAIL_H + 1),
-             box(xm - 2.5, yb - 0.25, xm + 2.5, yb + RAIL_T + 0.25, DECK_Z - 1, DECK_TOP + RAIL_H + 1)]
+    rails = [box(xa, ya - RAIL_T, DECK_TOP - 0.3, xb, ya, DECK_TOP + RAIL_H), box(xa, yb, DECK_TOP - 0.3, xb, yb + RAIL_T, DECK_TOP + RAIL_H)]
+    slots = [box(xm - 2.5, ya - RAIL_T - 0.25, DECK_Z - 1, xm + 2.5, ya + 0.25, DECK_TOP + RAIL_H + 1),
+             box(xm - 2.5, yb - 0.25, DECK_Z - 1, xm + 2.5, yb + RAIL_T + 0.25, DECK_TOP + RAIL_H + 1)]
     return rails, slots, (xa + CLR, ya + CLR, xb - CLR, yb - CLR)
 def xl_holes(x0, y0):
     cx, cy = x0 + XL_L / 2, y0 + XL_W / 2
