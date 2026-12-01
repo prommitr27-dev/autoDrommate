@@ -45,3 +45,4 @@ tl = design.timeline
 print('timeline', tl.markerPosition, tl.count)
 print('bodies', sum(o.bRepBodies.count for o in design.rootComponent.allOccurrences))
 print('root occ', [o.component.name for o in design.rootComponent.occurrences])
+# รอบ 2: หลัง Fusion อัปเดตเป็น 2707

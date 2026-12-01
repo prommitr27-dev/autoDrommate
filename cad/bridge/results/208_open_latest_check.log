@@ -1,24 +1,16 @@
-ok=False time=15.3s at=2026-12-01 23:42:17
+ok=True time=29.3s at=2026-12-01 23:48:45
 docs []
 hub Robotic project d
 file autoDrommate chassis v1 v 101 latest 101
-
-Traceback (most recent call last):
-  File "C:/Users/promm/Desktop/autoDrommate/cad/fusion_addins/ClaudeBridge/ClaudeBridge.py", line 44, in _run_job
-    exec(compile(src, path, 'exec'), g)
-    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\promm\Desktop\autoDrommate\cad\bridge\jobs\208_open_latest_check.py", line 30, in <module>
-    cur = app.documents.open(hit.latestVersion if hasattr(hit, 'latestVersion') and hit.latestVersion else hit, True)
-  File "C:\Users/promm/AppData/Local/Autodesk/webdeploy/production/39e8a3d5e919c70b05ef3ebfe9c6bfc8d9ee001e/Api/Python/packages\adsk\core.py", line 13970, in open
-    return _core.Documents_open(self, dataFile, visible)
-           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
-RuntimeError: 3 : Forward compatibility is not supported:2707.1.23 - The file you are trying to open was last saved in a newer version of the software. It cannot be opened!
-
-Meta Type: PMISettingsMetaType
-Persisted Meta Type version: 5
-Current Meta Type version: 4
-Persisted Software version: 2707.1.23
-Current Software version: 2706.1.17
+active autoDrommate chassis v1 version 101 latest 101 modified False
+V 99 1796113698 autoDrommate: XL4015 real size 65x35x16 holes 61x31 (Joo measured), posts moved, PCA9685 +7x, camera cap screws M3x8 (190)
+V 101 1796116954 Updates to autoDrommate chassis v1
+V 100 1796114226 autoDrommate: caster real size 50x31x1, holes 37.5 M3 heat-set, seat z10.0 (Joo measured) (196)
+tag caster_real_50x31_m3_p37_5 True
+tag esp32_turn_180_hw777 False
+timeline 827 827
+bodies 364
+root occ ['Floor_A (200x190) v1', 'Floor_B (200x60) v1', '65mm蓝色轮胎总装-实际外径68mm', 'Motor_Bracket_L (25GA L)', 'Motor_Bracket_R (25GA L)', '65mm蓝色轮胎总装-实际外径68mm', 'Motor_25GA370-20.4x (1)', 'Motor_25GA370-20.4x (1)', 'Deck_Front (200x120) v1', 'Deck_Rear (200x115) v1', 'Standoffs_M3x45 x6', 'RPi5 board (dummy 85x56)', 'MDD3A (dummy 48.26x41.66x13.6)', 'ESP32 expansion board HW-777 (dummy, ports rear)', 'Brush_Head_Holder v2', 'Brush_Motor_Holder_N20 v2', 'Brush_Adapter N20-D5', 'Brush D40x150 + N20 (dummy) v2', 'Debris_Tray v1', 'Tray screws + inserts (dummy)', 'Brush_Guard v1', 'Skirt_FL v1', 'Skirt_FR v1', 'Skirt_RL v1', 'Skirt_RR v1', 'Skirt parts (dummy)', 'Cover_Front v2', 'Cover_Rear v2', 'Cover parts (dummy) v2', 'Old PanTilt SERVO BASE', 'Old PanTilt SERVO FRAME', 'Old PanTilt BASE COVER A', 'Old PanTilt BASE COVER B', 'Face_Plate v1', 'Eye_L v1', 'Eye_R v1', 'Front_Grille v1', 'Fender_L v1', 'Fender_R v1', 'Wheel_Liner_L v1', 'Wheel_Liner_R v1', 'Fan_Cover v1', 'Stripe_L v1', 'Stripe_R v1', 'Trim parts (dummy) v1', 'Battery_Door v2', 'LiPo_3S_5200 (140x44x30)', 'XT60 junction (dummy)', 'IR sensors (dummy): TCRT5000 x2', 'IMU BNO055 board (dummy, largest common size)', 'PCA9685 Adafruit 815 (vendor model, bought part)', 'BNO055 Adafruit 2472 (vendor model, bought part)', 'MDD3A Cytron (community model, bought part)', 'Fan 40x40x10 (community model, bought part)', 'mg996R_v2', 'Multi Purpose Bracket', 'U Bracket', 'mg996_arm_4pad', 'mg996R_v2', 'mg996_arm_4pad', 'brio', 'KCD4_ROCKET_SWITCH', 'PCA9685 servo driver (dummy, Adafruit 815 size)', 'Cover_Posts (printed, separate) v1', 'Cover M3 fasteners (dummy)', 'Fender M3 fasteners (dummy)', 'Camera_Window_Cap v1', 'Window cap fasteners (dummy)', 'Front_Bumper v1', 'PanTilt_Shroud v1', 'Top_Handle v1', 'Style parts fasteners (dummy)', 'Battery door fasteners (dummy)', 'Upper deck boards v5b (dummy: XL4015 x2, MINI560 Pi, Mini360)', 'Caster ball 50x31 p37.5 (measured Joo)']
 
 [screenshot failed]
 Traceback (most recent call last):

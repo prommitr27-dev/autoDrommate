@@ -1,11 +1,34 @@
-ok=True time=46.2s at=2026-12-01 16:20:42
-version 100 timeline 827 / 827
+ok=False time=31.2s at=2026-12-01 23:49:40
+version 101 timeline 827 / 827
 รูใหม่: ['(161.5, 68.3)', '(207.5, 68.3)', '(174.4, 20.3)', '(201.4, 20.3)'] บอร์ด x 159.5..209.5 y 18.0..82.0
-ชน: ['Mini360 buck (ESP32) 17x11 [assumed] x Deck_Front (200x120) v1/Deck_Front: 13.4 mm3 x 157.2..158.0 y 91.0..95.2 z 54.0..58.0', 'Mini360 buck (ESP32) 17x11 [assumed] x Upper deck boards v5b (dummy: /Mini360 buck (ESP32) 17x11 [assumed] (1): 748.0 mm3 x 157.2..174.2 y 84.2..95.2 z 54.0..58.0']
-Traceback (most recent call last):
-  File "C:\Users\admin\Desktop\robot\autoDrommate\cad\bridge\jobs\204_esp32_turn_180.py", line 199, in <module>
-    raise RuntimeError('ชน: ย้อนกลับ ไม่ save')
-RuntimeError: ชน: ย้อนกลับ ไม่ save
+ชน: ไม่มี
+  ESP32 expansion board HW-777 PCB 64x50 ports rear [measured Joo]            x 159.5..209.5 y 18.0..82.0 z 62.0..63.6
+  ESP32 DevKit 30P + female headers envelope h13.5, module +2 past front edge x 159.5..209.5 y 16.0..80.0 z 63.6..77.1
+  ESP32 board port-edge parts incl DC jack +1.5 [assumed, overhang Joo]       x 159.5..209.5 y 70.0..83.5 z 63.6..74.6
+  ESP32 standoff M3 h8 brass @(161.5,68.3)                                    x 159.0..164.0 y 65.8..70.8 z 54.0..62.0
+  M3x6 pan head under deck ESP32 @(161.5,68.3)                                x 158.7..164.2 y 65.5..71.1 z 47.6..50.0
+  ESP32 standoff M3 h8 brass @(207.5,68.3)                                    x 205.0..210.0 y 65.8..70.8 z 54.0..62.0
+  M3x6 pan head under deck ESP32 @(207.5,68.3)                                x 204.8..210.2 y 65.5..71.1 z 47.6..50.0
+  ESP32 standoff M3 h8 brass @(174.4,20.3)                                    x 171.9..176.9 y 17.8..22.8 z 54.0..62.0
+  M3x6 pan head under deck ESP32 @(174.4,20.3)                                x 171.7..177.2 y 17.5..23.0 z 47.6..50.0
+  ESP32 standoff M3 h8 brass @(201.4,20.3)                                    x 198.9..203.9 y 17.8..22.8 z 54.0..62.0
+  M3x6 pan head under deck ESP32 @(201.4,20.3)                                x 198.7..204.1 y 17.5..23.0 z 47.6..50.0
+  Mini360 buck (ESP32) 17x11 [assumed] (1)                                    x 158.5..175.5 y 84.2..95.2 z 54.0..58.0
+Deck_Front 90022.2 mm3
+saved
 
-[ย้อน timeline กลับ 827 แล้ว ไม่ save]
-ไม่ถ่ายภาพ (ไม่ได้แก้แบบ)
+Traceback (most recent call last):
+  File "C:/Users/promm/Desktop/autoDrommate/cad/fusion_addins/ClaudeBridge/ClaudeBridge.py", line 44, in _run_job
+    exec(compile(src, path, 'exec'), g)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\promm\Desktop\autoDrommate\cad\bridge\jobs\204_esp32_turn_180.py", line 243, in <module>
+    cam = vp.camera
+          ^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'camera'
+
+[screenshot failed]
+Traceback (most recent call last):
+  File "C:/Users/promm/Desktop/autoDrommate/cad/fusion_addins/ClaudeBridge/ClaudeBridge.py", line 53, in _run_job
+    vp.refresh()
+    ^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'refresh'
