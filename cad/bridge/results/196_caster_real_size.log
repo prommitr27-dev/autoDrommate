@@ -1,0 +1,26 @@
+ok=True time=2.5s at=2026-12-01 15:35:19
+timeline 815 / 815
+Floor_B x 25.0..225.0 y 180.0..250.0 z -0.01..30.00 154963.4 mm3
+  ล้อประคองเดิม CY-15A flange 50x35x0.8 x 100.0..150.0 y 212.5..247.5 z 11.00..11.80
+  ล้อประคองเดิม CY-15A cup D27 x 111.5..138.5 y 216.5..243.5 z -5.00..11.00
+  ล้อประคองเดิม CY-15A ball D15.88 x 117.1..132.9 y 222.1..237.9 z -10.00..5.88
+ดิน (ก้นลูกบอลเดิม) z -10.00 → ผิวยึดใหม่ z 10.00
+ตรวจ: เนื้อในเบ้าเดิม z 11.2–13 = 0.0 mm3 (ควร ~0)
+ตรวจ: ช่องว่างรู M4 เดิม ด้าน ซ้าย = 309.3 mm3
+     lump x 100.8..109.2 y 226.4..233.6 z 0.00..10.00
+ตรวจ: ช่องว่างรู M4 เดิม ด้าน ขวา = 309.3 mm3
+     lump x 140.8..149.2 y 226.4..233.6 z 0.00..10.00
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\robot\autoDrommate\cad\bridge\jobs\196_caster_real_size.py", line 119, in <module>
+    combine(fc, 'Floor_B', union(fills), FO.JoinFeatureOperation, 'fill old caster M4 holes')
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\robot\autoDrommate\cad\bridge\jobs\196_caster_real_size.py", line 57, in combine
+    col.add(c.bRepBodies.itemByName(label))
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users/admin/AppData/Local/Autodesk/webdeploy/production/dad436f0fa7ae4c40cb28318de703cf712be1dc7/Api/Python/packages\adsk\core.py", line 19069, in add
+    return _core.ObjectCollection_add(self, item)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+RuntimeError: 3 : input is null
+
+[ย้อน timeline กลับ 815 แล้ว ไม่ save]
+ไม่ถ่ายภาพ (ไม่ได้แก้แบบ)
