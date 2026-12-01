@@ -54,7 +54,10 @@ def combine(c, bname, solid, op, label):
     finally:
         bf.finishEdit()
     col = adsk.core.ObjectCollection.create()
-    col.add(c.bRepBodies.itemByName(label))
+    for i in range(bf.bodies.count):   # ใช้ bf.bodies ตรง ๆ (งาน 196 รอบแรก itemByName(label) คืน null)
+        col.add(bf.bodies.item(i))
+    if col.count == 0:
+        raise RuntimeError('base feature ว่าง: ' + label)
     ci = c.features.combineFeatures.createInput(b, col)
     ci.operation = op
     c.features.combineFeatures.add(ci)
@@ -116,7 +119,12 @@ else:
                 raise RuntimeError('ช่องว่างรูเดิมไม่ตรงที่คาด (50–500): หยุด')
             fills.append(void)
         # ---- 1) อุดรูเดิม ----
-        combine(fc, 'Floor_B', union(fills), FO.JoinFeatureOperation, 'fill old caster M4 holes')
+        for k, fl in enumerate(fills):   # อุดทีละข้าง ทีละก้อน
+            for i in range(fl.lumps.count):
+                print('  อุดข้าง %d ก้อน %d' % (k, i))
+            combine(fc, 'Floor_B', fl, FO.JoinFeatureOperation, 'fill old caster M4 hole %d' % k)
+        v_after = fc.bRepBodies.itemByName('Floor_B').volume * 1000
+        print('Floor_B หลังอุด %.1f mm3' % v_after)
         # ---- 2) เบ้าหน้าแปลนลึกลงถึงผิวยึดใหม่ ----
         if seat < OLD_SEAT - 0.01:
             combine(fc, 'Floor_B', box(POCKET[0], POCKET[1], seat, POCKET[2], POCKET[3], OLD_SEAT + 0.01), FO.CutFeatureOperation, 'caster seat down to z%.1f' % seat)
