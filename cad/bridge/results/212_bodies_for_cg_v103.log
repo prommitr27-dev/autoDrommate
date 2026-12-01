@@ -1,0 +1,371 @@
+ok=True time=0.8s at=2026-12-01 23:51:12
+ROWS: path | component | body | linked | visible | vol_cm3 | cx cy cz (mm, y=จากหน้า) | x0 x1 y0 y1 z0 z1
+ROW|Floor_A (200x190) v1:1|Floor_A (200x190) v1|Floor_A|0|1|125.017|125.8|114.4|3.0|25.0|225.0|-0.0|200.0|-2.0|15.0
+ROW|Floor_B (200x60) v1:1|Floor_B (200x60) v1|Floor_B|0|1|154.283|129.8|216.7|7.9|25.0|225.0|180.0|250.0|-0.0|30.0
+ROW|65mm蓝色轮胎总装-实际外径68mm:1+À¶É«ÂÖì±:1|À¶É«ÂÖì±|Body1|1|1|11.557|236.5|110.0|24.0|222.8|247.8|74.0|146.0|-12.0|60.0
+ROW|65mm蓝色轮胎总装-实际外径68mm:1+ÂÖÌ¥:1|ÂÖÌ¥|Body1|1|1|21.824|235.2|110.0|24.0|221.7|248.8|66.7|153.3|-19.3|67.3
+ROW|65mm蓝色轮胎总装-实际外径68mm:1+3MMÁªÖáÆ÷:1|3MMÁªÖáÆ÷|Body1|1|1|1.793|226.7|110.0|24.0|217.0|235.2|100.9|119.1|15.1|32.9
+ROW|Motor_Bracket_L (25GA L):1|Motor_Bracket_L (25GA L)|Motor_Bracket_L (25GA L)|0|1|4.415|42.3|110.0|12.0|33.0|65.5|96.8|123.2|3.0|37.0
+ROW|Motor_Bracket_R (25GA L):1|Motor_Bracket_R (25GA L)|Motor_Bracket_R (25GA L)|0|1|4.415|207.7|110.0|12.0|184.5|217.0|96.8|123.2|3.0|37.0
+ROW|65mm蓝色轮胎总装-实际外径68mm:2+À¶É«ÂÖì±:1|À¶É«ÂÖì±|Body1|1|1|11.557|13.5|110.0|24.0|2.2|27.3|74.0|146.0|-12.0|60.0
+ROW|65mm蓝色轮胎总装-实际外径68mm:2+ÂÖÌ¥:1|ÂÖÌ¥|Body1|1|1|21.824|14.8|110.0|24.0|1.2|28.3|66.7|153.3|-19.3|67.3
+ROW|65mm蓝色轮胎总装-实际外径68mm:2+3MMÁªÖáÆ÷:1|3MMÁªÖáÆ÷|Body1|1|1|1.793|23.3|110.0|24.0|14.7|33.0|100.9|119.1|15.1|32.9
+ROW|Motor_25GA370-20.4x (1):1+Motor_25GA370-20.4x:1|Motor_25GA370-20.4x|Body1|1|1|23.190|60.5|110.0|24.0|22.6|89.7|97.5|122.5|11.5|36.5
+ROW|Motor_25GA370-20.4x (1):1+M2.5 x 16:1|M2.5 x 16|Body1|1|1|0.110|44.1|101.5|24.0|36.5|54.6|99.0|104.0|21.5|26.5
+ROW|Motor_25GA370-20.4x (1):1+M2.5 x 16:2|M2.5 x 16|Body1|1|1|0.110|44.1|118.5|24.0|36.5|54.6|116.0|121.0|21.5|26.5
+ROW|Motor_25GA370-20.4x (1):2+Motor_25GA370-20.4x:1|Motor_25GA370-20.4x|Body1|1|1|23.190|189.5|110.0|24.0|160.3|227.4|97.5|122.5|11.5|36.5
+ROW|Motor_25GA370-20.4x (1):2+M2.5 x 16:1|M2.5 x 16|Body1|1|1|0.110|205.9|118.5|24.0|195.4|213.5|116.0|121.0|21.5|26.5
+ROW|Motor_25GA370-20.4x (1):2+M2.5 x 16:2|M2.5 x 16|Body1|1|1|0.110|205.9|101.5|24.0|195.4|213.5|99.0|104.0|21.5|26.5
+ROW|Deck_Front (200x120) v1:1|Deck_Front (200x120) v1|Deck_Front|0|1|90.100|124.1|67.2|52.1|25.0|225.0|10.0|140.0|50.0|64.0
+ROW|Deck_Rear (200x115) v1:1|Deck_Rear (200x115) v1|Deck_Rear|0|1|92.555|125.7|188.6|52.4|25.0|225.0|120.0|245.0|50.0|64.0
+ROW|Standoffs_M3x45 x6:1|Standoffs_M3x45 x6|standoff M3x45 brass F-F @(40,182)|0|1|1.426|40.0|182.0|27.5|36.8|43.2|178.8|185.2|5.0|50.0
+ROW|Standoffs_M3x45 x6:1|Standoffs_M3x45 x6|standoff M3x45 brass F-F @(32,60)|0|1|1.426|32.0|60.0|27.5|28.8|35.2|56.8|63.2|5.0|50.0
+ROW|Standoffs_M3x45 x6:1|Standoffs_M3x45 x6|standoff M3x45 brass F-F @(218,60)|0|1|1.426|218.0|60.0|27.5|214.8|221.2|56.8|63.2|5.0|50.0
+ROW|Standoffs_M3x45 x6:1|Standoffs_M3x45 x6|standoff M3x45 brass F-F @(45,150)|0|1|1.426|45.0|150.0|27.5|41.8|48.2|146.8|153.2|5.0|50.0
+ROW|Standoffs_M3x45 x6:1|Standoffs_M3x45 x6|standoff M3x45 brass F-F @(205,150)|0|1|1.426|205.0|150.0|27.5|201.8|208.2|146.8|153.2|5.0|50.0
+ROW|Standoffs_M3x45 x6:1|Standoffs_M3x45 x6|standoff M3x45 brass F-F @(210,182)|0|1|1.426|210.0|182.0|27.5|206.8|213.2|178.8|185.2|5.0|50.0
+ROW|RPi5 board (dummy 85x56):1|RPi5 board (dummy 85x56)|Raspberry Pi 5 board 85x56|0|1|7.616|72.5|178.0|60.8|30.0|115.0|150.0|206.0|60.0|61.6
+ROW|RPi5 board (dummy 85x56):1|RPi5 board (dummy 85x56)|Pi 5 standoff M2.5 h6 @(28,202)|0|1|0.118|33.5|202.5|57.0|31.0|36.0|200.0|205.0|54.0|60.0
+ROW|RPi5 board (dummy 85x56):1|RPi5 board (dummy 85x56)|Pi 5 standoff M2.5 h6 @(86,154)|0|1|0.118|91.5|153.5|57.0|89.0|94.0|151.0|156.0|54.0|60.0
+ROW|RPi5 board (dummy 85x56):1|RPi5 board (dummy 85x56)|Pi 5 standoff M2.5 h6 @(28,154)|0|1|0.118|33.5|153.5|57.0|31.0|36.0|151.0|156.0|54.0|60.0
+ROW|RPi5 board (dummy 85x56):1|RPi5 board (dummy 85x56)|Pi 5 standoff M2.5 h6 @(86,202)|0|1|0.118|91.5|202.5|57.0|89.0|94.0|200.0|205.0|54.0|60.0
+ROW|MDD3A (dummy 48.26x41.66x13.6):1|MDD3A (dummy 48.26x41.66x13.6)|MDD3A standoff M2.5 brass h6 @(147,139)|0|1|0.118|146.6|138.7|8.0|144.1|149.1|136.2|141.2|5.0|11.0
+ROW|MDD3A (dummy 48.26x41.66x13.6):1|MDD3A (dummy 48.26x41.66x13.6)|MDD3A standoff M2.5 brass h6 @(103,175)|0|1|0.118|103.4|175.3|8.0|100.9|105.9|172.8|177.8|5.0|11.0
+ROW|MDD3A (dummy 48.26x41.66x13.6):1|MDD3A (dummy 48.26x41.66x13.6)|MDD3A standoff M2.5 brass h6 @(103,139)|0|1|0.118|103.4|138.7|8.0|100.9|105.9|136.2|141.2|5.0|11.0
+ROW|MDD3A (dummy 48.26x41.66x13.6):1|MDD3A (dummy 48.26x41.66x13.6)|MDD3A standoff M2.5 brass h6 @(147,175)|0|1|0.118|146.6|175.3|8.0|144.1|149.1|172.8|177.8|5.0|11.0
+ROW|ESP32 expansion board HW-777 (dummy, ports rear):1|ESP32 expansion board HW-777 (dummy, ports rear)|ESP32 expansion board HW-777 PCB 64x50 ports rear [measured Joo]|0|1|5.075|184.5|50.1|62.8|159.5|209.5|18.0|82.0|62.0|63.6
+ROW|ESP32 expansion board HW-777 (dummy, ports rear):1|ESP32 expansion board HW-777 (dummy, ports rear)|ESP32 DevKit 30P + female headers envelope h13.5, module +2 past front edge [assumed, overhang Joo]|0|1|43.200|184.5|48.0|70.3|159.5|209.5|16.0|80.0|63.6|77.1
+ROW|ESP32 expansion board HW-777 (dummy, ports rear):1|ESP32 expansion board HW-777 (dummy, ports rear)|ESP32 board port-edge parts incl DC jack +1.5 [assumed, overhang Joo]|0|1|7.425|184.5|76.8|69.1|159.5|209.5|70.0|83.5|63.6|74.6
+ROW|ESP32 expansion board HW-777 (dummy, ports rear):1|ESP32 expansion board HW-777 (dummy, ports rear)|ESP32 standoff M3 h8 brass @(161.5,68.3)|0|1|0.157|161.5|68.3|58.0|159.0|164.0|65.8|70.8|54.0|62.0
+ROW|ESP32 expansion board HW-777 (dummy, ports rear):1|ESP32 expansion board HW-777 (dummy, ports rear)|M3x6 pan head under deck ESP32 @(161.5,68.3)|0|1|0.057|161.5|68.3|48.8|158.7|164.2|65.5|71.1|47.6|50.0
+ROW|ESP32 expansion board HW-777 (dummy, ports rear):1|ESP32 expansion board HW-777 (dummy, ports rear)|ESP32 standoff M3 h8 brass @(207.5,68.3)|0|1|0.157|207.5|68.3|58.0|205.0|210.0|65.8|70.8|54.0|62.0
+ROW|ESP32 expansion board HW-777 (dummy, ports rear):1|ESP32 expansion board HW-777 (dummy, ports rear)|M3x6 pan head under deck ESP32 @(207.5,68.3)|0|1|0.057|207.5|68.3|48.8|204.8|210.2|65.5|71.1|47.6|50.0
+ROW|ESP32 expansion board HW-777 (dummy, ports rear):1|ESP32 expansion board HW-777 (dummy, ports rear)|ESP32 standoff M3 h8 brass @(174.4,20.3)|0|1|0.157|174.4|20.3|58.0|171.9|176.9|17.8|22.8|54.0|62.0
+ROW|ESP32 expansion board HW-777 (dummy, ports rear):1|ESP32 expansion board HW-777 (dummy, ports rear)|M3x6 pan head under deck ESP32 @(174.4,20.3)|0|1|0.057|174.4|20.3|48.8|171.7|177.2|17.5|23.0|47.6|50.0
+ROW|ESP32 expansion board HW-777 (dummy, ports rear):1|ESP32 expansion board HW-777 (dummy, ports rear)|ESP32 standoff M3 h8 brass @(201.4,20.3)|0|1|0.157|201.4|20.3|58.0|198.9|203.9|17.8|22.8|54.0|62.0
+ROW|ESP32 expansion board HW-777 (dummy, ports rear):1|ESP32 expansion board HW-777 (dummy, ports rear)|M3x6 pan head under deck ESP32 @(201.4,20.3)|0|1|0.057|201.4|20.3|48.8|198.7|204.1|17.5|23.0|47.6|50.0
+ROW|Brush_Head_Holder v2:1|Brush_Head_Holder v2|Brush_Head_Holder|0|1|3.110|40.0|30.0|9.4|34.5|48.0|11.5|48.5|1.1|18.8
+ROW|Brush_Motor_Holder_N20 v2:1|Brush_Motor_Holder_N20 v2|Brush_Motor_Holder_N20|0|1|4.584|218.8|30.0|11.1|204.0|232.0|13.0|47.0|2.0|18.2
+ROW|Brush_Adapter N20-D5:1|Brush_Adapter N20-D5|Brush_Adapter|0|1|0.138|196.6|30.0|10.1|192.0|202.0|27.5|32.5|7.5|12.5
+ROW|Brush D40x150 + N20 (dummy) v2:1|Brush D40x150 + N20 (dummy) v2|brush|0|1|188.299|124.9|30.0|10.0|50.0|200.0|10.0|50.0|-10.0|30.0
+ROW|Brush D40x150 + N20 (dummy) v2:1|Brush D40x150 + N20 (dummy) v2|bearing head 12.5x12.5x10|0|1|1.562|43.0|30.0|10.0|38.0|48.0|23.8|36.2|3.8|16.2
+ROW|Brush D40x150 + N20 (dummy) v2:1|Brush D40x150 + N20 (dummy) v2|brush square end (to head)|0|1|0.128|49.0|30.0|10.0|48.0|50.0|26.0|34.0|6.0|14.0
+ROW|Brush D40x150 + N20 (dummy) v2:1|Brush D40x150 + N20 (dummy) v2|N20 shaft D3|0|1|0.062|199.1|30.0|9.9|194.2|204.0|28.5|31.5|8.5|11.0
+ROW|Brush D40x150 + N20 (dummy) v2:1|Brush D40x150 + N20 (dummy) v2|N20 body|0|1|3.120|217.0|30.0|10.0|204.0|230.0|24.0|36.0|5.0|15.0
+ROW|Debris_Tray v1:1|Debris_Tray v1|Debris_Tray|0|1|27.230|125.0|65.9|-0.8|38.0|212.0|37.8|91.5|-9.5|13.0
+ROW|Tray screws + inserts (dummy):1|Tray screws + inserts (dummy)|thumb screw M3x8 @x41|0|1|0.371|41.0|65.0|-4.1|36.0|46.0|60.0|70.0|-7.0|5.0
+ROW|Tray screws + inserts (dummy):1|Tray screws + inserts (dummy)|heat-set M3 @x41|0|1|0.066|41.0|65.0|2.0|38.7|43.3|62.7|67.3|0.0|4.0
+ROW|Tray screws + inserts (dummy):1|Tray screws + inserts (dummy)|thumb screw M3x8 @x209|0|1|0.371|209.0|65.0|-4.1|204.0|214.0|60.0|70.0|-7.0|5.0
+ROW|Tray screws + inserts (dummy):1|Tray screws + inserts (dummy)|heat-set M3 @x209|0|1|0.066|209.0|65.0|2.0|206.7|211.3|62.7|67.3|0.0|4.0
+ROW|Brush_Guard v1:1|Brush_Guard v1|Brush_Guard|0|1|22.644|125.0|24.1|23.1|40.0|210.0|3.2|52.6|5.0|34.0
+ROW|Skirt_FL v1:1|Skirt_FL v1|Skirt_FL|0|1|11.606|27.0|30.6|29.4|22.6|49.0|-0.0|72.0|0.0|54.0
+ROW|Skirt_FR v1:1|Skirt_FR v1|Skirt_FR|0|1|12.537|224.2|30.7|28.3|201.0|235.4|-0.0|72.0|0.0|54.0
+ROW|Skirt_RL v1:1|Skirt_RL v1|Skirt_RL|0|1|17.252|28.2|209.3|28.4|22.6|50.0|148.0|250.0|0.0|54.0
+ROW|Skirt_RR v1:1|Skirt_RR v1|Skirt_RR|0|1|15.910|223.7|206.2|28.6|207.0|227.4|148.0|246.0|0.0|54.0
+ROW|Skirt parts (dummy):1|Skirt parts (dummy)|M3x10 countersunk bolt shank D3 [ISO 10642] front L z25.5|0|1|0.059|40.5|5.8|25.5|39.0|42.0|1.6|10.0|24.0|27.0
+ROW|Skirt parts (dummy):1|Skirt parts (dummy)|M3 hex nut AF5.5x2.4 [ISO 4032, round approx] front L z25.5|0|1|0.057|40.5|8.2|25.5|37.8|43.2|7.0|9.4|22.8|28.2
+ROW|Skirt parts (dummy):1|Skirt parts (dummy)|M3x10 countersunk bolt shank D3 [ISO 10642] front L z45.5|0|1|0.059|40.5|5.8|45.5|39.0|42.0|1.6|10.0|44.0|47.0
+ROW|Skirt parts (dummy):1|Skirt parts (dummy)|M3 hex nut AF5.5x2.4 [ISO 4032, round approx] front L z45.5|0|1|0.057|40.5|8.2|45.5|37.8|43.2|7.0|9.4|42.7|48.2
+ROW|Skirt parts (dummy):1|Skirt parts (dummy)|ToF VL53L0X CJVL53L0XV2 board 25x10.7 [shop drawing] front L chip x39 z35.5|0|1|0.428|40.5|6.2|35.5|35.1|45.9|5.4|7.0|23.0|48.0
+ROW|Skirt parts (dummy):1|Skirt parts (dummy)|M3x10 countersunk bolt shank D3 [ISO 10642] front R z25.5|0|1|0.059|209.5|5.8|25.5|208.0|211.0|1.6|10.0|24.0|27.0
+ROW|Skirt parts (dummy):1|Skirt parts (dummy)|M3 hex nut AF5.5x2.4 [ISO 4032, round approx] front R z25.5|0|1|0.057|209.5|8.2|25.5|206.8|212.2|7.0|9.4|22.8|28.2
+ROW|Skirt parts (dummy):1|Skirt parts (dummy)|M3x10 countersunk bolt shank D3 [ISO 10642] front R z45.5|0|1|0.059|209.5|5.8|45.5|208.0|211.0|1.6|10.0|44.0|47.0
+ROW|Skirt parts (dummy):1|Skirt parts (dummy)|M3 hex nut AF5.5x2.4 [ISO 4032, round approx] front R z45.5|0|1|0.057|209.5|8.2|45.5|206.8|212.2|7.0|9.4|42.7|48.2
+ROW|Skirt parts (dummy):1|Skirt parts (dummy)|ToF VL53L0X CJVL53L0XV2 board 25x10.7 [shop drawing] front R chip x211 z35.5|0|1|0.428|209.5|6.2|35.5|204.1|214.8|5.4|7.0|23.0|48.0
+ROW|Skirt parts (dummy):1|Skirt parts (dummy)|M3x10 countersunk bolt shank D3 [ISO 10642] side LEFT y158|0|1|0.059|28.4|158.0|16.0|24.2|32.6|156.5|159.5|14.5|17.5
+ROW|Skirt parts (dummy):1|Skirt parts (dummy)|M3 hex nut AF5.5x2.4 [ISO 4032, round approx] side LEFT y158|0|1|0.057|30.8|158.0|16.0|29.6|32.0|155.2|160.8|13.3|18.8
+ROW|Skirt parts (dummy):1|Skirt parts (dummy)|M3x10 countersunk bolt shank D3 [ISO 10642] side LEFT y178|0|1|0.059|28.4|178.0|16.0|24.2|32.6|176.5|179.5|14.5|17.5
+ROW|Skirt parts (dummy):1|Skirt parts (dummy)|M3 hex nut AF5.5x2.4 [ISO 4032, round approx] side LEFT y178|0|1|0.057|30.8|178.0|16.0|29.6|32.0|175.3|180.8|13.3|18.8
+ROW|Skirt parts (dummy):1|Skirt parts (dummy)|ToF VL53L1X board 25x10.7 [shop drawing] side LEFT low chip y168 z17.5 (finds water meter)|0|1|0.428|28.8|168.0|16.0|28.0|29.6|155.5|180.5|10.6|21.4
+ROW|Skirt parts (dummy):1|Skirt parts (dummy)|M3x10 countersunk bolt shank D3 [ISO 10642] side RIGHT y158|0|1|0.059|221.6|158.0|16.0|217.4|225.8|156.5|159.5|14.5|17.5
+ROW|Skirt parts (dummy):1|Skirt parts (dummy)|M3 hex nut AF5.5x2.4 [ISO 4032, round approx] side RIGHT y158|0|1|0.057|219.2|158.0|16.0|218.0|220.4|155.2|160.8|13.3|18.8
+ROW|Skirt parts (dummy):1|Skirt parts (dummy)|M3x10 countersunk bolt shank D3 [ISO 10642] side RIGHT y178|0|1|0.059|221.6|178.0|16.0|217.4|225.8|176.5|179.5|14.5|17.5
+ROW|Skirt parts (dummy):1|Skirt parts (dummy)|M3 hex nut AF5.5x2.4 [ISO 4032, round approx] side RIGHT y178|0|1|0.057|219.2|178.0|16.0|218.0|220.4|175.3|180.8|13.3|18.8
+ROW|Skirt parts (dummy):1|Skirt parts (dummy)|ToF VL53L1X board 25x10.7 [shop drawing] side RIGHT low chip y168 z17.5 (finds water meter)|0|1|0.428|221.2|168.0|16.0|220.4|222.0|155.5|180.5|10.6|21.4
+ROW|Cover_Front v2:1|Cover_Front v2|Cover_Front|0|0|131.556|124.1|51.5|93.3|26.0|224.0|7.6|128.0|50.0|115.0
+ROW|Cover_Rear v2:1|Cover_Rear v2|Cover_Rear|0|0|124.660|125.9|194.3|94.5|26.0|224.0|120.0|245.0|54.0|115.0
+ROW|Cover parts (dummy) v2:1|Cover parts (dummy) v2|E-stop head 28x10 [assumed]|0|1|6.158|185.0|210.0|120.0|171.0|199.0|196.0|224.0|115.0|125.0
+ROW|Cover parts (dummy) v2:1|Cover parts (dummy) v2|E-stop base 33x30 [Joo] depth 35 [assumed]|0|1|34.650|185.0|210.0|95.1|168.5|201.5|195.0|225.0|77.6|112.6
+ROW|Cover parts (dummy) v2:1|Cover parts (dummy) v2|Status LED 5mm bicolor red/green (flange 5.8)|0|1|0.026|160.0|210.0|112.1|157.1|162.9|207.1|212.9|111.6|112.6
+ROW|Cover parts (dummy) v2:1|Cover parts (dummy) v2|Status LED 5mm bicolor red/green (body + dome)|0|1|0.149|160.0|210.0|116.4|157.5|162.5|207.5|212.5|112.6|120.2
+ROW|Cover parts (dummy) v2:1|Cover parts (dummy) v2|Status LED leads x3 (bend + 3-pin plug)|0|1|0.135|160.0|210.0|104.1|157.0|163.0|209.2|210.8|96.6|111.6
+ROW|Old PanTilt SERVO BASE:1|Old PanTilt SERVO BASE|Old PanTilt SERVO BASE|0|1|53.432|125.2|76.9|134.5|68.0|182.0|37.0|117.0|115.0|145.0
+ROW|Old PanTilt SERVO FRAME:1|Old PanTilt SERVO FRAME|Old PanTilt SERVO FRAME|0|1|27.088|126.8|79.0|160.5|93.0|158.0|53.5|104.5|145.0|183.0
+ROW|Old PanTilt BASE COVER A:1|Old PanTilt BASE COVER A|Old PanTilt BASE COVER A|0|1|5.360|125.0|118.0|130.0|80.0|170.0|117.0|119.0|115.0|145.0
+ROW|Old PanTilt BASE COVER B:1|Old PanTilt BASE COVER B|Old PanTilt BASE COVER B|0|1|5.360|125.0|36.0|130.0|80.0|170.0|35.0|37.0|115.0|145.0
+ROW|Face_Plate v1:1|Face_Plate v1|Face_Plate|0|1|19.747|125.8|3.8|78.7|40.0|210.0|2.0|7.6|57.0|108.0
+ROW|Eye_L v1:1|Eye_L v1|Eye_L|0|1|0.597|59.0|4.0|94.0|45.0|73.0|2.0|5.6|90.0|98.0
+ROW|Eye_R v1:1|Eye_R v1|Eye_R|0|1|0.597|191.0|4.0|94.0|177.0|205.0|2.0|5.6|90.0|98.0
+ROW|Front_Grille v1:1|Front_Grille v1|Front_Grille|0|1|14.352|125.0|2.3|35.2|49.0|201.0|-0.0|18.0|15.0|50.0
+ROW|Fender_L v1:1|Fender_L v1|Fender_L|0|1|22.732|11.5|110.0|54.8|-1.2|26.0|63.0|157.0|24.0|78.5
+ROW|Fender_R v1:1|Fender_R v1|Fender_R|0|1|22.732|238.5|110.0|54.8|224.0|251.2|63.0|157.0|24.0|78.5
+ROW|Wheel_Liner_L v1:1|Wheel_Liner_L v1|Wheel_Liner_L|0|1|6.410|35.9|110.0|26.9|25.0|43.8|70.4|149.6|5.0|50.0
+ROW|Wheel_Liner_R v1:1|Wheel_Liner_R v1|Wheel_Liner_R|0|1|6.410|214.1|110.0|26.9|206.2|225.0|70.4|149.6|5.0|50.0
+ROW|Fan_Cover v1:1|Fan_Cover v1|Fan_Cover|0|1|4.627|62.0|247.0|80.2|38.0|86.0|245.0|249.0|55.0|102.4
+ROW|Stripe_L v1:1|Stripe_L v1|Stripe_L|0|1|0.286|26.4|178.5|81.0|25.8|27.0|151.2|205.8|65.3|96.7
+ROW|Stripe_R v1:1|Stripe_R v1|Stripe_R|0|1|0.286|223.6|178.5|81.0|223.0|224.2|151.2|205.8|65.3|96.7
+ROW|Battery_Door v2:1|Battery_Door v2|Battery_Door|0|1|27.637|130.3|247.9|35.1|41.2|222.6|245.2|250.0|15.2|54.0
+ROW|LiPo_3S_5200 (140x44x30):1|LiPo_3S_5200 (140x44x30)|LiPo 3S 5200 140x44x30|0|1|184.800|125.0|211.0|30.0|55.0|195.0|189.0|233.0|15.0|45.0
+ROW|XT60 junction (dummy):1|XT60 junction (dummy)|XT60 pair + 12AWG loop [assumed]|0|1|8.000|175.0|239.0|30.0|150.0|200.0|234.0|244.0|22.0|38.0
+ROW|IR sensors (dummy): TCRT5000 x2:1|IR sensors (dummy): TCRT5000 x2|TCRT5000 IR tape sensor FRONT LEFT (bare 10.2x5.8x7, long axis x)|0|1|0.414|34.4|8.0|1.5|29.3|39.5|5.1|10.9|-2.0|5.0
+ROW|IR sensors (dummy): TCRT5000 x2:1|IR sensors (dummy): TCRT5000 x2|TCRT5000 IR tape sensor FRONT RIGHT (bare 10.2x5.8x7, long axis x)|0|1|0.414|215.6|8.0|1.5|210.5|220.7|5.1|10.9|-2.0|5.0
+ROW|IMU BNO055 board (dummy, largest common size):1|IMU BNO055 board (dummy, largest common size)|double-sided foam tape 1 mm|0|1|0.540|125.0|112.0|10.5|111.5|138.5|102.0|122.0|10.0|11.0
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body1|0|1|2.353|131.8|68.0|59.8|119.3|144.7|36.9|99.1|59.0|60.6
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body2|0|1|0.032|131.7|68.0|61.2|126.8|136.6|65.8|70.2|60.8|61.6
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body3|0|1|0.000|127.5|70.7|60.8|127.4|127.6|70.2|71.2|60.6|61.3
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body4|0|1|0.000|127.5|65.3|60.8|127.4|127.6|64.8|65.8|60.6|61.3
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body5|0|1|0.000|128.2|70.7|60.8|128.1|128.3|70.2|71.2|60.6|61.3
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body6|0|1|0.000|128.8|70.7|60.8|128.7|128.9|70.2|71.2|60.6|61.3
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body7|0|1|0.000|129.5|70.7|60.8|129.4|129.6|70.2|71.2|60.6|61.3
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body8|0|1|0.000|130.1|70.7|60.8|130.0|130.2|70.2|71.2|60.6|61.3
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body9|0|1|0.000|130.8|70.7|60.8|130.7|130.9|70.2|71.2|60.6|61.3
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body10|0|1|0.000|131.4|70.7|60.8|131.3|131.5|70.2|71.2|60.6|61.3
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body11|0|1|0.000|132.1|70.7|60.8|132.0|132.2|70.2|71.2|60.6|61.3
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body12|0|1|0.000|132.7|70.7|60.8|132.6|132.8|70.2|71.2|60.6|61.3
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body13|0|1|0.000|133.4|70.7|60.8|133.3|133.5|70.2|71.2|60.6|61.3
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body14|0|1|0.000|134.0|70.7|60.8|133.9|134.1|70.2|71.2|60.6|61.3
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body15|0|1|0.000|134.7|70.7|60.8|134.6|134.8|70.2|71.2|60.6|61.3
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body16|0|1|0.000|135.3|70.7|60.8|135.2|135.4|70.2|71.2|60.6|61.3
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body17|0|1|0.000|136.0|70.7|60.8|135.9|136.1|70.2|71.2|60.6|61.3
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body18|0|1|0.000|128.2|65.3|60.8|128.1|128.3|64.8|65.8|60.6|61.3
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body19|0|1|0.000|128.8|65.3|60.8|128.7|128.9|64.8|65.8|60.6|61.3
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body20|0|1|0.000|129.5|65.3|60.8|129.4|129.6|64.8|65.8|60.6|61.3
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body21|0|1|0.000|130.1|65.3|60.8|130.0|130.2|64.8|65.8|60.6|61.3
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body22|0|1|0.000|130.8|65.3|60.8|130.7|130.9|64.8|65.8|60.6|61.3
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body23|0|1|0.000|131.4|65.3|60.8|131.3|131.5|64.8|65.8|60.6|61.3
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body24|0|1|0.000|132.1|65.3|60.8|132.0|132.2|64.8|65.8|60.6|61.3
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body25|0|1|0.000|132.7|65.3|60.8|132.6|132.8|64.8|65.8|60.6|61.3
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body26|0|1|0.000|133.4|65.3|60.8|133.3|133.5|64.8|65.8|60.6|61.3
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body27|0|1|0.000|134.0|65.3|60.8|133.9|134.1|64.8|65.8|60.6|61.3
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body28|0|1|0.000|134.7|65.3|60.8|134.6|134.8|64.8|65.8|60.6|61.3
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body29|0|1|0.000|135.3|65.3|60.8|135.2|135.4|64.8|65.8|60.6|61.3
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body30|0|1|0.000|136.0|65.3|60.8|135.9|136.1|64.8|65.8|60.6|61.3
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body31|0|1|0.002|130.3|90.4|61.1|129.3|131.3|89.8|91.1|60.6|61.6
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body32|0|1|0.315|123.3|68.0|64.5|119.5|126.8|64.5|71.5|57.0|69.1
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body33|0|1|0.082|123.1|77.9|62.1|119.8|126.4|74.7|80.8|60.8|63.2
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body34|0|1|0.013|123.1|76.3|61.0|120.4|125.8|73.7|78.9|60.8|61.3
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body35|0|1|0.001|125.4|82.2|61.5|125.0|125.8|80.7|83.7|60.6|62.3
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body36|0|1|0.001|120.8|82.2|61.5|120.4|121.2|80.7|83.7|60.6|62.3
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body37|0|1|0.000|123.1|81.2|62.1|122.7|123.5|80.7|81.6|61.8|62.3
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body38|0|1|0.002|121.7|61.8|61.1|120.7|122.7|61.2|62.4|60.6|61.7
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body39|0|1|0.002|125.9|61.8|61.0|124.9|126.9|61.2|62.4|60.6|61.4
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body40|0|1|0.000|125.1|61.8|61.0|124.9|125.4|61.2|62.4|60.6|61.4
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body41|0|1|0.000|126.7|61.8|61.0|126.4|126.9|61.2|62.4|60.6|61.4
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body42|0|1|0.005|138.2|79.4|63.3|137.9|138.5|79.1|79.7|57.6|69.0
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body43|0|1|0.005|138.2|76.9|63.3|137.9|138.5|76.6|77.2|57.6|69.0
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body44|0|1|0.005|138.2|74.3|63.3|137.9|138.5|74.0|74.7|57.6|69.0
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body45|0|1|0.005|138.2|71.8|63.3|137.9|138.5|71.5|72.1|57.6|69.0
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body46|0|1|0.005|140.8|79.4|63.3|140.4|141.1|79.1|79.7|57.6|69.0
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body47|0|1|0.005|140.8|76.9|63.3|140.4|141.1|76.6|77.2|57.6|69.0
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body48|0|1|0.005|140.8|74.3|63.3|140.4|141.1|74.0|74.7|57.6|69.0
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body49|0|1|0.005|140.8|71.8|63.3|140.4|141.1|71.5|72.1|57.6|69.0
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body50|0|1|0.005|143.3|79.4|63.3|143.0|143.6|79.1|79.7|57.6|69.0
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body51|0|1|0.005|143.3|76.9|63.3|143.0|143.6|76.6|77.2|57.6|69.0
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body52|0|1|0.005|143.3|74.3|63.3|143.0|143.6|74.0|74.7|57.6|69.0
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body53|0|1|0.005|143.3|71.8|63.3|143.0|143.6|71.5|72.1|57.6|69.0
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body54|0|1|0.177|140.8|75.6|61.9|136.9|144.6|70.5|80.7|60.6|63.1
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body55|0|1|0.002|133.9|81.3|60.8|133.1|134.7|79.8|82.9|60.6|61.1
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body56|0|1|0.002|123.9|92.3|61.1|122.9|124.9|91.6|92.9|60.6|61.6
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body57|0|1|0.005|138.2|92.1|63.3|137.9|138.5|91.8|92.4|57.6|69.0
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body58|0|1|0.005|138.2|89.6|63.3|137.9|138.5|89.3|89.9|57.6|69.0
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body59|0|1|0.005|138.2|87.0|63.3|137.9|138.5|86.7|87.4|57.6|69.0
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body60|0|1|0.005|138.2|84.5|63.3|137.9|138.5|84.2|84.8|57.6|69.0
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body61|0|1|0.005|140.8|92.1|63.3|140.4|141.1|91.8|92.4|57.6|69.0
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body62|0|1|0.005|140.8|89.6|63.3|140.4|141.1|89.3|89.9|57.6|69.0
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body63|0|1|0.005|140.8|87.0|63.3|140.4|141.1|86.7|87.4|57.6|69.0
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body64|0|1|0.005|140.8|84.5|63.3|140.4|141.1|84.2|84.8|57.6|69.0
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body65|0|1|0.005|143.3|92.1|63.3|143.0|143.6|91.8|92.4|57.6|69.0
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body66|0|1|0.005|143.3|89.6|63.3|143.0|143.6|89.3|89.9|57.6|69.0
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body67|0|1|0.005|143.3|87.0|63.3|143.0|143.6|86.7|87.4|57.6|69.0
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body68|0|1|0.005|143.3|84.5|63.3|143.0|143.6|84.2|84.8|57.6|69.0
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body69|0|1|0.177|140.8|88.3|61.9|136.9|144.6|83.2|93.4|60.6|63.1
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body70|0|1|0.005|138.2|51.5|63.3|137.9|138.5|51.2|51.8|57.6|69.0
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body71|0|1|0.005|138.2|48.9|63.3|137.9|138.5|48.6|49.3|57.6|69.0
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body72|0|1|0.005|138.2|46.4|63.3|137.9|138.5|46.1|46.7|57.6|69.0
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body73|0|1|0.005|138.2|43.9|63.3|137.9|138.5|43.5|44.2|57.6|69.0
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body74|0|1|0.005|140.8|51.5|63.3|140.4|141.1|51.2|51.8|57.6|69.0
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body75|0|1|0.005|140.8|48.9|63.3|140.4|141.1|48.6|49.3|57.6|69.0
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body76|0|1|0.005|140.8|46.4|63.3|140.4|141.1|46.1|46.7|57.6|69.0
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body77|0|1|0.005|140.8|43.9|63.3|140.4|141.1|43.5|44.2|57.6|69.0
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body78|0|1|0.005|143.3|51.5|63.3|143.0|143.6|51.2|51.8|57.6|69.0
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body79|0|1|0.005|143.3|48.9|63.3|143.0|143.6|48.6|49.3|57.6|69.0
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body80|0|1|0.005|143.3|46.4|63.3|143.0|143.6|46.1|46.7|57.6|69.0
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body81|0|1|0.005|143.3|43.9|63.3|143.0|143.6|43.5|44.2|57.6|69.0
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body82|0|1|0.177|140.8|47.7|61.9|136.9|144.6|42.6|52.8|60.6|63.1
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body83|0|1|0.005|138.2|64.2|63.3|137.9|138.5|63.9|64.5|57.6|69.0
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body84|0|1|0.005|138.2|61.6|63.3|137.9|138.5|61.3|62.0|57.6|69.0
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body85|0|1|0.005|138.2|59.1|63.3|137.9|138.5|58.8|59.4|57.6|69.0
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body86|0|1|0.005|138.2|56.6|63.3|137.9|138.5|56.2|56.9|57.6|69.0
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body87|0|1|0.005|140.8|64.2|63.3|140.4|141.1|63.9|64.5|57.6|69.0
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body88|0|1|0.005|140.8|61.6|63.3|140.4|141.1|61.3|62.0|57.6|69.0
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body89|0|1|0.005|140.8|59.1|63.3|140.4|141.1|58.8|59.4|57.6|69.0
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body90|0|1|0.005|140.8|56.6|63.3|140.4|141.1|56.2|56.9|57.6|69.0
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body91|0|1|0.005|143.3|64.2|63.3|143.0|143.6|63.9|64.5|57.6|69.0
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body92|0|1|0.005|143.3|61.6|63.3|143.0|143.6|61.3|62.0|57.6|69.0
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body93|0|1|0.005|143.3|59.1|63.3|143.0|143.6|58.8|59.4|57.6|69.0
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body94|0|1|0.005|143.3|56.6|63.3|143.0|143.6|56.2|56.9|57.6|69.0
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body95|0|1|0.177|140.8|60.4|61.9|136.9|144.6|55.3|65.5|60.6|63.1
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body96|0|1|0.002|134.0|46.0|60.8|133.2|134.8|44.5|47.6|60.6|61.1
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body97|0|1|0.002|133.9|87.7|60.8|133.1|134.7|86.2|89.2|60.6|61.1
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body98|0|1|0.002|134.0|53.6|60.8|133.2|134.8|52.1|55.2|60.6|61.1
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body99|0|1|0.002|126.5|55.0|60.8|125.7|127.3|53.5|56.6|60.6|61.1
+ROW|PCA9685 Adafruit 815 (vendor model, bought part):1|PCA9685 Adafruit 815 (vendor model, bought part)|Body100|0|1|0.002|126.5|48.1|60.8|125.7|127.3|46.5|49.6|60.6|61.1
+ROW|BNO055 Adafruit 2472 (vendor model, bought part):1|BNO055 Adafruit 2472 (vendor model, bought part)|Body1|0|1|0.794|125.0|112.0|11.8|111.7|138.3|101.8|122.2|11.0|12.6
+ROW|BNO055 Adafruit 2472 (vendor model, bought part):1|BNO055 Adafruit 2472 (vendor model, bought part)|Body2|0|1|0.000|123.4|109.8|12.6|123.2|123.7|109.6|109.9|12.6|12.7
+ROW|BNO055 Adafruit 2472 (vendor model, bought part):1|BNO055 Adafruit 2472 (vendor model, bought part)|Body3|0|1|0.000|123.4|111.8|12.6|123.2|123.7|111.6|111.9|12.6|12.7
+ROW|BNO055 Adafruit 2472 (vendor model, bought part):1|BNO055 Adafruit 2472 (vendor model, bought part)|Body4|0|1|0.000|123.4|111.2|12.6|123.2|123.7|111.1|111.4|12.6|12.7
+ROW|BNO055 Adafruit 2472 (vendor model, bought part):1|BNO055 Adafruit 2472 (vendor model, bought part)|Body5|0|1|0.000|123.4|110.7|12.6|123.2|123.7|110.6|110.9|12.6|12.7
+ROW|BNO055 Adafruit 2472 (vendor model, bought part):1|BNO055 Adafruit 2472 (vendor model, bought part)|Body6|0|1|0.000|123.4|110.2|12.6|123.2|123.7|110.1|110.4|12.6|12.7
+ROW|BNO055 Adafruit 2472 (vendor model, bought part):1|BNO055 Adafruit 2472 (vendor model, bought part)|Body7|0|1|0.000|123.4|113.7|12.6|123.2|123.7|113.6|113.9|12.6|12.7
+ROW|BNO055 Adafruit 2472 (vendor model, bought part):1|BNO055 Adafruit 2472 (vendor model, bought part)|Body8|0|1|0.000|123.4|113.2|12.6|123.2|123.7|113.1|113.4|12.6|12.7
+ROW|BNO055 Adafruit 2472 (vendor model, bought part):1|BNO055 Adafruit 2472 (vendor model, bought part)|Body9|0|1|0.000|123.4|112.7|12.6|123.2|123.7|112.6|112.9|12.6|12.7
+ROW|BNO055 Adafruit 2472 (vendor model, bought part):1|BNO055 Adafruit 2472 (vendor model, bought part)|Body10|0|1|0.000|123.4|112.2|12.6|123.2|123.7|112.1|112.4|12.6|12.7
+ROW|BNO055 Adafruit 2472 (vendor model, bought part):1|BNO055 Adafruit 2472 (vendor model, bought part)|Body11|0|1|0.000|125.3|109.7|12.6|125.1|125.4|109.5|109.9|12.6|12.7
+ROW|BNO055 Adafruit 2472 (vendor model, bought part):1|BNO055 Adafruit 2472 (vendor model, bought part)|Body12|0|1|0.000|124.3|109.7|12.6|124.1|124.4|109.5|109.9|12.6|12.7
+ROW|BNO055 Adafruit 2472 (vendor model, bought part):1|BNO055 Adafruit 2472 (vendor model, bought part)|Body13|0|1|0.000|124.8|109.7|12.6|124.6|124.9|109.5|109.9|12.6|12.7
+ROW|BNO055 Adafruit 2472 (vendor model, bought part):1|BNO055 Adafruit 2472 (vendor model, bought part)|Body14|0|1|0.000|123.4|114.2|12.6|123.2|123.7|114.1|114.4|12.6|12.7
+ROW|BNO055 Adafruit 2472 (vendor model, bought part):1|BNO055 Adafruit 2472 (vendor model, bought part)|Body15|0|1|0.000|126.6|113.3|12.6|126.3|126.8|113.1|113.4|12.6|12.7
+ROW|BNO055 Adafruit 2472 (vendor model, bought part):1|BNO055 Adafruit 2472 (vendor model, bought part)|Body16|0|1|0.000|126.6|113.7|12.6|126.3|126.8|113.6|113.9|12.6|12.7
+ROW|BNO055 Adafruit 2472 (vendor model, bought part):1|BNO055 Adafruit 2472 (vendor model, bought part)|Body17|0|1|0.000|126.6|114.2|12.6|126.3|126.8|114.1|114.4|12.6|12.7
+ROW|BNO055 Adafruit 2472 (vendor model, bought part):1|BNO055 Adafruit 2472 (vendor model, bought part)|Body18|0|1|0.000|125.8|109.7|12.6|125.6|125.9|109.5|109.9|12.6|12.7
+ROW|BNO055 Adafruit 2472 (vendor model, bought part):1|BNO055 Adafruit 2472 (vendor model, bought part)|Body19|0|1|0.000|126.6|111.2|12.6|126.3|126.8|111.1|111.4|12.6|12.7
+ROW|BNO055 Adafruit 2472 (vendor model, bought part):1|BNO055 Adafruit 2472 (vendor model, bought part)|Body20|0|1|0.000|126.6|111.8|12.6|126.3|126.8|111.6|111.9|12.6|12.7
+ROW|BNO055 Adafruit 2472 (vendor model, bought part):1|BNO055 Adafruit 2472 (vendor model, bought part)|Body21|0|1|0.000|126.6|112.2|12.6|126.3|126.8|112.1|112.4|12.6|12.7
+ROW|BNO055 Adafruit 2472 (vendor model, bought part):1|BNO055 Adafruit 2472 (vendor model, bought part)|Body22|0|1|0.000|126.6|112.7|12.6|126.3|126.8|112.6|112.9|12.6|12.7
+ROW|BNO055 Adafruit 2472 (vendor model, bought part):1|BNO055 Adafruit 2472 (vendor model, bought part)|Body23|0|1|0.000|125.8|114.3|12.6|125.6|125.9|114.1|114.5|12.6|12.7
+ROW|BNO055 Adafruit 2472 (vendor model, bought part):1|BNO055 Adafruit 2472 (vendor model, bought part)|Body24|0|1|0.000|126.6|109.7|12.6|126.3|126.8|109.6|109.9|12.6|12.7
+ROW|BNO055 Adafruit 2472 (vendor model, bought part):1|BNO055 Adafruit 2472 (vendor model, bought part)|Body25|0|1|0.000|126.6|110.3|12.6|126.3|126.8|110.1|110.4|12.6|12.7
+ROW|BNO055 Adafruit 2472 (vendor model, bought part):1|BNO055 Adafruit 2472 (vendor model, bought part)|Body26|0|1|0.000|126.6|110.8|12.6|126.3|126.8|110.6|110.9|12.6|12.7
+ROW|BNO055 Adafruit 2472 (vendor model, bought part):1|BNO055 Adafruit 2472 (vendor model, bought part)|Body27|0|1|0.000|124.3|114.3|12.6|124.1|124.4|114.1|114.5|12.6|12.7
+ROW|BNO055 Adafruit 2472 (vendor model, bought part):1|BNO055 Adafruit 2472 (vendor model, bought part)|Body28|0|1|0.000|124.8|114.3|12.6|124.6|124.9|114.1|114.5|12.6|12.7
+ROW|BNO055 Adafruit 2472 (vendor model, bought part):1|BNO055 Adafruit 2472 (vendor model, bought part)|Body29|0|1|0.000|125.3|114.3|12.6|125.1|125.4|114.1|114.5|12.6|12.7
+ROW|BNO055 Adafruit 2472 (vendor model, bought part):1|BNO055 Adafruit 2472 (vendor model, bought part)|Body30|0|1|0.000|0.0|-0.0|0.0|123.8|123.9|114.1|114.4|12.7|12.7
+ROW|BNO055 Adafruit 2472 (vendor model, bought part):1|BNO055 Adafruit 2472 (vendor model, bought part)|Body31|0|1|0.023|125.0|112.0|13.2|123.1|126.9|109.4|114.6|12.6|13.8
+ROW|BNO055 Adafruit 2472 (vendor model, bought part):1|BNO055 Adafruit 2472 (vendor model, bought part)|Body32|0|1|0.000|0.0|-0.0|0.0|123.3|123.5|114.1|114.3|13.7|13.8
+ROW|BNO055 Adafruit 2472 (vendor model, bought part):1|BNO055 Adafruit 2472 (vendor model, bought part)|Body33|0|1|0.002|123.1|106.8|13.1|122.5|123.7|105.8|107.8|12.6|13.6
+ROW|BNO055 Adafruit 2472 (vendor model, bought part):1|BNO055 Adafruit 2472 (vendor model, bought part)|Body34|0|1|0.067|117.7|110.3|13.9|113.8|121.8|108.3|112.3|12.6|15.2
+ROW|BNO055 Adafruit 2472 (vendor model, bought part):1|BNO055 Adafruit 2472 (vendor model, bought part)|Body35|0|1|0.002|124.1|117.0|13.0|123.5|124.7|116.0|117.9|12.6|13.4
+ROW|BNO055 Adafruit 2472 (vendor model, bought part):1|BNO055 Adafruit 2472 (vendor model, bought part)|Body36|0|1|0.000|124.1|117.8|13.0|123.5|124.7|117.5|118.0|12.6|13.4
+ROW|BNO055 Adafruit 2472 (vendor model, bought part):1|BNO055 Adafruit 2472 (vendor model, bought part)|Body37|0|1|0.000|124.1|116.1|13.0|123.5|124.7|116.0|116.5|12.6|13.4
+ROW|BNO055 Adafruit 2472 (vendor model, bought part):1|BNO055 Adafruit 2472 (vendor model, bought part)|Body38|0|1|0.004|132.6|108.5|13.2|131.1|134.1|107.1|109.8|12.6|13.7
+ROW|BNO055 Adafruit 2472 (vendor model, bought part):1|BNO055 Adafruit 2472 (vendor model, bought part)|Body39|0|1|0.002|126.3|116.8|13.0|125.7|126.9|115.9|117.8|12.6|13.4
+ROW|BNO055 Adafruit 2472 (vendor model, bought part):1|BNO055 Adafruit 2472 (vendor model, bought part)|Body40|0|1|0.000|126.3|117.7|13.0|125.6|126.9|117.3|117.8|12.6|13.4
+ROW|BNO055 Adafruit 2472 (vendor model, bought part):1|BNO055 Adafruit 2472 (vendor model, bought part)|Body41|0|1|0.000|126.3|116.0|13.0|125.6|126.9|115.8|116.3|12.6|13.4
+ROW|BNO055 Adafruit 2472 (vendor model, bought part):1|BNO055 Adafruit 2472 (vendor model, bought part)|Body42|0|1|0.006|119.1|116.8|13.3|117.7|120.7|115.3|118.3|12.6|14.0
+ROW|BNO055 Adafruit 2472 (vendor model, bought part):1|BNO055 Adafruit 2472 (vendor model, bought part)|Body43|0|1|0.002|129.3|111.4|13.2|128.0|130.7|110.7|112.0|12.6|13.7
+ROW|BNO055 Adafruit 2472 (vendor model, bought part):1|BNO055 Adafruit 2472 (vendor model, bought part)|Body44|0|1|0.002|125.0|106.9|13.1|124.4|125.6|105.9|107.9|12.6|13.6
+ROW|BNO055 Adafruit 2472 (vendor model, bought part):1|BNO055 Adafruit 2472 (vendor model, bought part)|Body45|0|1|0.002|128.9|106.3|13.1|127.9|129.9|105.7|106.9|12.6|13.6
+ROW|BNO055 Adafruit 2472 (vendor model, bought part):1|BNO055 Adafruit 2472 (vendor model, bought part)|Body46|0|1|0.002|133.1|111.2|13.1|132.1|134.1|110.6|111.9|12.6|13.6
+ROW|BNO055 Adafruit 2472 (vendor model, bought part):1|BNO055 Adafruit 2472 (vendor model, bought part)|Body47|0|1|0.002|132.9|114.3|13.1|131.9|133.9|113.7|114.9|12.6|13.6
+ROW|BNO055 Adafruit 2472 (vendor model, bought part):1|BNO055 Adafruit 2472 (vendor model, bought part)|Body48|0|1|0.002|119.3|114.0|13.1|118.3|120.3|113.4|114.7|12.6|13.6
+ROW|BNO055 Adafruit 2472 (vendor model, bought part):1|BNO055 Adafruit 2472 (vendor model, bought part)|Body49|0|1|0.002|118.8|106.5|13.1|117.8|119.8|105.9|107.2|12.6|13.6
+ROW|BNO055 Adafruit 2472 (vendor model, bought part):1|BNO055 Adafruit 2472 (vendor model, bought part)|Body50|0|1|0.002|129.2|113.4|13.1|128.2|130.2|112.8|114.0|12.6|13.6
+ROW|BNO055 Adafruit 2472 (vendor model, bought part):1|BNO055 Adafruit 2472 (vendor model, bought part)|Body51|0|1|0.002|116.0|115.0|13.1|115.4|116.6|114.0|116.0|12.6|13.6
+ROW|BNO055 Adafruit 2472 (vendor model, bought part):1|BNO055 Adafruit 2472 (vendor model, bought part)|Body52|0|1|0.002|129.1|109.0|13.1|128.1|130.1|108.3|109.6|12.6|13.6
+ROW|BNO055 Adafruit 2472 (vendor model, bought part):1|BNO055 Adafruit 2472 (vendor model, bought part)|Body53|0|1|0.002|122.2|116.8|13.0|121.6|122.8|115.9|117.8|12.6|13.4
+ROW|BNO055 Adafruit 2472 (vendor model, bought part):1|BNO055 Adafruit 2472 (vendor model, bought part)|Body54|0|1|0.000|122.2|116.0|13.0|121.6|122.8|115.8|116.3|12.6|13.4
+ROW|BNO055 Adafruit 2472 (vendor model, bought part):1|BNO055 Adafruit 2472 (vendor model, bought part)|Body55|0|1|0.000|122.2|117.7|13.0|121.6|122.8|117.3|117.8|12.6|13.4
+ROW|BNO055 Adafruit 2472 (vendor model, bought part):1|BNO055 Adafruit 2472 (vendor model, bought part)|Body56|0|1|0.004|132.4|116.9|13.2|130.8|133.9|115.6|118.3|12.6|13.7
+ROW|BNO055 Adafruit 2472 (vendor model, bought part):1|BNO055 Adafruit 2472 (vendor model, bought part)|Body57|0|1|0.002|129.6|116.8|13.0|129.0|130.2|115.9|117.8|12.6|13.4
+ROW|BNO055 Adafruit 2472 (vendor model, bought part):1|BNO055 Adafruit 2472 (vendor model, bought part)|Body58|0|1|0.000|129.6|117.7|13.0|128.9|130.2|117.3|117.8|12.6|13.4
+ROW|BNO055 Adafruit 2472 (vendor model, bought part):1|BNO055 Adafruit 2472 (vendor model, bought part)|Body59|0|1|0.000|129.6|116.0|13.0|128.9|130.2|115.8|116.3|12.6|13.4
+ROW|MDD3A Cytron (community model, bought part):1|MDD3A Cytron (community model, bought part)|Body1|0|1|5.341|133.0|157.0|14.2|100.9|149.1|136.2|177.8|11.0|22.5
+ROW|Fan 40x40x10 (community model, bought part):1|Fan 40x40x10 (community model, bought part)|Body1|0|1|15.380|62.0|237.6|80.0|42.0|82.0|232.6|242.6|60.0|100.0
+ROW|mg996R_v2:1|mg996R_v2|Body1|1|1|30.798|125.0|79.0|174.0|98.0|152.0|68.8|89.2|155.0|195.0
+ROW|mg996R_v2:1|mg996R_v2|Body2|1|1|0.382|115.0|79.0|190.2|112.0|118.0|76.0|82.0|183.0|198.5
+ROW|mg996R_v2:1|mg996R_v2|Body3|1|1|0.033|132.4|79.0|193.9|127.0|138.0|71.0|87.0|193.8|194.0
+ROW|mg996R_v2:1|mg996R_v2|Body4|1|1|0.023|143.2|70.8|158.6|141.6|144.8|69.2|72.4|154.7|164.0
+ROW|mg996R_v2:1|mg996R_v2|Body5|1|1|0.023|106.8|70.8|158.6|105.2|108.4|69.2|72.4|154.7|164.0
+ROW|mg996R_v2:1|mg996R_v2|Body6|1|1|0.023|143.2|87.2|158.6|141.6|144.8|85.6|88.8|154.7|164.0
+ROW|mg996R_v2:1|mg996R_v2|Body7|1|1|0.023|106.8|87.2|158.6|105.2|108.4|85.6|88.8|154.7|164.0
+ROW|mg996R_v2:1|mg996R_v2|Body8|1|1|0.119|102.3|79.0|161.0|99.0|104.8|75.3|82.7|158.7|163.3
+ROW|mg996R_v2:1|mg996R_v2|Body9|1|1|0.015|97.4|79.0|161.0|92.4|102.4|78.3|79.7|160.3|161.7
+ROW|mg996R_v2:1|mg996R_v2|Body10|1|1|0.015|97.4|80.4|161.0|92.4|102.4|79.7|81.1|160.3|161.7
+ROW|mg996R_v2:1|mg996R_v2|Body11|1|1|0.015|97.4|77.6|161.0|92.4|102.4|76.9|78.3|160.3|161.7
+ROW|Multi Purpose Bracket:1|Multi Purpose Bracket|Body1|1|1|5.973|117.8|79.0|207.7|103.4|140.9|50.0|108.0|200.5|227.5
+ROW|U Bracket:1|U Bracket|Body1|1|1|5.779|128.7|88.8|233.5|100.7|156.7|76.7|100.7|203.4|245.4
+ROW|mg996_arm_4pad:1|mg996_arm_4pad|Body1|1|1|1.214|115.0|79.0|199.0|95.0|135.0|59.0|99.0|195.0|201.3
+ROW|mg996R_v2:2|mg996R_v2|Body1|1|1|30.798|127.4|78.8|215.4|108.4|148.4|51.7|105.7|205.1|225.6
+ROW|mg996R_v2:2|mg996R_v2|Body2|1|1|0.382|143.5|88.7|215.4|136.4|151.9|85.7|91.7|212.4|218.4
+ROW|mg996R_v2:2|mg996R_v2|Body3|1|1|0.033|147.3|71.3|215.4|147.2|147.4|65.7|76.7|207.4|223.4
+ROW|mg996R_v2:2|mg996R_v2|Body4|1|1|0.023|112.0|60.5|223.6|108.1|117.4|58.9|62.1|222.0|225.2
+ROW|mg996R_v2:2|mg996R_v2|Body5|1|1|0.023|112.0|96.9|223.6|108.1|117.4|95.3|98.5|222.0|225.2
+ROW|mg996R_v2:2|mg996R_v2|Body6|1|1|0.023|112.0|60.5|207.2|108.1|117.4|58.9|62.1|205.6|208.8
+ROW|mg996R_v2:2|mg996R_v2|Body7|1|1|0.023|112.0|96.9|207.2|108.1|117.4|95.3|98.5|205.6|208.8
+ROW|mg996R_v2:2|mg996R_v2|Body8|1|1|0.119|114.4|101.5|215.4|112.1|116.7|98.9|104.7|211.7|219.1
+ROW|mg996R_v2:2|mg996R_v2|Body9|1|1|0.015|114.4|106.3|215.4|113.7|115.1|101.3|111.3|214.7|216.1
+ROW|mg996R_v2:2|mg996R_v2|Body10|1|1|0.015|114.4|106.3|214.0|113.7|115.1|101.3|111.3|213.3|214.7
+ROW|mg996R_v2:2|mg996R_v2|Body11|1|1|0.015|114.4|106.3|216.8|113.7|115.1|101.3|111.3|216.1|217.5
+ROW|mg996_arm_4pad:2|mg996_arm_4pad|Body1|1|1|1.214|152.4|88.7|215.4|148.4|154.7|68.7|108.7|195.4|235.4
+ROW|brio:1|brio|Logitech Brio 4K|1|1|69.820|131.2|89.5|258.9|80.2|182.2|76.1|103.1|245.4|272.4
+ROW|KCD4_ROCKET_SWITCH:1|KCD4_ROCKET_SWITCH|Body1|1|1|13.822|123.4|238.1|85.0|106.4|139.6|217.3|254.8|72.5|97.5
+ROW|PCA9685 servo driver (dummy, Adafruit 815 size):1|PCA9685 servo driver (dummy, Adafruit 815 size)|C1 1000uF D10x20 at V+ terminal [assumed]|0|1|1.571|123.7|52.8|71.2|118.7|128.7|47.8|57.8|61.2|81.2
+ROW|PCA9685 servo driver (dummy, Adafruit 815 size):1|PCA9685 servo driver (dummy, Adafruit 815 size)|servo plugs MG996R x2 on CH0/CH1 [assumed 15 high]|0|1|0.589|140.8|45.2|76.5|137.0|144.6|42.6|47.8|69.1|84.0
+ROW|Cover_Posts (printed, separate) v1:1|Cover_Posts (printed, separate) v1|Cover_Post_L (70,114) D12x58.6 support post, M3 from under deck|0|1|6.476|70.0|114.0|83.9|64.0|76.0|108.0|120.0|54.0|112.6
+ROW|Cover_Posts (printed, separate) v1:1|Cover_Posts (printed, separate) v1|Cover_Post_R (175,114) D12x58.6 support post, M3 from under deck|0|1|6.476|175.0|114.0|83.9|169.0|181.0|108.0|120.0|54.0|112.6
+ROW|Cover M3 fasteners (dummy):1|Cover M3 fasteners (dummy)|M3x10 countersunk bolt [ISO 10642] under deck @(70,114)|0|1|0.059|70.0|114.0|55.8|68.5|71.5|112.5|115.5|51.6|60.0
+ROW|Cover M3 fasteners (dummy):1|Cover M3 fasteners (dummy)|M3 hex nut [ISO 4032, round approx] post foot @(70,114)|0|1|0.057|70.0|114.0|55.3|67.2|72.8|111.2|116.8|54.1|56.5
+ROW|Cover M3 fasteners (dummy):1|Cover M3 fasteners (dummy)|M3x10 countersunk bolt [ISO 10642] under deck @(175,114)|0|1|0.059|175.0|114.0|55.8|173.5|176.5|112.5|115.5|51.6|60.0
+ROW|Cover M3 fasteners (dummy):1|Cover M3 fasteners (dummy)|M3 hex nut [ISO 4032, round approx] post foot @(175,114)|0|1|0.057|175.0|114.0|55.3|172.2|177.8|111.2|116.8|54.1|56.5
+ROW|Cover M3 fasteners (dummy):1|Cover M3 fasteners (dummy)|M3x10 countersunk bolt [ISO 10642] cover wall L36|0|1|0.059|31.8|36.0|59.0|27.6|36.0|34.5|37.5|57.5|60.5
+ROW|Cover M3 fasteners (dummy):1|Cover M3 fasteners (dummy)|M3 hex nut [ISO 4032, round approx] in deck block L36|0|1|0.057|32.0|36.0|59.0|30.8|33.2|33.2|38.8|56.2|61.8
+ROW|Cover M3 fasteners (dummy):1|Cover M3 fasteners (dummy)|M3x10 countersunk bolt [ISO 10642] cover wall R36|0|1|0.059|218.2|36.0|59.0|214.0|222.4|34.5|37.5|57.5|60.5
+ROW|Cover M3 fasteners (dummy):1|Cover M3 fasteners (dummy)|M3 hex nut [ISO 4032, round approx] in deck block R36|0|1|0.057|218.0|36.0|59.0|216.8|219.2|33.2|38.8|56.2|61.8
+ROW|Cover M3 fasteners (dummy):1|Cover M3 fasteners (dummy)|M3x10 countersunk bolt [ISO 10642] cover wall R185|0|1|0.059|218.2|185.0|59.0|214.0|222.4|183.5|186.5|57.5|60.5
+ROW|Cover M3 fasteners (dummy):1|Cover M3 fasteners (dummy)|M3 hex nut [ISO 4032, round approx] in deck block R185|0|1|0.057|218.0|185.0|59.0|216.8|219.2|182.2|187.8|56.2|61.8
+ROW|Cover M3 fasteners (dummy):1|Cover M3 fasteners (dummy)|M3x10 countersunk bolt [ISO 10642] cover wall B88|0|1|0.059|88.0|239.2|59.0|86.5|89.5|235.0|243.4|57.5|60.5
+ROW|Cover M3 fasteners (dummy):1|Cover M3 fasteners (dummy)|M3 hex nut [ISO 4032, round approx] in deck block B88|0|1|0.057|88.0|239.0|59.0|85.2|90.8|237.8|240.2|56.2|61.8
+ROW|Cover M3 fasteners (dummy):1|Cover M3 fasteners (dummy)|M3x10 countersunk bolt [ISO 10642] cover wall B190|0|1|0.059|190.0|239.2|59.0|188.5|191.5|235.0|243.4|57.5|60.5
+ROW|Cover M3 fasteners (dummy):1|Cover M3 fasteners (dummy)|M3 hex nut [ISO 4032, round approx] in deck block B190|0|1|0.057|190.0|239.0|59.0|187.2|192.8|237.8|240.2|56.2|61.8
+ROW|Fender M3 fasteners (dummy):1|Fender M3 fasteners (dummy)|M3x14 button head bolt head D5.7x1.65 [ISO 7380] fender L y100|0|1|0.042|17.2|100.0|74.0|16.4|18.0|97.2|102.8|71.2|76.9
+ROW|Fender M3 fasteners (dummy):1|Fender M3 fasteners (dummy)|M3x14 bolt shank D3 fender L y100|0|1|0.099|25.0|100.0|74.0|18.0|32.0|98.5|101.5|72.5|75.5
+ROW|Fender M3 fasteners (dummy):1|Fender M3 fasteners (dummy)|M3 hex nut [ISO 4032, round approx] inside cover fender L y100|0|1|0.057|29.6|100.0|74.0|28.4|30.9|97.2|102.8|71.2|76.8
+ROW|Fender M3 fasteners (dummy):1|Fender M3 fasteners (dummy)|M3x14 button head bolt head D5.7x1.65 [ISO 7380] fender L y122|0|1|0.042|17.2|122.0|74.0|16.4|18.0|119.1|124.8|71.2|76.9
+ROW|Fender M3 fasteners (dummy):1|Fender M3 fasteners (dummy)|M3x14 bolt shank D3 fender L y122|0|1|0.099|25.0|122.0|74.0|18.0|32.0|120.5|123.5|72.5|75.5
+ROW|Fender M3 fasteners (dummy):1|Fender M3 fasteners (dummy)|M3 hex nut [ISO 4032, round approx] inside cover fender L y122|0|1|0.057|29.6|122.0|74.0|28.4|30.9|119.2|124.8|71.2|76.8
+ROW|Fender M3 fasteners (dummy):1|Fender M3 fasteners (dummy)|M3x14 button head bolt head D5.7x1.65 [ISO 7380] fender R y100|0|1|0.042|232.8|100.0|74.0|232.0|233.7|97.2|102.8|71.2|76.9
+ROW|Fender M3 fasteners (dummy):1|Fender M3 fasteners (dummy)|M3x14 bolt shank D3 fender R y100|0|1|0.099|225.0|100.0|74.0|218.0|232.0|98.5|101.5|72.5|75.5
+ROW|Fender M3 fasteners (dummy):1|Fender M3 fasteners (dummy)|M3 hex nut [ISO 4032, round approx] inside cover fender R y100|0|1|0.057|220.3|100.0|74.0|219.1|221.5|97.2|102.8|71.2|76.8
+ROW|Fender M3 fasteners (dummy):1|Fender M3 fasteners (dummy)|M3x14 button head bolt head D5.7x1.65 [ISO 7380] fender R y122|0|1|0.042|232.8|122.0|74.0|232.0|233.7|119.1|124.8|71.2|76.9
+ROW|Fender M3 fasteners (dummy):1|Fender M3 fasteners (dummy)|M3x14 bolt shank D3 fender R y122|0|1|0.099|225.0|122.0|74.0|218.0|232.0|120.5|123.5|72.5|75.5
+ROW|Fender M3 fasteners (dummy):1|Fender M3 fasteners (dummy)|M3 hex nut [ISO 4032, round approx] inside cover fender R y122|0|1|0.057|220.3|122.0|74.0|219.1|221.5|119.2|124.8|71.2|76.8
+ROW|Camera_Window_Cap v1:1|Camera_Window_Cap v1|Camera_Window_Cap|0|1|23.395|124.6|8.7|94.1|74.4|175.6|2.0|26.0|82.0|108.0
+ROW|Window cap fasteners (dummy):1|Window cap fasteners (dummy)|M3x8 countersunk bolt [ISO 10642] window cap @(95,20)|0|1|0.045|95.0|20.0|79.6|93.5|96.5|18.5|21.5|76.4|82.8
+ROW|Window cap fasteners (dummy):1|Window cap fasteners (dummy)|M3 hex nut [ISO 4032, round approx] under camera shelf @(95,20)|0|1|0.057|95.0|20.0|77.8|92.2|97.8|17.2|22.8|76.5|79.0
+ROW|Window cap fasteners (dummy):1|Window cap fasteners (dummy)|M3x8 countersunk bolt [ISO 10642] window cap @(155,20)|0|1|0.045|155.0|20.0|79.6|153.5|156.5|18.5|21.5|76.4|82.8
+ROW|Window cap fasteners (dummy):1|Window cap fasteners (dummy)|M3 hex nut [ISO 4032, round approx] under camera shelf @(155,20)|0|1|0.057|155.0|20.0|77.8|152.2|157.8|17.2|22.8|76.5|79.0
+ROW|Front_Bumper v1:1|Front_Bumper v1|Front_Bumper|0|1|5.560|125.0|-1.7|24.0|52.0|198.0|-4.0|-0.0|18.0|30.0
+ROW|PanTilt_Shroud v1:1|PanTilt_Shroud v1|PanTilt_Shroud|0|1|28.984|126.2|79.0|172.3|90.0|161.0|39.0|119.0|145.0|193.0
+ROW|Top_Handle v1:1|Top_Handle v1|Top_Handle|0|1|18.209|125.0|192.0|136.8|80.0|170.0|185.0|199.0|115.0|148.0
+ROW|Style parts fasteners (dummy):1|Style parts fasteners (dummy)|M3x10 countersunk bolt [ISO 10642] bumper x85|0|1|0.059|85.0|1.8|24.0|83.5|86.5|-2.4|6.0|22.5|25.5
+ROW|Style parts fasteners (dummy):1|Style parts fasteners (dummy)|M3 hex nut [ISO 4032, round approx] behind grille x85|0|1|0.057|85.0|3.6|24.0|82.2|87.8|2.5|4.8|21.2|26.8
+ROW|Style parts fasteners (dummy):1|Style parts fasteners (dummy)|M3x10 countersunk bolt [ISO 10642] bumper x165|0|1|0.059|165.0|1.8|24.0|163.5|166.5|-2.4|6.0|22.5|25.5
+ROW|Style parts fasteners (dummy):1|Style parts fasteners (dummy)|M3 hex nut [ISO 4032, round approx] behind grille x165|0|1|0.057|165.0|3.6|24.0|162.2|167.8|2.5|4.8|21.2|26.8
+ROW|Style parts fasteners (dummy):1|Style parts fasteners (dummy)|M3 bolt shank D3 shroud @(125,45) [need M3x12]|0|1|0.068|125.0|45.0|143.2|123.5|126.5|43.5|46.5|138.4|148.0
+ROW|Style parts fasteners (dummy):1|Style parts fasteners (dummy)|M3 hex nut [ISO 4032, round approx] under pan-tilt base top @(125,45)|0|1|0.057|125.0|45.0|139.8|122.2|127.8|42.2|47.8|138.6|141.0
+ROW|Style parts fasteners (dummy):1|Style parts fasteners (dummy)|M3 bolt shank D3 shroud @(125,113) [need M3x12]|0|1|0.068|125.0|113.0|143.2|123.5|126.5|111.5|114.5|138.4|148.0
+ROW|Style parts fasteners (dummy):1|Style parts fasteners (dummy)|M3 hex nut [ISO 4032, round approx] under pan-tilt base top @(125,113)|0|1|0.057|125.0|113.0|139.8|122.2|127.8|110.2|115.8|138.6|141.0
+ROW|Style parts fasteners (dummy):1|Style parts fasteners (dummy)|M3x10 bolt from under roof [ISO 4762] handle x86|0|1|0.092|86.0|192.0|116.1|84.5|87.5|190.5|193.5|109.6|122.6
+ROW|Style parts fasteners (dummy):1|Style parts fasteners (dummy)|M3 hex nut [ISO 4032, round approx] in handle foot x86|0|1|0.057|86.0|192.0|116.3|83.2|88.8|189.2|194.7|115.1|117.5
+ROW|Style parts fasteners (dummy):1|Style parts fasteners (dummy)|M3x10 bolt from under roof [ISO 4762] handle x164|0|1|0.092|164.0|192.0|116.1|162.5|165.5|190.5|193.5|109.6|122.6
+ROW|Style parts fasteners (dummy):1|Style parts fasteners (dummy)|M3 hex nut [ISO 4032, round approx] in handle foot x164|0|1|0.057|164.0|192.0|116.3|161.2|166.7|189.2|194.7|115.1|117.5
+ROW|Battery door fasteners (dummy):1|Battery door fasteners (dummy)|M3x10 knurled thumb screw head D12x6 [assumed] battery door x45|0|1|0.679|45.0|253.0|30.0|39.0|51.0|250.0|256.0|24.0|36.0
+ROW|Battery door fasteners (dummy):1|Battery door fasteners (dummy)|M3x10 thumb screw shank D3 battery door x45|0|1|0.071|45.0|245.0|30.0|43.5|46.5|240.0|250.0|28.5|31.5
+ROW|Battery door fasteners (dummy):1|Battery door fasteners (dummy)|M3 hex nut [ISO 4032, round approx] captive in shoulder x45|0|1|0.057|45.0|242.3|30.0|42.2|47.8|241.1|243.5|27.2|32.8
+ROW|Battery door fasteners (dummy):1|Battery door fasteners (dummy)|M3x10 knurled thumb screw head D12x6 [assumed] battery door x212|0|1|0.679|212.0|253.0|30.0|206.0|218.0|250.0|256.0|24.0|36.0
+ROW|Battery door fasteners (dummy):1|Battery door fasteners (dummy)|M3x10 thumb screw shank D3 battery door x212|0|1|0.071|212.0|245.0|30.0|210.5|213.5|240.0|250.0|28.5|31.5
+ROW|Battery door fasteners (dummy):1|Battery door fasteners (dummy)|M3 hex nut [ISO 4032, round approx] captive in shoulder x212|0|1|0.057|212.0|242.3|30.0|209.2|214.7|241.1|243.5|27.2|32.8
+ROW|Upper deck boards v5d (dummy: XL4015, MINI560 x2, Mini360):1|Upper deck boards v5d (dummy: XL4015, MINI560 x2, Mini360)|MINI560 buck (5V Pi 5) 33x18 [datasheet drawing]|0|1|3.208|58.7|67.2|56.7|42.2|75.2|58.2|76.2|54.0|59.4
+ROW|Upper deck boards v5d (dummy: XL4015, MINI560 x2, Mini360):1|Upper deck boards v5d (dummy: XL4015, MINI560 x2, Mini360)|XL4015 (6V motor rail) PCB 65x35 [measured Joo]|0|1|3.589|78.5|33.5|59.8|46.0|111.0|16.0|51.0|59.0|60.6
+ROW|Upper deck boards v5d (dummy: XL4015, MINI560 x2, Mini360):1|Upper deck boards v5d (dummy: XL4015, MINI560 x2, Mini360)|XL4015 (6V motor rail) parts envelope top z+16 [measured Joo]|0|1|24.552|78.5|33.5|67.8|51.0|106.0|18.0|49.0|60.6|75.0
+ROW|Upper deck boards v5d (dummy: XL4015, MINI560 x2, Mini360):1|Upper deck boards v5d (dummy: XL4015, MINI560 x2, Mini360)|XL4015 (6V motor rail) IN screw terminal 10x8 h10 overhang 1 [assumed]|0|1|0.800|49.0|30.0|65.6|45.0|53.0|25.0|35.0|60.6|70.6
+ROW|Upper deck boards v5d (dummy: XL4015, MINI560 x2, Mini360):1|Upper deck boards v5d (dummy: XL4015, MINI560 x2, Mini360)|XL4015 (6V motor rail) OUT screw terminal 10x8 h10 overhang 1 [assumed]|0|1|0.800|108.0|37.0|65.6|104.0|112.0|32.0|42.0|60.6|70.6
+ROW|Upper deck boards v5d (dummy: XL4015, MINI560 x2, Mini360):1|Upper deck boards v5d (dummy: XL4015, MINI560 x2, Mini360)|Mini360 buck (ESP32) 17x11 [assumed] (1)|0|1|0.748|167.0|89.7|56.0|158.5|175.5|84.2|95.2|54.0|58.0
+ROW|Upper deck boards v5d (dummy: XL4015, MINI560 x2, Mini360):1|Upper deck boards v5d (dummy: XL4015, MINI560 x2, Mini360)|MINI560 buck (5V servo) 33x18 [datasheet drawing]|0|1|3.208|162.7|154.2|56.7|146.2|179.2|145.2|163.2|54.0|59.4
+ROW|Caster ball 50x31 p37.5 (measured Joo):1|Caster ball 50x31 p37.5 (measured Joo)|caster flange 50x31x1 diamond approx [measured Joo]|0|1|1.105|125.0|230.0|10.5|100.0|150.0|214.5|245.5|10.0|11.0
+ROW|Caster ball 50x31 p37.5 (measured Joo):1|Caster ball 50x31 p37.5 (measured Joo)|caster cup D27.5 [measured Joo, depth assumed]|0|1|8.909|125.0|230.0|2.5|111.2|138.8|216.2|243.8|-5.0|10.0
+ROW|Caster ball 50x31 p37.5 (measured Joo):1|Caster ball 50x31 p37.5 (measured Joo)|caster ball D15.88 [assumed] bottom = ground|0|1|2.097|125.0|230.0|-2.1|117.1|132.9|222.1|237.9|-10.0|5.9
+ROW|Caster ball 50x31 p37.5 (measured Joo):1|Caster ball 50x31 p37.5 (measured Joo)|M3x6 pan head bolt caster @(106.25,230)|0|1|0.082|106.3|230.0|10.0|103.5|109.0|227.2|232.8|5.0|12.8
+ROW|Caster ball 50x31 p37.5 (measured Joo):1|Caster ball 50x31 p37.5 (measured Joo)|M3x6 pan head bolt caster @(143.75,230)|0|1|0.082|143.8|230.0|10.0|141.0|146.5|227.2|232.8|5.0|12.8
+รวม 367 body
+version 103 modified True

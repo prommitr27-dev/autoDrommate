@@ -1,7 +1,7 @@
 # งาน 211 อ่านอย่างเดียว: activate เอกสาร + ภาพหลังงาน 204 (ไม่ save)
 app = adsk.core.Application.get()
 d = app.activeDocument
-print(d.name, d.dataFile.versionNumber, d.isModified, 'viewport', app.activeViewport is not None, 'ws', app.userInterface.activeWorkspace.name if app.userInterface.activeWorkspace else None)
+print(d.name, d.dataFile.versionNumber, d.isModified, 'viewport', app.activeViewport is not None)
 for x in app.documents:
     if x.name.startswith('autoDrommate chassis v1'):
         x.activate()

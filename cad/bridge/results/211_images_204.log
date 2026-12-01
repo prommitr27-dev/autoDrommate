@@ -1,20 +1,3 @@
-ok=False time=0.0s at=2026-12-01 23:49:55
-
-Traceback (most recent call last):
-  File "C:/Users/promm/Desktop/autoDrommate/cad/fusion_addins/ClaudeBridge/ClaudeBridge.py", line 44, in _run_job
-    exec(compile(src, path, 'exec'), g)
-    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\promm\Desktop\autoDrommate\cad\bridge\jobs\211_images_204.py", line 4, in <module>
-    print(d.name, d.dataFile.versionNumber, d.isModified, 'viewport', app.activeViewport is not None, 'ws', app.userInterface.activeWorkspace.name if app.userInterface.activeWorkspace else None)
-                                                                                                                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users/promm/AppData/Local/Autodesk/webdeploy/production/dad436f0fa7ae4c40cb28318de703cf712be1dc7/Api/Python/packages\adsk\core.py", line 27053, in _get_activeWorkspace
-    return _core.UserInterface__get_activeWorkspace(self)
-           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
-RuntimeError: 2 : InternalValidationError : pCurrentSession
-
-[screenshot failed]
-Traceback (most recent call last):
-  File "C:/Users/promm/Desktop/autoDrommate/cad/fusion_addins/ClaudeBridge/ClaudeBridge.py", line 53, in _run_job
-    vp.refresh()
-    ^^^^^^^^^^
-AttributeError: 'NoneType' object has no attribute 'refresh'
+ok=True time=6.9s at=2026-12-01 23:50:17
+autoDrommate chassis v1 102 True viewport False
+viewport after True

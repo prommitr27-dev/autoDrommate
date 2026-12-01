@@ -1,0 +1,16 @@
+ok=True time=30.5s at=2026-12-01 23:55:08
+version 103 timeline 862 / 862
+MOSFET x 187: ['พื้นขาด 5.7 ที่ x 204.4..206.4 y 126.0..160.4 z 53.7..57.0']
+MOSFET x 186: ['พื้นขาด 5.3 ที่ x 203.4..205.4 y 126.0..160.4 z 53.7..57.0']
+MOSFET x 185: ['พื้นขาด 2.1 ที่ x 202.4..204.4 y 126.0..160.4 z 53.7..57.0']
+MOSFET x 184: ว่าง
+ชน: ไม่มี
+  Power board perfboard 50x30 [plan 22]                                       x 155.0..205.0 y 174.0..204.0 z 59.0..60.6
+  Power board screw terminals 5 mm x9 45x10x10 [assumed] wires face front     x 157.5..202.5 y 183.0..193.0 z 60.6..70.6
+  Brush MOSFET module 34x17x12 [seller spec, model not bought]                x 184.2..201.2 y 126.2..160.2 z 54.0..66.0
+  M3x12 countersunk bolt [ISO 10642] power board @(159,200)                   x 157.5..160.5 y 198.5..201.5 z 50.0..62.0
+  M3 hex nut [ISO 4032, round approx] power board @(159,200)                  x 156.2..161.8 y 197.2..202.8 z 60.6..63.0
+  M3x12 countersunk bolt [ISO 10642] power board @(201,178)                   x 199.5..202.5 y 176.5..179.5 z 50.0..62.0
+  M3 hex nut [ISO 4032, round approx] power board @(201,178)                  x 198.3..203.8 y 175.3..180.8 z 60.6..63.0
+Deck_Rear 92554.7 -> 93392.7 mm3 lumps 1
+saved, MOSFET x 184.0
