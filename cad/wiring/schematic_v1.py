@@ -19,14 +19,11 @@ NETS = {
     'BUS+':        ('BAT',  'ไฟ 11.1 V หลังสวิตช์ (ไฟเลี้ยง Pi/ESP32)', 'แดง', 16),
     'MOT+':        ('BAT',  'ไฟ 11.1 V หลัง E-stop (ไฟเลี้ยงมอเตอร์/เซอร์โว)', 'แดง-ขาว', 18),
     'GND':         ('GND',  'กราวด์รวม ทุกบอร์ดต้องถึงกัน', 'ดำ', 16),
-    '6V_MOT':      ('MOT',  '6.0 V จาก XL4005 → MDD3A + แปรง', 'เหลือง', 20),
+    '6V_MOT':      ('MOT',  '6.0 V จาก XL4015 #1 → MDD3A + แปรง', 'เหลือง', 20),
     '5V_PI':       ('5V',   '5.0 V จาก MINI560 #1 → Pi 5', 'แดง', 20),
-    '5V_SERVO':    ('5V',   '5.0 V จาก MINI560 #2 → ขั้วสกรู V+ ของ PCA9685 → เซอร์โว (ผ่านแถวขาบนบอร์ด)', 'ส้ม', 20),
+    '5V_SERVO':    ('5V',   '5.0 V จาก XL4015 #2 → ขั้วสกรู V+ ของ PCA9685 → เซอร์โว (ผ่านแถวขาบนบอร์ด)', 'ส้ม', 20),
     '5V_ESP':      ('5V',   '5.0 V จาก Mini360 → ESP32 + พัดลม', 'ส้ม', 22),
     '3V3':         ('5V',   '3.3 V จากขา 3V3 ของ ESP32 → เซนเซอร์ทุกตัว', 'แดง', 26),
-    'EN':          ('SIG',  'เปิด/ปิด XL4005 + MINI560 #2 (HIGH = เปิด)', 'ม่วง', 26),
-    'PI_KILL':     ('SIG',  'Pi สั่งตัด EN สำรอง', 'ม่วง-ขาว', 26),
-    'Q1_B':        ('SIG',  'ขา B ของ NPN (บนแผ่น power board)', '—', 0),
     'VBAT_SENSE':  ('SIG',  'แรงดันแบต /4 → ADC', 'ฟ้า', 26),
     'ESTOP_SENSE': ('SIG',  'MOT+ /4 → รู้ว่ากด E-stop', 'เทา', 26),
     'PWM_L_A':     ('SIG',  'PWM ล้อซ้าย A', 'น้ำตาล', 26),
@@ -82,20 +79,17 @@ part('R1', 'R1 30k', 'ตัวต้านทาน 30 kΩ', 'power board', [('
 part('R2', 'R2 10k', 'ตัวต้านทาน 10 kΩ', 'power board', [('1', 'VBAT_SENSE')], [('2', 'GND')], 1, PB)
 part('R3', 'R3 30k', 'ตัวต้านทาน 30 kΩ', 'power board', [('1', 'MOT+')], [('2', 'ESTOP_SENSE')], 1, PB)
 part('R4', 'R4 10k', 'ตัวต้านทาน 10 kΩ', 'power board', [('1', 'ESTOP_SENSE')], [('2', 'GND')], 1, PB)
-part('R5', 'R5 10k (EN pull-down)', 'ตัวต้านทาน 10 kΩ ดึง EN ลง', 'power board', [('1', 'EN')], [('2', 'GND')], 1, PB)
-part('R6', 'R6 10k', 'ตัวต้านทาน 10 kΩ ขา B', 'power board', [('1', 'PI_KILL')], [('2', 'Q1_B')], 1, PB)
-part('Q1', 'Q1 2N3904 (NPN)', 'ทรานซิสเตอร์ NPN 2N3904', 'power board', [('B', 'Q1_B')], [('C', 'EN'), ('E', 'GND')], 1, PB)
 # คอลัมน์ 2: buck
 part('U1', 'MINI560 #1 5V (Pi)', 'บัค MINI560 ตัวที่ 1 (5.0 V คงที่)', 'โซน buck หน้าซ้าย', [('IN+', 'BUS+'), ('IN-', 'GND')], [('OUT+', '5V_PI'), ('OUT-', 'GND')], 2)
 part('U4', 'Mini360 set 5.0V (ESP32)', 'บัค Mini360 (ตั้ง 5.0 V)', 'โซน buck หน้าซ้าย', [('IN+', 'BUS+'), ('IN-', 'GND')], [('OUT+', '5V_ESP'), ('OUT-', 'GND')], 2)
-part('U3', 'XL4005 set 6.0V (motors)', 'บัค XL4005 (ตั้ง 6.0 V)', 'โซน buck หน้าซ้าย', [('IN+', 'MOT+'), ('IN-', 'GND'), ('EN', 'EN')], [('OUT+', '6V_MOT'), ('OUT-', 'GND')], 2)
-part('U2', 'MINI560 #2 5V (servo)', 'บัค MINI560 ตัวที่ 2 (5.0 V คงที่)', 'โซน buck หน้าซ้าย', [('IN+', 'MOT+'), ('IN-', 'GND'), ('EN', 'EN')], [('OUT+', '5V_SERVO'), ('OUT-', 'GND')], 2)
+part('U3', 'XL4015 #1 set 6.0V (motors)', 'บัค XL4015 #1 มีจอ (ตั้ง 6.0 V)', 'ชั้นบนหน้าซ้าย', [('IN+', 'MOT+'), ('IN-', 'GND')], [('OUT+', '6V_MOT'), ('OUT-', 'GND')], 2)
+part('U2', 'XL4015 #2 set 5.0V (servo)', 'บัค XL4015 #2 มีจอ (ตั้ง 5.0 V)', 'ชั้นบนหลัง', [('IN+', 'MOT+'), ('IN-', 'GND')], [('OUT+', '5V_SERVO'), ('OUT-', 'GND')], 2)
 part('C1', 'C1 1000uF 16V', 'ตัวเก็บประจุ 1000 µF (คร่อมขั้ว V+/GND ของ PCA9685)', 'ขั้วสกรู PCA9685', [('+', '5V_SERVO')], [('-', 'GND')], 2)
 part('C2', 'C2 470uF 16V', 'ตัวเก็บประจุ 470 µF (ที่ขา 5V ของ ESP32)', 'บอร์ดขยาย ESP32', [('+', '5V_ESP')], [('-', 'GND')], 2)
 part('FAN', 'FAN 40mm 5V', 'พัดลม 40 mm (หมุนตลอด)', 'ฝาท้าย', [('+', '5V_ESP'), ('-', 'GND')], [], 2)
 # คอลัมน์ 3: ESP32
 part('ESP', 'ESP32 DevKit (WROOM-32)', 'ESP32 DevKit บนบอร์ดขยาย', 'ชั้นบนหน้าขวา',
-     [('5V/VIN', '5V_ESP'), ('GND', 'GND'), ('3V3', '3V3'), ('GPIO12', 'EN'), ('GPIO36', 'VBAT_SENSE'), ('GPIO39', 'ESTOP_SENSE'),
+     [('5V/VIN', '5V_ESP'), ('GND', 'GND'), ('3V3', '3V3'), ('GPIO36', 'VBAT_SENSE'), ('GPIO39', 'ESTOP_SENSE'),
       ('GPIO2', 'LED_G_DRV'), ('GPIO15', 'LED_R_DRV'), ('USB', 'USB_ESP')],
      [('GPIO16', 'PWM_L_A'), ('GPIO17', 'PWM_L_B'), ('GPIO18', 'PWM_R_A'), ('GPIO19', 'PWM_R_B'), ('GPIO4', 'BRUSH_PWM'),
       ('GPIO34', 'ENC_L_A'), ('GPIO35', 'ENC_L_B'), ('GPIO25', 'ENC_R_A'), ('GPIO26', 'ENC_R_B'),
@@ -115,8 +109,8 @@ part('MB', 'BRUSH MOTOR N20', 'มอเตอร์แปรง N20', 'ชุ�
 part('D1', 'D1 1N4007 (band to +)', 'ไดโอด 1N4007 คร่อมมอเตอร์แปรง', 'ที่ขั้วมอเตอร์แปรง', [('K band', 'BRUSH+')], [('A', 'BRUSH-')], 4)
 # คอลัมน์ 5: เซนเซอร์
 TOF = lambda xs: [('VIN', '3V3'), ('GND', 'GND'), ('SDA', 'SDA'), ('SCL', 'SCL')] + ([('XSHUT', xs)] if xs else [])
-part('TOF1', 'ToF FRONT-LEFT VL53L1X', 'ToF หน้าซ้าย', 'กระโปรงหน้าซ้าย', TOF('XSHUT_FL'), [], 5)
-part('TOF2', 'ToF FRONT-RIGHT VL53L1X', 'ToF หน้าขวา', 'กระโปรงหน้าขวา', TOF('XSHUT_FR'), [], 5)
+part('TOF1', 'ToF FRONT-LEFT VL53L0X', 'ToF หน้าซ้าย', 'กระโปรงหน้าซ้าย', TOF('XSHUT_FL'), [], 5)
+part('TOF2', 'ToF FRONT-RIGHT VL53L0X', 'ToF หน้าขวา', 'กระโปรงหน้าขวา', TOF('XSHUT_FR'), [], 5)
 part('TOF3', 'ToF SIDE-LEFT VL53L1X', 'ToF ข้างซ้าย (ต่ำ)', 'ข้างซ้าย หลังล้อ', TOF('XSHUT_SL'), [], 5)
 part('TOF4', 'ToF SIDE-RIGHT VL53L1X (no XSHUT)', 'ToF ข้างขวา (ต่ำ) ไม่ต่อ XSHUT', 'ข้างขวา หลังล้อ', TOF(None), [], 5)
 part('IMU', 'IMU BNO055 (ADR to GND = 0x28)', 'IMU BNO055', 'พื้นกลาง (แผ่นเทปโฟม)', [('VIN', '3V3'), ('GND', 'GND'), ('SDA', 'SDA'), ('SCL', 'SCL'), ('ADR', 'GND')], [], 5)
@@ -128,7 +122,7 @@ part('R11', 'R11 220', 'ตัวต้านทาน 220 Ω (LED IR ขวา)
 part('R12', 'R12 10k', 'ตัวต้านทาน 10 kΩ (ดึงขึ้น IR ขวา)', 'ที่ตัว IR ขวา', [('1', '3V3')], [('2', 'IR_R')], 6)
 # คอลัมน์ 6: Pi + กล้อง + เซอร์โว + ไฟสถานะ
 part('PI', 'RASPBERRY PI 5', 'Raspberry Pi 5', 'ชั้นบนหลังซ้าย',
-     [('USB-C VBUS', '5V_PI'), ('USB-C GND', 'GND'), ('USB-A #1', 'USB_ESP'), ('USB-A #2', 'USB_BRIO'), ('pin11 GPIO17', 'PI_KILL'), ('pin9 GND', 'GND')], [], 7)
+     [('USB-C VBUS', '5V_PI'), ('USB-C GND', 'GND'), ('USB-A #1', 'USB_ESP'), ('USB-A #2', 'USB_BRIO'), ('pin9 GND', 'GND')], [], 7)
 part('CAM', 'LOGITECH BRIO (USB)', 'กล้อง Brio', 'บน Pan-Tilt', [('USB', 'USB_BRIO')], [], 7)
 part('PCA', 'PCA9685 16ch servo driver (I2C 0x40)', 'บอร์ดเซอร์โว PCA9685 (มีแล้ว)', 'ชั้นบนหน้า ใต้รูสาย Pan-Tilt',
      [('VCC', '3V3'), ('GND', 'GND'), ('SDA', 'SDA'), ('SCL', 'SCL'), ('OE', 'GND'), ('V+ terminal', '5V_SERVO'), ('GND terminal', 'GND')],
@@ -141,11 +135,11 @@ part('LED1', 'STATUS LED red/green (common K)', 'ไฟสถานะ 2 สี 
 
 NOTES = [
     'Follow each wire down to its named bus at the bottom. Dot = joined, plain crossing = not joined. All GND labels are one net. Disconnect battery before wiring.',
-    'Set XL4005 = 6.0V and Mini360 = 5.0V with a meter BEFORE connecting loads.',
+    'Set XL4015 #1 = 6.0V, XL4015 #2 = 5.0V and Mini360 = 5.0V with a meter BEFORE connecting loads.',
     'ESP32 GPIO pins are 3.3V only. All GND must be common (power board).',
     'USB ESP32-Pi: data only (cut the 5V wire). Pi config.txt: usb_max_current_enable=1',
-    'E-stop (NC) cuts MOT+ : wheels, brush, servos stop; Pi + ESP32 stay on.',
-    'Servos plug into PCA9685 CH0 (pan) / CH1 (tilt). ESP32 GPIO13 and GPIO27 are now spare.',
+    'E-stop (NC) cuts MOT+ : wheels, brush, servos stop; Pi + ESP32 stay on. No software power cut (stop = PWM 0).',
+    'Servos plug into PCA9685 CH0 (pan) / CH1 (tilt). ESP32 GPIO12, GPIO13 and GPIO27 are spare.',
 ]
 
 # ---------- ตรวจตัวเอง ----------
@@ -161,7 +155,7 @@ def check():
             raise SystemExit('net %s มีปลายเดียว: %s' % (n, ends[n]))
     esp = {pin: n for pin, n in [x for p in P if p['ref'] == 'ESP' for x in p['left'] + p['right']]}
     gp = sorted(int(k[4:]) for k in esp if k.startswith('GPIO'))
-    assert gp == sorted([16, 17, 18, 19, 34, 35, 25, 26, 4, 21, 22, 23, 14, 5, 32, 33, 36, 39, 12, 2, 15]), gp
+    assert gp == sorted([16, 17, 18, 19, 34, 35, 25, 26, 4, 21, 22, 23, 14, 5, 32, 33, 36, 39, 2, 15]), gp
     return ends
 
 # ---------- วางตำแหน่ง (หน่วย mm, y ขึ้นบน แบบ EAGLE; ทุกค่าเป็นทวีคูณของ 2.54) ----------
@@ -393,7 +387,7 @@ tr.grp td { color: #fff; font-weight: bold; font-size: 14px; } td.net { font-wei
 .pin { color:#0a4; font-weight:bold; } .where { color:#777; font-size: 11px; } tr { page-break-inside: auto; } td:nth-child(2) { width: 22%%; } td:nth-child(3) { width: 9%%; white-space: nowrap; }
 </style></head><body>
 <div class="sheet"><h1>autoDrommate ผังวงจร v1 (2026-11-25)</h1>
-<p>อ่านแบบนี้: <b>เดินตามเส้นจากขา</b> ลงไปที่รางด้านล่าง (ชื่อสายเขียนไว้บนราง) แล้วตามรางไปขาปลายทาง · จุดกลม = จุดต่อ เส้นไขว้กันโดยไม่มีจุด = ไม่ต่อ · <b>GND ใช้ป้ายชื่อ</b> ทุกป้าย GND ต่อถึงกันหมด · ถอดแบตก่อนต่อทุกครั้ง · ตั้ง XL4005 = 6.0 V, Mini360 = 5.0 V ด้วยมิเตอร์ก่อนต่อโหลด · เส้นทางเดินสายในตัวหุ่นดู 22_WIRING_GUIDE</p>
+<p>อ่านแบบนี้: <b>เดินตามเส้นจากขา</b> ลงไปที่รางด้านล่าง (ชื่อสายเขียนไว้บนราง) แล้วตามรางไปขาปลายทาง · จุดกลม = จุดต่อ เส้นไขว้กันโดยไม่มีจุด = ไม่ต่อ · <b>GND ใช้ป้ายชื่อ</b> ทุกป้าย GND ต่อถึงกันหมด · ถอดแบตก่อนต่อทุกครั้ง · ตั้ง XL4015 #1 = 6.0 V, XL4015 #2 = 5.0 V, Mini360 = 5.0 V ด้วยมิเตอร์ก่อนต่อโหลด · เส้นทางเดินสายในตัวหุ่นดู 22_WIRING_GUIDE</p>
 %s</div>
 <h1>ตารางต่อสาย: สายแต่ละเส้นต้องไปถึงขาไหนบ้าง (ติ๊ก ☐ เมื่อต่อแล้ว)</h1>
 <p>สายที่มีหลายปลาย (เช่น GND, 3V3, SDA, SCL) ให้ต่อพ่วงหรือแยกกิ่งจากจุดเดียวกัน · ช่องสีสายเป็นสีที่แนะนำ ใช้สีอื่นได้แต่ต้องจดไว้ · "—" = บัดกรีตรงที่ตัวอุปกรณ์ ไม่ต้องเดินสายยาว</p>

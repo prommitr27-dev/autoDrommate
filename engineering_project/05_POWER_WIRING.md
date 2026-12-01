@@ -2,7 +2,7 @@
 
 > **2026-11-25: ใช้ [22_WIRING_GUIDE.md](22_WIRING_GUIDE.md) แทนเรื่องการต่อสาย** (ไม่มี LiDAR, แบต 5200, พัดลมต่อ 5 V ตรงไม่คุมรอบ, อ่าน E-stop ด้วยตัวแบ่งที่ MOT+) — รูป power_v2/signal_v2 ด้านล่างเป็นของเก่า
 
-ผัง: **v2 (ล่าสุด)** [wiring/power_v2.png](wiring/power_v2.png) + [wiring/signal_v2.png](wiring/signal_v2.png) วิเคราะห์ใน [06](06_LAYOUT_V3_ANALYSIS.md) · v1 เดิม [wiring/power_signal_v1.png](wiring/power_signal_v1.png) · ป้าย [จริง]/[สเปก]/[สมมติ] ตาม 04
+ผัง: **ล่าสุด = ผังวงจร [wiring/schematic_v1.png](wiring/schematic_v1.png) (2026-12-01: XL4015 x2, E-stop อย่างเดียว) + ขา ESP32 [wiring/esp32_pinout_v1.png](wiring/esp32_pinout_v1.png)** · ผังภาพรวมเดิม v2 [power_v2](wiring/power_v2.png) / [signal_v2](wiring/signal_v2.png) และ v1 เป็นประวัติ (ยังมี EN/XL4005) · ป้าย [จริง]/[สเปก]/[สมมติ] ตาม 04 <!--hist-->
 
 ## 1. รางไฟ
 | ราง | ตัวแปลง | ไปที่ | กระแสสูงสุดที่ออกแบบ | กระแสฝั่งแบต (η 0.9, 11.1 V) |
