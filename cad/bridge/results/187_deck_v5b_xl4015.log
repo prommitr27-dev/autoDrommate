@@ -1,0 +1,23 @@
+ok=True time=63.3s at=2026-12-01 14:49:19
+Deck_Front z0 50.0
+Deck_Rear z0 50.0
+พื้นชั้นตรงรู XL4015 เต็มทุกจุด
+Deck_Front: 90483 → 90284 mm3
+XL4015 #2 รูซ้อน 2 ชั้น 2 รู / ชั้นเดียว 2 รู
+Deck_Rear: 92313 → 92786 mm3
+Cover_Front: 134303 → 131556 mm3
+Camera_Window_Cap: 23622 → 23395 mm3
+ลบชิ้นจำลองเดิม: ['XL4005 buck (6V motor rail) 43x21', 'MINI560 buck (5V servos) 33x18', 'MINI560 buck (5V Pi 5) 33x18', 'Mini360 buck (ESP32) 17x11']
+ชน: ไม่มี
+  XL4015 #1 (6V motor rail) PCB 61x37 [spec tinytronics]                      x 47.0..108.0 y 16.0..53.0 z 59.0..60.6
+  XL4015 #1 (6V motor rail) parts envelope (caps, coil, display) top z+15 [assumed, measure] x 52.0..103.0 y 18.0..51.0 z 60.6..74.0
+  XL4015 #1 (6V motor rail) IN screw terminal 10x8 h10 overhang 2.5 [assumed] x 44.5..52.5 y 26.0..36.0 z 60.6..70.6
+  XL4015 #1 (6V motor rail) OUT screw terminal 10x8 h10 overhang 2.5 [assumed] x 102.5..110.5 y 33.0..43.0 z 60.6..70.6
+  XL4015 #2 (5V servo rail) PCB 61x37 [spec tinytronics]                      x 130.0..191.0 y 123.0..160.0 z 59.0..60.6
+  XL4015 #2 (5V servo rail) parts envelope (caps, coil, display) top z+15 [assumed, measure] x 135.0..186.0 y 125.0..158.0 z 60.6..74.0
+  XL4015 #2 (5V servo rail) IN screw terminal 10x8 h10 overhang 2.5 [assumed] x 127.5..135.5 y 133.0..143.0 z 60.6..70.6
+  XL4015 #2 (5V servo rail) OUT screw terminal 10x8 h10 overhang 2.5 [assumed] x 185.5..193.5 y 140.0..150.0 z 60.6..70.6
+  Mini360 buck (ESP32) 17x11 [assumed]                                        x 162.2..179.2 y 84.2..95.2 z 54.0..58.0
+  MINI560 buck (5V Pi 5) 33x18 [datasheet drawing]                            x 42.2..75.2 y 58.2..76.2 z 54.0..59.4
+รู XL4015 #1: ['(50.5, 19.5)', '(50.5, 49.5)', '(104.5, 19.5)', '(104.5, 49.5)']  #2: ['(133.5, 126.5)', '(133.5, 156.5)', '(187.5, 126.5)', '(187.5, 156.5)']
+saved
