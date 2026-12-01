@@ -1,0 +1,19 @@
+ok=True time=1.7s at=2026-12-01 15:28:32
+docs: [('Multi Purpose Bracket', False), ('brio', False), ('KCD4_ROCKET_SWITCH', False), ('mg996_arm_4pad', False), ('Motor_25GA370-20.4x', False), ('U Bracket', False), ('mg996R_v2', False), ('65mm蓝色轮胎总装-实际外径68mm', False), ('autoDrommate chassis v1', True)]
+active autoDrommate chassis v1 | version 99 latest 99 | modified True
+Camera_Window_Cap ['Camera_Window_Cap v1'] ['Camera_Window_Cap']
+Cover_Post ['Cover_Posts (printed, separate) v1'] ['Cover_Post_L (70,114) D12x58.6 support post, M3 from under deck', 'Cover_Post_R (175,114) D12x58.6 support post, M3 from under deck']
+Top_Handle ['Top_Handle v1'] ['Top_Handle']
+Front_Bumper ['Front_Bumper v1'] ['Front_Bumper']
+magnet []
+brio []
+V 99 1796113708 | autoDrommate: XL4015 real size 65x35x16 holes 61x31 (Joo measured), posts moved, PCA9685 +7x, camera cap screws M3x8 (190)
+V 98 1796111586 | Updates to autoDrommate chassis v1
+V 97 1796111406 | autoDrommate: upper deck v5b - XL4015 #1 6V front-left, XL4015 #2 5V servo on rear deck, MINI560 Pi front-left, Mini360 behind ESP32, PCA9685 unchanged, camera shelf trimmed over ESP32 (187)
+timeline 815
+tag True
+decks [('Deck_Front (200x120) v1', 90035), ('Deck_Rear (200x115) v1', 92721), ('Cover_Front v2', 131556), ('Camera_Window_Cap v1', 23395)]
+PCA PCA9685 Adafruit 815 (vendor model, boug x 119.3..144.7 ground True
+PCA PCA9685 servo driver (dummy, Adafruit 81 x 118.7..144.6 ground True
+pending snapshot False | marker 815 / 815
+bolts [('Window cap fasteners (dummy)', 'M3x8 countersunk bolt [ISO 10642] window cap @(95,20)', True), ('Window cap fasteners (dummy)', 'M3x8 countersunk bolt [ISO 10642] window cap @(155,20)', True)]

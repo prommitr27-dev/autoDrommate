@@ -1,9 +1,17 @@
-ok=True time=24.3s at=2026-12-01 15:24:21
-สกรูฝาปิดช่องกล้องเปลี่ยนเป็น M3x8: 0 ตัว
-Traceback (most recent call last):
-  File "C:\Users\admin\Desktop\robot\autoDrommate\cad\bridge\jobs\190_xl4015_real_size.py", line 170, in <module>
-    raise RuntimeError('ต้องเจอสกรู M3x10 ฝาปิดช่องกล้อง 2 ตัว แต่เจอ %d' % nb)
-RuntimeError: ต้องเจอสกรู M3x10 ฝาปิดช่องกล้อง 2 ตัว แต่เจอ 0
-
-[ย้อน timeline กลับ 768 แล้ว ไม่ save]
-ไม่ถ่ายภาพ (ไม่ได้แก้แบบ)
+ok=True time=160.4s at=2026-12-01 15:28:18
+สกรูฝาปิดช่องกล้องเปลี่ยนเป็น M3x8: 2 ตัว
+PCA xmin 111.7 → 118.7
+ชน: ไม่มี
+รู XL4015 #1: ['(48.0, 18.0)', '(48.0, 49.0)', '(109.0, 18.0)', '(109.0, 49.0)']  #2: ['(132.0, 125.0)', '(132.0, 156.0)', '(193.0, 125.0)', '(193.0, 156.0)']
+รู PCA9685 ใหม่: ['(141.53, 40.06)', '(122.47, 40.06)', '(141.53, 95.94)', '(122.47, 95.94)']
+  Mini360 buck (ESP32) 17x11 [assumed]                         x 162.2..179.2 y 84.2..95.2 z 54.0..58.0
+  MINI560 buck (5V Pi 5) 33x18 [datasheet drawing]             x 42.2..75.2 y 58.2..76.2 z 54.0..59.4
+  XL4015 #1 (6V motor rail) PCB 65x35 [measured Joo]           x 46.0..111.0 y 16.0..51.0 z 59.0..60.6
+  XL4015 #1 (6V motor rail) parts envelope top z+16 [measured Joo] x 51.0..106.0 y 18.0..49.0 z 60.6..75.0
+  XL4015 #1 (6V motor rail) IN screw terminal 10x8 h10 overhang 1 [assumed] x 45.0..53.0 y 25.0..35.0 z 60.6..70.6
+  XL4015 #1 (6V motor rail) OUT screw terminal 10x8 h10 overhang 1 [assumed] x 104.0..112.0 y 32.0..42.0 z 60.6..70.6
+  XL4015 #2 (5V servo rail) PCB 65x35 [measured Joo]           x 130.0..195.0 y 123.0..158.0 z 59.0..60.6
+  XL4015 #2 (5V servo rail) parts envelope top z+16 [measured Joo] x 135.0..190.0 y 125.0..156.0 z 60.6..75.0
+  XL4015 #2 (5V servo rail) IN screw terminal 10x8 h10 overhang 1 [assumed] x 129.0..137.0 y 132.0..142.0 z 60.6..70.6
+  XL4015 #2 (5V servo rail) OUT screw terminal 10x8 h10 overhang 1 [assumed] x 188.0..196.0 y 139.0..149.0 z 60.6..70.6
+saved
