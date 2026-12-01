@@ -148,20 +148,26 @@ else:
         if dbl:
             combine(fc, 'Deck_Front', bolt_holes(dbl, M3_XL, CSK_D, CSK_DEP), FO.CutFeatureOperation, 'xl4015 #2 holes thru front lap real')
         # ---- 5) สกรูฝาปิดช่องกล้อง M3x10 → M3x8 ----
-        nb = 0
+        # เก็บรายการก่อน แล้วค่อยแก้ทีละตัว (สกรู 2 ตัวอยู่ component เดียวกัน; ห้าม break)
+        todo, seen = [], set()
         for o in root.allOccurrences:
-            for j in range(o.component.bRepBodies.count):
-                b = o.component.bRepBodies.item(j)
-                if b.name.startswith('M3x10 countersunk bolt window cap @('):
-                    nm0 = b.name
-                    cx = b.boundingBox
-                    combine(o.component, nm0, box(cx.minPoint.x * 10 - 1, -cx.maxPoint.y * 10 - 1, 60.0, cx.maxPoint.x * 10 + 1, -cx.minPoint.y * 10 + 1, 76.4), FO.CutFeatureOperation, 'shorten ' + nm0[-9:])
-                    o.component.bRepBodies.itemByName(nm0).name = nm0.replace('M3x10', 'M3x8')
-                    nb += 1
-                    break
+            c = o.component
+            for j in range(c.bRepBodies.count):
+                nm = c.bRepBodies.item(j).name
+                if nm.startswith('M3x10 countersunk bolt window cap @(') and (c.name, nm) not in seen:
+                    seen.add((c.name, nm))
+                    if not o.transform2.isEqualTo(adsk.core.Matrix3D.create()):
+                        raise RuntimeError('component ของสกรูฝาปิดมี transform ไม่ใช่ identity: ' + o.fullPathName)
+                    todo.append((c, nm))
+        nb = 0
+        for c, nm0 in todo:
+            cx = c.bRepBodies.itemByName(nm0).boundingBox
+            combine(c, nm0, box(cx.minPoint.x * 10 - 1, -cx.maxPoint.y * 10 - 1, 60.0, cx.maxPoint.x * 10 + 1, -cx.minPoint.y * 10 + 1, 76.4), FO.CutFeatureOperation, 'shorten ' + nm0[-9:])
+            c.bRepBodies.itemByName(nm0).name = nm0.replace('M3x10', 'M3x8')
+            nb += 1
         print('สกรูฝาปิดช่องกล้องเปลี่ยนเป็น M3x8: %d ตัว' % nb)
-        if nb == 0:
-            raise RuntimeError('ไม่พบสกรู M3x10 ฝาปิดช่องกล้อง')
+        if nb != 2:
+            raise RuntimeError('ต้องเจอสกรู M3x10 ฝาปิดช่องกล้อง 2 ตัว แต่เจอ %d' % nb)
         # ---- 4) PCA9685: เสา ----
         combine(fc, 'Deck_Front', union([cyl(x, y, DECK_TOP + 0.01, DECK_TOP + POST_H + 1.0, 6.6) for (x, y) in pca_holes(*PCA_OLD)]), FO.CutFeatureOperation, 'pca old posts cut v5c')
         pn = pca_holes(*PCA_NEW)
