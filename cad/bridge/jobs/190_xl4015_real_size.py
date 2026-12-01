@@ -3,6 +3,7 @@
 # 4) PCA9685 เลื่อน +7 x (ศูนย์ 125 → 132; ขอบขวา 144.7 ห่างเสาฝา (150,77) Ø8 1.3 mm) เพราะ XL4015 #1 ยาวขึ้น 4 mm: บอร์ด x 46–111
 #    ตัดเสา PCA เดิม (รูเดิมใต้ PCA ทิ้งไว้), ทำเสาใหม่, ย้ายโมเดล + snapshot แล้วเช็กว่าย้ายจริง (งาน 178 ตรวจชนตำแหน่งเดิม)
 # XL4015 #2 ชั้นหลัง x 130–195 y 123–158
+# 5) บอร์ดสูง 16 → ยอด z 75 ชนปลายสกรู M3x10 ฝาปิดช่องกล้อง (ปลาย z 74.4) → เปลี่ยนเป็น M3x8 (ปลาย z 76.4 ยังทะลุน็อต z 76.5–79 ครบ) ทั้ง 2 ตัว (95,20) (155,20)
 # ตรวจชนชิ้นใหม่ + PCA ที่ย้าย > 1 mm3 = ย้อน timeline ไม่ save
 import traceback
 TAG = 'deck_v5c_xl4015_real_size'
@@ -12,7 +13,7 @@ OLD_BUCKS = [(42.0, 14.0, 43.18, 20.8), (42.0, 42.0, 33.0, 18.0), (42.0, 66.6, 3
 XL_OLD = [(47.0, 16.0), (130.0, 123.0)]
 XL = [('XL4015 #1 (6V motor rail)', 46.0, 16.0, 'F'), ('XL4015 #2 (5V servo rail)', 130.0, 123.0, 'R')]
 DOUBLE_Y = 140.0   # Deck_Front ซ้อนใต้ Deck_Rear ถึง y 140 (งาน 183)
-XL_L, XL_W, XL_HX, XL_HY, XL_H = 65.0, 35.0, 61.0, 31.0, 15.0   # [จริง Joo วัด 2026-12-01: 6.5 x 3.5 cm, รู 6.1 x 3.1 cm]; สูง 15 [สมมติ]
+XL_L, XL_W, XL_HX, XL_HY, XL_H = 65.0, 35.0, 61.0, 31.0, 16.0   # [จริง Joo วัด 2026-12-01: 6.5 x 3.5 cm, รู 6.1 x 3.1 cm, สูง 16 mm]
 OLD_L, OLD_W, OLD_HX, OLD_HY = 61.0, 37.0, 54.0, 30.0
 M3_XL = 3.6   # รูเผื่อ ±0.2 เพราะวัดด้วยไม้บรรทัด
 POST_D, POST_H, M3, CSK_D, CSK_DEP = 7.0, 5.0, 3.2, 6.5, 1.8
@@ -146,6 +147,21 @@ else:
             combine(rc, 'Deck_Rear', union([cone(x, y, DECK_Z - 0.01, DECK_Z + CSK_DEP, CSK_D, M3_XL) for (x, y) in sgl]), FO.CutFeatureOperation, 'xl4015 #2 csk rear real')
         if dbl:
             combine(fc, 'Deck_Front', bolt_holes(dbl, M3_XL, CSK_D, CSK_DEP), FO.CutFeatureOperation, 'xl4015 #2 holes thru front lap real')
+        # ---- 5) สกรูฝาปิดช่องกล้อง M3x10 → M3x8 ----
+        nb = 0
+        for o in root.allOccurrences:
+            for j in range(o.component.bRepBodies.count):
+                b = o.component.bRepBodies.item(j)
+                if b.name.startswith('M3x10 countersunk bolt window cap @('):
+                    nm0 = b.name
+                    cx = b.boundingBox
+                    combine(o.component, nm0, box(cx.minPoint.x * 10 - 1, -cx.maxPoint.y * 10 - 1, 60.0, cx.maxPoint.x * 10 + 1, -cx.minPoint.y * 10 + 1, 76.4), FO.CutFeatureOperation, 'shorten ' + nm0[-9:])
+                    o.component.bRepBodies.itemByName(nm0).name = nm0.replace('M3x10', 'M3x8')
+                    nb += 1
+                    break
+        print('สกรูฝาปิดช่องกล้องเปลี่ยนเป็น M3x8: %d ตัว' % nb)
+        if nb == 0:
+            raise RuntimeError('ไม่พบสกรู M3x10 ฝาปิดช่องกล้อง')
         # ---- 4) PCA9685: เสา ----
         combine(fc, 'Deck_Front', union([cyl(x, y, DECK_TOP + 0.01, DECK_TOP + POST_H + 1.0, 6.6) for (x, y) in pca_holes(*PCA_OLD)]), FO.CutFeatureOperation, 'pca old posts cut v5c')
         pn = pca_holes(*PCA_NEW)
@@ -207,7 +223,7 @@ else:
             for (x, y) in xl_holes(x0, y0):
                 tbm.booleanOperation(pcb, cyl(x, y, zb - 1, zb + 3, 3.2), DIF)
             dums.append((nm + ' PCB 65x35 [measured Joo]', pcb))
-            dums.append((nm + ' parts envelope top z+15 [assumed, measure]', box(x0 + 5.0, y0 + 2.0, zb + 1.6, x0 + XL_L - 5.0, y0 + XL_W - 2.0, zb + XL_H)))
+            dums.append((nm + ' parts envelope top z+16 [measured Joo]', box(x0 + 5.0, y0 + 2.0, zb + 1.6, x0 + XL_L - 5.0, y0 + XL_W - 2.0, zb + XL_H)))
             dums.append((nm + ' IN screw terminal 10x8 h10 overhang 1 [assumed]', box(x0 - 1.0, y0 + 9.0, zb + 1.6, x0 + 7.0, y0 + 19.0, zb + 11.6)))
             dums.append((nm + ' OUT screw terminal 10x8 h10 overhang 1 [assumed]', box(x0 + XL_L - 7.0, y0 + 16.0, zb + 1.6, x0 + XL_L + 1.0, y0 + 26.0, zb + 11.6)))
         bf = dc.features.baseFeatures.add()
@@ -264,7 +280,7 @@ else:
             k = dc.bRepBodies.item(i).boundingBox
             print('  %-60s x %.1f..%.1f y %.1f..%.1f z %.1f..%.1f' % (dc.bRepBodies.item(i).name, k.minPoint.x * 10, k.maxPoint.x * 10, -k.maxPoint.y * 10, -k.minPoint.y * 10, k.minPoint.z * 10, k.maxPoint.z * 10))
         design.attributes.add('autoDrommate', TAG, '1')
-        app.activeDocument.save('autoDrommate: XL4015 real size 65x35 holes 61x31 (Joo measured), posts moved, PCA9685 +7x (190)')
+        app.activeDocument.save('autoDrommate: XL4015 real size 65x35x16 holes 61x31 (Joo measured), posts moved, PCA9685 +7x, camera cap screws M3x8 (190)')
         print('saved')
         ok = True
     except Exception:
