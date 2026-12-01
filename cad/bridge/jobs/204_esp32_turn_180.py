@@ -136,6 +136,8 @@ else:
         for t in r_chk:
             up = tbm.copy(t)
             tbm.booleanOperation(up, box(0, 0, DECK_TOP + 0.05, 250, 250, 80), INT)
+            for rc_ in rail_cut:   # รางเดิมจะถูกตัดออก ไม่นับ
+                tbm.booleanOperation(up, tbm.copy(rc_), DIF)
             vv = solid(up)
             if vv > 1.0:
                 raise RuntimeError('รางใหม่ Mini360 ทับเนื้อ Deck_Front เหนือพื้น %.1f mm3 %s' % (vv, rng(up.boundingBox)))
