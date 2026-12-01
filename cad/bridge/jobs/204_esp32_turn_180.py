@@ -4,7 +4,7 @@
 # 2) รูใหม่ Ø3.2 ทะลุ Deck_Front สำหรับ standoff ทองเหลือง M3 h8 + สกรู M3x6 หัวกลมจากใต้ชั้น (แบบเดิม)
 #    แถวหลัง (ฝั่งพอร์ต/DC) ห่าง 46 ศูนย์กลาง ที่ y = PORT_Y - ROW_BACK; แถวหน้า ห่าง 27 เยื้อง +3.4 x ที่ y = แถวหลัง - ROW_C
 # 3) ลบชิ้นจำลอง ESP32 เดิม 53.4x68.2 + standoff เดิม ใส่ชิ้นจำลองใหม่: PCB 64x50, DevKit+header สูง 13.5 ยื่นหน้า 2 (Joo), แจ็ค DC ยื่นหลัง 1.5
-# 4) Mini360 เลื่อน -5 x (x 162 → 157) ให้พ้นโซนปลั๊ก USB-C งอฉาก x 176–193: ตัดรางเดิม + อุดช่องสายรัดเดิม แล้วทำรางใหม่
+# 4) Mini360 เลื่อน -3.7 x (x 162 → 158.3; รอบ 1 ที่ 157 ชนสมอสาย) ให้พ้นโซนปลั๊ก USB-C งอฉาก x 176–193: ตัดรางเดิม + อุดช่องสายรัดเดิม แล้วทำรางใหม่
 # ตรวจชนชิ้นใหม่ทั้งหมด (รวม Deck_Front) > 1 mm3 = ย้อน timeline ไม่ save
 import traceback
 TAG = 'esp32_turn_180_hw777'
@@ -22,7 +22,7 @@ SO_H, SO_D = 8.0, 5.0
 DEV_H, ANT = 13.5, 2.0         # DevKit บน female header สูงจาก PCB [สมมติ], โมดูลยื่นพ้นขอบหน้า [จริง Joo ~2]
 OLD_HOLES = [(160.0, 26.0), (209.0, 27.0), (166.0, 78.0), (193.0, 78.0)]
 MINI_OLD = (162.0, 84.0, 17.0, 11.0)
-MINI_NEW = (157.0, 84.0, 17.0, 11.0)
+MINI_NEW = (158.3, 84.0, 17.0, 11.0)   # รอบ 2: พ้นสมอสาย Deck_Front x 152–158 y 91–99 และโซนปลั๊ก x ≥ 176
 cx = (BX0 + BX1) / 2
 yb = PORT_Y - ROW_BACK
 yf = yb - ROW_C
@@ -102,7 +102,7 @@ else:
         fo, fc, fb = find_body('Deck_Front')
         if not fo.transform2.isEqualTo(adsk.core.Matrix3D.create()):
             raise RuntimeError('Deck_Front transform ไม่ใช่ identity')
-        eo, ec = comp_by_prefix('Upper deck boards v4')
+        eo, ec = comp_by_prefix(('Upper deck boards v4', 'ESP32 expansion board HW-777'))   # รอบ 1 ล้มแต่ชื่อ component ค้าง
         mo, mc = comp_by_prefix('Upper deck boards v5b')
         old_esp = [ec.bRepBodies.item(i) for i in range(ec.bRepBodies.count)]
         names = sorted(b.name for b in old_esp)
@@ -132,6 +132,13 @@ else:
                 raise RuntimeError('ช่องสายรัด Mini360 เดิมไม่ตามคาด: ว่าง %.1f mm3' % vv)
         rail_cut = [box(MINI_OLD[0] - 0.2, MINI_OLD[1] - RAIL_T - 0.2, DECK_TOP, MINI_OLD[0] + MINI_OLD[2] + 2 * CLR + 0.2, MINI_OLD[1], DECK_TOP + RAIL_H + 0.5),
                     box(MINI_OLD[0] - 0.2, MINI_OLD[1] + MINI_OLD[3] + 2 * CLR, DECK_TOP, MINI_OLD[0] + MINI_OLD[2] + 2 * CLR + 0.2, MINI_OLD[1] + MINI_OLD[3] + 2 * CLR + RAIL_T + 0.2, DECK_TOP + RAIL_H + 0.5)]
+        r_chk, _, _ = rails_and_slots(*MINI_NEW)
+        for t in r_chk:
+            up = tbm.copy(t)
+            tbm.booleanOperation(up, box(0, 0, DECK_TOP + 0.05, 250, 250, 80), INT)
+            vv = solid(up)
+            if vv > 1.0:
+                raise RuntimeError('รางใหม่ Mini360 ทับเนื้อ Deck_Front เหนือพื้น %.1f mm3 %s' % (vv, rng(up.boundingBox)))
         rs = sum(solid(t) for t in rail_cut)
         if not (120.0 < rs < 175.0):     # 203 วัดได้ 146.3
             raise RuntimeError('รางเดิม Mini360 ไม่ตามคาด: %.1f mm3' % rs)
@@ -176,7 +183,6 @@ else:
             for i in range(bf.bodies.count):
                 if sap:
                     bf.bodies.item(i).appearance = sap
-        ec.name = 'ESP32 expansion board HW-777 (dummy, ports rear)'
         # ---- ตรวจชน ----
         checks = esp_d + mini_d + [('Mini360 rails v5d', rails_chk)]
         own = set(n for n, _ in esp_d + mini_d)
@@ -185,7 +191,9 @@ else:
             for o in root.allOccurrences:
                 for j in range(o.bRepBodies.count):
                     ob = o.bRepBodies.item(j)
-                    if not ob.isSolid or ob.name in own or not ta.boundingBox.intersects(ob.boundingBox):
+                    if not ob.isSolid or not ta.boundingBox.intersects(ob.boundingBox):
+                        continue
+                    if o.component in (ec, mc) and any(ob.name.startswith(n) for n in own):   # Fusion เติม (1) ท้ายชื่อซ้ำ
                         continue
                     if nm.startswith('Mini360 rails') and ob.name == 'Deck_Front':
                         continue
@@ -197,6 +205,7 @@ else:
         print('ชน: %s' % (hard if hard else 'ไม่มี'))
         if hard:
             raise RuntimeError('ชน: ย้อนกลับ ไม่ save')
+        ec.name = 'ESP32 expansion board HW-777 (dummy, ports rear)'   # หลังตรวจชน (เปลี่ยนชื่อไม่ถูกย้อน)
         for comp in (ec, mc):
             for i in range(comp.bRepBodies.count):
                 k = comp.bRepBodies.item(i)
