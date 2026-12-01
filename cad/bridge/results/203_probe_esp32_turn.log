@@ -1,0 +1,28 @@
+ok=True time=5.9s at=2026-12-01 16:11:57
+version 100 timeline 827 / 827
+Deck_Front x 25.0..225.0 y 10.0..140.0 z 50.0..64.0 90035.0 mm3
+--- 1) ช่องว่างใต้ standoff เดิม (กล่อง 10x10 z 48–56)
+  (160,26): void 432.2 mm3 [x 155.0..165.0 y 21.0..31.0 z 48.0..56.0]
+  (209,27): void 427.0 mm3 [x 204.0..214.0 y 22.0..32.0 z 48.0..56.0]
+  (166,78): void 433.8 mm3 [x 161.0..171.0 y 73.0..83.0 z 48.0..56.0]
+  (193,78): void 432.2 mm3 [x 188.0..198.0 y 73.0..83.0 z 48.0..56.0]
+--- 2) เนื้อราง Mini360 เหนือ deck z 54–58: 146.3 mm3
+--- 3) รูใหม่ที่คาด
+  (174.4,19.8): deck ทึบ 153.9 / 153.9 mm3
+  (201.4,19.8): deck ทึบ 153.9 / 153.9 mm3
+  (161.5,68.3): deck ทึบ 153.9 / 153.9 mm3
+  (207.5,68.3): deck ทึบ 153.9 / 153.9 mm3
+--- 4) โซนบอร์ดใหม่ (รวมเสาอากาศยื่น ~7) x 159.5..209.5 y 11.0..82.0 z 54.1..80.0
+   Upper deck boards v4 (dummy: XL4005, MIN / ESP32 expansion board 53.4x68.2: 5115.0 mm3 x 159.5..209.5 y 12.0..80.2 z 62.0..63.5
+   Upper deck boards v4 (dummy: XL4005, MIN / ESP32 standoff M3 h8 @(166,78): 156.1 mm3 x 163.0..168.0 y 75.7..80.7 z 54.1..62.0
+   Upper deck boards v4 (dummy: XL4005, MIN / ESP32 standoff M3 h8 @(209,27): 101.7 mm3 x 206.4..209.5 y 24.9..29.9 z 54.1..62.0
+   Upper deck boards v4 (dummy: XL4005, MIN / ESP32 standoff M3 h8 @(160,26): 116.7 mm3 x 159.5..163.0 y 23.2..28.2 z 54.1..62.0
+   Upper deck boards v4 (dummy: XL4005, MIN / ESP32 standoff M3 h8 @(193,78): 156.1 mm3 x 191.0..196.0 y 75.7..80.7 z 54.1..62.0
+   Cover_Front v2 / Cover_Front: 28.3 mm3 x 159.5..178.4 y 11.0..12.5 z 79.0..80.0
+--- 4) โซนปลั๊ก USB-C งอฉาก x 176.0..193.0 y 82.0..100.0 z 54.1..75.0
+   Deck_Front (200x120) v1 / Deck_Front: 40.1 mm3 x 176.0..179.4 y 82.0..97.4 z 54.1..57.0
+   Upper deck boards v5b (dummy: XL4015 x2, / Mini360 buck (ESP32) 17x11 [assumed]: 139.0 mm3 x 176.0..179.2 y 84.2..95.2 z 54.1..58.0
+--- 4) โซน Mini360 ใหม่ที่คิดไว้ x 160.0..182.0 y 98.0..114.0 z 54.1..62.0
+   Cover_Posts (printed, separate) v1 / Cover_Post_R (175,114) D12x58.6 support post, M3 from under : 390.7 mm3 x 169.0..181.0 y 108.0..114.0 z 54.1..62.0
+   Cover M3 fasteners (dummy) / M3x10 countersunk bolt [ISO 10642] under deck @(175,114): 21.0 mm3 x 173.5..176.5 y 112.5..114.0 z 54.1..60.0
+   Cover M3 fasteners (dummy) / M3 hex nut [ISO 4032, round approx] post foot @(175,114): 28.5 mm3 x 172.2..177.8 y 111.2..114.0 z 54.1..56.5
