@@ -205,3 +205,4 @@
 - Files: 18, 19, 20, 22, 26, FACTS, PROJECT_STATE, NEXT_STEPS, SHOPPING_LIST, QUESTIONS_2026-12-02, tools/check_stale.py, 21, plan
 - Next: Joo ตอบ QUESTIONS_2026-12-02; C11 buzzer ลง CAD + schematic
 - 09:22 Joo "buzzer ไม่ต้อง เอาแค่สีไฟ" → เอา buzzer ออกจาก 19/20/22/FACTS/SHOPPING; รอสิ่งกีดขวาง = LED แดง-เขียวสลับ 2 Hz (19 §7); GPIO27 ว่างอีกครั้ง
+- 09:23 Joo "เจอของขวางหยุดรอไปเรื่อยๆ ทำแบบโรงงาน" → OBSTACLE_WAIT รอไม่จำกัดทุก state (เลิก 5 s ข้ามแถว) — 20, FACTS, 26, QUESTIONS ข้อ 5
