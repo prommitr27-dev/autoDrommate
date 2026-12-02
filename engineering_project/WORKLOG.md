@@ -204,4 +204,4 @@
 - 20 v2: S-curve, ToF ≤180/≤90/≤50 mm, OBSTACLE_WAIT, แยกมิเตอร์/แผง/ลูกบาศก์, AI ทีละโหมด, หน้าจอมือถือ + กราฟจุด, ลบเรื่อง EN buck ที่เลิกแล้ว · 19 §8 + 22 S6: buzzer GPIO27 · FACTS 4 แถวใหม่ · check_stale: 3 ค่าเก่า
 - Files: 18, 19, 20, 22, 26, FACTS, PROJECT_STATE, NEXT_STEPS, SHOPPING_LIST, QUESTIONS_2026-12-02, tools/check_stale.py, 21, plan
 - Next: Joo ตอบ QUESTIONS_2026-12-02; C11 buzzer ลง CAD + schematic
-
+- 09:22 Joo "buzzer ไม่ต้อง เอาแค่สีไฟ" → เอา buzzer ออกจาก 19/20/22/FACTS/SHOPPING; รอสิ่งกีดขวาง = LED แดง-เขียวสลับ 2 Hz (19 §7); GPIO27 ว่างอีกครั้ง

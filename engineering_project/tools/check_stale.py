@@ -30,7 +30,7 @@ RETIRED = [
     (r"กระจัง[^|]*43\.5–206\.5|grille[^|]*43\.5[–-]206\.5", "grille now x 49–201 (FACTS, job 141)"),
     (r"<\s?15 cm ชะลอ|ToF หน้า < 15 cm|< ?6 cm หยุด", "ToF tiers now slow ≤180 / stop+wait ≤90 / back off ≤50 mm (FACTS, 20 §4, 26)"),
     (r"ตามเข็มนาฬิกา|แผงอยู่ \*\*ซ้าย", "perimeter is counter-clockwise, panel on the right, meters 1→6 no skip (Joo 2026-12-02, FACTS, 20 §4.2)"),
-    (r"ว่าง 3 ขา|GPIO13/27 ว่าง", "GPIO27 = buzzer; free pins GPIO12, 13 (FACTS, 19 §8)"),
+    (r"GPIO27 = buzzer|buzzer \(GPIO27\)|ว่าง 2 ขา", "no buzzer (Joo 2026-12-02): status by LED colour only, GPIO12/13/27 free (FACTS, 19 §7)"),
 ]
 
 # Files that are history by nature (logs, old options, superseded studies, upstream skills)
