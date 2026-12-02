@@ -31,6 +31,7 @@ const uint32_t PRINT_MS = 200;        // print / rpm window
 const uint32_t RUN_MS   = 10000;      // auto-stop for safety
 const int PWM_FREQ = 20000, PWM_BITS = 8;   // MDD3A accepts PWM up to 20 kHz [สเปก MDD3A datasheet]
 bool invertR = true;                  // right motor is mirrored → flip so "forward" counts up on both
+const bool REV_MOTOR_R = true;        // right wheel ran backward on 'f' [จริง Joo 2026-12-02] → reverse in software, no rewiring
 
 // ---------- encoder state ----------
 volatile int32_t cntL = 0, cntR = 0;
@@ -76,7 +77,7 @@ int dirL = 0, dirR = 0;   // -1, 0, +1
 uint32_t runStart = 0;
 void apply() {
   motor(M1A, M1B, dirL * duty);
-  motor(M2A, M2B, dirR * duty);
+  motor(M2A, M2B, (REV_MOTOR_R ? -dirR : dirR) * duty);
   if (dirL || dirR) runStart = millis();
 }
 
