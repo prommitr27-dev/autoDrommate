@@ -17,7 +17,7 @@ Anyone else → read-only, tell them to ask Joo.
 | Folder | Owner | What lives there |
 |---|---|---|
 | `firmware/` | **Sea** | ESP32 code (Arduino): motors, encoders, PID, sensors, safety, Pi link |
-| `pi/` | **Gun** (web) · **Joo** (OCR + YOLO) | Raspberry Pi 5 code (Python): web, OCR, camera AI; mission FSM / ESP32 link owner not set yet |
+| `pi/` | **Gun** (web) · **Joo** (OCR + YOLO + rest of Pi) | Raspberry Pi 5 code (Python): web, OCR, camera AI; mission FSM / ESP32 link = Joo for now |
 | everything else (`engineering_project/`, `cad/`, `docs/`, `course_deliverables/`, `assets/`, `reference/`, `.claude/`, root files) | **Joo** (+ Claude working for Joo) | design, calculations, CAD, wiring, Gantt, notebook, reports |
 
 ## Rules
