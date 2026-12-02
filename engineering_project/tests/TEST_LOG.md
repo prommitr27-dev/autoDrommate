@@ -46,3 +46,15 @@
 
 - Pass criterion + source: P1–P8 ใน `tests/encoder_bench/README.md` [สมมติ จากการคำนวณในนั้น] → PASS / FAIL
 - Next action:
+
+## 2026-12-?? — PID ความเร็วล้อ (20 §6 ข้อ 1, ล้อลอย)
+- Setup: sketch `tests/wheel_pid_bench` commit ____ · ไฟ MDD3A ___ V · CPR ที่ใช้ L ___ R ___
+- Procedure: `t` (70 → 120 rpm) แบบ sync เปิด แล้ว `y` ปิด sync ทำซ้ำ
+
+| รอบ | rpm เป้า | L เฉลี่ย / err / sd | R เฉลี่ย / err / sd | diff ระยะ % | Kp / Ki / sync |
+|---|---|---|---|---|---|
+| | 70 | | | | |
+| | 120 | | | | |
+
+- Pass: Q1–Q4 ใน `tests/wheel_pid_bench/README.md` [สมมติ] → PASS / FAIL
+- Next action:
