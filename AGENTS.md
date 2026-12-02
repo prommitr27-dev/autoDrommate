@@ -2,6 +2,17 @@
 
 Project: autoDrommate robot (course 271391). Read this before you change anything.
 
+## 0. First: ask who you are working for (Joo 2026-12-02)
+Before you read, plan or change anything, ask the user — **"คุณคือใคร: กัน, โจ หรือ ซี?"** — and do not guess from the machine, account or Git name.
+
+| Answer | Person | Your scope |
+|---|---|---|
+| **กัน** (Gun, ศิภูริช) | Raspberry Pi 5: system, OCR, web | edit only `pi/`. **Current task: [`pi/GUN_TASK.md`](pi/GUN_TASK.md) — rebuild the whole Pi system from scratch, except the web** (`pi/dormmate_web_legacy/` is reused). Tell Gun this first. |
+| **โจ** (Joo, เปี่ยมโชค) | owner: design, CAD, print, wiring, docs, Gantt, notebook | everything outside `firmware/` and `pi/` (those only if Joo says so in words) |
+| **ซี** (Sea) | ESP32 firmware (Arduino) | edit only `firmware/` |
+
+Anyone else → read-only, tell them to ask Joo.
+
 ## Who owns which folder
 | Folder | Owner | What lives there |
 |---|---|---|

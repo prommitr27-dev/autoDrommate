@@ -1,5 +1,7 @@
 # pi — Raspberry Pi 5 (Gun)
 
+**งานปัจจุบัน (Joo 2026-12-02): เขียนระบบ Pi ใหม่ทั้งหมด ยกเว้นเว็บ → [`GUN_TASK.md`](GUN_TASK.md)**
+
 Planned layout:
 ```
 pi/
@@ -7,7 +9,8 @@ pi/
   link/            # USB serial to ESP32 (frame doc 20 §2)
   mission/         # state machine (doc 20 §4)
   vision/          # tape look-ahead
-  ocr/             # meter reading (from reference/old_robot/ocr)
+  ocr/             # meter reading (rewrite or keep PaddleOCR: ask Joo first — GUN_TASK.md)
+  dormmate_web_legacy/  # old web, reused (not rewritten)
   dashboard/
   logs/            # CSV per run (gitignored)
   REQUESTS.md      # changes Gun needs outside this folder
