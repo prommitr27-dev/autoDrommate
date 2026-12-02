@@ -32,11 +32,13 @@ T25=(D(2026,11,25),D(2026,11,25))
 # ACTUAL = ช่วงวันที่ทำจริง [(เริ่ม, สิ้นสุด), ...] — เติมทุกครั้งที่ทำงานเสร็จ/คืบหน้า
 T26=(D(2026,11,26),D(2026,11,26))
 # 1.3: ToF mounts for bought 25x10.7 boards done in job 152 (2026-11-26); IR height waits for J4 test
+# 8.1: + doc 20 v2 (meters 1->6, ToF tiers, phone page) 2026-12-02
 # 8.1: + doc 26 feature feasibility 2026-12-01
 # 8.1: doc 20 v1 + safety G1-G6 accepted by Joo 2026-11-26 (FSM draft done, transitions/timings still to detail)
 T01=(D(2026,12,1),D(2026,12,1))
+T02=(D(2026,12,2),D(2026,12,2))
 # 1.1/1.2: ชั้นบน v5e + ตรวจชน 374 ชิ้น + CG v10 (jobs 204-218) 2026-12-01
-ACTUAL={"1.1":[T25,T26,T01],"1.2":[T25,T01],"3.1":[T25],"5.1":[T25],"10.1":[T25],"8.1":[T25,T26,T01],"1.3":[T26]}
+ACTUAL={"1.1":[T25,T26,T01],"1.2":[T25,T01],"3.1":[T25],"5.1":[T25],"10.1":[T25],"8.1":[T25,T26,T01,T02],"1.3":[T26]}
 START=D(2026,11,25); NDAY=98; DC=11  # day columns start at K
 sections=[
  ("1. ออกแบบ / CAD","4472C4",[

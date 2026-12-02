@@ -28,6 +28,9 @@ RETIRED = [
     (r"โมดูลตัดไฟ|ตัดไฟ IRF4905|IRF4905|MOT_SW", "no software power kill: E-stop only (Joo 2026-12-01, FACTS, 05 §2b)"),
     (r"MINI560 #2|ขา EN ของ buck|ตัดระบบด้วยขา EN", "software kill is a high-side MOSFET module before both XL4015 (FACTS, 05 §2b, Joo 2026-12-01)"),
     (r"กระจัง[^|]*43\.5–206\.5|grille[^|]*43\.5[–-]206\.5", "grille now x 49–201 (FACTS, job 141)"),
+    (r"<\s?15 cm ชะลอ|ToF หน้า < 15 cm|< ?6 cm หยุด", "ToF tiers now slow ≤180 / stop+wait ≤90 / back off ≤50 mm (FACTS, 20 §4, 26)"),
+    (r"ตามเข็มนาฬิกา|แผงอยู่ \*\*ซ้าย", "perimeter is counter-clockwise, panel on the right, meters 1→6 no skip (Joo 2026-12-02, FACTS, 20 §4.2)"),
+    (r"ว่าง 3 ขา|GPIO13/27 ว่าง", "GPIO27 = buzzer; free pins GPIO12, 13 (FACTS, 19 §8)"),
 ]
 
 # Files that are history by nature (logs, old options, superseded studies, upstream skills)
