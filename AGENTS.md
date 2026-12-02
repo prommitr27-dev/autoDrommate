@@ -7,8 +7,8 @@ Before you read, plan or change anything, ask the user — **"คุณคือ
 
 | Answer | Person | Your scope |
 |---|---|---|
-| **กัน** (Gun, ศิภูริช) | Raspberry Pi 5: system, OCR, web | edit only `pi/`. **Current task: [`pi/GUN_TASK.md`](pi/GUN_TASK.md) — rebuild the whole Pi system from scratch, except the web** (`pi/dormmate_web_legacy/` is reused). Tell Gun this first. |
-| **โจ** (Joo, เปี่ยมโชค) | owner: design, CAD, print, wiring, docs, Gantt, notebook | everything outside `firmware/` and `pi/` (those only if Joo says so in words) |
+| **กัน** (Gun, ศิภูริช) | web on the Pi | edit only `pi/`. **Current task: [`pi/GUN_TASK.md`](pi/GUN_TASK.md) — the web only, continued from `pi/dormmate_web_legacy/`: plain page that reads data from the robot, Start button, which meter the robot is at.** Tell Gun this first. |
+| **โจ** (Joo, เปี่ยมโชค) | owner: design, CAD, print, wiring, docs, Gantt, notebook; **meter OCR + YOLO** (2026-12-02) | everything outside `firmware/` and `pi/` (those only if Joo says so in words) |
 | **ซี** (Sea) | ESP32 firmware (Arduino) | edit only `firmware/` |
 
 Anyone else → read-only, tell them to ask Joo.
@@ -17,7 +17,7 @@ Anyone else → read-only, tell them to ask Joo.
 | Folder | Owner | What lives there |
 |---|---|---|
 | `firmware/` | **Sea** | ESP32 code (Arduino): motors, encoders, PID, sensors, safety, Pi link |
-| `pi/` | **Gun** | Raspberry Pi 5 code (Python): mission FSM, camera, OCR, dashboard, logs |
+| `pi/` | **Gun** (web) · **Joo** (OCR + YOLO) | Raspberry Pi 5 code (Python): web, OCR, camera AI; mission FSM / ESP32 link owner not set yet |
 | everything else (`engineering_project/`, `cad/`, `docs/`, `course_deliverables/`, `assets/`, `reference/`, `.claude/`, root files) | **Joo** (+ Claude working for Joo) | design, calculations, CAD, wiring, Gantt, notebook, reports |
 
 ## Rules

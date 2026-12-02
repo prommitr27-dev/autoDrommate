@@ -5,7 +5,7 @@ description: Reading autoDrommate's water and electric meters on the Pi 5 with t
 
 # autoDrommate meter OCR (Pi 5, local)
 
-> **Joo 2026-12-02:** the Pi system is being rebuilt from scratch except the web (`pi/GUN_TASK.md`). Whether OCR is rewritten or keeps PaddleOCR is **not decided** — ask Joo before using the advice below.
+> **Joo 2026-12-02:** meter OCR (+ YOLO) is Joo's own work, not Gun's. Ask Joo how they want it built before using the advice below.
 
 ## Old robot's working code (PaddleOCR)
 - In the repo `reference/old_robot/ocr/`: `app_paddle_baseline.py` (full Pi app), `ocr_fix_read_four_digits.py`, explanation `อธิบาย_PaddleOCR.md`. Read the explanation first; it lists every tuned parameter and why.

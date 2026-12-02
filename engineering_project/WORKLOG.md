@@ -222,3 +222,8 @@
 - pi/GUN_TASK.md ใหม่ · pi/README.md, pi/AGENTS.md ชี้ไปงานใหม่ (ลบเรื่อง GPIO17 EN ที่เลิกแล้ว) · AGENTS.md §0 + CLAUDE.md: AI ต้องถาม "คุณคือใคร: กัน, โจ หรือ ซี?" ก่อนเสมอ
 - OCR เขียนใหม่หรือ PaddleOCR ต่อ: ยังไม่ตัดสิน → QUESTIONS_2026-12-02 ข้อ 6, NEXT_STEPS J14 · FACTS แถวใหม่ · 20 §1/§9 · Gantt 7.1 เปลี่ยนชื่อ · notebook 2 DEC · skill meter-ocr หมายเหตุ · check_stale +1
 - Next: Joo ตอบข้อ 6
+
+## 2026-12-02 (19:50) — แก้งานกัน: เว็บอย่างเดียว, OCR + YOLO = Joo
+- Joo "ให้ผมทำโอซีอาร์เองดีกว่ากับโยโร ให้กันทำเว็บเหมือนเดิม ... ทำต่อจากที่ตัวเองเคยทำ ... หน้าเว็บเฉยๆ ดึงข้อมูลจากหุ่นไปใช้อย่างเดียว มีปุ่มสตาร์ต แล้วก็ดูว่าอยู่มิเตอร์ไหนแล้ว" (แทนรอบก่อน "ทำระบบใหม่ยกเว้นเว็บ")
+- pi/GUN_TASK.md เขียนใหม่ · pi/README, pi/AGENTS, AGENTS §0 + ตารางโฟลเดอร์, CLAUDE.md · FACTS 2 แถว · 20 §1/§9/§10 · Gantt หมวด 7 (7.1/7.2/7.5 → P1 Joo, 7.3 เว็บ) + บทบาท P4 · notebook · skill meter-ocr, autodrommate-system · QUESTIONS ข้อ 6 ✓ ข้อ 7 ใหม่ · NEXT_STEPS J14 · check_stale
+- Next: Joo ตอบข้อ 7 (ใครทำ link/state machine ฝั่ง Pi; เว็บยังมีภาพกล้อง/หยุด/ไปมิเตอร์ไหม; "...แล้วเชื่อ" หมายถึงอะไร)

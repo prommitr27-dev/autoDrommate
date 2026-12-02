@@ -1,6 +1,6 @@
 # pi — Raspberry Pi 5 (Gun)
 
-**งานปัจจุบัน (Joo 2026-12-02): เขียนระบบ Pi ใหม่ทั้งหมด ยกเว้นเว็บ → [`GUN_TASK.md`](GUN_TASK.md)**
+**งานปัจจุบันของกัน (Joo 2026-12-02): ทำเว็บอย่างเดียว ต่อจาก `dormmate_web_legacy/` — Start + อยู่มิเตอร์ไหน + ข้อมูลจากหุ่น → [`GUN_TASK.md`](GUN_TASK.md). OCR + YOLO = Joo.**
 
 Planned layout:
 ```
@@ -9,8 +9,8 @@ pi/
   link/            # USB serial to ESP32 (frame doc 20 §2)
   mission/         # state machine (doc 20 §4)
   vision/          # tape look-ahead
-  ocr/             # meter reading (rewrite or keep PaddleOCR: ask Joo first — GUN_TASK.md)
-  dormmate_web_legacy/  # old web, reused (not rewritten)
+  ocr/             # meter reading — Joo (with YOLO)
+  dormmate_web_legacy/  # Gun's web, continued
   dashboard/
   logs/            # CSV per run (gitignored)
   REQUESTS.md      # changes Gun needs outside this folder

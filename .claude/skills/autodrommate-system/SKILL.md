@@ -5,7 +5,7 @@ description: Project rules and where every fact lives for the autoDrommate robot
 
 # autoDrommate — system map and working rules
 
-Autonomous sweeper + meter reader (course 271391). Team: Joo (CAD, print, assembly, drawings), Sea (ESP32 firmware / navigation), Gun (Pi / OCR / dashboard). Reply to Joo in Thai.
+Autonomous sweeper + meter reader (course 271391). Team: Joo (CAD, print, assembly, drawings), Sea (ESP32 firmware / navigation), Gun (web only, `pi/GUN_TASK.md`); meter OCR + YOLO = Joo (2026-12-02). Reply to Joo in Thai.
 
 ## 1. Never guess — read the doc that owns the fact
 Docs in `engineering_project/` are the source of truth. If two docs disagree, the newer doc that says it replaces the other wins (e.g. 22 replaces 05 for wiring, 19 replaces 05 §3/§7.1 for pins). If a fact is in no doc, look up the datasheet; if still unknown, ask Joo (one topic at a time).
