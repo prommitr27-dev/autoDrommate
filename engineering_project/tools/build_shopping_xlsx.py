@@ -1,4 +1,4 @@
-# สร้าง SHOPPING_LIST.xlsx จาก SHOPPING_LIST.md (หมวด A, A2, B, ซื้อเมื่อทดสอบไม่ผ่าน) — รันใหม่ทุกครั้งที่แก้ .md
+# สร้าง SHOPPING_LIST.xlsx จาก SHOPPING_LIST.md (หมวด A0 สั่งแล้ว, A, A2, B, ซื้อเมื่อทดสอบไม่ผ่าน) — รันใหม่ทุกครั้งที่แก้ .md
 import os, re
 from openpyxl import Workbook
 from openpyxl.styles import Font, PatternFill, Alignment, Border, Side
@@ -12,12 +12,16 @@ sec = None; rows = []; extra = []
 for ln in lines:
     if ln.startswith('## '):
         t = ln[3:].strip()
-        sec = ('A' if t.startswith('A.') else 'A2' if t.startswith('A2') else 'B' if t.startswith('B.') else
+        sec = ('A0' if t.startswith('A0') else 'A' if t.startswith('A.') else 'A2' if t.startswith('A2') else 'B' if t.startswith('B.') else
                'IF' if t.startswith('ซื้อเฉพาะ') else None)
         continue
     if sec == 'IF' and ln.startswith('- '):
         name, _, note = ln[2:].partition(':')
         rows.append(('ซื้อเมื่อทดสอบไม่ผ่าน', name.strip(), '1', '', note.strip()))
+        continue
+    if sec == 'A0' and ln.startswith('| ✔ | ') and not ln.startswith('| ✔ | ของ'):
+        c = [x.strip() for x in ln.strip('|').split('|')]
+        rows.append(('A0 สั่งแล้ว (ETA 5 ธ.ค.)', c[1], c[2], c[3], c[4]))
         continue
     if sec and ln.startswith('| ☐'):
         c = [x.strip() for x in ln.strip('|').split('|')]
@@ -33,7 +37,7 @@ def price_lo_hi(p):
     return nums[0], nums[-1]
 wb = Workbook(); ws = wb.active; ws.title = 'ของที่ต้องซื้อ'
 ws['A1'] = 'รายการของที่ต้องซื้อ — autoDrommate'; ws['A1'].font = Font(name=F, bold=True, size=14)
-ws['A2'] = 'สร้างจาก engineering_project/SHOPPING_LIST.md · ราคา = ราคาเว็บ 23 พ.ย. 2026 [ต้องเช็กอีกครั้ง] · ช่องเหลือง = กรอกเองได้'
+ws['A2'] = 'สร้างจาก engineering_project/SHOPPING_LIST.md · ราคา = ราคาเว็บ 23 พ.ย. 2026 [ต้องเช็กอีกครั้ง] ยกเว้น A0 = ราคาจริงตามออเดอร์ 3 ธ.ค. · ช่องเหลือง = กรอกเองได้'
 ws['A2'].font = Font(name=F, size=9, italic=True)
 H = ['ซื้อแล้ว', 'หมวด', 'ของ', 'จำนวน', 'ราคาประมาณ (ข้อความ)', 'ราคาต่ำ ฿', 'ราคาสูง ฿', 'ราคาจริง ฿', 'ร้าน / ลิงก์', 'หมายเหตุ']
 for i, h in enumerate(H, 1):
@@ -43,14 +47,19 @@ thin = Side(style='thin', color='BFBFBF'); bd = Border(left=thin, right=thin, to
 yel = PatternFill('solid', fgColor='FFF2CC')
 dv = DataValidation(type='list', formula1='"☐,✔"', allow_blank=True); ws.add_data_validation(dv)
 r = 5; first = r
-colors = {'A': 'DDEBF7', 'A2': 'E2EFDA', 'B': 'FCE4D6', 'ซ': 'EDEDED'}
+colors = {'A0': 'C6E0B4', 'A': 'DDEBF7', 'A2': 'E2EFDA', 'B': 'FCE4D6', 'ซ': 'EDEDED'}
 for cat, name, qty, price, note in rows:
+    done = cat.startswith('A0')
     lo, hi = price_lo_hi(price)
-    vals = ['☐', cat, clean(name), clean(qty), clean(price), lo, hi, None, None, clean(note)]
+    real = None
+    if done:  # ราคาจริงตามออเดอร์: ตัวเลขหลัง "=" ถ้ามี ไม่งั้นตัวเลขเดียว
+        real = hi if '=' in price else lo; lo = hi = real
+    vals = ['✔' if done else '☐', cat, clean(name), clean(qty), clean(price), lo, hi, real,
+            'Shopee MASSMORE (ยอดออเดอร์ ฿729)' if done else None, clean(note)]
     for i, v in enumerate(vals, 1):
         c = ws.cell(r, i, v); c.font = Font(name=F, size=10); c.border = bd
         c.alignment = Alignment(wrap_text=True, vertical='top', horizontal='center' if i in (1, 4) else None)
-    ws.cell(r, 2).fill = PatternFill('solid', fgColor=colors.get(cat[:2].strip() if cat[0] != 'ซ' else 'ซ', 'FFFFFF'))
+    ws.cell(r, 2).fill = PatternFill('solid', fgColor=colors.get(cat.split()[0] if cat[0] != 'ซ' else 'ซ', 'FFFFFF'))
     for i in (1, 8, 9): ws.cell(r, i).fill = yel
     dv.add(ws.cell(r, 1))
     for i in (6, 7, 8): ws.cell(r, i).number_format = '#,##0'

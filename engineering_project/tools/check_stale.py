@@ -31,6 +31,8 @@ RETIRED = [
     (r"<\s?15 cm ชะลอ|ToF หน้า < 15 cm|< ?6 cm หยุด", "ToF tiers now slow ≤180 / stop+wait ≤90 / back off ≤50 mm (FACTS, 20 §4, 26)"),
     (r"ตามเข็มนาฬิกา|แผงอยู่ \*\*ซ้าย", "perimeter is counter-clockwise, panel on the right, meters 1→6 no skip (Joo 2026-12-02, FACTS, 20 §4.2)"),
     (r"ภาพกล้อง / หยุด / ไปมิเตอร์|ย้าย OCR เดิม|from reference/old_robot/ocr|PaddleOCR จากหุ่น(เก่า|ตัวแรก)|ระบบ Pi ใหม่ทั้งหมด|Pi system from scratch|Gun \(Pi ?/ ?OCR|ปุ่มไปมิเตอร์ใช้ตอนซ้อม", "Gun = web only (Start + which meter + data from robot); OCR + YOLO = Joo (Joo 2026-12-02 19:50, pi/GUN_TASK.md)"),
+    (r"M2 ?x ?10 \+ น็อต|น็อต M2 ?x ?10|M2x10 x8", "ToF boards are held by M3x10 countersunk + nut (job 152, FACTS)"),
+    (r"ToF[^|\n]{0,40}~฿408|MOSFET D4184[^|\n]{0,40}\[ต้องหาราคา\]", "ToF x4, MOSFET module AOD4184, MINI560 #2, XT30 pair ordered 2026-12-03 (SHOPPING_LIST A0)"),
     (r"GPIO27 = buzzer|buzzer \(GPIO27\)|ว่าง 2 ขา", "no buzzer (Joo 2026-12-02): status by LED colour only, GPIO12/13/27 free (FACTS, 19 §7)"),
 ]
 

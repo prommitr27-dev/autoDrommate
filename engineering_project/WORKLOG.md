@@ -230,3 +230,9 @@
 
 - 19:53 Joo ตอบข้อ 7: (ก) ระบบ Pi ส่วนอื่น Joo ทำเอง ถ้าเยอะจะโยกให้ (ค) "แล้วเชื่อ" ไม่มีอะไร (ข) ให้ Claude เสนอปุ่มบนเว็บ → GUN_TASK, FACTS, AGENTS, QUESTIONS, NEXT_STEPS
 - 19:54 Joo "ได้" กับเว็บที่ Claude เสนอ: Start + หยุด, มิเตอร์ไหน + 6 ค่า, รูปมิเตอร์เล็ก, สถานะ + แบต + เวลาล่าสุด; ไม่มีภาพสด/ปุ่มไปมิเตอร์ → GUN_TASK, FACTS, 20 §10, QUESTIONS 7ข, Gantt 7.3
+
+## 2026-12-03 — สั่งของรอบแรก (Shopee MASSMORE, ETA 5 ธ.ค.)
+- Joo ส่งรูปออเดอร์: VL53L1X x2 ฿245/ตัว, VL53L0X x2 ฿89/ตัว, MINI560 5V/5A x1 ฿45, โมดูล MOSFET AOD4184 (3.3–20 V / 5–36 V 15 A) x1 ฿29, XT30U-F + XT30U-M ฿18/ตัว — ยอดออเดอร์ 8 ชิ้น ฿729 (ราคาต่อชิ้นรวมได้ ฿778, ส่วนต่างน่าจะเป็นส่วนลด ยังไม่ยืนยัน)
+- SHOPPING_LIST: หมวดใหม่ A0 สั่งแล้ว; ตัดแถว ToF / MINI560 / MOSFET / XT30 ออกจากที่ต้องซื้อ (ขั้ว 6.3 mm ยังต้องซื้อ); แก้น็อต ToF M2x10 → M3x10 หัวจม ให้ตรง job 152 (SHOPPING, 10, 18) + เพิ่มใน check_stale
+- build_shopping_xlsx.py รองรับ A0 (✔ + ราคาจริง) → SHOPPING_LIST.xlsx ใหม่; FACTS แถวผังชั้นบน (MOSFET = AOD4184 รอวัด); NEXT_STEPS C8; PROJECT_STATE; Gantt 2.1 = 30 % (3 ธ.ค.); notebook 3 DEC
+- Next: ของมา 5 ธ.ค. → วัดบอร์ด ToF / MINI560 / MOSFET เทียบราง CAD
