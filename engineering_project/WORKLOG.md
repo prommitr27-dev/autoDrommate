@@ -236,3 +236,4 @@
 - SHOPPING_LIST: หมวดใหม่ A0 สั่งแล้ว; ตัดแถว ToF / MINI560 / MOSFET / XT30 ออกจากที่ต้องซื้อ (ขั้ว 6.3 mm ยังต้องซื้อ); แก้น็อต ToF M2x10 → M3x10 หัวจม ให้ตรง job 152 (SHOPPING, 10, 18) + เพิ่มใน check_stale
 - build_shopping_xlsx.py รองรับ A0 (✔ + ราคาจริง) → SHOPPING_LIST.xlsx ใหม่; FACTS แถวผังชั้นบน (MOSFET = AOD4184 รอวัด); NEXT_STEPS C8; PROJECT_STATE; Gantt 2.1 = 30 % (3 ธ.ค.); notebook 3 DEC
 - Next: ของมา 5 ธ.ค. → วัดบอร์ด ToF / MINI560 / MOSFET เทียบราง CAD
+- 10:23 Joo: XL4015 มีแล้ว → ย้ายจาก A2 ไปหมวด D มีแล้ว
