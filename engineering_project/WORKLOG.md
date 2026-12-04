@@ -237,3 +237,10 @@
 - build_shopping_xlsx.py รองรับ A0 (✔ + ราคาจริง) → SHOPPING_LIST.xlsx ใหม่; FACTS แถวผังชั้นบน (MOSFET = AOD4184 รอวัด); NEXT_STEPS C8; PROJECT_STATE; Gantt 2.1 = 30 % (3 ธ.ค.); notebook 3 DEC
 - Next: ของมา 5 ธ.ค. → วัดบอร์ด ToF / MINI560 / MOSFET เทียบราง CAD
 - 10:23 Joo: XL4015 มีแล้ว → ย้ายจาก A2 ไปหมวด D มีแล้ว
+
+## 2026-12-04 — IR มุมหน้า: เปลี่ยนเป็นโมดูล TCRT5000 4 ขา
+- Joo "ใช้เป็นโมดูลไม่ง่ายกว่าหรอ" → "ได้" → (ที่มุมไม่พอวางบอร์ด) "เลือกเองเลย ที่ทำให้หุ่นทำงานได้" → เลือก: ถอดเซนเซอร์จากบอร์ด ต่อสาย 4 เส้น ~15 cm ลงช่องเดิม (job 123/141) บอร์ดวางบนพื้น A
+- ขนาดบอร์ด 31–32 x 14 รู M3 [สเปก ผู้ขาย theengineerstore / abra]; ตำแหน่งรูไม่มีร้านไหนบอก → NEXT_STEPS J4b วัดเมื่อของมา
+- Files: 18, 19 §4/§5 (3V3 เท่านั้น, AO → GPIO32/33, รวม 3.3 V ~240 mA), 22 T1/T1i/T2/T2i, FACTS 2 แถว, SHOPPING_LIST (+xlsx; ตัด R 220 Ω, 10 kΩ เหลือ x4), 10, PROJECT_STATE, NEXT_STEPS, 21, Gantt (1.3, 5.1, 2.1), schematic_v1.py (โมดูล M9/M10 แทน R9–R12) + svg/pdf/scr, skill hardware-validation, check_stale (RETIRED ตัวเปล่า/220 Ω)
+- CAD: cad/bridge/jobs/227_probe_ir_module_spot.py (อ่านอย่างเดียว) หาที่ว่าง 44 x 16 x 16 บนพื้น A ใกล้มุม รอเครื่อง DESKTOP เปิด
+- Next: ผล 227 + วัดบอร์ดจริง → งานที่ยึด (M3 หัวจมใต้พื้น + น็อตบน, รั้วกันหมุน)

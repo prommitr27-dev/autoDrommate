@@ -14,7 +14,7 @@ Pass criteria come from the docs, not from memory: `20_SOFTWARE_AGV_PLAN.md` §5
 3. **Wheel PID** (20 §6.1): wheels in the air, step and ramp tests, accel limit ≤ 0.5 m/s² start; log setpoint vs measured.
 4. **Straight run 2 m with IMU** (20 §6.2): measure lateral error on the real tile floor.
 5. **I2C bus**: scan expects BNO055 0x28, PCA9685 0x40 (+0x70 all-call), ToF re-addressed 0x30/0x31/0x32 + one at 0x29 (19 §3). Measure total pull-up (target ~2–5 kΩ). 100 kHz; watch BNO055 clock stretching.
-6. **TCRT5000** (J4, 20 §6.3): raw ADC on black tape vs tile at 5 and 8 mm, several lights; threshold = midpoint; then TAPE_GUARD at 0.25 m/s — robot must not cross the tape's inner edge.
+6. **TCRT5000** (J4, 20 §6.3): raw ADC of the module AO (module on 3V3 only) on black tape vs tile at 5 and 8 mm, several lights; threshold = midpoint; then TAPE_GUARD at 0.25 m/s — robot must not cross the tape's inner edge.
 7. **Camera tape detection** on glossy tile, several lights (20 §6.4).
 8. **Side ToF** finds a Ø10 cm x 5 cm water-meter mock while wall-following (20 §6.5).
 9. **Full mission timed** ≤ 180 s (20 §6.6).
