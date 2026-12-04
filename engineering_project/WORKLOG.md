@@ -244,3 +244,10 @@
 - Files: 18, 19 §4/§5 (3V3 เท่านั้น, AO → GPIO32/33, รวม 3.3 V ~240 mA), 22 T1/T1i/T2/T2i, FACTS 2 แถว, SHOPPING_LIST (+xlsx; ตัด R 220 Ω, 10 kΩ เหลือ x4), 10, PROJECT_STATE, NEXT_STEPS, 21, Gantt (1.3, 5.1, 2.1), schematic_v1.py (โมดูล M9/M10 แทน R9–R12) + svg/pdf/scr, skill hardware-validation, check_stale (RETIRED ตัวเปล่า/220 Ω)
 - CAD: cad/bridge/jobs/227_probe_ir_module_spot.py (อ่านอย่างเดียว) หาที่ว่าง 44 x 16 x 16 บนพื้น A ใกล้มุม รอเครื่อง DESKTOP เปิด
 - Next: ผล 227 + วัดบอร์ดจริง → งานที่ยึด (M3 หัวจมใต้พื้น + น็อตบน, รั้วกันหมุน)
+
+## 2026-12-04 — ตรวจตะกร้า Shopee เทียบแบบ v108 (job 228)
+- Action: job 228 อ่านอย่างเดียว สแกนรู/เคาเตอร์ซิงก์/ความหนาทุกแกนรู เทียบตะกร้าน็อต ฿1,393
+- Files: cad/bridge/jobs/228_probe_fasteners_cart.py, results/228_*, SHOPPING_LIST.md
+- ผล: M3x10 เตเปอร์ขาด ~35, น็อต M3 ขาด ~35, Pi ต้อง M2.5x8 หัวกลม 4, ฝาพัดลมต้อง M3x20 เตเปอร์ 2, heat-set รู Ø4.0 vs OD 5, N20 200 rpm ช้าเกิน (ควร 300–400), รอยต่อชั้นบน (200,136) อยู่ใต้โมดูล MOSFET
+- Next: Joo ตัดสินใจเรื่องรู heat-set / รอบแปรง
+

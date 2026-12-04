@@ -1,0 +1,1403 @@
+ok=True time=165.9s at=2026-12-04 14:33:38
+doc autoDrommate chassis v1 version 108
+bodies (visible solid) 373
+
+==== A. ตัวยึด dummy
+F | Standoffs_M3x45 x6 / standoff M3x45 brass F-F @(40,182) | x 36.8–43.2 y 178.8–185.2 z 5.0–50.0 | 1426 mm3
+F | Standoffs_M3x45 x6 / standoff M3x45 brass F-F @(32,60) | x 28.8–35.2 y 56.8–63.2 z 5.0–50.0 | 1426 mm3
+F | Standoffs_M3x45 x6 / standoff M3x45 brass F-F @(218,60) | x 214.8–221.2 y 56.8–63.2 z 5.0–50.0 | 1426 mm3
+F | Standoffs_M3x45 x6 / standoff M3x45 brass F-F @(45,150) | x 41.8–48.2 y 146.8–153.2 z 5.0–50.0 | 1426 mm3
+F | Standoffs_M3x45 x6 / standoff M3x45 brass F-F @(205,150) | x 201.8–208.2 y 146.8–153.2 z 5.0–50.0 | 1426 mm3
+F | Standoffs_M3x45 x6 / standoff M3x45 brass F-F @(210,182) | x 206.8–213.2 y 178.8–185.2 z 5.0–50.0 | 1426 mm3
+F | RPi5 board (dummy 85x56) / Pi 5 standoff M2.5 h6 @(28,202) | x 34.0–39.0 y 200.0–205.0 z 54.0–60.0 | 118 mm3
+F | RPi5 board (dummy 85x56) / Pi 5 standoff M2.5 h6 @(86,154) | x 92.0–97.0 y 151.0–156.0 z 54.0–60.0 | 118 mm3
+F | RPi5 board (dummy 85x56) / Pi 5 standoff M2.5 h6 @(28,154) | x 34.0–39.0 y 151.0–156.0 z 54.0–60.0 | 118 mm3
+F | RPi5 board (dummy 85x56) / Pi 5 standoff M2.5 h6 @(86,202) | x 92.0–97.0 y 200.0–205.0 z 54.0–60.0 | 118 mm3
+F | MDD3A (dummy 48.26x41.66x13.6) / MDD3A standoff M2.5 brass h6 @(147,139) | x 144.1–149.1 y 136.2–141.2 z 5.0–11.0 | 118 mm3
+F | MDD3A (dummy 48.26x41.66x13.6) / MDD3A standoff M2.5 brass h6 @(103,175) | x 100.9–105.9 y 172.8–177.8 z 5.0–11.0 | 118 mm3
+F | MDD3A (dummy 48.26x41.66x13.6) / MDD3A standoff M2.5 brass h6 @(103,139) | x 100.9–105.9 y 136.2–141.2 z 5.0–11.0 | 118 mm3
+F | MDD3A (dummy 48.26x41.66x13.6) / MDD3A standoff M2.5 brass h6 @(147,175) | x 144.1–149.1 y 172.8–177.8 z 5.0–11.0 | 118 mm3
+F | ESP32 expansion board HW-777 (dummy, por / ESP32 standoff M3 h8 brass @(161.5,68.3) | x 159.0–164.0 y 65.8–70.8 z 54.0–62.0 | 157 mm3
+F | ESP32 expansion board HW-777 (dummy, por / ESP32 standoff M3 h8 brass @(207.5,68.3) | x 205.0–210.0 y 65.8–70.8 z 54.0–62.0 | 157 mm3
+F | ESP32 expansion board HW-777 (dummy, por / ESP32 standoff M3 h8 brass @(174.4,20.3) | x 171.9–176.9 y 17.8–22.8 z 54.0–62.0 | 157 mm3
+F | ESP32 expansion board HW-777 (dummy, por / ESP32 standoff M3 h8 brass @(201.4,20.3) | x 198.9–203.9 y 17.8–22.8 z 54.0–62.0 | 157 mm3
+F | Tray screws + inserts (dummy) / thumb screw M3x8 @x41 | x 36.0–46.0 y 60.0–70.0 z -7.0–5.0 | 371 mm3
+F | Tray screws + inserts (dummy) / heat-set M3 @x41 | x 38.7–43.3 y 62.7–67.3 z 0.0–4.0 | 66 mm3
+F | Tray screws + inserts (dummy) / thumb screw M3x8 @x209 | x 204.0–214.0 y 60.0–70.0 z -7.0–5.0 | 371 mm3
+F | Tray screws + inserts (dummy) / heat-set M3 @x209 | x 206.7–211.3 y 62.7–67.3 z 0.0–4.0 | 66 mm3
+F | Skirt parts (dummy) / M3x10 countersunk bolt shank D3 [ISO 10642] front L z25.5 | x 39.0–42.0 y 1.6–10.0 z 24.0–27.0 | 59 mm3
+F | Skirt parts (dummy) / M3 hex nut AF5.5x2.4 [ISO 4032, round approx] front L z25.5 | x 37.8–43.2 y 7.0–9.4 z 22.8–28.2 | 57 mm3
+F | Skirt parts (dummy) / M3x10 countersunk bolt shank D3 [ISO 10642] front L z45.5 | x 39.0–42.0 y 1.6–10.0 z 44.0–47.0 | 59 mm3
+F | Skirt parts (dummy) / M3 hex nut AF5.5x2.4 [ISO 4032, round approx] front L z45.5 | x 37.8–43.2 y 7.0–9.4 z 42.7–48.2 | 57 mm3
+F | Skirt parts (dummy) / M3x10 countersunk bolt shank D3 [ISO 10642] front R z25.5 | x 208.0–211.0 y 1.6–10.0 z 24.0–27.0 | 59 mm3
+F | Skirt parts (dummy) / M3 hex nut AF5.5x2.4 [ISO 4032, round approx] front R z25.5 | x 206.8–212.2 y 7.0–9.4 z 22.8–28.2 | 57 mm3
+F | Skirt parts (dummy) / M3x10 countersunk bolt shank D3 [ISO 10642] front R z45.5 | x 208.0–211.0 y 1.6–10.0 z 44.0–47.0 | 59 mm3
+F | Skirt parts (dummy) / M3 hex nut AF5.5x2.4 [ISO 4032, round approx] front R z45.5 | x 206.8–212.2 y 7.0–9.4 z 42.7–48.2 | 57 mm3
+F | Skirt parts (dummy) / M3x10 countersunk bolt shank D3 [ISO 10642] side LEFT y158 | x 24.2–32.6 y 156.5–159.5 z 14.5–17.5 | 59 mm3
+F | Skirt parts (dummy) / M3 hex nut AF5.5x2.4 [ISO 4032, round approx] side LEFT y158 | x 29.6–32.0 y 155.2–160.8 z 13.3–18.8 | 57 mm3
+F | Skirt parts (dummy) / M3x10 countersunk bolt shank D3 [ISO 10642] side LEFT y178 | x 24.2–32.6 y 176.5–179.5 z 14.5–17.5 | 59 mm3
+F | Skirt parts (dummy) / M3 hex nut AF5.5x2.4 [ISO 4032, round approx] side LEFT y178 | x 29.6–32.0 y 175.3–180.8 z 13.3–18.8 | 57 mm3
+F | Skirt parts (dummy) / M3x10 countersunk bolt shank D3 [ISO 10642] side RIGHT y158 | x 217.4–225.8 y 156.5–159.5 z 14.5–17.5 | 59 mm3
+F | Skirt parts (dummy) / M3 hex nut AF5.5x2.4 [ISO 4032, round approx] side RIGHT y158 | x 218.0–220.4 y 155.2–160.8 z 13.3–18.8 | 57 mm3
+F | Skirt parts (dummy) / M3x10 countersunk bolt shank D3 [ISO 10642] side RIGHT y178 | x 217.4–225.8 y 176.5–179.5 z 14.5–17.5 | 59 mm3
+F | Skirt parts (dummy) / M3 hex nut AF5.5x2.4 [ISO 4032, round approx] side RIGHT y178 | x 218.0–220.4 y 175.3–180.8 z 13.3–18.8 | 57 mm3
+F | Cover parts (dummy) v2 / Status LED leads x3 (bend + 3-pin plug) | x 157.0–163.0 y 209.2–210.8 z 96.6–111.6 | 135 mm3
+F | Cover M3 fasteners (dummy) / M3x10 countersunk bolt [ISO 10642] under deck @(70,114) | x 68.5–71.5 y 112.5–115.5 z 51.6–60.0 | 59 mm3
+F | Cover M3 fasteners (dummy) / M3 hex nut [ISO 4032, round approx] post foot @(70,114) | x 67.2–72.8 y 111.2–116.8 z 54.1–56.5 | 57 mm3
+F | Cover M3 fasteners (dummy) / M3x10 countersunk bolt [ISO 10642] under deck @(175,114) | x 173.5–176.5 y 112.5–115.5 z 51.6–60.0 | 59 mm3
+F | Cover M3 fasteners (dummy) / M3 hex nut [ISO 4032, round approx] post foot @(175,114) | x 172.2–177.8 y 111.2–116.8 z 54.1–56.5 | 57 mm3
+F | Cover M3 fasteners (dummy) / M3x10 countersunk bolt [ISO 10642] cover wall L36 | x 27.6–36.0 y 34.5–37.5 z 57.5–60.5 | 59 mm3
+F | Cover M3 fasteners (dummy) / M3 hex nut [ISO 4032, round approx] in deck block L36 | x 30.8–33.2 y 33.2–38.8 z 56.2–61.8 | 57 mm3
+F | Cover M3 fasteners (dummy) / M3x10 countersunk bolt [ISO 10642] cover wall R36 | x 214.0–222.4 y 34.5–37.5 z 57.5–60.5 | 59 mm3
+F | Cover M3 fasteners (dummy) / M3 hex nut [ISO 4032, round approx] in deck block R36 | x 216.8–219.2 y 33.2–38.8 z 56.2–61.8 | 57 mm3
+F | Cover M3 fasteners (dummy) / M3x10 countersunk bolt [ISO 10642] cover wall R185 | x 214.0–222.4 y 183.5–186.5 z 57.5–60.5 | 59 mm3
+F | Cover M3 fasteners (dummy) / M3 hex nut [ISO 4032, round approx] in deck block R185 | x 216.8–219.2 y 182.2–187.8 z 56.2–61.8 | 57 mm3
+F | Cover M3 fasteners (dummy) / M3x10 countersunk bolt [ISO 10642] cover wall B88 | x 86.5–89.5 y 235.0–243.4 z 57.5–60.5 | 59 mm3
+F | Cover M3 fasteners (dummy) / M3 hex nut [ISO 4032, round approx] in deck block B88 | x 85.2–90.8 y 237.8–240.2 z 56.2–61.8 | 57 mm3
+F | Cover M3 fasteners (dummy) / M3x10 countersunk bolt [ISO 10642] cover wall B190 | x 188.5–191.5 y 235.0–243.4 z 57.5–60.5 | 59 mm3
+F | Cover M3 fasteners (dummy) / M3 hex nut [ISO 4032, round approx] in deck block B190 | x 187.2–192.8 y 237.8–240.2 z 56.2–61.8 | 57 mm3
+F | Fender M3 fasteners (dummy) / M3x14 button head bolt head D5.7x1.65 [ISO 7380] fender L y100 | x 16.4–18.0 y 97.2–102.8 z 71.2–76.9 | 42 mm3
+F | Fender M3 fasteners (dummy) / M3x14 bolt shank D3 fender L y100 | x 18.0–32.0 y 98.5–101.5 z 72.5–75.5 | 99 mm3
+F | Fender M3 fasteners (dummy) / M3 hex nut [ISO 4032, round approx] inside cover fender L y100 | x 28.4–30.9 y 97.2–102.8 z 71.2–76.8 | 57 mm3
+F | Fender M3 fasteners (dummy) / M3x14 button head bolt head D5.7x1.65 [ISO 7380] fender L y122 | x 16.4–18.0 y 119.1–124.8 z 71.2–76.9 | 42 mm3
+F | Fender M3 fasteners (dummy) / M3x14 bolt shank D3 fender L y122 | x 18.0–32.0 y 120.5–123.5 z 72.5–75.5 | 99 mm3
+F | Fender M3 fasteners (dummy) / M3 hex nut [ISO 4032, round approx] inside cover fender L y122 | x 28.4–30.9 y 119.2–124.8 z 71.2–76.8 | 57 mm3
+F | Fender M3 fasteners (dummy) / M3x14 button head bolt head D5.7x1.65 [ISO 7380] fender R y100 | x 232.0–233.7 y 97.2–102.8 z 71.2–76.9 | 42 mm3
+F | Fender M3 fasteners (dummy) / M3x14 bolt shank D3 fender R y100 | x 218.0–232.0 y 98.5–101.5 z 72.5–75.5 | 99 mm3
+F | Fender M3 fasteners (dummy) / M3 hex nut [ISO 4032, round approx] inside cover fender R y100 | x 219.1–221.5 y 97.2–102.8 z 71.2–76.8 | 57 mm3
+F | Fender M3 fasteners (dummy) / M3x14 button head bolt head D5.7x1.65 [ISO 7380] fender R y122 | x 232.0–233.7 y 119.1–124.8 z 71.2–76.9 | 42 mm3
+F | Fender M3 fasteners (dummy) / M3x14 bolt shank D3 fender R y122 | x 218.0–232.0 y 120.5–123.5 z 72.5–75.5 | 99 mm3
+F | Fender M3 fasteners (dummy) / M3 hex nut [ISO 4032, round approx] inside cover fender R y122 | x 219.1–221.5 y 119.2–124.8 z 71.2–76.8 | 57 mm3
+F | Window cap fasteners (dummy) / M3x8 countersunk bolt [ISO 10642] window cap @(95,20) | x 93.5–96.5 y 18.5–21.5 z 76.4–82.8 | 45 mm3
+F | Window cap fasteners (dummy) / M3 hex nut [ISO 4032, round approx] under camera shelf @(95,20) | x 92.2–97.8 y 17.2–22.8 z 76.5–79.0 | 57 mm3
+F | Window cap fasteners (dummy) / M3x8 countersunk bolt [ISO 10642] window cap @(155,20) | x 153.5–156.5 y 18.5–21.5 z 76.4–82.8 | 45 mm3
+F | Window cap fasteners (dummy) / M3 hex nut [ISO 4032, round approx] under camera shelf @(155,20) | x 152.2–157.8 y 17.2–22.8 z 76.5–79.0 | 57 mm3
+F | Style parts fasteners (dummy) / M3x10 countersunk bolt [ISO 10642] bumper x85 | x 83.5–86.5 y -2.4–6.0 z 22.5–25.5 | 59 mm3
+F | Style parts fasteners (dummy) / M3 hex nut [ISO 4032, round approx] behind grille x85 | x 82.2–87.8 y 2.5–4.8 z 21.2–26.8 | 57 mm3
+F | Style parts fasteners (dummy) / M3x10 countersunk bolt [ISO 10642] bumper x165 | x 163.5–166.5 y -2.4–6.0 z 22.5–25.5 | 59 mm3
+F | Style parts fasteners (dummy) / M3 hex nut [ISO 4032, round approx] behind grille x165 | x 162.2–167.8 y 2.5–4.8 z 21.2–26.8 | 57 mm3
+F | Style parts fasteners (dummy) / M3 bolt shank D3 shroud @(125,45) [need M3x12] | x 123.5–126.5 y 43.5–46.5 z 138.4–148.0 | 68 mm3
+F | Style parts fasteners (dummy) / M3 hex nut [ISO 4032, round approx] under pan-tilt base top @(125,45) | x 122.2–127.8 y 42.2–47.8 z 138.6–141.0 | 57 mm3
+F | Style parts fasteners (dummy) / M3 bolt shank D3 shroud @(125,113) [need M3x12] | x 123.5–126.5 y 111.5–114.5 z 138.4–148.0 | 68 mm3
+F | Style parts fasteners (dummy) / M3 hex nut [ISO 4032, round approx] under pan-tilt base top @(125,113) | x 122.2–127.8 y 110.2–115.8 z 138.6–141.0 | 57 mm3
+F | Style parts fasteners (dummy) / M3x10 bolt from under roof [ISO 4762] handle x86 | x 84.5–87.5 y 190.5–193.5 z 109.6–122.6 | 92 mm3
+F | Style parts fasteners (dummy) / M3 hex nut [ISO 4032, round approx] in handle foot x86 | x 83.2–88.8 y 189.2–194.7 z 115.1–117.5 | 57 mm3
+F | Style parts fasteners (dummy) / M3x10 bolt from under roof [ISO 4762] handle x164 | x 162.5–165.5 y 190.5–193.5 z 109.6–122.6 | 92 mm3
+F | Style parts fasteners (dummy) / M3 hex nut [ISO 4032, round approx] in handle foot x164 | x 161.2–166.7 y 189.2–194.7 z 115.1–117.5 | 57 mm3
+F | Battery door fasteners (dummy) / M3x10 knurled thumb screw head D12x6 [assumed] battery door x45 | x 39.0–51.0 y 250.0–256.0 z 24.0–36.0 | 679 mm3
+F | Battery door fasteners (dummy) / M3x10 thumb screw shank D3 battery door x45 | x 43.5–46.5 y 240.0–250.0 z 28.5–31.5 | 71 mm3
+F | Battery door fasteners (dummy) / M3 hex nut [ISO 4032, round approx] captive in shoulder x45 | x 42.2–47.8 y 241.1–243.5 z 27.2–32.8 | 57 mm3
+F | Battery door fasteners (dummy) / M3x10 knurled thumb screw head D12x6 [assumed] battery door x212 | x 206.0–218.0 y 250.0–256.0 z 24.0–36.0 | 679 mm3
+F | Battery door fasteners (dummy) / M3x10 thumb screw shank D3 battery door x212 | x 210.5–213.5 y 240.0–250.0 z 28.5–31.5 | 71 mm3
+F | Battery door fasteners (dummy) / M3 hex nut [ISO 4032, round approx] captive in shoulder x212 | x 209.2–214.7 y 241.1–243.5 z 27.2–32.8 | 57 mm3
+F | Upper deck boards v5e (dummy: XL4015, MI / XL4015 (6V motor rail) IN screw terminal 10x8 h10 overhang 1 [assumed] | x 45.0–53.0 y 25.0–35.0 z 60.6–70.6 | 800 mm3
+F | Upper deck boards v5e (dummy: XL4015, MI / XL4015 (6V motor rail) OUT screw terminal 10x8 h10 overhang 1 [assumed] | x 104.0–112.0 y 32.0–42.0 z 60.6–70.6 | 800 mm3
+F | Upper deck boards v5e (dummy: XL4015, MI / Power board screw terminals 5 mm x9 45x10x10 [assumed] wires face front | x 157.5–202.5 y 183.0–193.0 z 60.6–70.6 | 4500 mm3
+F | Upper deck boards v5e (dummy: XL4015, MI / M3 hex nut [ISO 4032, round approx] power board @(159,200) | x 156.2–161.8 y 197.2–202.8 z 60.6–63.0 | 57 mm3
+F | Upper deck boards v5e (dummy: XL4015, MI / M3x14 countersunk bolt [ISO 10642] power board @(159,200) | x 157.5–160.5 y 198.5–201.5 z 50.0–64.0 | 99 mm3
+F | Upper deck boards v5e (dummy: XL4015, MI / M3x14 countersunk bolt [ISO 10642] power board @(201,200) | x 199.5–202.5 y 198.5–201.5 z 50.0–64.0 | 99 mm3
+F | Upper deck boards v5e (dummy: XL4015, MI / M3 hex nut [ISO 4032, round approx] power board @(201,200) | x 198.3–203.8 y 197.2–202.8 z 60.6–63.0 | 57 mm3
+F | Caster ball 50x31 p37.5 (measured Joo) / M3x6 pan head bolt caster @(106.25,230) | x 103.5–109.0 y 227.2–232.8 z 5.0–12.8 | 82 mm3
+F | Caster ball 50x31 p37.5 (measured Joo) / M3x6 pan head bolt caster @(143.75,230) | x 141.0–146.5 y 227.2–232.8 z 5.0–12.8 | 82 mm3
+รวม dummy ตัวยึด 96
+
+==== C. N20 / แปรง / พัดลม / เสา
+C | Standoffs_M3x45 x6 / standoff M3x45 brass F-F @(40,182) | x 36.8–43.2 y 178.8–185.2 z 5.0–50.0
+C | Standoffs_M3x45 x6 / standoff M3x45 brass F-F @(32,60) | x 28.8–35.2 y 56.8–63.2 z 5.0–50.0
+C | Standoffs_M3x45 x6 / standoff M3x45 brass F-F @(218,60) | x 214.8–221.2 y 56.8–63.2 z 5.0–50.0
+C | Standoffs_M3x45 x6 / standoff M3x45 brass F-F @(45,150) | x 41.8–48.2 y 146.8–153.2 z 5.0–50.0
+C | Standoffs_M3x45 x6 / standoff M3x45 brass F-F @(205,150) | x 201.8–208.2 y 146.8–153.2 z 5.0–50.0
+C | Standoffs_M3x45 x6 / standoff M3x45 brass F-F @(210,182) | x 206.8–213.2 y 178.8–185.2 z 5.0–50.0
+C | RPi5 board (dummy 85x56) / Pi 5 standoff M2.5 h6 @(28,202) | x 34.0–39.0 y 200.0–205.0 z 54.0–60.0
+C | RPi5 board (dummy 85x56) / Pi 5 standoff M2.5 h6 @(86,154) | x 92.0–97.0 y 151.0–156.0 z 54.0–60.0
+C | RPi5 board (dummy 85x56) / Pi 5 standoff M2.5 h6 @(28,154) | x 34.0–39.0 y 151.0–156.0 z 54.0–60.0
+C | RPi5 board (dummy 85x56) / Pi 5 standoff M2.5 h6 @(86,202) | x 92.0–97.0 y 200.0–205.0 z 54.0–60.0
+C | MDD3A (dummy 48.26x41.66x13.6) / MDD3A standoff M2.5 brass h6 @(147,139) | x 144.1–149.1 y 136.2–141.2 z 5.0–11.0
+C | MDD3A (dummy 48.26x41.66x13.6) / MDD3A standoff M2.5 brass h6 @(103,175) | x 100.9–105.9 y 172.8–177.8 z 5.0–11.0
+C | MDD3A (dummy 48.26x41.66x13.6) / MDD3A standoff M2.5 brass h6 @(103,139) | x 100.9–105.9 y 136.2–141.2 z 5.0–11.0
+C | MDD3A (dummy 48.26x41.66x13.6) / MDD3A standoff M2.5 brass h6 @(147,175) | x 144.1–149.1 y 172.8–177.8 z 5.0–11.0
+C | ESP32 expansion board HW-777 (dummy, ports re / ESP32 standoff M3 h8 brass @(161.5,68.3) | x 159.0–164.0 y 65.8–70.8 z 54.0–62.0
+C | ESP32 expansion board HW-777 (dummy, ports re / ESP32 standoff M3 h8 brass @(207.5,68.3) | x 205.0–210.0 y 65.8–70.8 z 54.0–62.0
+C | ESP32 expansion board HW-777 (dummy, ports re / ESP32 standoff M3 h8 brass @(174.4,20.3) | x 171.9–176.9 y 17.8–22.8 z 54.0–62.0
+C | ESP32 expansion board HW-777 (dummy, ports re / ESP32 standoff M3 h8 brass @(201.4,20.3) | x 198.9–203.9 y 17.8–22.8 z 54.0–62.0
+C | Brush_Head_Holder v2 / Brush_Head_Holder | x 34.5–48.0 y 11.5–48.5 z 1.1–18.8
+C | Brush_Motor_Holder_N20 v2 / Brush_Motor_Holder_N20 | x 204.0–232.0 y 13.0–47.0 z 2.0–18.2
+C | Brush_Adapter N20-D5 / Brush_Adapter | x 192.0–202.0 y 27.5–32.5 z 7.5–12.5
+C | Brush D40x150 + N20 (dummy) v2 / brush | x 50.0–200.0 y 10.0–50.0 z -10.0–30.0
+C | Brush D40x150 + N20 (dummy) v2 / bearing head 12.5x12.5x10 | x 38.0–48.0 y 23.8–36.2 z 3.8–16.2
+C | Brush D40x150 + N20 (dummy) v2 / brush square end (to head) | x 48.0–50.0 y 26.0–34.0 z 6.0–14.0
+C | Brush D40x150 + N20 (dummy) v2 / N20 shaft D3 | x 194.2–204.0 y 28.5–31.5 z 8.5–11.0
+C | Brush D40x150 + N20 (dummy) v2 / N20 body | x 204.0–230.0 y 24.0–36.0 z 5.0–15.0
+C | Debris_Tray v1 / Debris_Tray | x 38.0–212.0 y 37.8–91.5 z -9.5–13.0
+C | Tray screws + inserts (dummy) / thumb screw M3x8 @x41 | x 36.0–46.0 y 60.0–70.0 z -7.0–5.0
+C | Tray screws + inserts (dummy) / heat-set M3 @x41 | x 38.7–43.3 y 62.7–67.3 z 0.0–4.0
+C | Tray screws + inserts (dummy) / thumb screw M3x8 @x209 | x 204.0–214.0 y 60.0–70.0 z -7.0–5.0
+C | Tray screws + inserts (dummy) / heat-set M3 @x209 | x 206.7–211.3 y 62.7–67.3 z 0.0–4.0
+C | Brush_Guard v1 / Brush_Guard | x 40.0–210.0 y 3.2–52.6 z 5.0–34.0
+C | Fan_Cover v1 / Fan_Cover | x 38.0–86.0 y 245.0–249.0 z 55.0–102.4
+C | Fan 40x40x10 (community model, bought part) / Body1 | x 42.0–82.0 y 232.6–242.6 z 60.0–100.0
+C | Upper deck boards v5e (dummy: XL4015, MINI560 / Brush MOSFET module 34x17x12 [seller spec, model not bought] | x 184.2–201.2 y 126.2–160.2 z 54.0–66.0
+
+==== B. รูในชิ้นพิมพ์
+ชิ้นที่สแกน 41 : Battery_Door, Body1, Brush_Adapter, Brush_Guard, Brush_Head_Holder, Brush_Motor_Holder_N20, Camera_Window_Cap, Cover_Front, Cover_Post_L (70,114) D12x58.6 support post, M3 from under deck, Cover_Post_R (175,114) D12x58.6 support post, M3 from under deck, Debris_Tray, Deck_Front, Deck_Rear, Eye_L, Eye_R, Face_Plate, Fan_Cover, Fender_L, Fender_R, Floor_A, Floor_B, Front_Bumper, Front_Grille, Motor_Bracket_L (25GA L), Motor_Bracket_R (25GA L), PanTilt_Shroud, Skirt_FL, Skirt_FR, Skirt_RL, Skirt_RR, Stripe_L, Stripe_R, Top_Handle, Wheel_Liner_L, Wheel_Liner_R
+หน้ารู/กรวย 377
+แกนรู 176
+
+-- แกน 0 x ผ่าน (0.0, 30.0, 10.0)
+   cyl Ø3.20 t 194.0–202.0  Brush_Adapter
+   เนื้อที่ r2.3 +: 182.0–190.0 brush; 192.0–202.0 Brush_Adapter; 204.0–214.0 N20 body
+   เนื้อที่ r2.3 -: 182.0–190.0 brush; 192.0–202.0 Brush_Adapter; 204.0–214.0 N20 body
+   dummy บนแกน: ไม่มี
+
+-- แกน 1 x ผ่าน (0.0, 36.0, 59.0)
+   cone47 Ø4.70 t 26.0–27.5  Cover_Front
+   cyl Ø3.20 t 27.5–28.4  Cover_Front
+   cyl Ø3.20 t 28.7–30.7  Deck_Front
+   cyl Ø3.20 t 33.3–36.5  Deck_Front
+   cyl Ø3.20 t 213.5–216.7  Deck_Front
+   cyl Ø3.20 t 219.3–221.3  Deck_Front
+   cyl Ø3.20 t 221.6–222.5  Cover_Front
+   cone47 Ø4.70 t 222.5–224.0  Cover_Front
+   เนื้อที่ r2.3 +: 26.7–28.4 Cover_Front; 28.7–30.7 Deck_Front; 33.3–37.3 Deck_Front; 46.0–111.0 XL4015 (6V motor rail); 212.7–216.7 Deck_Front; 219.3–221.3 Deck_Front; 221.6–223.3 Cover_Front
+   เนื้อที่ r2.3 -: 26.7–28.4 Cover_Front; 28.7–30.7 Deck_Front; 33.3–37.3 Deck_Front; 46.0–111.0 XL4015 (6V motor rail); 119.7–144.3 Body1; 119.9–125.0 Deck_Front; 139.0–144.1 Deck_Front; 212.7–216.7 Deck_Front; 219.3–221.3 Deck_Front; 221.6–223.3 Cover_Front
+   dummy บนแกน: M3x10 countersunk bolt [ISO 10642] cover wall L36 | M3 hex nut [ISO 4032, round approx] in deck block L36 | M3x10 countersunk bolt [ISO 10642] cover wall R36 | M3 hex nut [ISO 4032, round approx] in deck block R36
+
+-- แกน 2 x ผ่าน (0.0, 41.2, 39.4)
+   cyl Ø2.20 t 222.0–225.0  Skirt_FR
+   เนื้อที่ r2.3 +: 222.0–227.4 Skirt_FR
+   เนื้อที่ r2.3 -: 222.0–227.4 Skirt_FR
+   dummy บนแกน: ไม่มี
+
+-- แกน 3 x ผ่าน (0.0, 53.8, 39.4)
+   cyl Ø2.20 t 222.0–225.0  Skirt_FR
+   เนื้อที่ r2.3 +: 222.0–227.4 Skirt_FR
+   เนื้อที่ r2.3 -: 222.0–227.4 Skirt_FR
+   dummy บนแกน: ไม่มี
+
+-- แกน 4 x ผ่าน (0.0, 100.0, 74.0)
+   cyl Ø3.20 t 18.0–26.0  Fender_L
+   cyl Ø3.20 t 26.0–28.4  Cover_Front
+   cyl Ø3.20 t 221.6–224.0  Cover_Front
+   cyl Ø3.20 t 224.0–232.0  Fender_R
+   เนื้อที่ r2.3 +: 18.0–26.0 Fender_L; 26.0–28.4 Cover_Front; 221.6–224.0 Cover_Front; 224.0–232.0 Fender_R
+   เนื้อที่ r2.3 -: 18.0–26.0 Fender_L; 26.0–28.4 Cover_Front; 221.6–224.0 Cover_Front; 224.0–232.0 Fender_R
+   dummy บนแกน: M3x14 button head bolt head D5.7x1.65 [ISO 7380] fender L y100 | M3x14 bolt shank D3 fender L y100 | M3 hex nut [ISO 4032, round approx] inside cover fender L y100 | M3x14 button head bolt head D5.7x1.65 [ISO 7380] fender R y100 | M3x14 bolt shank D3 fender R y100 | M3 hex nut [ISO 4032, round approx] inside cover fender R y100
+
+-- แกน 5 x ผ่าน (0.0, 101.5, 24.0)
+   cyl Ø3.10 t 33.0–36.1  Motor_Bracket_L (25GA L)
+   cyl Ø3.10 t 213.9–217.0  Motor_Bracket_R (25GA L)
+   เนื้อที่ r2.3 +: 33.0–36.1 Motor_Bracket_L (25GA ; 37.1–38.6 Body1; 38.6–85.7 Body1; 164.3–211.4 Body1; 211.4–212.9 Body1; 213.9–217.0 Motor_Bracket_R (25GA 
+   เนื้อที่ r2.3 -: 33.0–36.1 Motor_Bracket_L (25GA ; 37.1–38.6 Body1; 38.6–85.3 Body1; 164.7–211.4 Body1; 211.4–212.9 Body1; 213.9–217.0 Motor_Bracket_R (25GA 
+   dummy บนแกน: ไม่มี
+
+-- แกน 6 x ผ่าน (0.0, 110.0, 24.0)
+   cyl Ø7.00 t 33.0–36.1  Motor_Bracket_L (25GA L)
+   cyl Ø7.00 t 213.9–217.0  Motor_Bracket_R (25GA L)
+   เนื้อที่ r2.3 +: 21.0–33.0 Body1; 33.6–87.8 Body1; 162.1–216.4 Body1; 217.0–229.0 Body1
+   เนื้อที่ r2.3 -: 21.0–33.0 Body1; 33.6–87.8 Body1; 162.1–216.4 Body1; 217.0–229.0 Body1
+   dummy บนแกน: ไม่มี
+
+-- แกน 7 x ผ่าน (0.0, 118.5, 24.0)
+   cyl Ø3.10 t 33.0–36.1  Motor_Bracket_L (25GA L)
+   cyl Ø3.10 t 213.9–217.0  Motor_Bracket_R (25GA L)
+   เนื้อที่ r2.3 +: 33.0–36.1 Motor_Bracket_L (25GA ; 37.1–38.6 Body1; 38.6–85.3 Body1; 164.7–211.4 Body1; 211.4–212.9 Body1; 213.9–217.0 Motor_Bracket_R (25GA 
+   เนื้อที่ r2.3 -: 33.0–36.1 Motor_Bracket_L (25GA ; 37.1–38.6 Body1; 38.6–85.7 Body1; 164.3–211.4 Body1; 211.4–212.9 Body1; 213.9–217.0 Motor_Bracket_R (25GA 
+   dummy บนแกน: ไม่มี
+
+-- แกน 8 x ผ่าน (0.0, 122.0, 74.0)
+   cyl Ø3.20 t 18.0–26.0  Fender_L
+   cyl Ø3.20 t 224.0–232.0  Fender_R
+   เนื้อที่ r2.3 +: 18.0–26.0 Fender_L; 26.0–28.4 Cover_Front; 67.6–72.4 Cover_Post_L (70,114) ; 172.6–177.4 Cover_Post_R (175,114); 221.6–224.0 Cover_Front; 224.0–232.0 Fender_R
+   เนื้อที่ r2.3 -: 18.0–26.0 Fender_L; 224.0–232.0 Fender_R
+   dummy บนแกน: M3x14 button head bolt head D5.7x1.65 [ISO 7380] fender L y122 | M3x14 bolt shank D3 fender L y122 | M3 hex nut [ISO 4032, round approx] inside cover fender L y122 | M3x14 button head bolt head D5.7x1.65 [ISO 7380] fender R y122 | M3x14 bolt shank D3 fender R y122 | M3 hex nut [ISO 4032, round approx] inside cover fender R y122
+
+-- แกน 9 x ผ่าน (0.0, 158.0, 16.0)
+   cone47 Ø4.70 t 22.6–24.1  Skirt_RL
+   cyl Ø3.20 t 24.1–28.0  Skirt_RL
+   cyl Ø3.20 t 222.0–225.9  Skirt_RR
+   cone47 Ø4.70 t 225.9–227.4  Skirt_RR
+   เนื้อที่ r2.3 +: 23.3–28.0 Skirt_RL; 28.0–29.6 ToF VL53L1X board 25x1; 140.6–148.6 Body1; 220.4–222.0 ToF VL53L1X board 25x1; 222.0–226.7 Skirt_RR
+   เนื้อที่ r2.3 -: 23.3–28.0 Skirt_RL; 28.0–29.6 ToF VL53L1X board 25x1; 140.6–148.6 Body1; 220.4–222.0 ToF VL53L1X board 25x1; 222.0–226.7 Skirt_RR
+   dummy บนแกน: M3x10 countersunk bolt shank D3 [ISO 10642] side LEFT y158 | M3 hex nut AF5.5x2.4 [ISO 4032, round approx] side LEFT y158 | M3x10 countersunk bolt shank D3 [ISO 10642] side RIGHT y158 | M3 hex nut AF5.5x2.4 [ISO 4032, round approx] side RIGHT y158
+
+-- แกน 10 x ผ่าน (0.0, 178.0, 16.0)
+   cone47 Ø4.70 t 22.6–24.1  Skirt_RL
+   cyl Ø3.20 t 24.1–28.0  Skirt_RL
+   cyl Ø3.20 t 222.0–225.9  Skirt_RR
+   cone47 Ø4.70 t 225.9–227.4  Skirt_RR
+   เนื้อที่ r2.3 +: 23.3–28.0 Skirt_RL; 28.0–29.6 ToF VL53L1X board 25x1; 220.4–222.0 ToF VL53L1X board 25x1; 222.0–226.7 Skirt_RR
+   เนื้อที่ r2.3 -: 23.3–28.0 Skirt_RL; 28.0–29.6 ToF VL53L1X board 25x1; 220.4–222.0 ToF VL53L1X board 25x1; 222.0–226.7 Skirt_RR
+   dummy บนแกน: M3x10 countersunk bolt shank D3 [ISO 10642] side LEFT y178 | M3 hex nut AF5.5x2.4 [ISO 4032, round approx] side LEFT y178 | M3x10 countersunk bolt shank D3 [ISO 10642] side RIGHT y178 | M3 hex nut AF5.5x2.4 [ISO 4032, round approx] side RIGHT y178
+
+-- แกน 11 x ผ่าน (0.0, 185.0, 59.0)
+   cyl Ø3.20 t 213.5–216.7  Deck_Rear
+   cyl Ø3.20 t 219.3–221.3  Deck_Rear
+   เนื้อที่ r2.3 +: 201.5–205.0 Power board perfboard ; 212.7–216.7 Deck_Rear; 219.3–221.3 Deck_Rear
+   เนื้อที่ r2.3 -: 201.5–205.0 Power board perfboard ; 212.7–216.7 Deck_Rear; 219.3–221.3 Deck_Rear
+   dummy บนแกน: M3x10 countersunk bolt [ISO 10642] cover wall R185 | M3 hex nut [ISO 4032, round approx] in deck block R185
+
+-- แกน 12 x ผ่าน (0.0, 228.7, 39.4)
+   cyl Ø2.20 t 222.0–225.0  Skirt_RR
+   เนื้อที่ r2.3 +: 222.0–227.4 Skirt_RR
+   เนื้อที่ r2.3 -: 222.0–227.4 Skirt_RR
+   dummy บนแกน: ไม่มี
+
+-- แกน 13 x ผ่าน (0.0, 241.3, 39.4)
+   cyl Ø2.20 t 222.0–223.9  Skirt_RR
+   เนื้อที่ r2.3 +: 210.0–217.0 Skirt_RR; 222.0–226.9 Skirt_RR
+   เนื้อที่ r2.3 -: 210.0–224.8 Skirt_RR
+   dummy บนแกน: ไม่มี
+
+-- แกน 14 x ผ่าน (0.0, 88.7, 208.4)
+   cyl Ø2.50 t 100.7–102.7  Body1
+   cyl Ø2.50 t 154.7–156.7  Body1
+   เนื้อที่ r2.3 +: 100.7–102.7 Body1; 103.4–105.4 Body1; 108.4–146.4 Body1; 151.4–153.9 Body1; 154.7–156.7 Body1
+   เนื้อที่ r2.3 -: 100.7–102.7 Body1; 103.4–105.4 Body1; 108.4–146.4 Body1; 151.4–153.9 Body1; 154.7–156.7 Body1
+   dummy บนแกน: ไม่มี
+
+-- แกน 15 x ผ่าน (0.0, 81.7, 215.4)
+   cyl Ø2.50 t 100.7–102.7  Body1
+   cyl Ø2.50 t 154.7–156.7  Body1
+   เนื้อที่ r2.3 +: 100.7–102.7 Body1; 103.4–105.4 Body1; 108.4–147.2 Body1; 151.4–153.9 Body1; 154.7–156.7 Body1
+   เนื้อที่ r2.3 -: 100.7–102.7 Body1; 103.4–105.4 Body1; 108.4–148.4 Body1; 151.4–153.9 Body1; 154.7–156.7 Body1
+   dummy บนแกน: ไม่มี
+
+-- แกน 16 x ผ่าน (0.0, 95.7, 215.4)
+   cyl Ø2.50 t 100.7–102.7  Body1
+   cyl Ø2.50 t 154.7–156.7  Body1
+   เนื้อที่ r2.3 +: 100.7–102.7 Body1; 103.4–105.4 Body1; 108.4–148.4 Body1; 151.4–153.9 Body1; 154.7–156.7 Body1
+   เนื้อที่ r2.3 -: 100.7–102.7 Body1; 103.4–105.4 Body1; 109.1–146.4 Body1; 151.4–153.9 Body1; 154.7–156.7 Body1
+   dummy บนแกน: ไม่มี
+
+-- แกน 17 x ผ่าน (0.0, 88.7, 222.4)
+   cyl Ø2.50 t 100.7–102.7  Body1
+   cyl Ø2.50 t 154.7–156.7  Body1
+   เนื้อที่ r2.3 +: 100.7–102.7 Body1; 103.4–105.4 Body1; 108.4–146.4 Body1; 151.4–153.9 Body1; 154.7–156.7 Body1
+   เนื้อที่ r2.3 -: 100.7–102.7 Body1; 103.4–105.4 Body1; 108.4–146.4 Body1; 151.4–153.9 Body1; 154.7–156.7 Body1
+   dummy บนแกน: ไม่มี
+
+-- แกน 18 y ผ่าน (32.6, 0.0, 39.4)
+   cyl Ø2.20 t 2.4–3.9  Skirt_FL
+   เนื้อที่ r2.3 +: 2.4–2.7 Skirt_FL
+   เนื้อที่ r2.3 -: 1.8–4.8 Skirt_FL
+   dummy บนแกน: ไม่มี
+
+-- แกน 19 y ผ่าน (40.5, 0.0, 25.5)
+   cone47 Ø4.70 t -0.0–1.5  Skirt_FL
+   cyl Ø3.20 t 1.5–5.4  Skirt_FL
+   เนื้อที่ r2.3 +: 0.7–5.4 Skirt_FL; 5.4–7.0 ToF VL53L0X CJVL53L0XV
+   เนื้อที่ r2.3 -: 0.7–5.4 Skirt_FL; 5.4–7.0 ToF VL53L0X CJVL53L0XV
+   dummy บนแกน: M3x10 countersunk bolt shank D3 [ISO 10642] front L z25.5 | M3 hex nut AF5.5x2.4 [ISO 4032, round approx] front L z25.5
+
+-- แกน 20 y ผ่าน (40.5, 0.0, 45.5)
+   cone47 Ø4.70 t -0.0–1.5  Skirt_FL
+   cyl Ø3.20 t 1.5–5.4  Skirt_FL
+   เนื้อที่ r2.3 +: 0.7–5.4 Skirt_FL; 5.4–7.0 ToF VL53L0X CJVL53L0XV
+   เนื้อที่ r2.3 -: 0.7–5.4 Skirt_FL; 5.4–7.0 ToF VL53L0X CJVL53L0XV
+   dummy บนแกน: M3x10 countersunk bolt shank D3 [ISO 10642] front L z45.5 | M3 hex nut AF5.5x2.4 [ISO 4032, round approx] front L z45.5
+
+-- แกน 21 y ผ่าน (45.0, 0.0, 30.0)
+   cyl Ø3.20 t 238.0–241.0  Skirt_RL
+   cyl Ø3.20 t 243.6–246.0  Skirt_RL
+   cyl Ø3.20 t 245.9–250.0  Battery_Door
+   เนื้อที่ r2.3 +: 238.0–241.0 Skirt_RL; 243.6–246.0 Skirt_RL; 245.9–250.0 Battery_Door
+   เนื้อที่ r2.3 -: 238.0–241.0 Skirt_RL; 243.6–246.0 Skirt_RL; 245.9–250.0 Battery_Door
+   dummy บนแกน: M3x10 knurled thumb screw head D12x6 [assumed] battery door x45 | M3x10 thumb screw shank D3 battery door x45 | M3 hex nut [ISO 4032, round approx] captive in shoulder x45
+
+-- แกน 22 y ผ่าน (45.0, 0.0, 105.0)
+   cone45 Ø4.75 t 2.0–3.5  Face_Plate
+   cyl Ø3.20 t 3.5–7.6  Face_Plate
+   cyl Ø3.20 t 7.6–10.0  Cover_Front
+   เนื้อที่ r2.3 +: 2.6–7.6 Face_Plate; 7.6–10.0 Cover_Front
+   เนื้อที่ r2.3 -: 7.6–10.0 Cover_Front
+   dummy บนแกน: ไม่มี
+
+-- แกน 23 y ผ่าน (45.4, 0.0, 39.4)
+   cyl Ø2.20 t 2.4–5.4  Skirt_FL
+   เนื้อที่ r2.3 +: 0.0–2.4 Skirt_FL; 3.7–5.4 Skirt_FL
+   เนื้อที่ r2.3 -: 2.4–3.7 Skirt_FL; 5.4–7.0 ToF VL53L0X CJVL53L0XV
+   dummy บนแกน: ไม่มี
+
+-- แกน 24 y ผ่าน (46.0, 0.0, 96.0)
+   cyl Ø3.00 t 232.6–239.6  Body1
+   cyl Ø5.50 t 239.6–242.6  Body1
+   cyl Ø3.20 t 245.0–247.4  Fan_Cover
+   cone45 Ø4.75 t 247.4–249.0  Fan_Cover
+   เนื้อที่ r2.3 +: 232.6–239.6 Body1; 245.0–248.4 Fan_Cover
+   เนื้อที่ r2.3 -: 232.6–239.6 Body1; 245.0–248.4 Fan_Cover
+   dummy บนแกน: ไม่มี
+
+-- แกน 25 y ผ่าน (46.0, 0.0, 64.0)
+   cyl Ø3.00 t 232.6–239.6  Body1
+   cyl Ø5.50 t 239.6–242.6  Body1
+   เนื้อที่ r2.3 +: 232.6–239.6 Body1; 245.0–245.6 Fan_Cover; 247.6–249.0 Fan_Cover
+   เนื้อที่ r2.3 -: 232.6–239.6 Body1; 245.0–245.6 Fan_Cover; 247.6–249.0 Fan_Cover
+   dummy บนแกน: ไม่มี
+
+-- แกน 26 y ผ่าน (78.0, 0.0, 64.0)
+   cyl Ø3.00 t 232.6–239.6  Body1
+   cyl Ø5.50 t 239.6–242.6  Body1
+   เนื้อที่ r2.3 +: 232.6–239.6 Body1; 245.0–245.6 Fan_Cover; 247.6–249.0 Fan_Cover
+   เนื้อที่ r2.3 -: 232.6–239.6 Body1; 245.0–245.6 Fan_Cover; 247.6–249.0 Fan_Cover
+   dummy บนแกน: ไม่มี
+
+-- แกน 27 y ผ่าน (78.0, 0.0, 96.0)
+   cyl Ø3.00 t 232.6–239.6  Body1
+   cyl Ø5.50 t 239.6–242.6  Body1
+   cyl Ø3.20 t 245.0–247.4  Fan_Cover
+   cone45 Ø4.75 t 247.4–249.0  Fan_Cover
+   เนื้อที่ r2.3 +: 232.6–239.6 Body1; 245.0–248.4 Fan_Cover
+   เนื้อที่ r2.3 -: 232.6–239.6 Body1; 245.0–248.4 Fan_Cover
+   dummy บนแกน: ไม่มี
+
+-- แกน 28 y ผ่าน (85.0, 0.0, 24.0)
+   cone47 Ø4.70 t -4.0–-2.5  Front_Bumper
+   cyl Ø3.20 t -2.5–0.0  Front_Bumper
+   cyl Ø3.20 t 0.0–2.4  Front_Grille
+   เนื้อที่ r2.3 +: -3.3–0.0 Front_Bumper; 0.0–2.4 Front_Grille; 10.4–13.2 Brush_Guard
+   เนื้อที่ r2.3 -: -3.3–0.0 Front_Bumper; 0.0–2.4 Front_Grille; 10.4–13.2 Brush_Guard
+   dummy บนแกน: M3x10 countersunk bolt [ISO 10642] bumper x85 | M3 hex nut [ISO 4032, round approx] behind grille x85
+
+-- แกน 29 y ผ่าน (88.0, 0.0, 59.0)
+   cyl Ø3.20 t 234.5–237.7  Deck_Rear
+   cyl Ø3.20 t 240.3–242.3  Deck_Rear
+   เนื้อที่ r2.3 +: 233.7–237.7 Deck_Rear; 240.3–242.3 Deck_Rear
+   เนื้อที่ r2.3 -: 233.7–237.7 Deck_Rear; 240.3–242.3 Deck_Rear; 245.0–249.0 Fan_Cover
+   dummy บนแกน: M3x10 countersunk bolt [ISO 10642] cover wall B88 | M3 hex nut [ISO 4032, round approx] in deck block B88
+
+-- แกน 30 y ผ่าน (125.0, 0.0, 61.0)
+   cone45 Ø4.75 t 2.0–3.5  Face_Plate
+   cyl Ø3.20 t 3.5–7.6  Face_Plate
+   cyl Ø3.20 t 7.6–10.0  Cover_Front
+   เนื้อที่ r2.3 +: 2.6–7.6 Face_Plate; 7.6–10.0 Cover_Front
+   เนื้อที่ r2.3 -: 2.6–7.6 Face_Plate; 7.6–10.0 Cover_Front
+   dummy บนแกน: ไม่มี
+
+-- แกน 31 y ผ่าน (165.0, 0.0, 24.0)
+   cone47 Ø4.70 t -4.0–-2.5  Front_Bumper
+   cyl Ø3.20 t -2.5–0.0  Front_Bumper
+   cyl Ø3.20 t 0.0–2.4  Front_Grille
+   เนื้อที่ r2.3 +: -3.3–0.0 Front_Bumper; 0.0–2.4 Front_Grille; 10.4–13.2 Brush_Guard
+   เนื้อที่ r2.3 -: -3.3–0.0 Front_Bumper; 0.0–2.4 Front_Grille; 10.4–13.2 Brush_Guard
+   dummy บนแกน: M3x10 countersunk bolt [ISO 10642] bumper x165 | M3 hex nut [ISO 4032, round approx] behind grille x165
+
+-- แกน 32 y ผ่าน (190.0, 0.0, 59.0)
+   cyl Ø3.20 t 234.5–237.7  Deck_Rear
+   cyl Ø3.20 t 240.3–242.3  Deck_Rear
+   เนื้อที่ r2.3 +: 233.7–237.7 Deck_Rear; 240.3–242.3 Deck_Rear
+   เนื้อที่ r2.3 -: 233.7–237.7 Deck_Rear; 240.3–242.3 Deck_Rear
+   dummy บนแกน: M3x10 countersunk bolt [ISO 10642] cover wall B190 | M3 hex nut [ISO 4032, round approx] in deck block B190
+
+-- แกน 33 y ผ่าน (204.7, 0.0, 39.4)
+   cyl Ø2.20 t 2.4–5.4  Skirt_FR
+   เนื้อที่ r2.3 +: 2.4–3.7 Skirt_FR; 5.4–7.0 ToF VL53L0X CJVL53L0XV
+   เนื้อที่ r2.3 -: 0.0–2.4 Skirt_FR; 3.7–5.4 Skirt_FR
+   dummy บนแกน: ไม่มี
+
+-- แกน 34 y ผ่าน (205.0, 0.0, 105.0)
+   cone45 Ø4.75 t 2.0–3.6  Face_Plate
+   cyl Ø3.20 t 3.6–7.6  Face_Plate
+   cyl Ø3.20 t 7.6–10.0  Cover_Front
+   เนื้อที่ r2.3 +: 7.6–10.0 Cover_Front
+   เนื้อที่ r2.3 -: 2.6–7.6 Face_Plate; 7.6–10.0 Cover_Front
+   dummy บนแกน: ไม่มี
+
+-- แกน 35 y ผ่าน (209.5, 0.0, 25.5)
+   cone47 Ø4.70 t 0.0–1.5  Skirt_FR
+   cyl Ø3.20 t 1.5–5.4  Skirt_FR
+   เนื้อที่ r2.3 +: 0.7–5.4 Skirt_FR; 5.4–7.0 ToF VL53L0X CJVL53L0XV
+   เนื้อที่ r2.3 -: 0.7–5.4 Skirt_FR; 5.4–7.0 ToF VL53L0X CJVL53L0XV
+   dummy บนแกน: M3x10 countersunk bolt shank D3 [ISO 10642] front R z25.5 | M3 hex nut AF5.5x2.4 [ISO 4032, round approx] front R z25.5
+
+-- แกน 36 y ผ่าน (209.5, 0.0, 45.5)
+   cone47 Ø4.70 t 0.0–1.5  Skirt_FR
+   cyl Ø3.20 t 1.5–5.4  Skirt_FR
+   เนื้อที่ r2.3 +: 0.7–5.4 Skirt_FR; 5.4–7.0 ToF VL53L0X CJVL53L0XV
+   เนื้อที่ r2.3 -: 0.7–5.4 Skirt_FR; 5.4–7.0 ToF VL53L0X CJVL53L0XV
+   dummy บนแกน: M3x10 countersunk bolt shank D3 [ISO 10642] front R z45.5 | M3 hex nut AF5.5x2.4 [ISO 4032, round approx] front R z45.5
+
+-- แกน 37 y ผ่าน (212.0, 0.0, 30.0)
+   cyl Ø3.20 t 238.0–241.0  Skirt_RR
+   cyl Ø3.20 t 243.6–246.0  Skirt_RR
+   cyl Ø3.20 t 245.9–250.0  Battery_Door
+   เนื้อที่ r2.3 +: 238.0–241.0 Skirt_RR; 243.6–246.0 Skirt_RR; 245.9–249.9 Battery_Door
+   เนื้อที่ r2.3 -: 238.0–241.0 Skirt_RR; 243.6–246.0 Skirt_RR; 245.9–250.0 Battery_Door
+   dummy บนแกน: M3x10 knurled thumb screw head D12x6 [assumed] battery door x212 | M3x10 thumb screw shank D3 battery door x212 | M3 hex nut [ISO 4032, round approx] captive in shoulder x212
+
+-- แกน 38 y ผ่าน (217.3, 0.0, 39.4)
+   cyl Ø2.20 t 2.4–3.9  Skirt_FR
+   เนื้อที่ r2.3 +: 1.8–4.8 Skirt_FR
+   เนื้อที่ r2.3 -: 2.4–2.7 Skirt_FR
+   dummy บนแกน: ไม่มี
+
+-- แกน 39 z ผ่าน (28.0, 25.0, 0.0)
+   cyl Ø3.20 t 47.6–50.0  Skirt_FL
+   cyl Ø3.20 t 50.0–52.5  Deck_Front
+   cone45 Ø3.20 t 52.5–54.0  Deck_Front
+   เนื้อที่ r2.3 +: 47.6–50.0 Skirt_FL; 50.0–53.4 Deck_Front; 54.0–66.0 Cover_Front
+   เนื้อที่ r2.3 -: 47.6–50.0 Skirt_FL; 50.0–50.9 Deck_Front; 57.1–66.0 Cover_Front
+   dummy บนแกน: ไม่มี
+
+-- แกน 40 z ผ่าน (28.0, 49.0, 0.0)
+   cyl Ø3.20 t 47.6–50.0  Skirt_FL
+   cyl Ø3.20 t 50.0–52.5  Deck_Front
+   cone45 Ø3.20 t 52.5–54.0  Deck_Front
+   เนื้อที่ r2.3 +: 47.6–50.0 Skirt_FL; 50.0–53.4 Deck_Front; 54.0–66.0 Cover_Front
+   เนื้อที่ r2.3 -: 47.6–50.0 Skirt_FL; 50.0–53.4 Deck_Front; 54.0–66.0 Cover_Front
+   dummy บนแกน: ไม่มี
+
+-- แกน 41 z ผ่าน (28.0, 165.0, 0.0)
+   cyl Ø3.20 t 47.6–50.0  Skirt_RL
+   cyl Ø3.20 t 50.0–52.5  Deck_Rear
+   cone45 Ø3.20 t 52.5–54.0  Deck_Rear
+   เนื้อที่ r2.3 +: 47.6–50.0 Skirt_RL; 50.0–53.4 Deck_Rear
+   เนื้อที่ r2.3 -: 47.6–50.0 Skirt_RL; 50.0–53.4 Deck_Rear
+   dummy บนแกน: ไม่มี
+
+-- แกน 42 z ผ่าน (28.0, 225.0, 0.0)
+   cyl Ø3.20 t 47.6–50.0  Skirt_RL
+   cyl Ø3.20 t 50.0–52.5  Deck_Rear
+   cone45 Ø3.20 t 52.5–54.0  Deck_Rear
+   เนื้อที่ r2.3 +: 47.6–50.0 Skirt_RL; 50.0–53.4 Deck_Rear
+   เนื้อที่ r2.3 -: 47.6–50.0 Skirt_RL; 50.0–53.4 Deck_Rear
+   dummy บนแกน: ไม่มี
+
+-- แกน 43 z ผ่าน (32.0, 60.0, 0.0)
+   cone45 Ø6.30 t 0.0–1.5  Floor_A
+   cyl Ø3.20 t 1.5–5.0  Floor_A
+   cyl Ø3.20 t 50.0–54.0  Deck_Front
+   เนื้อที่ r2.3 +: 0.6–5.0 Floor_A; 50.0–54.0 Deck_Front
+   เนื้อที่ r2.3 -: 0.6–5.0 Floor_A; 50.0–54.0 Deck_Front
+   dummy บนแกน: standoff M3x45 brass F-F @(32,60)
+
+-- แกน 44 z ผ่าน (36.5, 153.5, 0.0)
+   cyl Ø2.70 t 50.0–54.0  Deck_Rear
+   เนื้อที่ r2.3 +: 50.0–54.0 Deck_Rear; 60.0–61.6 Raspberry Pi 5 board 8
+   เนื้อที่ r2.3 -: 50.0–54.0 Deck_Rear; 60.0–61.6 Raspberry Pi 5 board 8
+   dummy บนแกน: Pi 5 standoff M2.5 h6 @(28,154)
+
+-- แกน 45 z ผ่าน (36.5, 202.5, 0.0)
+   cyl Ø2.70 t 50.0–54.0  Deck_Rear
+   เนื้อที่ r2.3 +: 50.0–54.0 Deck_Rear; 60.0–61.6 Raspberry Pi 5 board 8
+   เนื้อที่ r2.3 -: 50.0–54.0 Deck_Rear; 60.0–61.6 Raspberry Pi 5 board 8
+   dummy บนแกน: Pi 5 standoff M2.5 h6 @(28,202)
+
+-- แกน 46 z ผ่าน (38.0, 16.5, 0.0)
+   cone45 Ø6.30 t 0.0–1.5  Floor_A
+   cyl Ø3.20 t 1.5–5.0  Floor_A
+   cyl Ø3.20 t 5.0–9.0  Brush_Head_Holder
+   เนื้อที่ r2.3 +: 0.6–5.0 Floor_A; 5.0–9.0 Brush_Head_Holder
+   เนื้อที่ r2.3 -: 0.6–5.0 Floor_A; 5.0–9.0 Brush_Head_Holder
+   dummy บนแกน: ไม่มี
+
+-- แกน 47 z ผ่าน (38.0, 43.5, 0.0)
+   cone45 Ø6.30 t 0.0–1.5  Floor_A
+   cyl Ø3.20 t 1.5–5.0  Floor_A
+   cyl Ø3.20 t 5.0–9.0  Brush_Head_Holder
+   เนื้อที่ r2.3 +: 0.6–5.0 Floor_A; 5.0–9.0 Brush_Head_Holder
+   เนื้อที่ r2.3 -: 0.6–5.0 Floor_A; 5.0–9.0 Brush_Head_Holder
+   dummy บนแกน: ไม่มี
+
+-- แกน 48 z ผ่าน (40.0, 182.0, 0.0)
+   cone45 Ø4.76 t 0.0–1.6  Floor_A
+   cyl Ø3.20 t 1.6–2.5  Floor_A
+   cyl Ø3.20 t 2.5–5.0  Floor_B
+   cyl Ø3.20 t 50.0–52.5  Deck_Rear
+   cone45 Ø4.76 t 52.5–54.0  Deck_Rear
+   เนื้อที่ r2.3 +: 0.6–2.5 Floor_A; 2.5–5.0 Floor_B; 50.0–53.4 Deck_Rear; 60.0–61.6 Raspberry Pi 5 board 8
+   เนื้อที่ r2.3 -: 0.6–5.0 Floor_A; 50.0–53.4 Deck_Rear; 60.0–61.6 Raspberry Pi 5 board 8
+   dummy บนแกน: standoff M3x45 brass F-F @(40,182)
+
+-- แกน 49 z ผ่าน (40.7, 102.0, 0.0)
+   cone45 Ø6.30 t 0.0–1.5  Floor_A
+   cyl Ø3.20 t 1.5–3.0  Floor_A
+   cyl Ø3.50 t 3.0–6.1  Motor_Bracket_L (25GA L)
+   เนื้อที่ r2.3 +: 0.6–3.0 Floor_A; 3.0–6.1 Motor_Bracket_L (25GA ; 12.8–18.1 Body1
+   เนื้อที่ r2.3 -: 0.6–3.0 Floor_A; 3.0–6.1 Motor_Bracket_L (25GA ; 16.6–18.1 Body1
+   dummy บนแกน: ไม่มี
+
+-- แกน 50 z ผ่าน (40.7, 118.0, 0.0)
+   cone45 Ø6.30 t 0.0–1.5  Floor_A
+   cyl Ø3.20 t 1.5–3.0  Floor_A
+   cyl Ø3.50 t 3.0–6.1  Motor_Bracket_L (25GA L)
+   เนื้อที่ r2.3 +: 0.6–3.0 Floor_A; 3.0–6.1 Motor_Bracket_L (25GA ; 16.6–18.1 Body1
+   เนื้อที่ r2.3 -: 0.6–3.0 Floor_A; 3.0–6.1 Motor_Bracket_L (25GA ; 12.8–18.1 Body1
+   dummy บนแกน: ไม่มี
+
+-- แกน 51 z ผ่าน (41.0, 65.0, 0.0)
+   cyl Ø3.20 t -3.0–0.0  Debris_Tray
+   cyl Ø4.00 t 0.0–5.0  Floor_A
+   เนื้อที่ r2.3 +: -3.0–0.0 Debris_Tray; 0.0–5.0 Floor_A
+   เนื้อที่ r2.3 -: -3.0–0.0 Debris_Tray; 0.0–5.0 Floor_A
+   dummy บนแกน: thumb screw M3x8 @x41 | heat-set M3 @x41
+
+-- แกน 52 z ผ่าน (41.1, 84.0, 0.0)
+   cone45 Ø6.30 t 0.0–1.6  Floor_A
+   cyl Ø3.20 t 1.6–5.0  Floor_A
+   cyl Ø3.20 t 5.0–5.5  Wheel_Liner_L
+   เนื้อที่ r2.3 +: 0.6–5.0 Floor_A; 5.0–5.5 Wheel_Liner_L
+   เนื้อที่ r2.3 -: 0.6–5.0 Floor_A; 5.0–5.5 Wheel_Liner_L
+   dummy บนแกน: ไม่มี
+
+-- แกน 53 z ผ่าน (41.1, 136.0, 0.0)
+   cone45 Ø6.30 t 0.0–1.6  Floor_A
+   cyl Ø3.20 t 1.6–5.0  Floor_A
+   cyl Ø3.20 t 5.0–5.5  Wheel_Liner_L
+   เนื้อที่ r2.3 +: 0.6–5.0 Floor_A; 5.0–5.5 Wheel_Liner_L
+   เนื้อที่ r2.3 -: 0.6–5.0 Floor_A; 5.0–5.5 Wheel_Liner_L
+   dummy บนแกน: ไม่มี
+
+-- แกน 54 z ผ่าน (43.5, 6.3, 0.0)
+   cone45 Ø6.30 t 0.0–1.5  Floor_A
+   cyl Ø3.20 t 1.5–5.0  Floor_A
+   cyl Ø3.20 t 5.0–8.0  Brush_Guard
+   เนื้อที่ r2.3 +: 0.6–5.0 Floor_A; 5.0–8.0 Brush_Guard
+   เนื้อที่ r2.3 -: 0.6–5.0 Floor_A; 5.0–8.0 Brush_Guard
+   dummy บนแกน: ไม่มี
+
+-- แกน 55 z ผ่าน (45.0, 150.0, 0.0)
+   cone45 Ø6.30 t 0.0–1.5  Floor_A
+   cyl Ø3.20 t 1.5–5.0  Floor_A
+   cyl Ø3.20 t 50.0–54.0  Deck_Rear
+   เนื้อที่ r2.3 +: 0.6–5.0 Floor_A; 50.0–54.0 Deck_Rear; 60.0–61.6 Raspberry Pi 5 board 8
+   เนื้อที่ r2.3 -: 0.6–5.0 Floor_A; 50.0–54.0 Deck_Rear
+   dummy บนแกน: standoff M3x45 brass F-F @(45,150)
+
+-- แกน 56 z ผ่าน (45.0, 235.0, 0.0)
+   cyl Ø3.20 t 50.0–54.0  Deck_Rear
+   เนื้อที่ r2.3 +: 50.0–54.0 Deck_Rear; 60.1–63.1 Body1; 64.9–66.0 Body1
+   เนื้อที่ r2.3 -: 50.0–54.0 Deck_Rear; 60.1–63.1 Body1; 64.9–66.0 Body1
+   dummy บนแกน: ไม่มี
+
+-- แกน 57 z ผ่าน (48.0, 18.0, 0.0)
+   cone39 Ø5.05 t 50.0–51.8  Deck_Front
+   cyl Ø3.60 t 51.8–59.0  Deck_Front
+   เนื้อที่ r2.3 +: 50.9–59.0 Deck_Front; 59.0–60.6 XL4015 (6V motor rail)
+   เนื้อที่ r2.3 -: 50.9–59.0 Deck_Front
+   dummy บนแกน: ไม่มี
+
+-- แกน 58 z ผ่าน (48.0, 49.0, 0.0)
+   cone39 Ø5.05 t 50.0–51.8  Deck_Front
+   cyl Ø3.60 t 51.8–59.0  Deck_Front
+   เนื้อที่ r2.3 +: 50.9–59.0 Deck_Front
+   เนื้อที่ r2.3 -: 50.9–59.0 Deck_Front; 59.0–60.6 XL4015 (6V motor rail)
+   dummy บนแกน: ไม่มี
+
+-- แกน 59 z ผ่าน (50.0, 124.0, 0.0)
+   cyl Ø3.20 t 50.0–52.0  Deck_Front
+   cyl Ø3.20 t 52.0–54.0  Deck_Rear
+   เนื้อที่ r2.3 +: 50.0–52.0 Deck_Front; 52.0–54.0 Deck_Rear
+   เนื้อที่ r2.3 -: 50.0–52.0 Deck_Front; 52.0–54.0 Deck_Rear
+   dummy บนแกน: ไม่มี
+
+-- แกน 60 z ผ่าน (50.0, 136.0, 0.0)
+   cyl Ø3.20 t 50.0–52.0  Deck_Front
+   cyl Ø3.20 t 52.0–54.0  Deck_Rear
+   เนื้อที่ r2.3 +: 50.0–52.0 Deck_Front; 52.0–54.0 Deck_Rear
+   เนื้อที่ r2.3 -: 50.0–52.0 Deck_Front; 52.0–54.0 Deck_Rear
+   dummy บนแกน: ไม่มี
+
+-- แกน 61 z ผ่าน (50.0, 184.0, 0.0)
+   cone45 Ø6.30 t 0.0–1.5  Floor_A
+   cyl Ø3.20 t 1.5–2.5  Floor_A
+   cyl Ø3.20 t 2.5–5.0  Floor_B
+   เนื้อที่ r2.3 +: 0.6–2.5 Floor_A; 2.5–5.0 Floor_B
+   เนื้อที่ r2.3 -: 0.6–2.5 Floor_A; 2.5–5.0 Floor_B
+   dummy บนแกน: ไม่มี
+
+-- แกน 62 z ผ่าน (50.0, 196.0, 0.0)
+   cone45 Ø6.30 t 0.0–1.5  Floor_A
+   cyl Ø3.20 t 1.5–2.5  Floor_A
+   cyl Ø3.20 t 2.5–5.0  Floor_B
+   cyl Ø7.00 t 5.0–15.0  Floor_B
+   เนื้อที่ r2.3 +: 0.6–2.5 Floor_A; 2.5–5.0 Floor_B
+   เนื้อที่ r2.3 -: 0.6–2.5 Floor_A; 2.5–5.0 Floor_B
+   dummy บนแกน: ไม่มี
+
+-- แกน 63 z ผ่าน (50.5, 19.5, 0.0)
+   cyl Ø3.20 t 54.0–54.0  Deck_Front
+   เนื้อที่ r2.3 +: 50.0–54.0 Deck_Front; 59.0–60.6 XL4015 (6V motor rail)
+   เนื้อที่ r2.3 -: 50.5–59.0 Deck_Front; 59.0–60.6 XL4015 (6V motor rail)
+   dummy บนแกน: ไม่มี
+
+-- แกน 64 z ผ่าน (50.5, 49.5, 0.0)
+   cyl Ø3.20 t 54.0–54.0  Deck_Front
+   เนื้อที่ r2.3 +: 50.0–54.0 Deck_Front
+   เนื้อที่ r2.3 -: 50.0–59.0 Deck_Front; 59.0–60.6 XL4015 (6V motor rail)
+   dummy บนแกน: ไม่มี
+
+-- แกน 65 z ผ่าน (54.7, 102.0, 0.0)
+   cone45 Ø6.30 t 0.0–1.5  Floor_A
+   cyl Ø3.20 t 1.5–3.0  Floor_A
+   cyl Ø3.50 t 3.0–6.1  Motor_Bracket_L (25GA L)
+   เนื้อที่ r2.3 +: 0.6–3.0 Floor_A; 3.0–6.1 Motor_Bracket_L (25GA ; 12.8–18.1 Body1
+   เนื้อที่ r2.3 -: 0.6–3.0 Floor_A; 3.0–6.1 Motor_Bracket_L (25GA ; 16.6–18.1 Body1
+   dummy บนแกน: ไม่มี
+
+-- แกน 66 z ผ่าน (54.7, 118.0, 0.0)
+   cone45 Ø6.30 t 0.0–1.5  Floor_A
+   cyl Ø3.20 t 1.5–3.0  Floor_A
+   cyl Ø3.50 t 3.0–6.1  Motor_Bracket_L (25GA L)
+   เนื้อที่ r2.3 +: 0.6–3.0 Floor_A; 3.0–6.1 Motor_Bracket_L (25GA ; 16.6–18.1 Body1
+   เนื้อที่ r2.3 -: 0.6–3.0 Floor_A; 3.0–6.1 Motor_Bracket_L (25GA ; 12.8–18.1 Body1
+   dummy บนแกน: ไม่มี
+
+-- แกน 67 z ผ่าน (60.0, 124.0, 0.0)
+   cyl Ø3.20 t 109.6–112.6  Cover_Front
+   เนื้อที่ r2.3 +: 109.6–112.6 Cover_Front
+   เนื้อที่ r2.3 -: 109.6–112.6 Cover_Front
+   dummy บนแกน: ไม่มี
+
+-- แกน 68 z ผ่าน (70.0, 114.0, 0.0)
+   cone47 Ø4.70 t 50.0–51.5  Deck_Front
+   cyl Ø3.20 t 51.5–54.0  Deck_Front
+   cyl Ø3.20 t 56.6–66.0  Cover_Post_L (70,114) D12x58.6 support post, M3 from under deck
+   เนื้อที่ r2.3 +: 50.7–54.0 Deck_Front; 56.6–78.0 Cover_Post_L (70,114) 
+   เนื้อที่ r2.3 -: 50.7–54.0 Deck_Front; 56.6–78.0 Cover_Post_L (70,114) 
+   dummy บนแกน: M3x10 countersunk bolt [ISO 10642] under deck @(70,114) | M3 hex nut [ISO 4032, round approx] post foot @(70,114)
+
+-- แกน 69 z ผ่าน (72.0, 130.0, 0.0)
+   cyl Ø3.10 t 50.0–52.0  Deck_Front
+   cyl Ø3.10 t 52.0–54.0  Deck_Rear
+   เนื้อที่ r2.3 +: 50.0–52.0 Deck_Front; 52.0–54.0 Deck_Rear
+   เนื้อที่ r2.3 -: 50.0–52.0 Deck_Front; 52.0–54.0 Deck_Rear
+   dummy บนแกน: ไม่มี
+
+-- แกน 70 z ผ่าน (72.0, 190.0, 0.0)
+   cyl Ø3.10 t 0.0–2.5  Floor_A
+   cyl Ø3.10 t 2.5–5.0  Floor_B
+   เนื้อที่ r2.3 +: 0.0–2.5 Floor_A; 2.5–15.0 Floor_B; 15.0–17.0 LiPo 3S 5200 140x44x30
+   เนื้อที่ r2.3 -: 0.0–2.5 Floor_A; 2.5–17.0 Floor_B
+   dummy บนแกน: ไม่มี
+
+-- แกน 71 z ผ่าน (75.5, 55.0, 0.0)
+   cyl Ø3.20 t 109.6–115.0  Cover_Front
+   เนื้อที่ r2.3 +: 109.6–115.0 Cover_Front; 115.0–119.0 Old PanTilt SERVO BASE
+   เนื้อที่ r2.3 -: 109.6–115.0 Cover_Front; 115.0–119.0 Old PanTilt SERVO BASE
+   dummy บนแกน: ไม่มี
+
+-- แกน 72 z ผ่าน (75.5, 99.0, 0.0)
+   cyl Ø3.20 t 109.6–115.0  Cover_Front
+   เนื้อที่ r2.3 +: 109.6–115.0 Cover_Front; 115.0–119.0 Old PanTilt SERVO BASE
+   เนื้อที่ r2.3 -: 109.6–115.0 Cover_Front; 115.0–119.0 Old PanTilt SERVO BASE
+   dummy บนแกน: ไม่มี
+
+-- แกน 73 z ผ่าน (86.0, 192.0, 0.0)
+   cyl Ø3.20 t 117.6–125.0  Top_Handle
+   เนื้อที่ r2.3 +: 117.6–137.0 Top_Handle
+   เนื้อที่ r2.3 -: 117.6–137.0 Top_Handle
+   dummy บนแกน: M3x10 bolt from under roof [ISO 4762] handle x86 | M3 hex nut [ISO 4032, round approx] in handle foot x86
+
+-- แกน 74 z ผ่าน (94.5, 153.5, 0.0)
+   cyl Ø2.70 t 50.0–54.0  Deck_Rear
+   เนื้อที่ r2.3 +: 50.0–54.0 Deck_Rear; 60.0–61.6 Raspberry Pi 5 board 8
+   เนื้อที่ r2.3 -: 50.0–54.0 Deck_Rear; 60.0–61.6 Raspberry Pi 5 board 8
+   dummy บนแกน: Pi 5 standoff M2.5 h6 @(86,154)
+
+-- แกน 75 z ผ่าน (94.5, 202.5, 0.0)
+   cyl Ø2.70 t 50.0–54.0  Deck_Rear
+   เนื้อที่ r2.3 +: 38.0–45.0 LiPo 3S 5200 140x44x30; 50.0–54.0 Deck_Rear; 60.0–61.6 Raspberry Pi 5 board 8
+   เนื้อที่ r2.3 -: 38.0–45.0 LiPo 3S 5200 140x44x30; 50.0–54.0 Deck_Rear; 60.0–61.6 Raspberry Pi 5 board 8
+   dummy บนแกน: Pi 5 standoff M2.5 h6 @(86,202)
+
+-- แกน 76 z ผ่าน (95.0, 20.0, 0.0)
+   cyl Ø3.20 t 79.0–82.0  Cover_Front
+   cyl Ø3.20 t 82.0–82.9  Camera_Window_Cap
+   cone47 Ø4.70 t 82.9–84.4  Camera_Window_Cap
+   เนื้อที่ r2.3 +: 67.0–75.0 XL4015 (6V motor rail); 79.0–82.0 Cover_Front; 82.0–83.7 Camera_Window_Cap
+   เนื้อที่ r2.3 -: 79.0–82.0 Cover_Front; 82.0–83.7 Camera_Window_Cap
+   dummy บนแกน: M3x8 countersunk bolt [ISO 10642] window cap @(95,20) | M3 hex nut [ISO 4032, round approx] under camera shelf @(95,20)
+
+-- แกน 77 z ผ่าน (95.0, 124.0, 0.0)
+   cyl Ø3.20 t 50.0–52.0  Deck_Front
+   cyl Ø3.20 t 52.0–54.0  Deck_Rear
+   เนื้อที่ r2.3 +: 50.0–52.0 Deck_Front; 52.0–54.0 Deck_Rear
+   เนื้อที่ r2.3 -: 50.0–52.0 Deck_Front; 52.0–54.0 Deck_Rear
+   dummy บนแกน: ไม่มี
+
+-- แกน 78 z ผ่าน (95.0, 136.0, 0.0)
+   cyl Ø3.20 t 50.0–52.0  Deck_Front
+   cyl Ø3.20 t 52.0–54.0  Deck_Rear
+   เนื้อที่ r2.3 +: 50.0–52.0 Deck_Front; 52.0–54.0 Deck_Rear
+   เนื้อที่ r2.3 -: 50.0–52.0 Deck_Front; 52.0–54.0 Deck_Rear
+   dummy บนแกน: ไม่มี
+
+-- แกน 79 z ผ่าน (95.0, 184.0, 0.0)
+   cone45 Ø6.30 t 0.0–1.5  Floor_A
+   cyl Ø3.20 t 1.5–2.5  Floor_A
+   cyl Ø3.20 t 2.5–5.0  Floor_B
+   cyl Ø7.00 t 5.0–15.1  Floor_B
+   เนื้อที่ r2.3 +: 0.6–2.5 Floor_A; 2.5–5.0 Floor_B; 15.1–27.1 Floor_B
+   เนื้อที่ r2.3 -: 0.6–2.5 Floor_A; 2.5–5.0 Floor_B
+   dummy บนแกน: ไม่มี
+
+-- แกน 80 z ผ่าน (95.0, 196.0, 0.0)
+   cone45 Ø6.30 t 0.0–1.5  Floor_A
+   cyl Ø3.20 t 1.5–2.5  Floor_A
+   cyl Ø3.20 t 2.5–5.0  Floor_B
+   cyl Ø7.00 t 5.0–15.0  Floor_B
+   เนื้อที่ r2.3 +: 0.6–2.5 Floor_A; 2.5–5.0 Floor_B; 15.0–27.0 LiPo 3S 5200 140x44x30
+   เนื้อที่ r2.3 -: 0.6–2.5 Floor_A; 2.5–5.0 Floor_B; 15.0–27.0 LiPo 3S 5200 140x44x30
+   dummy บนแกน: ไม่มี
+
+-- แกน 81 z ผ่าน (100.0, 14.0, 0.0)
+   cyl Ø6.40 t 46.0–48.5  Front_Grille
+   cyl Ø3.20 t 48.5–50.0  Front_Grille
+   cyl Ø3.20 t 50.0–52.5  Deck_Front
+   cone45 Ø3.20 t 52.5–54.0  Deck_Front
+   เนื้อที่ r2.3 +: 48.5–50.0 Front_Grille; 50.0–53.4 Deck_Front; 59.0–60.6 XL4015 (6V motor rail)
+   เนื้อที่ r2.3 -: 48.5–50.0 Front_Grille; 50.0–53.4 Deck_Front
+   dummy บนแกน: ไม่มี
+
+-- แกน 82 z ผ่าน (100.0, 77.0, 0.0)
+   cyl Ø5.00 t 50.5–54.0  Deck_Front
+   เนื้อที่ r2.3 +: 50.0–50.5 Deck_Front; 51.0–66.0 Cover_Front
+   เนื้อที่ r2.3 -: 50.0–50.5 Deck_Front; 51.0–66.0 Cover_Front
+   dummy บนแกน: ไม่มี
+
+-- แกน 83 z ผ่าน (103.4, 138.7, 0.0)
+   cone45 Ø5.20 t 0.0–1.2  Floor_A
+   cyl Ø2.70 t 1.2–5.0  Floor_A
+   cyl Ø3.00 t 11.0–12.5  Body1
+   เนื้อที่ r2.3 +: 0.1–5.0 Floor_A; 11.0–12.5 Body1
+   เนื้อที่ r2.3 -: 0.1–5.0 Floor_A; 11.0–12.5 Body1
+   dummy บนแกน: MDD3A standoff M2.5 brass h6 @(103,139)
+
+-- แกน 84 z ผ่าน (103.4, 175.3, 0.0)
+   cone45 Ø5.20 t 0.0–1.2  Floor_A
+   cyl Ø2.70 t 1.2–5.0  Floor_A
+   cyl Ø3.00 t 11.0–12.5  Body1
+   เนื้อที่ r2.3 +: 0.1–5.0 Floor_A; 11.0–12.5 Body1
+   เนื้อที่ r2.3 -: 0.1–5.0 Floor_A; 11.0–12.5 Body1
+   dummy บนแกน: MDD3A standoff M2.5 brass h6 @(103,175)
+
+-- แกน 85 z ผ่าน (104.5, 19.5, 0.0)
+   cyl Ø3.20 t 54.0–54.0  Deck_Front
+   เนื้อที่ r2.3 +: 50.0–54.0 Deck_Front; 59.0–60.6 XL4015 (6V motor rail); 60.6–66.0 XL4015 (6V motor rail)
+   เนื้อที่ r2.3 -: 46.0–50.0 Front_Grille; 50.0–54.0 Deck_Front; 59.0–60.6 XL4015 (6V motor rail)
+   dummy บนแกน: ไม่มี
+
+-- แกน 86 z ผ่าน (104.5, 49.5, 0.0)
+   cyl Ø3.20 t 54.0–54.0  Deck_Front
+   เนื้อที่ r2.3 +: 50.0–54.0 Deck_Front
+   เนื้อที่ r2.3 -: 50.0–54.0 Deck_Front; 59.0–60.6 XL4015 (6V motor rail); 60.6–66.0 XL4015 (6V motor rail)
+   dummy บนแกน: ไม่มี
+
+-- แกน 87 z ผ่าน (106.2, 230.0, 0.0)
+   cyl Ø4.00 t 4.0–10.0  Floor_B
+   เนื้อที่ r2.3 +: 0.0–10.0 Floor_B; 10.0–11.0 caster flange 50x31x1 ; 15.0–22.0 LiPo 3S 5200 140x44x30
+   เนื้อที่ r2.3 -: 0.0–10.0 Floor_B; 10.0–11.0 caster flange 50x31x1 ; 15.0–22.0 LiPo 3S 5200 140x44x30
+   dummy บนแกน: M3x6 pan head bolt caster @(106.25,230)
+
+-- แกน 88 z ผ่าน (107.0, 40.0, 0.0)
+   cone45 Ø3.40 t 50.0–51.2  Deck_Front
+   cyl Ø2.20 t 51.2–54.0  Deck_Front
+   เนื้อที่ r2.3 +: 50.0–54.0 Deck_Front; 59.0–60.6 XL4015 (6V motor rail)
+   เนื้อที่ r2.3 -: 50.0–54.0 Deck_Front; 59.0–60.6 XL4015 (6V motor rail)
+   dummy บนแกน: XL4015 (6V motor rail) OUT screw terminal 10x8 h10 overhang 1 [assumed
+
+-- แกน 89 z ผ่าน (107.0, 96.0, 0.0)
+   cone45 Ø3.40 t 50.0–51.2  Deck_Front
+   cyl Ø2.20 t 51.2–54.0  Deck_Front
+   เนื้อที่ r2.3 +: 50.0–54.0 Deck_Front
+   เนื้อที่ r2.3 -: 50.0–54.0 Deck_Front
+   dummy บนแกน: ไม่มี
+
+-- แกน 90 z ผ่าน (109.0, 18.0, 0.0)
+   cone39 Ø5.05 t 50.0–51.8  Deck_Front
+   cyl Ø3.60 t 51.8–59.0  Deck_Front
+   เนื้อที่ r2.3 +: 50.9–59.0 Deck_Front; 59.0–60.6 XL4015 (6V motor rail)
+   เนื้อที่ r2.3 -: 50.9–59.0 Deck_Front
+   dummy บนแกน: ไม่มี
+
+-- แกน 91 z ผ่าน (109.0, 49.0, 0.0)
+   cone39 Ø5.05 t 50.0–51.8  Deck_Front
+   cyl Ø3.60 t 51.8–59.0  Deck_Front
+   เนื้อที่ r2.3 +: 50.9–59.0 Deck_Front
+   เนื้อที่ r2.3 -: 50.9–59.0 Deck_Front; 59.0–60.6 XL4015 (6V motor rail)
+   dummy บนแกน: ไม่มี
+
+-- แกน 92 z ผ่าน (114.8, 103.1, 0.0)
+   cone45 Ø5.20 t 0.0–1.2  Floor_A
+   cyl Ø2.70 t 1.2–5.0  Floor_A
+   เนื้อที่ r2.3 +: 0.1–10.0 Floor_A; 10.0–11.0 double-sided foam tape; 11.0–12.6 Body1
+   เนื้อที่ r2.3 -: 0.1–11.5 Floor_A
+   dummy บนแกน: ไม่มี
+
+-- แกน 93 z ผ่าน (114.8, 120.9, 0.0)
+   cone45 Ø5.20 t 0.0–1.2  Floor_A
+   cyl Ø2.70 t 1.2–5.0  Floor_A
+   เนื้อที่ r2.3 +: 0.1–11.5 Floor_A
+   เนื้อที่ r2.3 -: 0.1–10.0 Floor_A; 10.0–11.0 double-sided foam tape; 11.0–12.6 Body1
+   dummy บนแกน: ไม่มี
+
+-- แกน 94 z ผ่าน (115.0, 101.0, 0.0)
+   cyl Ø6.00 t 50.0–54.0  Deck_Front
+   เนื้อที่ r2.3 +: 
+   เนื้อที่ r2.3 -: 53.5–54.0 Deck_Front
+   dummy บนแกน: ไม่มี
+
+-- แกน 95 z ผ่าน (115.0, 109.0, 0.0)
+   cyl Ø6.00 t 50.0–54.0  Deck_Front
+   เนื้อที่ r2.3 +: 
+   เนื้อที่ r2.3 -: 
+   dummy บนแกน: ไม่มี
+
+-- แกน 96 z ผ่าน (115.5, 40.1, 0.0)
+   cone45 Ø3.95 t 50.0–51.2  Deck_Front
+   cyl Ø2.70 t 51.2–54.0  Deck_Front
+   เนื้อที่ r2.3 +: 50.1–54.0 Deck_Front
+   เนื้อที่ r2.3 -: 50.1–54.0 Deck_Front
+   dummy บนแกน: ไม่มี
+
+-- แกน 97 z ผ่าน (115.5, 95.9, 0.0)
+   cone45 Ø3.95 t 50.0–51.2  Deck_Front
+   cyl Ø2.70 t 51.2–54.0  Deck_Front
+   เนื้อที่ r2.3 +: 53.5–54.0 Deck_Front
+   เนื้อที่ r2.3 -: 50.1–54.0 Deck_Front
+   dummy บนแกน: ไม่มี
+
+-- แกน 98 z ผ่าน (121.7, 88.8, -0.0)
+   cyl Ø2.50 t 243.4–245.4  Body1
+   เนื้อที่ r2.3 +: 243.4–245.4 Body1; 245.4–257.4 Logitech Brio 4K
+   เนื้อที่ r2.3 -: 243.4–245.4 Body1; 245.4–257.4 Logitech Brio 4K
+   dummy บนแกน: ไม่มี
+
+-- แกน 99 z ผ่าน (122.5, 40.1, 0.0)
+   cone45 Ø3.95 t 50.0–51.2  Deck_Front
+   cyl Ø2.70 t 51.2–59.0  Deck_Front
+   เนื้อที่ r2.3 +: 50.1–59.0 Deck_Front; 59.0–60.6 Body1
+   เนื้อที่ r2.3 -: 50.1–59.0 Deck_Front; 59.0–60.6 Body1
+   dummy บนแกน: ไม่มี
+
+-- แกน 100 z ผ่าน (122.5, 95.9, 0.0)
+   cone45 Ø3.95 t 50.0–51.2  Deck_Front
+   cyl Ø2.70 t 51.2–59.0  Deck_Front
+   เนื้อที่ r2.3 +: 53.5–59.0 Deck_Front; 59.0–60.6 Body1
+   เนื้อที่ r2.3 -: 50.1–59.0 Deck_Front; 59.0–60.6 Body1
+   dummy บนแกน: ไม่มี
+
+-- แกน 101 z ผ่าน (125.0, 45.0, 0.0)
+   cyl Ø3.20 t 145.0–148.0  PanTilt_Shroud
+   เนื้อที่ r2.3 +: 141.0–145.0 Old PanTilt SERVO BASE; 145.0–148.0 PanTilt_Shroud
+   เนื้อที่ r2.3 -: 141.0–145.0 Old PanTilt SERVO BASE; 145.0–148.0 PanTilt_Shroud
+   dummy บนแกน: M3 bolt shank D3 shroud @(125,45) [need M3x12] | M3 hex nut [ISO 4032, round approx] under pan-tilt base top @(125,45)
+
+-- แกน 102 z ผ่าน (125.0, 113.0, 0.0)
+   cyl Ø3.20 t 145.0–148.0  PanTilt_Shroud
+   เนื้อที่ r2.3 +: 141.0–145.0 Old PanTilt SERVO BASE; 145.0–148.0 PanTilt_Shroud
+   เนื้อที่ r2.3 -: 141.0–145.0 Old PanTilt SERVO BASE; 145.0–148.0 PanTilt_Shroud
+   dummy บนแกน: M3 bolt shank D3 shroud @(125,113) [need M3x12] | M3 hex nut [ISO 4032, round approx] under pan-tilt base top @(125,113)
+
+-- แกน 103 z ผ่าน (128.7, 81.8, -0.0)
+   cyl Ø2.50 t 243.4–245.4  Body1
+   เนื้อที่ r2.3 +: 243.4–245.4 Body1; 245.4–257.4 Logitech Brio 4K
+   เนื้อที่ r2.3 -: 243.4–245.4 Body1; 245.4–257.4 Logitech Brio 4K
+   dummy บนแกน: ไม่มี
+
+-- แกน 104 z ผ่าน (128.7, 95.8, -0.0)
+   cyl Ø2.50 t 243.4–245.4  Body1
+   เนื้อที่ r2.3 +: 243.4–245.4 Body1; 245.4–257.4 Logitech Brio 4K
+   เนื้อที่ r2.3 -: 243.4–245.4 Body1; 245.4–257.4 Logitech Brio 4K
+   dummy บนแกน: ไม่มี
+
+-- แกน 105 z ผ่าน (133.5, 126.5, 0.0)
+   cyl Ø3.20 t 54.0–54.0  Deck_Rear
+   เนื้อที่ r2.3 +: 50.0–52.0 Deck_Front; 52.0–54.0 Deck_Rear
+   เนื้อที่ r2.3 -: 50.0–52.0 Deck_Front; 52.0–54.0 Deck_Rear
+   dummy บนแกน: ไม่มี
+
+-- แกน 106 z ผ่าน (134.5, 40.1, 0.0)
+   cone45 Ø3.95 t 50.0–51.2  Deck_Front
+   cyl Ø2.70 t 51.2–54.0  Deck_Front
+   เนื้อที่ r2.3 +: 50.1–54.0 Deck_Front; 59.0–60.6 Body1
+   เนื้อที่ r2.3 -: 50.1–54.0 Deck_Front; 59.0–60.6 Body1
+   dummy บนแกน: ไม่มี
+
+-- แกน 107 z ผ่าน (134.5, 95.9, 0.0)
+   cone45 Ø3.95 t 50.0–51.2  Deck_Front
+   cyl Ø2.70 t 51.2–54.0  Deck_Front
+   เนื้อที่ r2.3 +: 53.5–54.0 Deck_Front; 59.0–60.6 Body1
+   เนื้อที่ r2.3 -: 50.1–54.0 Deck_Front; 59.0–60.6 Body1
+   dummy บนแกน: ไม่มี
+
+-- แกน 108 z ผ่าน (135.0, 101.0, 0.0)
+   cyl Ø6.00 t 50.0–54.0  Deck_Front
+   เนื้อที่ r2.3 +: 
+   เนื้อที่ r2.3 -: 53.5–54.0 Deck_Front; 59.0–60.6 Body1
+   dummy บนแกน: ไม่มี
+
+-- แกน 109 z ผ่าน (135.0, 109.0, 0.0)
+   cyl Ø6.00 t 50.0–54.0  Deck_Front
+   เนื้อที่ r2.3 +: 
+   เนื้อที่ r2.3 -: 
+   dummy บนแกน: ไม่มี
+
+-- แกน 110 z ผ่าน (135.2, 103.1, 0.0)
+   cone45 Ø5.20 t 0.0–1.2  Floor_A
+   cyl Ø2.70 t 1.2–5.0  Floor_A
+   เนื้อที่ r2.3 +: 0.1–10.0 Floor_A; 10.0–11.0 double-sided foam tape; 11.0–12.6 Body1
+   เนื้อที่ r2.3 -: 0.1–11.5 Floor_A
+   dummy บนแกน: ไม่มี
+
+-- แกน 111 z ผ่าน (135.2, 120.9, 0.0)
+   cone45 Ø5.20 t 0.0–1.2  Floor_A
+   cyl Ø2.70 t 1.2–5.0  Floor_A
+   เนื้อที่ r2.3 +: 0.1–11.5 Floor_A
+   เนื้อที่ r2.3 -: 0.1–10.0 Floor_A; 10.0–11.0 double-sided foam tape; 11.0–12.6 Body1
+   dummy บนแกน: ไม่มี
+
+-- แกน 112 z ผ่าน (135.7, 88.8, -0.0)
+   cyl Ø2.50 t 243.4–245.4  Body1
+   เนื้อที่ r2.3 +: 243.4–245.4 Body1; 245.4–257.4 Logitech Brio 4K
+   เนื้อที่ r2.3 -: 243.4–245.4 Body1; 245.4–257.4 Logitech Brio 4K
+   dummy บนแกน: ไม่มี
+
+-- แกน 113 z ผ่าน (141.5, 40.1, 0.0)
+   cone45 Ø3.95 t 50.0–51.2  Deck_Front
+   cyl Ø2.70 t 51.2–59.0  Deck_Front
+   เนื้อที่ r2.3 +: 50.1–59.0 Deck_Front; 59.0–60.6 Body1
+   เนื้อที่ r2.3 -: 50.1–59.0 Deck_Front; 59.0–60.6 Body1
+   dummy บนแกน: ไม่มี
+
+-- แกน 114 z ผ่าน (141.5, 95.9, 0.0)
+   cone45 Ø3.95 t 50.0–51.2  Deck_Front
+   cyl Ø2.70 t 51.2–59.0  Deck_Front
+   เนื้อที่ r2.3 +: 50.1–59.0 Deck_Front; 59.0–60.6 Body1
+   เนื้อที่ r2.3 -: 50.1–59.0 Deck_Front; 59.0–60.6 Body1
+   dummy บนแกน: ไม่มี
+
+-- แกน 115 z ผ่าน (143.0, 40.0, 0.0)
+   cone45 Ø3.40 t 50.0–51.2  Deck_Front
+   cyl Ø2.20 t 51.2–53.5  Deck_Front
+   เนื้อที่ r2.3 +: 50.0–59.0 Deck_Front; 59.0–60.6 Body1
+   เนื้อที่ r2.3 -: 50.0–59.0 Deck_Front; 59.0–60.6 Body1
+   dummy บนแกน: ไม่มี
+
+-- แกน 116 z ผ่าน (143.0, 96.0, 0.0)
+   cone45 Ø3.40 t 50.0–51.2  Deck_Front
+   cyl Ø2.20 t 51.2–53.5  Deck_Front
+   เนื้อที่ r2.3 +: 50.0–59.0 Deck_Front; 59.0–60.6 Body1
+   เนื้อที่ r2.3 -: 50.0–59.0 Deck_Front; 59.0–60.6 Body1
+   dummy บนแกน: ไม่มี
+
+-- แกน 117 z ผ่าน (143.0, 236.0, 0.0)
+   cyl Ø6.00 t 50.0–54.0  Deck_Rear
+   เนื้อที่ r2.3 +: 
+   เนื้อที่ r2.3 -: 
+   dummy บนแกน: ไม่มี
+
+-- แกน 118 z ผ่าน (143.0, 232.0, 0.0)
+   cyl Ø6.00 t 50.0–54.0  Deck_Rear
+   เนื้อที่ r2.3 +: 
+   เนื้อที่ r2.3 -: 38.0–45.0 LiPo 3S 5200 140x44x30
+   dummy บนแกน: ไม่มี
+
+-- แกน 119 z ผ่าน (143.8, 230.0, 0.0)
+   cyl Ø4.00 t 4.0–10.0  Floor_B
+   เนื้อที่ r2.3 +: 0.0–10.0 Floor_B; 10.0–11.0 caster flange 50x31x1 ; 15.0–22.0 LiPo 3S 5200 140x44x30
+   เนื้อที่ r2.3 -: 0.0–10.0 Floor_B; 10.0–11.0 caster flange 50x31x1 ; 15.0–22.0 LiPo 3S 5200 140x44x30
+   dummy บนแกน: M3x6 pan head bolt caster @(143.75,230)
+
+-- แกน 120 z ผ่าน (146.6, 138.7, 0.0)
+   cone45 Ø5.20 t 0.0–1.2  Floor_A
+   cyl Ø2.70 t 1.2–5.0  Floor_A
+   cyl Ø3.00 t 11.0–12.5  Body1
+   เนื้อที่ r2.3 +: 0.1–5.0 Floor_A; 11.0–12.5 Body1
+   เนื้อที่ r2.3 -: 0.1–5.0 Floor_A; 11.0–12.5 Body1
+   dummy บนแกน: MDD3A standoff M2.5 brass h6 @(147,139)
+
+-- แกน 121 z ผ่าน (146.6, 175.3, 0.0)
+   cone45 Ø5.20 t 0.0–1.2  Floor_A
+   cyl Ø2.70 t 1.2–5.0  Floor_A
+   cyl Ø3.00 t 11.0–12.5  Body1
+   เนื้อที่ r2.3 +: 0.1–5.0 Floor_A; 11.0–12.5 Body1
+   เนื้อที่ r2.3 -: 0.1–5.0 Floor_A; 11.0–12.5 Body1
+   dummy บนแกน: MDD3A standoff M2.5 brass h6 @(147,175)
+
+-- แกน 122 z ผ่าน (150.0, 14.0, 0.0)
+   cyl Ø6.40 t 46.0–48.5  Front_Grille
+   cyl Ø3.20 t 48.5–50.0  Front_Grille
+   cyl Ø3.20 t 50.0–52.5  Deck_Front
+   cone45 Ø3.20 t 52.5–54.0  Deck_Front
+   เนื้อที่ r2.3 +: 48.5–50.0 Front_Grille; 50.0–53.4 Deck_Front
+   เนื้อที่ r2.3 -: 48.5–50.0 Front_Grille; 50.0–53.4 Deck_Front
+   dummy บนแกน: ไม่มี
+
+-- แกน 123 z ผ่าน (150.0, 77.0, 0.0)
+   cyl Ø5.00 t 50.5–54.0  Deck_Front
+   เนื้อที่ r2.3 +: 50.0–50.5 Deck_Front; 51.0–66.0 Cover_Front
+   เนื้อที่ r2.3 -: 50.0–50.5 Deck_Front; 51.0–66.0 Cover_Front
+   dummy บนแกน: ไม่มี
+
+-- แกน 124 z ผ่าน (155.0, 20.0, 0.0)
+   cyl Ø3.20 t 79.0–82.0  Cover_Front
+   cyl Ø3.20 t 82.0–82.9  Camera_Window_Cap
+   cone47 Ø4.70 t 82.9–84.4  Camera_Window_Cap
+   เนื้อที่ r2.3 +: 79.0–82.0 Cover_Front; 82.0–83.7 Camera_Window_Cap
+   เนื้อที่ r2.3 -: 79.0–82.0 Cover_Front; 82.0–83.7 Camera_Window_Cap
+   dummy บนแกน: M3x8 countersunk bolt [ISO 10642] window cap @(155,20) | M3 hex nut [ISO 4032, round approx] under camera shelf @(155,20)
+
+-- แกน 125 z ผ่าน (155.0, 124.0, 0.0)
+   cyl Ø3.20 t 50.0–52.0  Deck_Front
+   cyl Ø3.20 t 52.0–54.0  Deck_Rear
+   เนื้อที่ r2.3 +: 50.0–52.0 Deck_Front; 52.0–54.0 Deck_Rear
+   เนื้อที่ r2.3 -: 50.0–52.0 Deck_Front; 52.0–54.0 Deck_Rear
+   dummy บนแกน: ไม่มี
+
+-- แกน 126 z ผ่าน (155.0, 136.0, 0.0)
+   cyl Ø3.20 t 50.0–52.0  Deck_Front
+   cyl Ø3.20 t 52.0–54.0  Deck_Rear
+   เนื้อที่ r2.3 +: 50.0–52.0 Deck_Front; 52.0–54.0 Deck_Rear
+   เนื้อที่ r2.3 -: 50.0–52.0 Deck_Front; 52.0–54.0 Deck_Rear
+   dummy บนแกน: ไม่มี
+
+-- แกน 127 z ผ่าน (155.0, 184.0, 0.0)
+   cone45 Ø6.30 t 0.0–1.5  Floor_A
+   cyl Ø3.20 t 1.5–2.5  Floor_A
+   cyl Ø3.20 t 2.5–5.0  Floor_B
+   cyl Ø7.00 t 5.0–15.1  Floor_B
+   เนื้อที่ r2.3 +: 0.6–2.5 Floor_A; 2.5–5.0 Floor_B; 15.1–27.1 Floor_B
+   เนื้อที่ r2.3 -: 0.6–2.5 Floor_A; 2.5–5.0 Floor_B
+   dummy บนแกน: ไม่มี
+
+-- แกน 128 z ผ่าน (155.0, 196.0, 0.0)
+   cone45 Ø6.30 t 0.0–1.5  Floor_A
+   cyl Ø3.20 t 1.5–2.5  Floor_A
+   cyl Ø3.20 t 2.5–5.0  Floor_B
+   cyl Ø7.00 t 5.0–15.0  Floor_B
+   เนื้อที่ r2.3 +: 0.6–2.5 Floor_A; 2.5–5.0 Floor_B; 15.0–27.0 LiPo 3S 5200 140x44x30
+   เนื้อที่ r2.3 -: 0.6–2.5 Floor_A; 2.5–5.0 Floor_B; 15.0–27.0 LiPo 3S 5200 140x44x30
+   dummy บนแกน: ไม่มี
+
+-- แกน 129 z ผ่าน (159.0, 200.0, 0.0)
+   cone42 Ø4.85 t 50.0–51.8  Deck_Rear
+   cyl Ø3.20 t 51.8–59.0  Deck_Rear
+   เนื้อที่ r2.3 +: 38.0–45.0 LiPo 3S 5200 140x44x30; 50.8–59.0 Deck_Rear; 59.0–60.6 Power board perfboard 
+   เนื้อที่ r2.3 -: 38.0–45.0 LiPo 3S 5200 140x44x30; 50.8–59.0 Deck_Rear; 59.0–60.6 Power board perfboard 
+   dummy บนแกน: M3 hex nut [ISO 4032, round approx] power board @(159,200) | M3x14 countersunk bolt [ISO 10642] power board @(159,200)
+
+-- แกน 130 z ผ่าน (160.5, 25.7, 0.0)
+   cyl Ø3.20 t 50.0–54.0  Deck_Front
+   เนื้อที่ r2.3 +: 50.0–54.0 Deck_Front; 62.0–63.6 ESP32 expansion board ; 63.6–66.0 ESP32 DevKit 30P + fem
+   เนื้อที่ r2.3 -: 50.0–54.0 Deck_Front; 62.0–63.6 ESP32 expansion board ; 63.6–66.0 ESP32 DevKit 30P + fem
+   dummy บนแกน: ไม่มี
+
+-- แกน 131 z ผ่าน (161.5, 68.3, 0.0)
+   cyl Ø3.20 t 50.0–54.0  Deck_Front
+   เนื้อที่ r2.3 +: 47.6–50.0 M3x6 pan head under de; 50.0–54.0 Deck_Front; 62.0–63.6 ESP32 expansion board ; 63.6–66.0 ESP32 DevKit 30P + fem; 63.6–66.0 ESP32 board port-edge 
+   เนื้อที่ r2.3 -: 47.6–50.0 M3x6 pan head under de; 50.0–54.0 Deck_Front; 62.0–63.6 ESP32 expansion board ; 63.6–66.0 ESP32 DevKit 30P + fem
+   dummy บนแกน: ESP32 standoff M3 h8 brass @(161.5,68.3)
+
+-- แกน 132 z ผ่าน (164.0, 192.0, 0.0)
+   cyl Ø3.20 t 117.6–125.0  Top_Handle
+   เนื้อที่ r2.3 +: 117.6–137.0 Top_Handle
+   เนื้อที่ r2.3 -: 117.6–137.0 Top_Handle
+   dummy บนแกน: M3x10 bolt from under roof [ISO 4762] handle x164 | M3 hex nut [ISO 4032, round approx] in handle foot x164
+
+-- แกน 133 z ผ่าน (165.5, 78.2, 0.0)
+   cyl Ø3.20 t 50.0–54.0  Deck_Front
+   เนื้อที่ r2.3 +: 50.0–54.0 Deck_Front; 62.0–63.6 ESP32 expansion board ; 63.6–66.0 ESP32 board port-edge 
+   เนื้อที่ r2.3 -: 50.0–54.0 Deck_Front; 62.0–63.6 ESP32 expansion board ; 63.6–66.0 ESP32 DevKit 30P + fem; 63.6–66.0 ESP32 board port-edge 
+   dummy บนแกน: ไม่มี
+
+-- แกน 134 z ผ่าน (167.0, 232.0, 0.0)
+   cyl Ø6.00 t 50.0–54.0  Deck_Rear
+   เนื้อที่ r2.3 +: 
+   เนื้อที่ r2.3 -: 38.0–45.0 LiPo 3S 5200 140x44x30
+   dummy บนแกน: ไม่มี
+
+-- แกน 135 z ผ่าน (167.0, 236.0, 0.0)
+   cyl Ø6.00 t 50.0–54.0  Deck_Rear
+   เนื้อที่ r2.3 +: 
+   เนื้อที่ r2.3 -: 
+   dummy บนแกน: ไม่มี
+
+-- แกน 136 z ผ่าน (174.4, 20.3, 0.0)
+   cyl Ø3.20 t 50.0–54.0  Deck_Front
+   เนื้อที่ r2.3 +: 47.6–50.0 M3x6 pan head under de; 50.0–54.0 Deck_Front; 62.0–63.6 ESP32 expansion board ; 63.6–66.0 ESP32 DevKit 30P + fem
+   เนื้อที่ r2.3 -: 47.6–50.0 M3x6 pan head under de; 50.0–54.0 Deck_Front; 62.0–63.6 ESP32 expansion board ; 63.6–66.0 ESP32 DevKit 30P + fem
+   dummy บนแกน: ESP32 standoff M3 h8 brass @(174.4,20.3)
+
+-- แกน 137 z ผ่าน (174.5, 55.0, 0.0)
+   cyl Ø3.20 t 109.6–115.0  Cover_Front
+   เนื้อที่ r2.3 +: 109.6–115.0 Cover_Front; 115.0–119.0 Old PanTilt SERVO BASE
+   เนื้อที่ r2.3 -: 109.6–115.0 Cover_Front; 115.0–119.0 Old PanTilt SERVO BASE
+   dummy บนแกน: ไม่มี
+
+-- แกน 138 z ผ่าน (174.5, 99.0, 0.0)
+   cyl Ø3.20 t 109.6–115.0  Cover_Front
+   เนื้อที่ r2.3 +: 109.6–115.0 Cover_Front; 115.0–119.0 Old PanTilt SERVO BASE
+   เนื้อที่ r2.3 -: 109.6–115.0 Cover_Front; 115.0–119.0 Old PanTilt SERVO BASE
+   dummy บนแกน: ไม่มี
+
+-- แกน 139 z ผ่าน (175.0, 114.0, 0.0)
+   cone47 Ø4.70 t 50.0–51.5  Deck_Front
+   cyl Ø3.20 t 51.5–54.0  Deck_Front
+   cyl Ø3.20 t 56.6–66.0  Cover_Post_R (175,114) D12x58.6 support post, M3 from under deck
+   เนื้อที่ r2.3 +: 50.7–54.0 Deck_Front; 56.6–78.0 Cover_Post_R (175,114)
+   เนื้อที่ r2.3 -: 50.7–54.0 Deck_Front; 56.6–78.0 Cover_Post_R (175,114)
+   dummy บนแกน: M3x10 countersunk bolt [ISO 10642] under deck @(175,114) | M3 hex nut [ISO 4032, round approx] post foot @(175,114)
+
+-- แกน 140 z ผ่าน (178.0, 130.0, 0.0)
+   cyl Ø3.10 t 50.0–52.0  Deck_Front
+   cyl Ø3.10 t 52.0–54.0  Deck_Rear
+   เนื้อที่ r2.3 +: 50.0–52.0 Deck_Front; 52.0–54.0 Deck_Rear
+   เนื้อที่ r2.3 -: 50.0–52.0 Deck_Front; 52.0–54.0 Deck_Rear
+   dummy บนแกน: ไม่มี
+
+-- แกน 141 z ผ่าน (178.0, 190.0, 0.0)
+   cyl Ø3.10 t 0.0–2.5  Floor_A
+   cyl Ø3.10 t 2.5–5.0  Floor_B
+   เนื้อที่ r2.3 +: 0.0–2.5 Floor_A; 2.5–15.0 Floor_B; 15.0–17.0 LiPo 3S 5200 140x44x30
+   เนื้อที่ r2.3 -: 0.0–2.5 Floor_A; 2.5–17.0 Floor_B
+   dummy บนแกน: ไม่มี
+
+-- แกน 142 z ผ่าน (187.5, 126.5, 0.0)
+   cyl Ø3.20 t 54.0–54.0  Deck_Rear
+   เนื้อที่ r2.3 +: 50.0–52.0 Deck_Front; 52.0–54.0 Deck_Rear; 54.0–66.0 Brush MOSFET module 34
+   เนื้อที่ r2.3 -: 50.0–52.0 Deck_Front; 52.0–54.0 Deck_Rear
+   dummy บนแกน: ไม่มี
+
+-- แกน 143 z ผ่าน (187.5, 156.5, 0.0)
+   cyl Ø3.20 t 54.0–54.0  Deck_Rear
+   เนื้อที่ r2.3 +: 50.0–54.0 Deck_Rear; 54.0–66.0 Brush MOSFET module 34
+   เนื้อที่ r2.3 -: 50.0–54.0 Deck_Rear; 54.0–66.0 Brush MOSFET module 34
+   dummy บนแกน: ไม่มี
+
+-- แกน 144 z ผ่าน (190.0, 124.0, 0.0)
+   cyl Ø3.20 t 109.6–112.6  Cover_Front
+   เนื้อที่ r2.3 +: 109.6–112.6 Cover_Front
+   เนื้อที่ r2.3 -: 109.6–112.6 Cover_Front
+   dummy บนแกน: ไม่มี
+
+-- แกน 145 z ผ่าน (193.0, 86.0, 0.0)
+   cyl Ø6.00 t 50.0–54.0  Deck_Front
+   เนื้อที่ r2.3 +: 
+   เนื้อที่ r2.3 -: 
+   dummy บนแกน: ไม่มี
+
+-- แกน 146 z ผ่าน (193.0, 90.0, 0.0)
+   cyl Ø6.00 t 50.0–54.0  Deck_Front
+   เนื้อที่ r2.3 +: 
+   เนื้อที่ r2.3 -: 
+   dummy บนแกน: ไม่มี
+
+-- แกน 147 z ผ่าน (193.5, 78.2, 0.0)
+   cyl Ø3.20 t 50.0–54.0  Deck_Front
+   เนื้อที่ r2.3 +: 50.0–54.0 Deck_Front; 62.0–63.6 ESP32 expansion board ; 63.6–66.0 ESP32 board port-edge 
+   เนื้อที่ r2.3 -: 50.0–54.0 Deck_Front; 62.0–63.6 ESP32 expansion board ; 63.6–66.0 ESP32 DevKit 30P + fem; 63.6–66.0 ESP32 board port-edge 
+   dummy บนแกน: ไม่มี
+
+-- แกน 148 z ผ่าน (195.3, 102.0, 0.0)
+   cone45 Ø6.30 t 0.0–1.5  Floor_A
+   cyl Ø3.20 t 1.5–3.0  Floor_A
+   cyl Ø3.50 t 3.0–6.1  Motor_Bracket_R (25GA L)
+   เนื้อที่ r2.3 +: 0.6–3.0 Floor_A; 3.0–6.1 Motor_Bracket_R (25GA ; 12.8–18.1 Body1
+   เนื้อที่ r2.3 -: 0.6–3.0 Floor_A; 3.0–6.1 Motor_Bracket_R (25GA ; 16.6–18.1 Body1
+   dummy บนแกน: ไม่มี
+
+-- แกน 149 z ผ่าน (195.3, 118.0, 0.0)
+   cone45 Ø6.30 t 0.0–1.5  Floor_A
+   cyl Ø3.20 t 1.5–3.0  Floor_A
+   cyl Ø3.50 t 3.0–6.1  Motor_Bracket_R (25GA L)
+   เนื้อที่ r2.3 +: 0.6–3.0 Floor_A; 3.0–6.1 Motor_Bracket_R (25GA ; 16.6–18.1 Body1
+   เนื้อที่ r2.3 -: 0.6–3.0 Floor_A; 3.0–6.1 Motor_Bracket_R (25GA ; 12.8–18.1 Body1
+   dummy บนแกน: ไม่มี
+
+-- แกน 150 z ผ่าน (200.0, 124.0, 0.0)
+   cyl Ø3.20 t 50.0–52.0  Deck_Front
+   cyl Ø3.20 t 52.0–54.0  Deck_Rear
+   เนื้อที่ r2.3 +: 50.0–52.0 Deck_Front; 52.0–54.0 Deck_Rear; 54.0–66.0 Brush MOSFET module 34
+   เนื้อที่ r2.3 -: 50.0–52.0 Deck_Front; 52.0–54.0 Deck_Rear
+   dummy บนแกน: ไม่มี
+
+-- แกน 151 z ผ่าน (200.0, 136.0, 0.0)
+   cyl Ø3.20 t 50.0–52.0  Deck_Front
+   cyl Ø3.20 t 52.0–54.0  Deck_Rear
+   เนื้อที่ r2.3 +: 50.0–52.0 Deck_Front; 52.0–54.0 Deck_Rear; 54.0–66.0 Brush MOSFET module 34
+   เนื้อที่ r2.3 -: 50.0–52.0 Deck_Front; 52.0–54.0 Deck_Rear; 54.0–66.0 Brush MOSFET module 34
+   dummy บนแกน: ไม่มี
+
+-- แกน 152 z ผ่าน (200.0, 184.0, 0.0)
+   cone45 Ø6.30 t 0.0–1.5  Floor_A
+   cyl Ø3.20 t 1.5–2.5  Floor_A
+   cyl Ø3.20 t 2.5–5.0  Floor_B
+   เนื้อที่ r2.3 +: 0.6–2.5 Floor_A; 2.5–5.0 Floor_B
+   เนื้อที่ r2.3 -: 0.6–2.5 Floor_A; 2.5–5.0 Floor_B
+   dummy บนแกน: ไม่มี
+
+-- แกน 153 z ผ่าน (200.0, 196.0, 0.0)
+   cone45 Ø6.30 t 0.0–1.5  Floor_A
+   cyl Ø3.20 t 1.5–2.5  Floor_A
+   cyl Ø3.20 t 2.5–5.0  Floor_B
+   cyl Ø7.00 t 5.0–15.0  Floor_B
+   เนื้อที่ r2.3 +: 0.6–2.5 Floor_A; 2.5–5.0 Floor_B
+   เนื้อที่ r2.3 -: 0.6–2.5 Floor_A; 2.5–5.0 Floor_B
+   dummy บนแกน: ไม่มี
+
+-- แกน 154 z ผ่าน (201.0, 200.0, 0.0)
+   cone42 Ø4.85 t 50.0–51.8  Deck_Rear
+   cyl Ø3.20 t 51.8–59.0  Deck_Rear
+   เนื้อที่ r2.3 +: 50.8–59.0 Deck_Rear; 59.0–60.6 Power board perfboard 
+   เนื้อที่ r2.3 -: 50.8–59.0 Deck_Rear; 59.0–60.6 Power board perfboard 
+   dummy บนแกน: M3x14 countersunk bolt [ISO 10642] power board @(201,200) | M3 hex nut [ISO 4032, round approx] power board @(201,200)
+
+-- แกน 155 z ผ่าน (201.4, 20.3, 0.0)
+   cyl Ø3.20 t 50.0–54.0  Deck_Front
+   เนื้อที่ r2.3 +: 47.6–50.0 M3x6 pan head under de; 50.0–54.0 Deck_Front; 62.0–63.6 ESP32 expansion board ; 63.6–66.0 ESP32 DevKit 30P + fem
+   เนื้อที่ r2.3 -: 47.6–50.0 M3x6 pan head under de; 50.0–54.0 Deck_Front; 62.0–63.6 ESP32 expansion board ; 63.6–66.0 ESP32 DevKit 30P + fem
+   dummy บนแกน: ESP32 standoff M3 h8 brass @(201.4,20.3)
+
+-- แกน 156 z ผ่าน (205.0, 90.0, 0.0)
+   cyl Ø6.00 t 50.0–54.0  Deck_Front
+   เนื้อที่ r2.3 +: 
+   เนื้อที่ r2.3 -: 
+   dummy บนแกน: ไม่มี
+
+-- แกน 157 z ผ่าน (205.0, 86.0, 0.0)
+   cyl Ø6.00 t 50.0–54.0  Deck_Front
+   เนื้อที่ r2.3 +: 
+   เนื้อที่ r2.3 -: 
+   dummy บนแกน: ไม่มี
+
+-- แกน 158 z ผ่าน (205.0, 150.0, 0.0)
+   cone45 Ø6.30 t 0.0–1.5  Floor_A
+   cyl Ø3.20 t 1.5–5.0  Floor_A
+   cyl Ø3.20 t 50.0–54.0  Deck_Rear
+   เนื้อที่ r2.3 +: 0.6–5.0 Floor_A; 50.0–54.0 Deck_Rear
+   เนื้อที่ r2.3 -: 0.6–5.0 Floor_A; 50.0–54.0 Deck_Rear
+   dummy บนแกน: standoff M3x45 brass F-F @(205,150)
+
+-- แกน 159 z ผ่าน (205.0, 235.0, 0.0)
+   cyl Ø3.20 t 50.0–54.0  Deck_Rear
+   เนื้อที่ r2.3 +: 50.0–54.0 Deck_Rear
+   เนื้อที่ r2.3 -: 50.0–54.0 Deck_Rear
+   dummy บนแกน: ไม่มี
+
+-- แกน 160 z ผ่าน (206.5, 6.3, 0.0)
+   cone45 Ø6.30 t 0.0–1.5  Floor_A
+   cyl Ø3.20 t 1.5–5.0  Floor_A
+   cyl Ø3.20 t 5.0–8.0  Brush_Guard
+   เนื้อที่ r2.3 +: 0.6–5.0 Floor_A; 5.0–8.0 Brush_Guard
+   เนื้อที่ r2.3 -: 0.6–5.0 Floor_A; 5.0–8.0 Brush_Guard
+   dummy บนแกน: ไม่มี
+
+-- แกน 161 z ผ่าน (207.5, 68.3, 0.0)
+   cyl Ø3.20 t 50.0–54.0  Deck_Front
+   เนื้อที่ r2.3 +: 47.6–50.0 M3x6 pan head under de; 50.0–54.0 Deck_Front; 62.0–63.6 ESP32 expansion board ; 63.6–66.0 ESP32 DevKit 30P + fem; 63.6–66.0 ESP32 board port-edge 
+   เนื้อที่ r2.3 -: 47.6–50.0 M3x6 pan head under de; 50.0–54.0 Deck_Front; 62.0–63.6 ESP32 expansion board ; 63.6–66.0 ESP32 DevKit 30P + fem
+   dummy บนแกน: ESP32 standoff M3 h8 brass @(207.5,68.3)
+
+-- แกน 162 z ผ่าน (208.9, 27.4, 0.0)
+   cyl Ø3.20 t 50.0–54.0  Deck_Front
+   เนื้อที่ r2.3 +: 50.0–54.0 Deck_Front; 62.0–63.6 ESP32 expansion board ; 63.6–66.0 ESP32 DevKit 30P + fem
+   เนื้อที่ r2.3 -: 50.0–54.0 Deck_Front; 62.0–63.6 ESP32 expansion board ; 63.6–66.0 ESP32 DevKit 30P + fem
+   dummy บนแกน: ไม่มี
+
+-- แกน 163 z ผ่าน (208.9, 84.0, 0.0)
+   cone45 Ø6.30 t 0.0–1.6  Floor_A
+   cyl Ø3.20 t 1.6–5.0  Floor_A
+   cyl Ø3.20 t 5.0–5.5  Wheel_Liner_R
+   เนื้อที่ r2.3 +: 0.6–5.0 Floor_A; 5.0–5.5 Wheel_Liner_R
+   เนื้อที่ r2.3 -: 0.6–5.0 Floor_A; 5.0–5.5 Wheel_Liner_R
+   dummy บนแกน: ไม่มี
+
+-- แกน 164 z ผ่าน (208.9, 136.0, 0.0)
+   cone45 Ø6.30 t 0.0–1.6  Floor_A
+   cyl Ø3.20 t 1.6–5.0  Floor_A
+   cyl Ø3.20 t 5.0–5.5  Wheel_Liner_R
+   เนื้อที่ r2.3 +: 0.6–5.0 Floor_A; 5.0–5.5 Wheel_Liner_R
+   เนื้อที่ r2.3 -: 0.6–5.0 Floor_A; 5.0–5.5 Wheel_Liner_R
+   dummy บนแกน: ไม่มี
+
+-- แกน 165 z ผ่าน (209.0, 65.0, 0.0)
+   cyl Ø3.20 t -3.0–0.0  Debris_Tray
+   cyl Ø4.00 t 0.0–5.0  Floor_A
+   เนื้อที่ r2.3 +: -3.0–0.0 Debris_Tray; 0.0–5.0 Floor_A
+   เนื้อที่ r2.3 -: -3.0–0.0 Debris_Tray; 0.0–5.0 Floor_A
+   dummy บนแกน: thumb screw M3x8 @x209 | heat-set M3 @x209
+
+-- แกน 166 z ผ่าน (209.3, 102.0, 0.0)
+   cone45 Ø6.30 t 0.0–1.5  Floor_A
+   cyl Ø3.20 t 1.5–3.0  Floor_A
+   cyl Ø3.50 t 3.0–6.1  Motor_Bracket_R (25GA L)
+   เนื้อที่ r2.3 +: 0.6–3.0 Floor_A; 3.0–6.1 Motor_Bracket_R (25GA ; 12.8–18.1 Body1
+   เนื้อที่ r2.3 -: 0.6–3.0 Floor_A; 3.0–6.1 Motor_Bracket_R (25GA ; 16.6–18.1 Body1
+   dummy บนแกน: ไม่มี
+
+-- แกน 167 z ผ่าน (209.3, 118.0, 0.0)
+   cone45 Ø6.30 t 0.0–1.5  Floor_A
+   cyl Ø3.20 t 1.5–3.0  Floor_A
+   cyl Ø3.50 t 3.0–6.1  Motor_Bracket_R (25GA L)
+   เนื้อที่ r2.3 +: 0.6–3.0 Floor_A; 3.0–6.1 Motor_Bracket_R (25GA ; 16.6–18.1 Body1
+   เนื้อที่ r2.3 -: 0.6–3.0 Floor_A; 3.0–6.1 Motor_Bracket_R (25GA ; 12.8–18.1 Body1
+   dummy บนแกน: ไม่มี
+
+-- แกน 168 z ผ่าน (210.0, 182.0, 0.0)
+   cone45 Ø4.76 t 0.0–1.6  Floor_A
+   cyl Ø3.20 t 1.6–2.5  Floor_A
+   cyl Ø3.20 t 2.5–5.0  Floor_B
+   cyl Ø3.20 t 50.0–52.5  Deck_Rear
+   cone45 Ø4.76 t 52.5–54.0  Deck_Rear
+   เนื้อที่ r2.3 +: 0.6–2.5 Floor_A; 2.5–5.0 Floor_B; 50.0–53.4 Deck_Rear
+   เนื้อที่ r2.3 -: 0.6–5.0 Floor_A; 50.0–53.4 Deck_Rear
+   dummy บนแกน: standoff M3x45 brass F-F @(210,182)
+
+-- แกน 169 z ผ่าน (216.0, 17.5, 0.0)
+   cone45 Ø6.30 t 0.0–1.5  Floor_A
+   cyl Ø3.20 t 1.5–5.0  Floor_A
+   cyl Ø3.20 t 5.0–8.0  Brush_Motor_Holder_N20
+   เนื้อที่ r2.3 +: 0.6–5.0 Floor_A; 5.0–8.0 Brush_Motor_Holder_N20
+   เนื้อที่ r2.3 -: 0.6–5.0 Floor_A; 5.0–8.0 Brush_Motor_Holder_N20
+   dummy บนแกน: ไม่มี
+
+-- แกน 170 z ผ่าน (216.0, 42.5, 0.0)
+   cone45 Ø6.30 t 0.0–1.5  Floor_A
+   cyl Ø3.20 t 1.5–5.0  Floor_A
+   cyl Ø3.20 t 5.0–8.0  Brush_Motor_Holder_N20
+   เนื้อที่ r2.3 +: 0.6–5.0 Floor_A; 5.0–8.0 Brush_Motor_Holder_N20
+   เนื้อที่ r2.3 -: 0.6–5.0 Floor_A; 5.0–8.0 Brush_Motor_Holder_N20
+   dummy บนแกน: ไม่มี
+
+-- แกน 171 z ผ่าน (218.0, 60.0, 0.0)
+   cone45 Ø6.30 t 0.0–1.5  Floor_A
+   cyl Ø3.20 t 1.5–5.0  Floor_A
+   cyl Ø3.20 t 50.0–54.0  Deck_Front
+   เนื้อที่ r2.3 +: 0.6–5.0 Floor_A; 50.0–54.0 Deck_Front
+   เนื้อที่ r2.3 -: 0.6–5.0 Floor_A; 50.0–54.0 Deck_Front
+   dummy บนแกน: standoff M3x45 brass F-F @(218,60)
+
+-- แกน 172 z ผ่าน (222.0, 25.0, 0.0)
+   cyl Ø3.20 t 47.6–50.0  Skirt_FR
+   cyl Ø3.20 t 50.0–52.5  Deck_Front
+   cone45 Ø3.20 t 52.5–54.0  Deck_Front
+   เนื้อที่ r2.3 +: 47.6–50.0 Skirt_FR; 50.0–53.4 Deck_Front; 54.0–66.0 Cover_Front
+   เนื้อที่ r2.3 -: 47.6–50.0 Skirt_FR; 50.0–50.9 Deck_Front; 57.1–66.0 Cover_Front
+   dummy บนแกน: ไม่มี
+
+-- แกน 173 z ผ่าน (222.0, 49.0, 0.0)
+   cyl Ø3.20 t 47.6–50.0  Skirt_FR
+   cyl Ø3.20 t 50.0–52.5  Deck_Front
+   cone45 Ø3.20 t 52.5–54.0  Deck_Front
+   เนื้อที่ r2.3 +: 38.5–40.2 Skirt_FR; 47.6–50.0 Skirt_FR; 50.0–53.4 Deck_Front; 54.0–66.0 Cover_Front
+   เนื้อที่ r2.3 -: 47.6–50.0 Skirt_FR; 50.0–53.4 Deck_Front; 54.0–66.0 Cover_Front
+   dummy บนแกน: ไม่มี
+
+-- แกน 174 z ผ่าน (222.0, 185.0, 0.0)
+   cyl Ø3.20 t 47.6–50.0  Skirt_RR
+   cyl Ø3.20 t 50.0–52.5  Deck_Rear
+   cone45 Ø3.20 t 52.5–54.0  Deck_Rear
+   เนื้อที่ r2.3 +: 47.6–50.0 Skirt_RR; 50.0–53.4 Deck_Rear
+   เนื้อที่ r2.3 -: 47.6–50.0 Skirt_RR; 50.0–53.4 Deck_Rear
+   dummy บนแกน: M3x10 countersunk bolt [ISO 10642] cover wall R185
+
+-- แกน 175 z ผ่าน (222.0, 228.0, 0.0)
+   cyl Ø3.20 t 47.6–50.0  Skirt_RR
+   cyl Ø3.20 t 50.0–52.5  Deck_Rear
+   cone45 Ø3.20 t 52.5–54.0  Deck_Rear
+   เนื้อที่ r2.3 +: 37.3–41.4 Skirt_RR; 47.6–50.0 Skirt_RR; 50.0–50.9 Deck_Rear
+   เนื้อที่ r2.3 -: 47.6–50.0 Skirt_RR; 50.0–53.4 Deck_Rear
+   dummy บนแกน: ไม่มี
+
+เวลา 166 s
