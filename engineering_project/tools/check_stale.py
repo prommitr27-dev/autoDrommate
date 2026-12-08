@@ -36,6 +36,7 @@ RETIRED = [
     (r"TCRT5000 ?\(?ตัวเปล่า|TCRT5000 \(bare|R 220 ?Ω|220 ?Ω ?x ?4|220Ω─LED|ตัวเปล่า \+ R|ตัวเปล่า 5\.8", "front IR = blue 4-pin TCRT5000 module (AO to ADC, 3V3), sensor desoldered and wired into the old floor pocket (Joo 2026-12-04, FACTS, 18, 19 §4)"),
     (r"สกรูมือหมุน M3x10|thumb screw M3x10|M3x10 knurled", "battery door thumb screws are M3x12 (Joo 2026-12-08, FACTS); CAD dummy names may still say M3x10"),
     (r"M3x8 หัวจม \(countersunk\) ฝาปิดช่องกล้อง", "camera window cap uses M3x7 countersunk (Joo 2026-12-08, FACTS)"),
+    (r"M3x7 เตเปอร์", "camera window cap: M3x10 countersunk cut to 8 (no M3x7/M3x8 in stock, Joo 2026-12-08, FACTS)"),
     (r"GPIO27 = buzzer|buzzer \(GPIO27\)|ว่าง 2 ขา", "no buzzer (Joo 2026-12-02): status by LED colour only, GPIO12/13/27 free (FACTS, 19 §7)"),
 ]
 
