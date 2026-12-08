@@ -34,6 +34,8 @@ RETIRED = [
     (r"M2 ?x ?10 \+ น็อต|น็อต M2 ?x ?10|M2x10 x8", "ToF boards are held by M3x10 countersunk + nut (job 152, FACTS)"),
     (r"ToF[^|\n]{0,40}~฿408|MOSFET D4184[^|\n]{0,40}\[ต้องหาราคา\]", "ToF x4, MOSFET module AOD4184, MINI560 #2, XT30 pair ordered 2026-12-03 (SHOPPING_LIST A0)"),
     (r"TCRT5000 ?\(?ตัวเปล่า|TCRT5000 \(bare|R 220 ?Ω|220 ?Ω ?x ?4|220Ω─LED|ตัวเปล่า \+ R|ตัวเปล่า 5\.8", "front IR = blue 4-pin TCRT5000 module (AO to ADC, 3V3), sensor desoldered and wired into the old floor pocket (Joo 2026-12-04, FACTS, 18, 19 §4)"),
+    (r"สกรูมือหมุน M3x10|thumb screw M3x10|M3x10 knurled", "battery door thumb screws are M3x12 (Joo 2026-12-08, FACTS); CAD dummy names may still say M3x10"),
+    (r"M3x8 หัวจม \(countersunk\) ฝาปิดช่องกล้อง", "camera window cap uses M3x7 countersunk (Joo 2026-12-08, FACTS)"),
     (r"GPIO27 = buzzer|buzzer \(GPIO27\)|ว่าง 2 ขา", "no buzzer (Joo 2026-12-02): status by LED colour only, GPIO12/13/27 free (FACTS, 19 §7)"),
 ]
 
