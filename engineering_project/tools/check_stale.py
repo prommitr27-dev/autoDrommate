@@ -10,6 +10,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 
 # (regex, what replaced it)
 RETIRED = [
+    (r"(ToF|VL53|25 x 10\.7)[^|\n]{0,40}รู Ø3|M3x10[^|\n]{0,20}\(ToF", "ToF boards: holes Ø2.5, use M2x10 countersunk + M2 nut, slot 19.5-22.5 (Joo 2026-12-09, FACTS)"),
     (r"MOSFET[^|\n]{0,40}ขนาดจริงรอวัด", "MOSFET module measured: HW-517 33 x 16 x 14, no mounting holes (Joo 2026-12-09, FACTS)"),
     (r"CG หลังแกน 25\.8|2,427 g|2\.43 kg|2,593 g|2\.59 kg|CG v9", "CG v10: 2,582 g, 24.8 mm behind axle (FACTS, 06)"),
     (r"Pi 5?[^|\n]{0,12}x 30[–-]115|ESP32[^|\n]{0,30}53\.4 ?x ?68\.2|68\.2 ?x ?53\.4", "Pi 5 is at x 33-118, ESP32 expansion board is 64 x 50 turned 180 (jobs 204/217, FACTS)"),
@@ -32,7 +33,6 @@ RETIRED = [
     (r"<\s?15 cm ชะลอ|ToF หน้า < 15 cm|< ?6 cm หยุด", "ToF tiers now slow ≤180 / stop+wait ≤90 / back off ≤50 mm (FACTS, 20 §4, 26)"),
     (r"ตามเข็มนาฬิกา|แผงอยู่ \*\*ซ้าย", "perimeter is counter-clockwise, panel on the right, meters 1→6 no skip (Joo 2026-12-02, FACTS, 20 §4.2)"),
     (r"ภาพกล้อง / หยุด / ไปมิเตอร์|ย้าย OCR เดิม|from reference/old_robot/ocr|PaddleOCR จากหุ่น(เก่า|ตัวแรก)|ระบบ Pi ใหม่ทั้งหมด|Pi system from scratch|Gun \(Pi ?/ ?OCR|ปุ่มไปมิเตอร์ใช้ตอนซ้อม", "Gun = web only (Start + which meter + data from robot); OCR + YOLO = Joo (Joo 2026-12-02 19:50, pi/GUN_TASK.md)"),
-    (r"M2 ?x ?10 \+ น็อต|น็อต M2 ?x ?10|M2x10 x8", "ToF boards are held by M3x10 countersunk + nut (job 152, FACTS)"),
     (r"ToF[^|\n]{0,40}~฿408|MOSFET D4184[^|\n]{0,40}\[ต้องหาราคา\]", "ToF x4, MOSFET module AOD4184, MINI560 #2, XT30 pair ordered 2026-12-03 (SHOPPING_LIST A0)"),
     (r"TCRT5000 ?\(?ตัวเปล่า|TCRT5000 \(bare|R 220 ?Ω|220 ?Ω ?x ?4|220Ω─LED|ตัวเปล่า \+ R|ตัวเปล่า 5\.8", "front IR = blue 4-pin TCRT5000 module (AO to ADC, 3V3), sensor desoldered and wired into the old floor pocket (Joo 2026-12-04, FACTS, 18, 19 §4)"),
     (r"สกรูมือหมุน M3x10|thumb screw M3x10|M3x10 knurled", "battery door thumb screws are M3x12 (Joo 2026-12-08, FACTS); CAD dummy names may still say M3x10"),
