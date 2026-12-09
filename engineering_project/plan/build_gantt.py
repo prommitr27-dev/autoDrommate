@@ -26,8 +26,8 @@ tm.column_dimensions["A"].width=8; tm.column_dimensions["B"].width=16; tm.column
 
 # ---------- Gantt ----------
 ws=wb.create_sheet("Gantt",0)
-PROGRESS={"3.1":2/3,"5.1":1.0,"1.2":1.0,"8.1":0.7,"1.3":0.5,"3.2":1.0,"3.3":0.8,"6.1":0.4,"2.1":0.9,"2.2":1.0,"1.1":0.9,"2.4":1.0,"2.3":1.0}
-# Joo 2026-12-09 (correction): the item that arrived 29/11 = PETG (2.3 done); "ของเหลือแค่น็อตที่คุยกันไว้" -> only fasteners left to buy, so 2.1 -> 90 %, nothing else waiting (2.4 done)
+PROGRESS={"3.1":2/3,"5.1":1.0,"1.2":1.0,"8.1":0.7,"1.3":0.5,"3.2":1.0,"3.3":0.8,"6.1":0.4,"2.1":0.9,"2.2":1.0,"1.1":0.9,"2.4":0.8,"2.3":1.0}
+# Joo 2026-12-09 (correction): the item that arrived 29/11 = PETG (2.3 done); "ของเหลือแค่น็อตที่คุยกันไว้" -> only fasteners left to buy, so 2.1 -> 90 %; 10:37 Joo: TCRT5000 modules (ModuleMore/ATROBOT) not arrived yet -> 2.4 = 80 % [weighting สมมติ]
 # 2.4: Joo 2026-12-09 "ของมาถึงนานแล้ว ... มาตั้งแต่ 29/11" -> done, actual 28-29 Nov
 # 2026-12-09 update: 2.1 -> 70%: MASSMORE ToF x4/MINI560/MOSFET/XT30 bill CA2026120090 in expense sheet; ATROBOT (standoffs M3x45/M3x8/M2.5, JP M3x10+nuts, perfboard, N20) + ModuleMore (TCRT5000 x4, R kit, LED, Mini360, Dupont) ordered 2026-12-08; fasteners (screws/nuts/heat-set) still to buy at a physical shop [weighting สมมติ]
 # 2.2 N20 6V 300 rpm brush motor ordered in ATROBOT order 2026-12-08 -> 100% (ordered)
