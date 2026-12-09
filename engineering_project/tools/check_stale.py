@@ -10,6 +10,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 
 # (regex, what replaced it)
 RETIRED = [
+    (r"MOSFET[^|\n]{0,40}ขนาดจริงรอวัด", "MOSFET module measured: HW-517 33 x 16 x 14, no mounting holes (Joo 2026-12-09, FACTS)"),
     (r"CG หลังแกน 25\.8|2,427 g|2\.43 kg|2,593 g|2\.59 kg|CG v9", "CG v10: 2,582 g, 24.8 mm behind axle (FACTS, 06)"),
     (r"Pi 5?[^|\n]{0,12}x 30[–-]115|ESP32[^|\n]{0,30}53\.4 ?x ?68\.2|68\.2 ?x ?53\.4", "Pi 5 is at x 33-118, ESP32 expansion board is 64 x 50 turned 180 (jobs 204/217, FACTS)"),
     (r"heat-set M4|เม็ดฝังร้อน M4|M4x8 x2", "caster: M3x6 + heat-set M3, holes 37.5 apart (job 196, FACTS)"),
