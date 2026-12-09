@@ -26,7 +26,10 @@ tm.column_dimensions["A"].width=8; tm.column_dimensions["B"].width=16; tm.column
 
 # ---------- Gantt ----------
 ws=wb.create_sheet("Gantt",0)
-PROGRESS={"3.1":2/3,"5.1":1.0,"1.2":1.0,"8.1":0.7,"1.3":0.5,"3.2":1.0,"3.3":0.8,"6.1":0.4,"2.1":0.3}
+PROGRESS={"3.1":2/3,"5.1":1.0,"1.2":1.0,"8.1":0.7,"1.3":0.5,"3.2":1.0,"3.3":0.8,"6.1":0.4,"2.1":0.7,"2.2":1.0,"1.1":0.9}
+# 2026-12-09 update: 2.1 -> 70%: MASSMORE ToF x4/MINI560/MOSFET/XT30 bill CA2026120090 in expense sheet; ATROBOT (standoffs M3x45/M3x8/M2.5, JP M3x10+nuts, perfboard, N20) + ModuleMore (TCRT5000 x4, R kit, LED, Mini360, Dupont) ordered 2026-12-08; fasteners (screws/nuts/heat-set) still to buy at a physical shop [weighting สมมติ]
+# 2.2 N20 6V 300 rpm brush motor ordered in ATROBOT order 2026-12-08 -> 100% (ordered)
+# 1.1 -> 90%: jobs 228/229 (2026-12-04) fastener check + design matched to bought fasteners, 2026-12-08 battery door M3x12 / camera cap M3x10 cut to 8; IR board spot (job 227) still open
 # 2.1: ToF x4 ordered 2026-12-03 (Shopee, ETA 5 Dec; also MINI560 #2, AOD4184 MOSFET module, XT30 pair); TCRT5000, R, nuts, standoffs, LED still to buy -> 30% [สมมติ weighting]
 # 3.2 MDD3A ok, 3.3 encoders ok (hand-turn CPR pending), 6.1 bench PID test passed 2026-12-02 (real firmware = Sea)
 # 3.1: J7 done (shaft 3 mm, E-stop 33x30) 2026-11-25; J3 XT60 side pending. 5.1: schematic jobs 134-136. 1.2: BOM + CG v8 (doc 17)
@@ -42,9 +45,10 @@ T01=(D(2026,12,1),D(2026,12,1))
 T02=(D(2026,12,2),D(2026,12,2))
 T03=(D(2026,12,3),D(2026,12,3))
 T04=(D(2026,12,4),D(2026,12,4))
+T08=(D(2026,12,8),D(2026,12,8))
 # 1.3/5.1: IR switched to 4-pin TCRT5000 module (sensor wired into old floor pocket), probe job 227 for board spot, schematic updated 2026-12-04
 # 1.1/1.2: ชั้นบน v5e + ตรวจชน 374 ชิ้น + CG v10 (jobs 204-218) 2026-12-01
-ACTUAL={"1.1":[T25,T26,T01],"1.2":[T25,T01],"3.1":[T25],"5.1":[T25,T04],"10.1":[T25],"8.1":[T25,T26,T01,T02],"1.3":[T26,T04],"3.2":[T02],"3.3":[T02],"6.1":[T02],"2.1":[T03]}
+ACTUAL={"1.1":[T25,T26,T01,T04,T08],"1.2":[T25,T01],"3.1":[T25],"5.1":[T25,T04],"10.1":[T25,T01,T02,T03,T04],"8.1":[T25,T26,T01,T02],"1.3":[T26,T04],"3.2":[T02],"3.3":[T02],"6.1":[T02],"2.1":[T03,T04,T08],"2.2":[T04,T08]}
 START=D(2026,11,25); NDAY=98; DC=11  # day columns start at K
 sections=[
  ("1. ออกแบบ / CAD","4472C4",[
