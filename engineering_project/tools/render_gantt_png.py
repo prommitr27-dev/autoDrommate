@@ -9,7 +9,7 @@ src, out = sys.argv[1], sys.argv[2]
 wb = load_workbook(src)
 ws = wb["Gantt"]
 team = {r[0]: r[1] for r in wb["ทีม"].iter_rows(min_row=4, max_row=8, values_only=True) if r[0]}
-DC = 11; ND = 98; START = dt.date(2026, 11, 25)
+DC = 12; ND = 98; START = dt.date(2026, 11, 25)
 FONT = "/usr/share/fonts/opentype/tlwg/Loma.otf"; FONTB = "/usr/share/fonts/opentype/tlwg/Loma-Bold.otf"
 f = ImageFont.truetype(FONT, 15); fb = ImageFont.truetype(FONTB, 15); ft = ImageFont.truetype(FONTB, 22); fs = ImageFont.truetype(FONT, 11)
 

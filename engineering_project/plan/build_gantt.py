@@ -129,6 +129,18 @@ sections=[
   ("M6 แข่ง / ส่งงาน [สมมติ ยังไม่รู้วันจริง]","ALL","",D(2027,3,2),D(2027,3,2),"M"),
  ]),
 ]
+# ---------- รอพิมพ์ 3D (Joo 2026-12-09: "ตอนนี้ยัง print 3d ไม่ได้ ถ้าปริ้นได้จะแจ้ง") ----------
+# PRINT_READY = วันที่ Joo แจ้งว่าพิมพ์ได้. None = ยังพิมพ์ไม่ได้ -> ทุกครั้งที่ build จะเลื่อนงานกลุ่มนี้ให้เริ่ม "พรุ่งนี้" (ไม่ขึ้นแดง)
+# งานที่ต้องรอโครงพิมพ์ เลื่อนตามกันทั้งชุดเท่ากับระยะที่ coupon (4.1, เดิมเริ่ม 2 ธ.ค.) เลื่อนไป
+PRINT_READY=None
+WAIT_PRINT={"1. ออกแบบ / CAD":[4],"4. พิมพ์ 3D + ประกอบโครง":[1,2,3,4,5,6,7,8],"5. ไฟฟ้า / เดินสาย":[3,4],"จุดสำคัญ (Milestone)":[2,3]}
+_ps=PRINT_READY or (dt.date.today()+dt.timedelta(1))
+PRINT_SHIFT=max(0,(_ps-D(2026,12,2)).days)
+for _sn,_c,_tasks in sections:
+    for _i in WAIT_PRINT.get(_sn,[]):
+        n,m,h,st,en,ref=_tasks[_i-1]
+        tag="" if PRINT_READY else " [รอพิมพ์ได้]"
+        _tasks[_i-1]=(n+tag,m,h,st+dt.timedelta(PRINT_SHIFT),en+dt.timedelta(PRINT_SHIFT),ref)
 thin=Side(style="thin",color="BFBFBF"); bd=Border(left=thin,right=thin,top=thin,bottom=thin)
 NW=14; TODAY=dt.date.today(); CUR=(TODAY-START).days//7+1
 DC=12   # K = ป้าย แผน/จริง, วันเริ่มที่คอลัมน์ L
