@@ -269,3 +269,4 @@
 - 10:33 Joo แก้: **ลองแล้ว M3 สอดเข้ารู ToF ได้** (ค่า 2.5 คือที่วัดได้ ไม่ใช่ขนาดจริง) → ย้อนการเปลี่ยนเป็น M2 (revert), คง M3x10 + น็อต เดิม; งาน CAD เหลือแค่ทำรูเป็นร่องยาว 19.5–22.5
 - 10:34 Joo วัด MINI560 ตัวใหม่: PCB 29.5 x 17.5 ไม่มีรูยึด → เข้าราง 33 x 18 (job 209) ได้, งาน CAD: ตัวกั้นปลายราง; FACTS, SHOPPING, NEXT_STEPS C8
 - 10:37 Joo: โมดูล TCRT5000 ยังไม่มา → Gantt 2.4 = 80 %, NEXT_STEPS C8
+- 10:40 Joo ขอ notebook เป็น Word อิงเล่มเก่า → tools/build_notebook_docx.py (pandoc + python-docx, TH Sarabun New, รูปสมาชิกจากเล่มเก่า) → notebook_docx/Engineering_Notebook_WARDEN.docx 46 หน้า; ร่าง md: แยก Week 2 / Week 3, เพิ่ม Weekly Summary 1–2, ใส่ภาพ Gantt, รูปวัด 9 DEC เป็นรูปจริงพร้อมคำบรรยาย
