@@ -10,6 +10,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 
 # (regex, what replaced it)
 RETIRED = [
+    (r"แกนกลม Ø2", "N20 shaft is D Ø2, not round (Joo 2026-12-12)"),
     (r"N20 6 V \*\*300 rpm\*\* แกน 3", "N20 แกนจริง Ø2 กลม (Joo 2026-12-12)"),
     (r"MOSFET[^|\n]{0,40}ขนาดจริงรอวัด", "MOSFET module measured: HW-517 33 x 16 x 14, no mounting holes (Joo 2026-12-09, FACTS)"),
     (r"CG หลังแกน 25\.8|2,427 g|2\.43 kg|2,593 g|2\.59 kg|CG v9", "CG v10: 2,582 g, 24.8 mm behind axle (FACTS, 06)"),
