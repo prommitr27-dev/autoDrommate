@@ -34,9 +34,7 @@ red=(200,0,0); org=(230,120,0); blk=(30,30,30); blu=(0,90,200); grn=(0,140,60)
 # back wires
 bus(3,7,'N',red,''); bus(10,12,'N',org,''); bus(3,7,'A',blk,'')
 block([3,5,7],'N',red,['BUS+ IN','ไป buck','ไป E-stop'],True)
-for p_,n_ in [(10,'MOT+ IN (จาก E-stop)'),(12,'MOT+ OUT (ไป buck)')]:
-  x_,y_=c(p_,'N'); d.ellipse([x_-11,y_-11,x_+11,y_+11],fill=org); d.text((x_-40,y_+50+(30 if p_==12 else 0)),n_,font=fs,fill=org)
-x_,y_=c(10,'N'); d.text((x_-40,y_+115),"ไม่มีขั้วสกรู: บัดกรีสายตรงลงรู N10 / N12",font=fs,fill=org)
+block([10,12,14],'N',org,['MOT IN','MOT OUT','ว่าง'],True)
 block([3,5,7],'A',blk,['GND','GND','GND'],False)
 def jumper(a,b,col):
   d.line([*c(*a),*c(*b)],fill=col,width=5)
@@ -53,9 +51,9 @@ for col,lab in [(3,'A ไป GPIO36 (วัดแบต)'),(10,'B ไป GPIO39 
   x2,_=c(col+2,'G'); d.rectangle([x2-12,y-12,x2+12,y+12],fill=grn); d.line([x+10,y,x2-12,y],fill=grn,width=6)
   d.text((x2+20,y-40),"ขาก้าง "+lab,font=fs,fill=grn)
 d.text((X0,0),"Power board — มองจากด้านหน้า (ด้านใส่ชิ้นส่วน)",font=fb,fill='black')
-ly=Y0+14*P+150
+ly=Y0+14*P+110
 for t,cl in [("เส้นหนา = ลวดเปลือย 16 AWG ด้านหลัง (ไฟแรง 10 A) ห้ามใช้แค่ตะกั่ว",blk),
-  ("แดง BUS+ : N3–N5–N7 ถึงกัน · ส้ม MOT+ : N10–N12 ถึงกัน (บัดกรีสายตรง ไม่ใช้ขั้วสกรู) · ดำ GND : A3–A5–A7 ถึงกัน",blk),
+  ("แดง BUS+ : N3–N5–N7 ถึงกัน · ส้ม MOT+ : N10–N12 ถึงกัน (N14 ว่าง) · ดำ GND : A3–A5–A7 ถึงกัน",blk),
   ("R ตั้ง/นอนตามแนวตั้ง: 30k จาก K ไป G, 10k จาก G ไป C · สายเชื่อม K3–N3, K10–N10, C3–A3, C3–C10 (ด้านหลัง)",blk),
   ("จุด G3 / G10 = จุดกลางตัวแบ่ง เชื่อมไปขาก้าง G5 / G12 · BUS+ กับ MOT+ ต้องไม่ถึงกัน",red)]:
   d.text((X0-60,ly),t,font=fs,fill=cl); ly+=40
