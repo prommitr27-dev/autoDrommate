@@ -10,6 +10,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 
 # (regex, what replaced it)
 RETIRED = [
+    (r"ร่องยาว 19\.5–22\.5", "ToF holes stay at 20 mm pitch, no slot (Joo 2026-12-12)"),
     (r"Mini360 x 158–176 y 84–95", "Mini360 rail now 17x16 y 84.2-100.2 (job 233)"),
     (r"แกนกลม Ø2", "N20 shaft is D Ø2, not round (Joo 2026-12-12)"),
     (r"N20 6 V \*\*300 rpm\*\* แกน 3", "N20 แกนจริง Ø2 กลม (Joo 2026-12-12)"),
