@@ -1,0 +1,13 @@
+ok=True time=0.9s at=2026-12-12 17:44:45
+current version 110
+v100 | 2026-12-01 15:37 | เปี่ยมโชค พร้อมมิตร | autoDrommate: caster real size 50x31x1, holes 37.5 M3 heat-set, seat z10.0 (Joo measured) (196)
+v101 | 2026-12-02 10:16 | เปี่ยมโชค พร้อมมิตร | Updates to autoDrommate chassis v1
+v102 | 2026-12-01 23:50 | เปี่ยมโชค พร้อมมิตร | autoDrommate: ESP32 expansion board HW-777 real 64x50 turned 180 (ports rear), new holes, Mini360 -5x (204)
+v103 | 2026-12-01 23:51 | เปี่ยมโชค พร้อมมิตร | autoDrommate: servo 5V rail = MINI560 on Deck_Rear, XL4015 #2 posts removed and holes filled (209)
+v104 | 2026-12-01 23:55 | เปี่ยมโชค พร้อมมิตร | autoDrommate: power board 50x30 posts and brush MOSFET 34x17 rails on Deck_Rear (214)
+v105 | 2026-12-01 23:58 | เปี่ยมโชค พร้อมมิตร | autoDrommate: Pi 5 +3x so front USB-C plug clears wheel-arch wall, power board M3x14 (217)
+v106 | 2026-12-02 00:11 | เปี่ยมโชค พร้อมมิตร | autoDrommate: power board screws both at rear edge, front terminals clear (220)
+v107 | 2026-12-02 00:31 | เปี่ยมโชค พร้อมมิตร | Updates to autoDrommate chassis v1
+v108 | 2026-12-04 14:28 | เปี่ยมโชค พร้อมมิตร | Updates to autoDrommate chassis v1
+v109 | 2026-12-04 14:52 | เปี่ยมโชค พร้อมมิตร | autoDrommate: fasteners match bought parts - deck joint x200 -> x208 clear of MOSFET, fender socket counterbores, ESP32 M3x8 (229)
+v110 | 2026-12-12 17:21 | เปี่ยมโชค พร้อมมิตร | Updates to autoDrommate chassis v1
