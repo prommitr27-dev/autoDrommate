@@ -3,7 +3,7 @@
 #    → อุดรูเดิม แล้วเจาะใหม่ที่ x ถัดไปทางขวาที่ว่าง (ลอง 210, 212, 208, 214) ใช้ M3x10 หัวจม + แหวน + ไนล่อน (หัวบน, น็อตล่าง)
 # 2) ครอบล้อ Fender_L/R: ของจริงเป็น M3x14 หัวจม (socket ISO 4762, หัว Ø5.5 สูง 3) แทนหัวกลม
 #    → คว้านบ่า Ø6.5 ลึก 3.2 ที่ผิวนอก 4 รู ให้หัวจมเสมอผิว, เปลี่ยน dummy
-# 3) ESP32 บอร์ดขยาย: สกรูใต้ชั้นบนเปลี่ยน M3x6 → M3x8 หัวกลม (กินเกลียวเสา 4 mm) → เปลี่ยน dummy
+# 3) [ยกเลิก 2026-12-12] ESP32 คง M3x6 ทั้งบน/ล่าง (เสา h8: x8 ล่างจะชนสกรูบน) — ไม่แตะ dummy
 # ชน = ย้อน timeline ไม่ save
 import traceback
 TAG = 'fasteners_match_cart_229'
@@ -215,18 +215,10 @@ else:
         if hard:
             raise RuntimeError('ชน: ย้อนกลับ ไม่ save')
 
-        # ---------- 3) ESP32 สกรูใต้ชั้นบน
-        n = 0
-        for o in root.allOccurrences:
-            for j in range(o.component.bRepBodies.count):
-                b = o.component.bRepBodies.item(j)
-                if b.name.startswith('M3x6 pan head under de'):
-                    b.name = b.name.replace('M3x6 pan head', 'M3x8 button head (thread 4 into standoff)', 1)
-                    n += 1
-        print('เปลี่ยนชื่อ dummy ESP32', n)
+        # ---------- 3) ESP32: ยกเลิก (คง M3x6, ดู SHOPPING_LIST F)
 
         design.attributes.add('autoDrommate', TAG, '%.0f' % pick)
-        app.activeDocument.save('autoDrommate: fasteners match bought parts - deck joint x200 -> x%.0f clear of MOSFET, fender socket counterbores, ESP32 M3x8 (229)' % pick)
+        app.activeDocument.save('autoDrommate: fasteners match bought parts - deck joint x200 -> x%.0f clear of MOSFET, fender socket counterbores (229)' % pick)
         print('saved, version', app.activeDocument.dataFile.versionNumber)
         ok = True
     except Exception:
