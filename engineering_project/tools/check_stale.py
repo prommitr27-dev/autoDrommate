@@ -40,6 +40,8 @@ RETIRED = [
     (r"M3x7 เตเปอร์", "camera window cap: M3x10 countersunk cut to 8 (no M3x7/M3x8 in stock, Joo 2026-12-08, FACTS)"),
     (r"360[–-]400 rpm", "brush motor bought: N20 6 V 300 rpm (ATROBOT, received 2026-12-12, SHOPPING_LIST B)"),
     (r"ETA 5 ธ\.ค\.|ของมา 5 ธ\.ค", "MASSMORE order received and measured 2026-12-09 (SHOPPING_LIST A0)"),
+    (r"M2\.5x5 หัวกลม|M2\.5x8 หัวกลม", "Pi 5 bottom M2.5x6 + top M2.5x4, MDD3A top M2.5x4 (screws met inside the h6 standoffs, 2026-12-12, SHOPPING_LIST F)"),
+    (r"สกรูมือหมุน \*\*M3x12|M3x10 เตเปอร์ ตัดเหลือ 8|ตัดปลายเหลือยาว 8", "battery door M3x12 socket, camera cap M3x8 countersunk from LESTPRO (2026-12-12, SHOPPING_LIST F)"),
     (r"GPIO27 = buzzer|buzzer \(GPIO27\)|ว่าง 2 ขา", "no buzzer (Joo 2026-12-02): status by LED colour only, GPIO12/13/27 free (FACTS, 19 §7)"),
 ]
 
