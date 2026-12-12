@@ -42,19 +42,19 @@ def res(a,b,label,col):
   (x1,y1),(x2,y2)=c(*a),c(*b); d.line([x1,y1,x2,y2],fill=col,width=4)
   my=(y1+y2)//2; d.rectangle([x1-14,my-38,x1+14,my+38],fill=(240,220,170),outline=col,width=3)
   d.text((x1+20,my-12),label,font=f,fill=col)
-jumper((3,'K'),(3,'N'),red); jumper((3,'A'),(3,'C'),blk)
-res((3,'G'),(3,'K'),'30k',blk); res((3,'C'),(3,'G'),'10k',blk)
-jumper((10,'K'),(10,'N'),org); jumper((3,'C'),(10,'C'),blk)
-res((10,'G'),(10,'K'),'30k',blk); res((10,'C'),(10,'G'),'10k',blk)
+jumper((3,'L'),(3,'N'),red); jumper((3,'A'),(3,'C'),blk)
+res((3,'I'),(3,'L'),'20k',blk); res((3,'F'),(3,'I'),'10k',blk); res((3,'C'),(3,'F'),'10k',blk)
+jumper((10,'L'),(10,'N'),org); jumper((3,'C'),(10,'C'),blk)
+res((10,'I'),(10,'L'),'20k',blk); res((10,'F'),(10,'I'),'10k',blk); res((10,'C'),(10,'F'),'10k',blk)
 for col,lab in [(3,'A ไป GPIO36 (วัดแบต)'),(10,'B ไป GPIO39 (E-stop)')]:
-  x,y=c(col,'G'); d.ellipse([x-10,y-10,x+10,y+10],fill=grn)
-  x2,_=c(col+2,'G'); d.rectangle([x2-12,y-12,x2+12,y+12],fill=grn); d.line([x+10,y,x2-12,y],fill=grn,width=6)
-  d.text((x2+20,y-40),"ขาก้าง "+lab,font=fs,fill=grn)
+  x,y=c(col,'F'); d.ellipse([x-10,y-10,x+10,y+10],fill=grn)
+  x2,_=c(col+2,'F'); d.rectangle([x2-12,y-12,x2+12,y+12],fill=grn); d.line([x+10,y,x2-12,y],fill=grn,width=6)
+  d.text((x2-20,y+16),"ขาก้าง "+lab.split(" (")[0],font=fs,fill=grn)
 d.text((X0,0),"Power board — มองจากด้านหน้า (ด้านใส่ชิ้นส่วน)",font=fb,fill='black')
 ly=Y0+14*P+110
 for t,cl in [("เส้นหนา = ลวดเปลือย 16 AWG ด้านหลัง (ไฟแรง 10 A) ห้ามใช้แค่ตะกั่ว",blk),
   ("แดง BUS+ : N3–N5–N7 ถึงกัน · ส้ม MOT+ : N10–N12 ถึงกัน (N14 ว่าง) · ดำ GND : A3–A5–A7 ถึงกัน",blk),
-  ("R ตั้ง/นอนตามแนวตั้ง: 30k จาก K ไป G, 10k จาก G ไป C · สายเชื่อม K3–N3, K10–N10, C3–A3, C3–C10 (ด้านหลัง)",blk),
-  ("จุด G3 / G10 = จุดกลางตัวแบ่ง เชื่อมไปขาก้าง G5 / G12 · BUS+ กับ MOT+ ต้องไม่ถึงกัน",red)]:
+  ("ด้านบน 30k = 20k (L–I) ต่ออนุกรม 10k (I–F) · ด้านล่าง 10k (F–C) · สายเชื่อม L3–N3, L10–N10, C3–A3, C3–C10 (ด้านหลัง)",blk),
+  ("จุด F3 / F10 = จุดกลางตัวแบ่ง เชื่อมไปขาก้าง F5 / F12 · BUS+ กับ MOT+ ต้องไม่ถึงกัน",red)]:
   d.text((X0-60,ly),t,font=fs,fill=cl); ly+=40
 im.save('/tmp/pb/power_board_layout.png')
