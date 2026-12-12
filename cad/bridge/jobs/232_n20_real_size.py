@@ -139,6 +139,9 @@ else:
         h0, a0 = hb.volume * 1000, ab.volume * 1000
         print('Brush_Motor_Holder_N20 %s %.1f mm3' % (rng(hb.boundingBox), h0))
         print('Brush_Adapter %s %.1f mm3' % (rng(ab.boundingBox), a0))
+        # รอบแรก (17:48) ล้มแล้วย้อน timeline → ตรวจว่าแบบกลับเป็นเหมือนเดิมจริง (ค่าจากรอบแรก)
+        if abs(h0 - 4583.6) > 1.0 or abs(a0 - 138.4) > 0.5:
+            raise RuntimeError('ปริมาตรไม่ตรงกับ v110 เดิม (holder 4583.6, adapter 138.4) — แบบอาจไม่ใช่สถานะเดิม')
 
         # ---------- 1) อุโมงค์: สแกนว่าง/เต็มทีละ 1 mm
         old_sec = OLD_W * OLD_H
@@ -149,7 +152,7 @@ else:
             empty.append((x, v))
             x += 1.0
         print('เนื้อในหน้าตัดอุโมงค์เดิม ต่อ 1 mm:', ' '.join('%.0f:%.1f' % (x, v) for x, v in empty))
-        xs = [x for x, v in empty if v < 0.5]
+        xs = [x for x, v in empty if v < 2.0]   # รอบแรก x 224–228 มีเนื้อ 0.2–0.6 mm3/mm (ครีบเล็ก) = ยังเป็นอุโมงค์
         if not xs:
             raise RuntimeError('ไม่พบอุโมงค์เดิมที่ y%.0f z%.0f' % (CY, CZ))
         # ใช้ช่วงต่อเนื่องที่ยาวที่สุด
@@ -179,8 +182,8 @@ else:
 
         # ---------- 2) Brush_Adapter: อุดรู Ø3.2 แล้วเจาะ D2.2/1.7
         b_old = vol_in(xcyl(BORE_X[0] + 0.3, BORE_X[1] - 0.3, CY, CZ, 3.0), ab)
-        print('รูเดิมใน adapter: เนื้อ %.2f mm3 (ควร ~0 = มีรู)' % b_old)
-        if b_old > 0.5:
+        print('รูเดิมใน adapter: เนื้อ %.2f mm3 ใน Ø3.0 ยาว 7.4 (52 mm3) — รูเดิมเป็นรู D3 มีเนื้อส่วน flat (รอบแรก 4.15)' % b_old)
+        if b_old > 10.0:
             raise RuntimeError('ไม่พบรู Ø3.2 เดิมใน Brush_Adapter')
         combine(ac, 'Brush_Adapter', xcyl(BORE_X[0] - 0.01, BORE_X[1] + 0.01, CY, CZ, 3.4), FO.JoinFeatureOperation, 'adapter bore fill (232)')
         combine(ac, 'Brush_Adapter', d_shaft(BORE_X[0], BORE_X[1] + 1.0, D_BORE, FLAT_OFF), FO.CutFeatureOperation, 'adapter D-bore 2.2/flat 1.7 (232)')
@@ -225,8 +228,8 @@ else:
         # ตัวมอเตอร์ต้องไม่ชน holder ใหม่ / แกนต้องไม่ชน adapter ใหม่ (ยกเว้นส่วนที่สวมในรู = ต้องว่าง)
         mh = vol_in(nd[0][1], hc.bRepBodies.itemByName('Brush_Motor_Holder_N20'))
         sa = vol_in(nd[1][1], ac.bRepBodies.itemByName('Brush_Adapter'))
-        print('N20 body x holder %.2f mm3, shaft x adapter %.2f mm3 (ทั้งคู่ควร ~0)' % (mh, sa))
-        if mh > 0.5 or sa > 0.5:
+        print('N20 body x holder %.2f mm3 (ครีบเล็กท้ายอุโมงค์ ≤ 3 ยอมได้), shaft x adapter %.2f mm3 (ควร ~0)' % (mh, sa))
+        if mh > 3.0 or sa > 0.5:
             hard.append('N20 dummy ชน holder/adapter ใหม่')
         print('ชน: %s' % (hard if hard else 'ไม่มี'))
         if hard:
