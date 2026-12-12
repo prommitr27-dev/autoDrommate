@@ -13,7 +13,7 @@ for ln in lines:
     if ln.startswith('## '):
         t = ln[3:].strip()
         sec = ('A0' if t.startswith('A0') else 'A' if t.startswith('A.') else 'A2' if t.startswith('A2') else 'B' if t.startswith('B.') else
-               'IF' if t.startswith('ซื้อเฉพาะ') else None)
+               'IF' if t.startswith('ซื้อเฉพาะ') else 'F' if t.startswith('F.') else None)
         continue
     if sec == 'IF' and ln.startswith('- '):
         name, _, note = ln[2:].partition(':')
@@ -21,11 +21,13 @@ for ln in lines:
         continue
     if sec == 'A0' and ln.startswith('| ✔ | ') and not ln.startswith('| ✔ | ของ'):
         c = [x.strip() for x in ln.strip('|').split('|')]
-        rows.append(('A0 สั่งแล้ว (ETA 5 ธ.ค.)', c[1], c[2], c[3], c[4]))
+        rows.append(('A0 ได้รับแล้ว', c[1], c[2], c[3], c[4]))
         continue
     if sec and ln.startswith('| ☐'):
         c = [x.strip() for x in ln.strip('|').split('|')]
-        if sec == 'B':
+        if sec == 'F':
+            rows.append(('F น็อตซื้อหน้าร้าน', c[1], c[2], '', 'ใช้จริง ' + c[3] + ' · ' + c[4]))
+        elif sec == 'B':
             rows.append(('B มอเตอร์แปรง', c[1], c[2], '', c[3]))
         else:
             rows.append(({'A': 'A ชุดเซนเซอร์ (ซื้อแน่นอน)', 'A2': 'A2 ไฟฟ้า / น็อต / วัสดุ'}[sec], c[1], c[2], c[3], c[4]))
@@ -47,7 +49,7 @@ thin = Side(style='thin', color='BFBFBF'); bd = Border(left=thin, right=thin, to
 yel = PatternFill('solid', fgColor='FFF2CC')
 dv = DataValidation(type='list', formula1='"☐,✔"', allow_blank=True); ws.add_data_validation(dv)
 r = 5; first = r
-colors = {'A0': 'C6E0B4', 'A': 'DDEBF7', 'A2': 'E2EFDA', 'B': 'FCE4D6', 'ซ': 'EDEDED'}
+colors = {'F': 'FFF2CC', 'A0': 'C6E0B4', 'A': 'DDEBF7', 'A2': 'E2EFDA', 'B': 'FCE4D6', 'ซ': 'EDEDED'}
 for cat, name, qty, price, note in rows:
     done = cat.startswith('A0')
     lo, hi = price_lo_hi(price)

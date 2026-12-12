@@ -26,7 +26,8 @@ tm.column_dimensions["A"].width=8; tm.column_dimensions["B"].width=16; tm.column
 
 # ---------- Gantt ----------
 ws=wb.create_sheet("Gantt",0)
-PROGRESS={"3.1":2/3,"5.1":1.0,"1.2":1.0,"8.1":0.7,"1.3":0.5,"3.2":1.0,"3.3":0.8,"6.1":0.4,"2.1":0.9,"2.2":1.0,"1.1":0.9,"2.4":0.8,"2.3":1.0}
+PROGRESS={"3.1":2/3,"5.1":1.0,"1.2":1.0,"8.1":0.7,"1.3":0.5,"3.2":1.0,"3.3":0.8,"6.1":0.4,"2.1":0.9,"2.2":1.0,"1.1":0.9,"2.4":1.0,"2.3":1.0}
+# Joo 2026-12-12 "ของมาส่งครบแล้วเหลือแต่น็อต": all online orders received (MASSMORE, ATROBOT, ModuleMore) -> 2.4 = 100 %, actual ends 12 Dec (exact arrival day unknown); 2.1 stays 90 % until fasteners are bought (SHOPPING_LIST F)
 # Joo 2026-12-09 (correction): the item that arrived 29/11 = PETG (2.3 done); "ของเหลือแค่น็อตที่คุยกันไว้" -> only fasteners left to buy, so 2.1 -> 90 %; 10:37 Joo: TCRT5000 modules (ModuleMore/ATROBOT) not arrived yet -> 2.4 = 80 % [weighting สมมติ]
 # 2.4: Joo 2026-12-09 "ของมาถึงนานแล้ว ... มาตั้งแต่ 29/11" -> done, actual 28-29 Nov
 # 2026-12-09 update: 2.1 -> 70%: MASSMORE ToF x4/MINI560/MOSFET/XT30 bill CA2026120090 in expense sheet; ATROBOT (standoffs M3x45/M3x8/M2.5, JP M3x10+nuts, perfboard, N20) + ModuleMore (TCRT5000 x4, R kit, LED, Mini360, Dupont) ordered 2026-12-08; fasteners (screws/nuts/heat-set) still to buy at a physical shop [weighting สมมติ]
@@ -50,7 +51,7 @@ T04=(D(2026,12,4),D(2026,12,4))
 T08=(D(2026,12,8),D(2026,12,8))
 # 1.3/5.1: IR switched to 4-pin TCRT5000 module (sensor wired into old floor pocket), probe job 227 for board spot, schematic updated 2026-12-04
 # 1.1/1.2: ชั้นบน v5e + ตรวจชน 374 ชิ้น + CG v10 (jobs 204-218) 2026-12-01
-ACTUAL={"1.1":[T25,T26,T01,T04,T08],"1.2":[T25,T01],"3.1":[T25],"5.1":[T25,T04],"10.1":[T25,T01,T02,T03,T04],"8.1":[T25,T26,T01,T02],"1.3":[T26,T04],"3.2":[T02],"3.3":[T02],"6.1":[T02],"2.1":[T03,T04,T08],"2.2":[T04,T08],"2.4":[(D(2026,11,28),D(2026,11,29))],"2.3":[(D(2026,11,29),D(2026,11,29))]}
+ACTUAL={"1.1":[T25,T26,T01,T04,T08],"1.2":[T25,T01],"3.1":[T25],"5.1":[T25,T04],"10.1":[T25,T01,T02,T03,T04],"8.1":[T25,T26,T01,T02],"1.3":[T26,T04],"3.2":[T02],"3.3":[T02],"6.1":[T02],"2.1":[T03,T04,T08],"2.2":[T04,T08],"2.4":[(D(2026,11,28),D(2026,11,29)),(D(2026,12,4),D(2026,12,12))],"2.3":[(D(2026,11,29),D(2026,11,29))]}
 START=D(2026,11,25); NDAY=98; DC=11  # day columns start at K
 sections=[
  ("1. ออกแบบ / CAD","4472C4",[
@@ -61,7 +62,7 @@ sections=[
  ]),
  ("2. จัดซื้อ","ED7D31",[
   ("สั่ง ToF (VL53L0X x2 + VL53L1X x2), โมดูล TCRT5000 4 ขา, R, น็อต M3x10, เสา M3x45 x6, LED","P1","",D(2026,11,25),D(2026,11,27),"J1, doc 18"),
-  ("ซื้อมอเตอร์แปรง 360–400 rpm","P1","",D(2026,11,25),D(2026,11,27),"J8"),
+  ("ซื้อมอเตอร์แปรง (ได้ N20 300 rpm)","P1","",D(2026,11,25),D(2026,11,27),"J8"),
   ("ซื้อเส้น PETG 1 kg + ม้วนสำรอง","P1","",D(2026,11,25),D(2026,11,27),"doc 14: ใช้ ~0.9 kg"),
   ("รอของส่ง (เผื่อ 10 วัน)","P1","",D(2026,11,28),D(2026,12,8),"[สมมติ]"),
  ]),

@@ -270,3 +270,10 @@
 - 10:34 Joo วัด MINI560 ตัวใหม่: PCB 29.5 x 17.5 ไม่มีรูยึด → เข้าราง 33 x 18 (job 209) ได้, งาน CAD: ตัวกั้นปลายราง; FACTS, SHOPPING, NEXT_STEPS C8
 - 10:37 Joo: โมดูล TCRT5000 ยังไม่มา → Gantt 2.4 = 80 %, NEXT_STEPS C8
 - 10:40 Joo ขอ notebook เป็น Word อิงเล่มเก่า → tools/build_notebook_docx.py (pandoc + python-docx, TH Sarabun New, รูปสมาชิกจากเล่มเก่า) → notebook_docx/Engineering_Notebook_WARDEN.docx 46 หน้า; ร่าง md: แยก Week 2 / Week 3, เพิ่ม Weekly Summary 1–2, ใส่ภาพ Gantt, รูปวัด 9 DEC เป็นรูปจริงพร้อมคำบรรยาย
+
+## 2026-12-12 — รีเช็คงานค้างหลังของมาครบ + รายการน็อตหน้าร้าน
+- Joo: "ของมาส่งครบแล้วเหลือแต่น็อตที่คุยกันไว้ยังไม่ได้สั่ง"
+- SHOPPING_LIST: A0 → ได้รับแล้ว; ติ๊กของ ATROBOT/ModuleMore ที่ได้รับ; ของที่ไม่ซื้อ (JST, สายไฟ, USB, 6.3 mm, dowel) ปิด; **หมวด F ใหม่ = น็อตซื้อหน้าร้าน** นับจาก job 228 + แก้ 8 ธ.ค. + job 229 (M3x10 เตเปอร์ 65/ใช้ 59, น็อต M3 80 (+10 ATROBOT)/ใช้ 74, ไนล่อน 20/16, แหวน 25/20, heat-set OD 4.2–4.6 10/4 ฯลฯ); JP M3x10 x8 ATROBOT → รอยต่อชั้นบน; M3x16 พัดลมคู่ล่างไม่มีในแบบแล้ว
+- build_shopping_xlsx.py อ่านหมวด F → SHOPPING_LIST.xlsx
+- รอ Joo: ModuleMore มี M2.5x14 / ไนล่อน M3 มาด้วยไหม; พัดลม 40x40, ตัวเก็บประจุ, กระบอกฟิวส์ ATO, เทปโฟม, สายรัด สั่ง/มีแล้วหรือยัง
+- NEXT_STEPS: หัวข้อ "ตัวขวางงาน" 6 ข้อ (น็อต, TCRT5000 J4/J4b, รัน job 227+229, job CAD ร่อง ToF/MOSFET/MINI560, วัด N20 + Mini360, พร้อมพิมพ์); J1/J8 ปิด · PROJECT_STATE สถานะ 12 ธ.ค. · FACTS แถวใหม่ · check_stale: 360–400 rpm, ETA 5 ธ.ค. · Gantt 2.4 = 100 % · notebook 12 DEC · proposal draft แก้รอบแปรง

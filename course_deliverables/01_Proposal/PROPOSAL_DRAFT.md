@@ -29,7 +29,7 @@ autoDrommate — หุ่นยนต์กวาดพื้นและอ่
 
 ## 7. แนวคิดการออกแบบ
 - 7.1 โครงสร้างและขับเคลื่อน: ≤ 25 x 25 cm, 2 ชั้น, differential drive GA370 6 V 280 rpm x2, ล้อประคองลูกบอล (หน้าแปลน 50 x 31, รูห่าง 37.5); CG v9 มวล 2.59 kg อยู่หลังแกนล้อ 24.7 mm [คำนวณ] (`06_LAYOUT_V3_ANALYSIS.md`, `17_BATTERY_5200_RAISE.md`)
-- 7.2 กวาดพื้น: แปรงลูกกลิ้ง 160 x 40 mm มอเตอร์ 360–400 rpm (`04_CALC_COMPONENTS.md` A4)
+- 7.2 กวาดพื้น: แปรงลูกกลิ้ง 160 x 40 mm มอเตอร์ N20 6 V 300 rpm (ปลายขน 0.63 m/s ไม่มีโหลด, `SHOPPING_LIST.md` ตรวจตะกร้า 2026-12-04)
 - 7.3 กล้องและอ่านมิเตอร์: Logitech Brio บน Pan-Tilt (MG996R x2 ผ่าน PCA9685) ใช้ทั้งดูเทปล่วงหน้าและ OCR (`18_SENSORS_AGV_2026-11-25.md`)
 - 7.4 ระบบไฟฟ้า: LiPo 3S 5200 mAh, ฟิวส์ 10 A, E-stop ตัดไฟมอเตอร์, buck แยก Pi/ESP32/มอเตอร์/เซอร์โว; ผังวงจรเต็มใน Fusion Electronics (`engineering_project/wiring/schematic_v1.pdf`, `22_WIRING_GUIDE.md`)
 - 7.5 ควบคุมและสื่อสาร: Pi 5 (vision/OCR/ตัดสินใจ) ↔ ESP32 (PID, encoder, เซนเซอร์) ผ่าน USB (`19_PINMAP_AGV.md`, `20_SOFTWARE_AGV_PLAN.md`)
