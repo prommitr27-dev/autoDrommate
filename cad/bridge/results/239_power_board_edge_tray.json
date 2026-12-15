@@ -1,0 +1,122 @@
+{
+  "status": "validated_save_requested",
+  "source_version": 113,
+  "measured_mm": {
+    "board_xy": [
+      46,
+      40
+    ],
+    "total_height_including_solder": 14
+  },
+  "assumptions_mm": {
+    "pcb_thickness": 1.6,
+    "underside_solder": 3,
+    "support_above_deck": 5,
+    "clearance_per_side": 0.3,
+    "wall": 2,
+    "bare_pcb_perimeter": 1.5,
+    "tie_width": 2.5
+  },
+  "cavity_xy_mm": [
+    46.6,
+    40.6
+  ],
+  "pcb_bounds_mm": [
+    [
+      157,
+      203
+    ],
+    [
+      166,
+      206
+    ],
+    [
+      59,
+      60.6
+    ]
+  ],
+  "overall_board_envelope_z_mm": [
+    56,
+    70
+  ],
+  "tie_slots_mm": {
+    "centres": [
+      [
+        158.5,
+        168.5
+      ],
+      [
+        201.5,
+        168.5
+      ],
+      [
+        158.5,
+        203.5
+      ],
+      [
+        201.5,
+        203.5
+      ]
+    ],
+    "size_xy": [
+      3.5,
+      2.5
+    ]
+  },
+  "limits": "No real solder distribution, connector/lead sweep, cable ties or loaded fit test represented.",
+  "added_material_mm3": 3080.676973297022,
+  "removed_material_mm3": 581.2593602921627,
+  "removed_old_post_mm3": 689.2654281976149,
+  "foundations": [
+    {
+      "rail": "left wall",
+      "deck_coverage": 1.0
+    },
+    {
+      "rail": "right wall",
+      "deck_coverage": 1.0
+    },
+    {
+      "rail": "rear wall",
+      "deck_coverage": 1.0
+    },
+    {
+      "rail": "left ledge",
+      "deck_coverage": 1.0
+    },
+    {
+      "rail": "right ledge",
+      "deck_coverage": 1.0
+    },
+    {
+      "rail": "front ledge",
+      "deck_coverage": 1.0
+    },
+    {
+      "rail": "rear ledge",
+      "deck_coverage": 1.0
+    },
+    {
+      "rail": "front right stop",
+      "deck_coverage": 1.0
+    }
+  ],
+  "preflight_clashes": [],
+  "old_standins_removed": [
+    "Power board screw terminals 5 mm x9 45x10x10 [assumed] wires face front",
+    "M3 hex nut [ISO 4032, round approx] power board @(159,200)",
+    "M3x14 countersunk bolt [ISO 10642] power board @(159,200)",
+    "Power board perfboard 50x30 [plan 22] (1)",
+    "M3x14 countersunk bolt [ISO 10642] power board @(201,200)",
+    "M3 hex nut [ISO 4032, round approx] power board @(201,200)"
+  ],
+  "before_deck_volume_mm3": 93392.61426714032,
+  "expected_deck_volume_mm3": 95892.03188014516,
+  "unrelated_solids_checked": 377,
+  "actual_deck_volume_mm3": 95892.03188014518,
+  "actual_lumps": 1,
+  "actual_shape_delta_mm3": 0.0,
+  "actual_clashes": [],
+  "unrelated_geometry_unchanged": true,
+  "solid_count": 381
+}

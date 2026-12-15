@@ -1,5 +1,14 @@
 # WORKLOG
 
+## 2026-12-15 — ถาด power board ตามขนาดจริง ไม่เจาะ PCB
+- Joo เลือกช่องวางและแก้ขนาดเป็น 46 x 40 สูงรวม 14 mm รวมบัดกรี; ทำงานใหม่ 238 read-only survey, 239 ถาดรวม Deck_Rear และ 240 read-only verify cloud v114
+- เอาเสา 4/สกรู 2/น็อต 2 เดิมออก เติมรูเดิม; รองริมยก 5, ช่องใน 46.6 x 40.6, 4 ช่องรัดไทร์ 2 เส้น; ใต้ PCB 3/ขอบว่าง 1.5/ความหนา PCB 1.6 เป็นสมมติ ไม่ใช่ผลวัดแยก
+- พื้นรองครบ, ไม่พบเนื้อชน >0.5 mm³ ตาม solid ที่แทนไว้, ชิ้นอื่น 377 คงเดิม, Floor_A/TCRT237 คงเดิม; Deck_Rear 1 lump 95892.03188 mm³; 28 จุดตรวจผ่าน v114 document_modified=false
+- 239 preflight ครั้งแรกหยุดด้วย material-delta guard ก่อน live edits/save เก็บหลักฐานแยกแล้ว; ครั้งแก้ผ่าน ไม่รีเซ็ต Bridge ไม่รันงานเก่าซ้ำ; source236/237 ยังรอคอมเดิม
+- FACTS/BOM/คู่มือ22/25/คำนวณ04/สถานะ/ภาพ/สมุด/Gantt อัปเดตตามผลจริง ไม่เปลี่ยน % CAD 90 หรือปิด M1 เพราะยังมี fit, J4/J4b และความพร้อมพิมพ์
+- รายละเอียด: cad/review/239_power_board_tray_2026-12-15.md
+
+
 ## 2026-12-15 — กู้สถานะ CAD งาน 236/237 จาก v113 โดยไม่ replay
 - ไม่พบ source/results 236/237 ใน checkout, Git history/branches, GitHub และแหล่งไฟล์/ประวัติที่เข้าถึงได้; Joo ยังไม่แน่ใจว่าสำเนาอยู่ที่ไหน จึงยังไม่อ้างว่ากู้ต้นฉบับสำเร็จ
 - รัน diagnostic ใหม่ CompareRecoveredVersions นอกคิว jobs อ่าน v112/v113: solid 382 → 384 เพิ่ม PCB references 2, Floor_A เปลี่ยน 125016.76566 → 125983.09931 mm³ และ faces 219 → 245; timeline มี TCRT mount/countersink LEFT/RIGHT (237)

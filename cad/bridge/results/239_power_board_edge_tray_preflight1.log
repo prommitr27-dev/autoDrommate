@@ -1,0 +1,9 @@
+ok=False time=1.4s at=2026-12-15 13:18:04
+
+Traceback (most recent call last):
+  File "C:/Users/admin/Desktop/robot/autoDrommate/cad/fusion_addins/ClaudeBridge/ClaudeBridge.py", line 44, in _run_job
+    exec(compile(src, path, 'exec'), g)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\robot\autoDrommate\cad\bridge\jobs\239_power_board_edge_tray.py", line 177, in <module>
+    raise RuntimeError('Unexpected material delta')
+RuntimeError: Unexpected material delta

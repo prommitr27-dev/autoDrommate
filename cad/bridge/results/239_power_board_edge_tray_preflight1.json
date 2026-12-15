@@ -1,0 +1,69 @@
+{
+  "status": "failed",
+  "source_version": 113,
+  "measured_mm": {
+    "board_xy": [
+      46,
+      40
+    ],
+    "total_height_including_solder": 14
+  },
+  "assumptions_mm": {
+    "pcb_thickness": 1.6,
+    "underside_solder": 3,
+    "support_above_deck": 5,
+    "clearance_per_side": 0.3,
+    "wall": 2,
+    "bare_pcb_perimeter": 1.5,
+    "tie_width": 2.5
+  },
+  "cavity_xy_mm": [
+    46.6,
+    40.6
+  ],
+  "pcb_bounds_mm": [
+    [
+      157,
+      203
+    ],
+    [
+      166,
+      206
+    ],
+    [
+      59,
+      60.6
+    ]
+  ],
+  "overall_board_envelope_z_mm": [
+    56,
+    70
+  ],
+  "tie_slots_mm": {
+    "centres": [
+      [
+        158.5,
+        168.5
+      ],
+      [
+        201.5,
+        168.5
+      ],
+      [
+        158.5,
+        203.5
+      ],
+      [
+        201.5,
+        203.5
+      ]
+    ],
+    "size_xy": [
+      3.5,
+      2.5
+    ]
+  },
+  "limits": "No real solder distribution, connector/lead sweep, cable ties or loaded fit test represented.",
+  "error": "Traceback (most recent call last):\n  File \"C:\\Users\\admin\\Desktop\\robot\\autoDrommate\\cad\\bridge\\jobs\\239_power_board_edge_tray.py\", line 177, in <module>\n    raise RuntimeError('Unexpected material delta')\nRuntimeError: Unexpected material delta\n",
+  "rollback": "no timeline edits"
+}

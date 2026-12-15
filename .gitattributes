@@ -1,0 +1,5 @@
+# Keep the bytes of these new Bridge jobs stable across Windows checkouts.
+# Do not renormalize historical jobs: Bridge records raw SHA256 per file.
+cad/bridge/jobs/238_probe_power_board_tray.py text eol=lf
+cad/bridge/jobs/239_power_board_edge_tray.py text eol=lf
+cad/bridge/jobs/240_verify_power_board_tray.py text eol=lf

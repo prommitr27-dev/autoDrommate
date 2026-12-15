@@ -1,0 +1,16 @@
+ok=True time=0.9s at=2026-12-15 13:05:21
+version 113 deck [[25.0, 225.0], [120.0, 245.0], [50.0, 64.0]] volume 93392.614
+Deck_Rear (200x115) v1 / Deck_Rear [[25.0, 225.0], [120.0, 245.0], [50.0, 64.0]]
+Standoffs_M3x45 x6 / standoff M3x45 brass F-F @(210,182) [[206.8245, 213.1755], [178.8245, 185.1755], [5.0, 50.0]]
+Skirt_RR v1 / Skirt_RR [[207.0, 227.4], [148.0, 246.0], [0.0, 54.0]]
+Cover_Rear v2 / Cover_Rear [[26.0, 224.0], [120.0, 245.0], [54.0, 115.0]]
+Cover parts (dummy) v2 / E-stop base 33x30 [Joo] depth 35 [assumed] [[168.5, 201.5], [195.0, 225.0], [77.6, 112.6]]
+Upper deck boards v5e (dummy: XL4015, MINI560 x2, Mini360, power board, MOSFET) / MINI560 buck (5V servo) 33x18 [datasheet drawing] [[146.2, 179.2], [145.2, 163.2], [54.0, 59.4]]
+Upper deck boards v5e (dummy: XL4015, MINI560 x2, Mini360, power board, MOSFET) / Power board screw terminals 5 mm x9 45x10x10 [assumed] wires face front [[157.5, 202.5], [183.0, 193.0], [60.6, 70.6]]
+Upper deck boards v5e (dummy: XL4015, MINI560 x2, Mini360, power board, MOSFET) / Brush MOSFET module 34x17x12 [seller spec, model not bought] [[184.2, 201.2], [126.2, 160.2], [54.0, 66.0]]
+Upper deck boards v5e (dummy: XL4015, MINI560 x2, Mini360, power board, MOSFET) / M3 hex nut [ISO 4032, round approx] power board @(159,200) [[156.25, 161.75], [197.25, 202.75], [60.6, 63.0]]
+Upper deck boards v5e (dummy: XL4015, MINI560 x2, Mini360, power board, MOSFET) / M3x14 countersunk bolt [ISO 10642] power board @(159,200) [[157.5, 160.5], [198.5, 201.5], [50.0, 64.0]]
+Upper deck boards v5e (dummy: XL4015, MINI560 x2, Mini360, power board, MOSFET) / Power board perfboard 50x30 [plan 22] (1) [[155.0, 205.0], [174.0, 204.0], [59.0, 60.6]]
+Upper deck boards v5e (dummy: XL4015, MINI560 x2, Mini360, power board, MOSFET) / M3x14 countersunk bolt [ISO 10642] power board @(201,200) [[199.5, 202.5], [198.5, 201.5], [50.0, 64.0]]
+Upper deck boards v5e (dummy: XL4015, MINI560 x2, Mini360, power board, MOSFET) / M3 hex nut [ISO 4032, round approx] power board @(201,200) [[198.25, 203.75], [197.25, 202.75], [60.6, 63.0]]
+read-only survey complete; document modified= False
