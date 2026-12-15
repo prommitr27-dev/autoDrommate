@@ -4,9 +4,24 @@ Usage: python engineering_project/tools/check_stale.py   (exit 1 if anything is 
 Add a retired value to RETIRED whenever a fact in engineering_project/FACTS.md changes.
 A line that only records history may stay: end it with <!--hist--> (hidden on GitHub).
 """
-import pathlib, re, sys
+import os, pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
+
+# Installed dependencies are generated machine files, not project facts. Prune
+# them before traversal so a configured development checkout stays quick to check.
+GENERATED_DIRS = {
+    ".git", ".venv", "venv", "node_modules", "__pycache__",
+    ".pytest_cache", ".ruff_cache",
+}
+
+
+def markdown_files():
+    for directory, children, filenames in os.walk(ROOT):
+        children[:] = sorted(name for name in children if name not in GENERATED_DIRS)
+        for filename in filenames:
+            if filename.endswith(".md"):
+                yield pathlib.Path(directory) / filename
 
 # (regex, what replaced it)
 RETIRED = [
@@ -62,7 +77,7 @@ SKIP = [
 
 def main() -> int:
     hits = 0
-    for path in sorted(ROOT.rglob("*.md")):
+    for path in sorted(markdown_files()):
         rel = path.relative_to(ROOT).as_posix()
         if rel.startswith(".git/") or any(rel == s or rel.startswith(s) for s in SKIP):
             continue

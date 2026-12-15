@@ -1,5 +1,14 @@
 # WORKLOG
 
+## 2026-12-15 — ตั้งค่า Windows เพื่อทำงานต่อ โดยไม่รัน CAD เก่าซ้ำ
+- ติดตั้ง Python 3.12 แยก `.venv` (เอกสาร/CAD คำนวณ/backend), `venv/ocr` (PaddleOCR CPU), `venv/yolo` (PyTorch CUDA + Ultralytics); frontend ใช้ npm ci ตาม lock เดิม; เพิ่ม lock ที่ตรวจแล้ว, VS Code interpreter และ `scripts/Enter-Project.ps1`
+- ผล: geometry + pip check ผ่าน; backend 26 ผ่าน/82 ข้ามเพราะไม่มีบริการทดสอบภายนอก; frontend build + 34 tests ผ่าน; Paddle CPU tensor/import ผ่าน; RTX 3060 ใช้ CUDA 12.8 และ torchvision NMS ผ่าน; ESP32 core 3.3.7 คอมไพล์ชุดไลบรารี BNO055/PCA9685/ToF ผ่าน ไม่มีการ flash
+- Fusion 2707.1.23: เปิด `autoDrommate chassis v1` v112 จาก history แบบอ่านอย่างเดียว; API รายงาน isModified=false ก่อน/หลังตรวจ; ClaudeBridge โหลดจาก checkout นี้และ polling=true, pending=0 จาก 106 jobs, done-state hash เดิมและผล CAD เก่าไม่เปลี่ยน
+- พบ cloud v113 ที่เซฟอยู่ก่อนแล้ว 15 ธ.ค. ~06:13 น.: `TCRT5000: mount two remote PCBs on Floor_A from v112 probe (237)` แต่ Git ไม่มี source/results 236/237 → ต้องกู้และเทียบก่อนเขียน TCRT mount ซ้ำ; ไม่ย้อนทับ v113 ไม่รัน CAD job เพิ่ม
+- เพิ่ม CheckEnvironmentV1 เป็น diagnostic อ่านอย่างเดียว แยกจาก Bridge jobs; หลักฐานและข้อจำกัดอยู่ใน environment/WINDOWS_SETUP_2026-12-15.md และ fusion-readiness-2026-12-15.json
+- Tesseract executable (optional ของเว็บเดิม) ติดตั้งไม่เสร็จ: winget คืน 0x800704c7 operation canceled; PaddleOCR หลักใช้งานได้ ไม่ลอง installer ซ้ำ
+- ปรับ check_stale ให้ข้าม generated environments/node_modules ก่อนเดินไฟล์; ไม่มีการเพิ่มผลทดสอบฮาร์ดแวร์หรือเปลี่ยนเปอร์เซ็นต์งานพิมพ์/Gantt จากงานตั้งค่าเครื่องนี้
+
 ## 2026-10-26 — G0 brief
 - Action: รับโจทย์หุ่นตัวใหม่จาก Joo และเขียน brief
 - Files: 00_BRIEF.md, PROJECT_STATE.md, WORKLOG.md

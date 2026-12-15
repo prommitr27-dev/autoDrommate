@@ -1,0 +1,9 @@
+{
+  "autodeskProduct": "Fusion360",
+  "type": "script",
+  "author": "autoDrommate",
+  "description": {"": "Read-only check of active document version and CAD Bridge. Does not run jobs or save CAD."},
+  "supportedOS": "windows|mac",
+  "editEnabled": true,
+  "runOnStartup": false
+}
