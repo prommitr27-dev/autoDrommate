@@ -1,0 +1,9 @@
+{
+  "autodeskProduct": "Fusion360",
+  "type": "script",
+  "author": "autoDrommate",
+  "description": {"": "Read-only comparison of existing v112/v113 geometry. Never runs CAD jobs or saves a model."},
+  "supportedOS": "windows|mac",
+  "editEnabled": true,
+  "runOnStartup": false
+}

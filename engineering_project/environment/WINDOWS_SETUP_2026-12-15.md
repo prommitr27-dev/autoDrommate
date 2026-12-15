@@ -66,10 +66,12 @@ mixing PaddleOCR's OpenCV contrib build with YOLO's OpenCV build.
 Both v112 and v113 were unmodified during inspection. The latest document was left
 active and v112 remains available in its read-only tab.
 
-The job 236/237 sources and results are absent from this Git checkout. Recover and
-review them before scheduling another TCRT mount operation or choosing a new job
-number. Do not treat v112 as the newest cloud version and do not rerun job 237 merely
-because its source or done-state entry is missing here.
+The job 236/237 sources and results are absent from this Git checkout. A subsequent
+[read-only v112/v113 comparison](CAD_RECOVERY_236_237_2026-12-15.md) confirmed that
+the job-237 mount geometry exists, with no overlap above 0.5 mm³ in the represented
+geometry. Original source/result recovery is still blocked. Do not reuse 236/237,
+treat v112 as the newest cloud version or rerun job 237 merely because its source
+or done-state entry is missing here.
 
 ## Validation and limits
 

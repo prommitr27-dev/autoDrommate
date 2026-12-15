@@ -1,0 +1,141 @@
+{
+  "checked_at_utc": "2026-12-15T05:47:09.075700+00:00",
+  "status": "complete",
+  "coordinates": "project mm: X=Fusion X, Y=-Fusion Y, Z=Fusion Z",
+  "documents_before": {
+    "112": {
+      "version": 112,
+      "modified": false,
+      "description": "autoDrommate: Mini360 real 16x17 h3.5 - rails 17x16 on Deck_Front (233)"
+    },
+    "113": {
+      "version": 113,
+      "modified": false,
+      "description": "TCRT5000: mount two remote PCBs on Floor_A from v112 probe (237)"
+    }
+  },
+  "solid_count_before": 382,
+  "solid_count_after": 384,
+  "added": [
+    {
+      "key": "TCRT5000 module PCB references (237):1 | TCRT5000 PCB LEFT 30.5 x 13.5 - fit reference",
+      "name": "TCRT5000 PCB LEFT 30.5 x 13.5 - fit reference",
+      "path": "TCRT5000 module PCB references (237):1",
+      "bounds_mm": [
+        [
+          90.25,
+          103.75
+        ],
+        [
+          99.75,
+          130.25
+        ],
+        [
+          9.0,
+          10.6
+        ]
+      ],
+      "volume_mm3": 645.93204,
+      "faces": 7
+    },
+    {
+      "key": "TCRT5000 module PCB references (237):1 | TCRT5000 PCB RIGHT 30.5 x 13.5 - fit reference",
+      "name": "TCRT5000 PCB RIGHT 30.5 x 13.5 - fit reference",
+      "path": "TCRT5000 module PCB references (237):1",
+      "bounds_mm": [
+        [
+          146.25,
+          159.75
+        ],
+        [
+          99.75,
+          130.25
+        ],
+        [
+          9.0,
+          10.6
+        ]
+      ],
+      "volume_mm3": 645.93204,
+      "faces": 7
+    }
+  ],
+  "removed": [],
+  "changed": [
+    {
+      "key": "Floor_A (200x190) v1:1 | Floor_A",
+      "before": {
+        "name": "Floor_A",
+        "path": "Floor_A (200x190) v1:1",
+        "bounds_mm": [
+          [
+            25.0,
+            225.0
+          ],
+          [
+            -0.0,
+            200.0
+          ],
+          [
+            -2.0,
+            15.0
+          ]
+        ],
+        "volume_mm3": 125016.76566,
+        "faces": 219
+      },
+      "after": {
+        "name": "Floor_A",
+        "path": "Floor_A (200x190) v1:1",
+        "bounds_mm": [
+          [
+            25.0,
+            225.0
+          ],
+          [
+            -0.0,
+            200.0
+          ],
+          [
+            -2.0,
+            15.0
+          ]
+        ],
+        "volume_mm3": 125983.09931,
+        "faces": 245
+      }
+    }
+  ],
+  "added_timeline_names": [
+    "Base Feature1",
+    "TCRT PCB mount LEFT (237) tools",
+    "TCRT PCB mount LEFT (237)",
+    "TCRT PCB M3 countersink LEFT (237) tools",
+    "TCRT PCB M3 countersink LEFT (237)",
+    "TCRT PCB mount RIGHT (237) tools",
+    "TCRT PCB mount RIGHT (237)",
+    "TCRT PCB M3 countersink RIGHT (237) tools",
+    "TCRT PCB M3 countersink RIGHT (237)",
+    "TCRT5000 module PCB references (237):1"
+  ],
+  "floor_material_delta_mm3": {
+    "added": 1083.53626,
+    "removed": 117.20261
+  },
+  "overlap_check": {
+    "complete": true,
+    "threshold_mm3": 0.5,
+    "intersections": [],
+    "errors": [],
+    "note": "Temporary BRep only. Reported contacts require engineering interpretation; this is not a hardware fit test."
+  },
+  "documents_after": {
+    "112": {
+      "modified": false
+    },
+    "113": {
+      "modified": false
+    }
+  },
+  "bridge_state_unchanged": true
+}

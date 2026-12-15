@@ -1,5 +1,12 @@
 # WORKLOG
 
+## 2026-12-15 — กู้สถานะ CAD งาน 236/237 จาก v113 โดยไม่ replay
+- ไม่พบ source/results 236/237 ใน checkout, Git history/branches, GitHub และแหล่งไฟล์/ประวัติที่เข้าถึงได้; Joo ยังไม่แน่ใจว่าสำเนาอยู่ที่ไหน จึงยังไม่อ้างว่ากู้ต้นฉบับสำเร็จ
+- รัน diagnostic ใหม่ CompareRecoveredVersions นอกคิว jobs อ่าน v112/v113: solid 382 → 384 เพิ่ม PCB references 2, Floor_A เปลี่ยน 125016.76566 → 125983.09931 mm³ และ faces 219 → 245; timeline มี TCRT mount/countersink LEFT/RIGHT (237)
+- ศูนย์ PCB (97,115)/(153,115), แกนยาว y, z 9–10.6; เนื้อเพิ่ม 1083.53626 ลบ 117.20261 mm³; ตรวจ temporary BRep ไม่พบ overlap >0.5 mm³ ไม่มี error ทั้งสอง document ไม่ถูกแก้ และ done-state hash ไม่เปลี่ยน
+- ไม่ได้ทดสอบชิ้นจริงหรือยืนยันโมดูลประกอบครบ/สกรู/ทางสาย ไม่ปิด M1; power board รูจริง + J4/J4b/การพิมพ์ยังค้าง
+- เพิ่ม collector สำหรับคอมเดิม (copy + SHA256 + ZIP; ไม่รัน CAD/ไม่แก้ checkout) และทดสอบ archive hashes ด้วย fixture ที่ติดป้ายชัดเจน; ผลจริงอยู่ environment/CAD_RECOVERY_236_237_2026-12-15.md และ JSON คู่กัน
+
 ## 2026-12-15 — ตั้งค่า Windows เพื่อทำงานต่อ โดยไม่รัน CAD เก่าซ้ำ
 - ติดตั้ง Python 3.12 แยก `.venv` (เอกสาร/CAD คำนวณ/backend), `venv/ocr` (PaddleOCR CPU), `venv/yolo` (PyTorch CUDA + Ultralytics); frontend ใช้ npm ci ตาม lock เดิม; เพิ่ม lock ที่ตรวจแล้ว, VS Code interpreter และ `scripts/Enter-Project.ps1`
 - ผล: geometry + pip check ผ่าน; backend 26 ผ่าน/82 ข้ามเพราะไม่มีบริการทดสอบภายนอก; frontend build + 34 tests ผ่าน; Paddle CPU tensor/import ผ่าน; RTX 3060 ใช้ CUDA 12.8 และ torchvision NMS ผ่าน; ESP32 core 3.3.7 คอมไพล์ชุดไลบรารี BNO055/PCA9685/ToF ผ่าน ไม่มีการ flash
