@@ -1,0 +1,133 @@
+{
+  "status": "validated_save_requested",
+  "source_version": 116,
+  "measured_module_mm": [
+    33,
+    16,
+    14
+  ],
+  "pose_assumption": "Same centre XY and bottom z54 as old reference; underside solder/connector/tie fit not verified",
+  "new_bounds_mm": [
+    [
+      184.7,
+      200.7
+    ],
+    [
+      126.7,
+      159.7
+    ],
+    [
+      54,
+      68
+    ]
+  ],
+  "retention": "Existing printed rails and tie channels; Joo decision 2026-12-12, no new M3 clamp",
+  "rail_inner_x_mm": [
+    184,
+    201.4
+  ],
+  "rail_inner_y_extent_mm": [
+    126,
+    160.4
+  ],
+  "side_gap_to_x_rails_mm": 0.7,
+  "limits": "Full box clearance reference, not populated PCB details, lead sweep or load/thermal test",
+  "rail_and_tie_slot_checks": [
+    {
+      "xyz_mm": [
+        183,
+        133,
+        55
+      ],
+      "expected_solid": true,
+      "pass": true
+    },
+    {
+      "xyz_mm": [
+        183,
+        153,
+        55
+      ],
+      "expected_solid": true,
+      "pass": true
+    },
+    {
+      "xyz_mm": [
+        183,
+        143.2,
+        50.1
+      ],
+      "expected_solid": false,
+      "pass": true
+    },
+    {
+      "xyz_mm": [
+        183,
+        143.2,
+        53.9
+      ],
+      "expected_solid": false,
+      "pass": true
+    },
+    {
+      "xyz_mm": [
+        183,
+        143.2,
+        56.9
+      ],
+      "expected_solid": false,
+      "pass": true
+    },
+    {
+      "xyz_mm": [
+        202.4,
+        133,
+        55
+      ],
+      "expected_solid": true,
+      "pass": true
+    },
+    {
+      "xyz_mm": [
+        202.4,
+        153,
+        55
+      ],
+      "expected_solid": true,
+      "pass": true
+    },
+    {
+      "xyz_mm": [
+        202.4,
+        143.2,
+        50.1
+      ],
+      "expected_solid": false,
+      "pass": true
+    },
+    {
+      "xyz_mm": [
+        202.4,
+        143.2,
+        53.9
+      ],
+      "expected_solid": false,
+      "pass": true
+    },
+    {
+      "xyz_mm": [
+        202.4,
+        143.2,
+        56.9
+      ],
+      "expected_solid": false,
+      "pass": true
+    }
+  ],
+  "preflight_clashes": [],
+  "unrelated_solids_checked": 382,
+  "actual_clashes": [],
+  "solid_count": 383,
+  "unrelated_geometry_unchanged": true,
+  "deck_rear_unchanged": true
+}
