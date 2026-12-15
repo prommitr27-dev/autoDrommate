@@ -1,0 +1,172 @@
+{
+  "status": "validated_save_requested",
+  "source_version": 114,
+  "source_modified": true,
+  "confirmed_mm": {
+    "thread": "M3",
+    "outside_diameter": 4,
+    "length": 5
+  },
+  "pilot_status": "UNCHANGED D4: no PETG coupon/manufacturer fit verified",
+  "model_approximation": "Smooth OD4 ring, nominal D3 thread envelope; knurl/minor diameter/thread/chamfer not modeled",
+  "power_board_user_approx_mm": {
+    "underside_solder": 3,
+    "two_edges_along_46mm_side": [
+      2.5,
+      2
+    ],
+    "edge_axis": "not assigned by user",
+    "under_solder_gap_from_support5": 2
+  },
+  "preflight_clashes": [],
+  "unrelated_solids_checked": 379,
+  "new_inserts": [
+    {
+      "name": "heat-set M3 OD4 L5 [Joo; thread/knurl schematic] debris tray left (242)",
+      "bounds_mm": [
+        [
+          39.0,
+          43.0
+        ],
+        [
+          63.0,
+          67.0
+        ],
+        [
+          0.0,
+          5.0
+        ]
+      ]
+    },
+    {
+      "name": "heat-set M3 OD4 L5 [Joo; thread/knurl schematic] debris tray right (242)",
+      "bounds_mm": [
+        [
+          207.0,
+          211.0
+        ],
+        [
+          63.0,
+          67.0
+        ],
+        [
+          0.0,
+          5.0
+        ]
+      ]
+    },
+    {
+      "name": "heat-set M3 OD4 L5 [Joo; thread/knurl schematic] caster left (242)",
+      "bounds_mm": [
+        [
+          104.25,
+          108.25
+        ],
+        [
+          228.0,
+          232.0
+        ],
+        [
+          5.0,
+          10.0
+        ]
+      ]
+    },
+    {
+      "name": "heat-set M3 OD4 L5 [Joo; thread/knurl schematic] caster right (242)",
+      "bounds_mm": [
+        [
+          141.75,
+          145.75
+        ],
+        [
+          228.0,
+          232.0
+        ],
+        [
+          5.0,
+          10.0
+        ]
+      ]
+    }
+  ],
+  "nominal_screw_fit": {
+    "tray": {
+      "shank": 8,
+      "tab": 3,
+      "engagement": 5,
+      "insert_length": 5
+    },
+    "caster": {
+      "shank": 6,
+      "flange": 1,
+      "engagement": 5,
+      "insert_length": 5,
+      "blind_depth": 6,
+      "bottom_gap": 1
+    }
+  },
+  "isolate_commands": [
+    {
+      "id": "IsolateCmd",
+      "name": "Isolate"
+    },
+    {
+      "id": "UnisolateCmd",
+      "name": "Unisolate"
+    },
+    {
+      "id": "UnisolateAllCmd",
+      "name": "Unisolate All"
+    },
+    {
+      "id": "TSplineIsolateSymmetryCmd",
+      "name": "Isolate Symmetry"
+    },
+    {
+      "id": "SimIsolateCommand",
+      "name": "Isolate"
+    },
+    {
+      "id": "SimUnisolateCommand",
+      "name": "Unisolate"
+    },
+    {
+      "id": "SimUnisolateAllCommand",
+      "name": "Unisolate All"
+    },
+    {
+      "id": "SimIsolateBodyCommand",
+      "name": "Isolate"
+    },
+    {
+      "id": "SimUnisolateBodyCommand",
+      "name": "Unisolate"
+    },
+    {
+      "id": "IronIsolateCmd",
+      "name": "Isolate"
+    },
+    {
+      "id": "IronUnisolateAllCmd",
+      "name": "Unisolate All"
+    },
+    {
+      "id": "IronUnisolateCmd",
+      "name": "Unisolate"
+    },
+    {
+      "id": "PublisherIsolateCmd",
+      "name": "Isolate"
+    },
+    {
+      "id": "PublisherUnisolateCmd",
+      "name": "Unisolate"
+    }
+  ],
+  "unisolate_executed": true,
+  "actual_clashes": [],
+  "solid_count": 383,
+  "unrelated_geometry_unchanged": true,
+  "printed_pilot_holes_unchanged": true
+}

@@ -1,0 +1,9 @@
+ok=False time=0.1s at=2026-12-15 13:56:09
+
+Traceback (most recent call last):
+  File "C:/Users/admin/Desktop/robot/autoDrommate/cad/fusion_addins/ClaudeBridge/ClaudeBridge.py", line 44, in _run_job
+    exec(compile(src, path, 'exec'), g)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\robot\autoDrommate\cad\bridge\jobs\243_verify_confirmed_heatsets.py", line 14, in <module>
+    raise RuntimeError('Requires saved unmodified v115')
+RuntimeError: Requires saved unmodified v115

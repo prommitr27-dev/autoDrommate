@@ -1,0 +1,165 @@
+{
+  "status": "read_only_complete",
+  "version": 114,
+  "input_user_notation": "M3*5*4; OD and length order pending clarification",
+  "before_modified_timeline": [
+    true,
+    963,
+    963
+  ],
+  "after_modified_timeline": [
+    true,
+    963,
+    963
+  ],
+  "solid_count": 381,
+  "heatset_seats": [
+    {
+      "body": "Floor_A",
+      "xy_mm": [
+        41,
+        65
+      ],
+      "cylindrical_faces": [
+        {
+          "diameter_mm": 4.0,
+          "bounds_mm": [
+            [
+              39.0,
+              43.0
+            ],
+            [
+              63.0,
+              67.0
+            ],
+            [
+              0.0,
+              5.0
+            ]
+          ]
+        }
+      ],
+      "body_volume_mm3": 125983.0993114239
+    },
+    {
+      "body": "Floor_A",
+      "xy_mm": [
+        209,
+        65
+      ],
+      "cylindrical_faces": [
+        {
+          "diameter_mm": 4.0,
+          "bounds_mm": [
+            [
+              207.0,
+              211.0
+            ],
+            [
+              63.0,
+              67.0
+            ],
+            [
+              0.0,
+              5.0
+            ]
+          ]
+        }
+      ],
+      "body_volume_mm3": 125983.0993114239
+    },
+    {
+      "body": "Floor_B",
+      "xy_mm": [
+        106.25,
+        230
+      ],
+      "cylindrical_faces": [
+        {
+          "diameter_mm": 4.0,
+          "bounds_mm": [
+            [
+              104.25,
+              108.25
+            ],
+            [
+              228.0,
+              232.0
+            ],
+            [
+              4.0,
+              10.0
+            ]
+          ]
+        }
+      ],
+      "body_volume_mm3": 154283.38068595482
+    },
+    {
+      "body": "Floor_B",
+      "xy_mm": [
+        143.75,
+        230
+      ],
+      "cylindrical_faces": [
+        {
+          "diameter_mm": 4.0,
+          "bounds_mm": [
+            [
+              141.75,
+              145.75
+            ],
+            [
+              228.0,
+              232.0
+            ],
+            [
+              4.0,
+              10.0
+            ]
+          ]
+        }
+      ],
+      "body_volume_mm3": 154283.38068595482
+    }
+  ],
+  "insert_standins": [
+    {
+      "component": "Tray screws + inserts (dummy)",
+      "body": "heat-set M3 @x41",
+      "bounds_mm": [
+        [
+          38.7,
+          43.3
+        ],
+        [
+          62.7,
+          67.3
+        ],
+        [
+          0.0,
+          4.0
+        ]
+      ]
+    },
+    {
+      "component": "Tray screws + inserts (dummy)",
+      "body": "heat-set M3 @x209",
+      "bounds_mm": [
+        [
+          206.7,
+          211.3
+        ],
+        [
+          62.7,
+          67.3
+        ],
+        [
+          0.0,
+          4.0
+        ]
+      ]
+    }
+  ],
+  "limits": "No insert pilot size selected; PETG coupon/manufacturer recommendation still required."
+}

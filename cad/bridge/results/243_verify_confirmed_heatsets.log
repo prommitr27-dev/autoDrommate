@@ -1,0 +1,14 @@
+ok=True time=0.2s at=2026-12-15 13:58:45
+LIVE PRECONDITION autoDrommate chassis v1 115 True
+OPEN DOCUMENT brio 1 False
+OPEN DOCUMENT Multi Purpose Bracket 1 False
+OPEN DOCUMENT U Bracket 1 False
+OPEN DOCUMENT mg996_arm_4pad 1 False
+OPEN DOCUMENT Motor_25GA370-20.4x 1 False
+OPEN DOCUMENT KCD4_ROCKET_SWITCH 1 False
+OPEN DOCUMENT mg996R_v2 1 False
+OPEN DOCUMENT 65mm蓝色轮胎总装-实际外径68mm 1 False
+OPEN DOCUMENT autoDrommate chassis v1 115 True
+OPEN DOCUMENT autoDrommate chassis v1 112 False
+{"status": "verified", "version": 115, "description": "M3 insert references: confirmed OD4 L5 at tray/caster (4 total); printed pilot holes still await PETG coupon (242)", "document_modified": true, "solid_count": 383, "insert_fit_checks": [{"insert": "heat-set M3 OD4 L5 [Joo; thread/knurl schematic] debris tray left (242)", "bounds_mm": [[39.0, 43.0], [63.0, 67.0], [0.0, 5.0]], "shaft": "thumb screw M3x8 @x41", "shaft_faces": [{"diameter_mm": 3.0, "z_mm": [-3.0, 5.0]}], "nominal_axial_overlap_mm": 5.0, "limit": "Not a real thread strength or installation test"}, {"insert": "heat-set M3 OD4 L5 [Joo; thread/knurl schematic] debris tray right (242)", "bounds_mm": [[207.0, 211.0], [63.0, 67.0], [0.0, 5.0]], "shaft": "thumb screw M3x8 @x209", "shaft_faces": [{"diameter_mm": 3.0, "z_mm": [-3.0, 5.0]}], "nominal_axial_overlap_mm": 5.0, "limit": "Not a real thread strength or installation test"}, {"insert": "heat-set M3 OD4 L5 [Joo; thread/knurl schematic] caster left (242)", "bounds_mm": [[104.25, 108.25], [228.0, 232.0], [5.0, 10.0]], "shaft": "M3x6 pan head bolt caster @(106.25,230)", "shaft_faces": [{"diameter_mm": 2.9, "z_mm": [5.0, 11.0]}], "nominal_axial_overlap_mm": 5.0, "limit": "Not a real thread strength or installation test"}, {"insert": "heat-set M3 OD4 L5 [Joo; thread/knurl schematic] caster right (242)", "bounds_mm": [[141.75, 145.75], [228.0, 232.0], [5.0, 10.0]], "shaft": "M3x6 pan head bolt caster @(143.75,230)", "shaft_faces": [{"diameter_mm": 2.9, "z_mm": [5.0, 11.0]}], "nominal_axial_overlap_mm": 5.0, "limit": "Not a real thread strength or installation test"}], "printed_floor_volumes_unchanged": true, "power_board_deck_volume_mm3": 95892.03188014518, "power_board_user_approx_mm": {"underside_solder": 3, "two_edges_along_46mm_side": [2.5, 2], "edge_axis": "not assigned by user", "under_solder_gap_from_support5": 2}, "pilot_holes": "D4 unchanged, pending PETG coupon/manufacturer recommendation", "limits": "No physical thread engagement, insert pull-out, thermal installation or IR test performed"}
+Read-only verification complete; no edits/save

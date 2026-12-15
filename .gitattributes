@@ -3,3 +3,8 @@
 cad/bridge/jobs/238_probe_power_board_tray.py text eol=lf
 cad/bridge/jobs/239_power_board_edge_tray.py text eol=lf
 cad/bridge/jobs/240_verify_power_board_tray.py text eol=lf
+cad/bridge/jobs/241_probe_heatset_mounts.py text eol=lf
+cad/bridge/jobs/242_confirm_heatset_od4_l5.py text eol=lf
+cad/bridge/jobs/243_verify_confirmed_heatsets.py text eol=lf
+cad/bridge/jobs/244_export_m3_insert_coupons.py text eol=lf
+cad/bridge/jobs/245_verify_insert_delivery.py text eol=lf

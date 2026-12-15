@@ -1,0 +1,13 @@
+ok=False time=8.5s at=2026-12-15 14:00:48
+
+Traceback (most recent call last):
+  File "C:/Users/admin/Desktop/robot/autoDrommate/cad/fusion_addins/ClaudeBridge/ClaudeBridge.py", line 44, in _run_job
+    exec(compile(src, path, 'exec'), g)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\robot\autoDrommate\cad\bridge\jobs\244_export_m3_insert_coupons.py", line 56, in <module>
+    root.name='autoDrommate M3 OD4 L5 installation coupons only'
+    ^^^^^^^^^
+  File "C:\Users/admin/AppData/Local/Autodesk/webdeploy/production/dad436f0fa7ae4c40cb28318de703cf712be1dc7/Api/Python/packages\adsk\fusion.py", line 19421, in _set_name
+    return _fusion.BaseComponent__set_name(self, value)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+RuntimeError: 3 : root component name cannot be changed

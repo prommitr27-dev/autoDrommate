@@ -25,6 +25,7 @@ def markdown_files():
 
 # (regex, what replaced it)
 RETIRED = [
+    (r"heat-set M3x4 โต 5|heat-set insert M3x4x5|insert 5x4 \(OD 5\)|heat-set M3: ถาดฝุ่น 2 \+ ครอบล้อ 4|heat-set M3 \| 8 \(ครอบล้อ 4", "Joo confirmed M3 thread, OD 4 mm, length 5 mm (2026-12-15); 4 inserts in current CAD: debris tray 2 + caster 2, fenders through-bolted since job 160"),
     (r"power board 50 x (30|40)|แผ่นปรุ 50 x 30|จะตัดเหลือ 50 x 40|ตัดเหลือ 50 x 30 ได้", "power board measured 46 x 40 x 14 including solder; edge-supported tray + 2 ties, no PCB mounting holes (Joo 2026-12-15)"),
     (r"บอร์ดโมดูลบนพื้น A: \*\*ที่ว่าง \(job 230, v110\)", "TCRT PCB mounts exist in Fusion v113/job 237 at (97,115)/(153,115), long axis Y; recovery audit 2026-12-15"),
     (r"ร่องยาว 19\.5–22\.5", "ToF holes stay at 20 mm pitch, no slot (Joo 2026-12-12)"),

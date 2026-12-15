@@ -1,0 +1,9 @@
+ok=False time=7.1s at=2026-12-15 13:53:49
+
+Traceback (most recent call last):
+  File "C:/Users/admin/Desktop/robot/autoDrommate/cad/fusion_addins/ClaudeBridge/ClaudeBridge.py", line 44, in _run_job
+    exec(compile(src, path, 'exec'), g)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\robot\autoDrommate\cad\bridge\jobs\242_confirm_heatset_od4_l5.py", line 114, in <module>
+    raise RuntimeError('Unisolate command not uniquely available; no CAD edits made')
+RuntimeError: Unisolate command not uniquely available; no CAD edits made
