@@ -1,0 +1,1965 @@
+{
+  "package": "autoDrommate v118 print preparation 2026-12-15",
+  "status": "prepared_for_slicer_review_not_hardware_release",
+  "robot_stl_count": 33,
+  "test_stl_count": 2,
+  "all_robot_stl_one_watertight_solid": true,
+  "all_fit_200mm_by_checked_orientation": true,
+  "units": "mm",
+  "source": "saved Fusion v118; exports job248/250, contact topology repairs preflight249/apply250; no geometry edits during export",
+  "total_solid_volume_cm3": 1053.0469,
+  "parts": [
+    {
+      "index": 1,
+      "part": "Floor_A",
+      "quantity": 1,
+      "file": "STL/01_Floor_A.stl",
+      "source_version": 118,
+      "status": "รอผลก่อนพิมพ์เต็ม",
+      "gate": "รอเลือกขนาดรูอินเสิร์ตและผล IR/ที่ยึดโมดูลครบก่อนพิมพ์แผ่นใหญ่",
+      "size_mm": [
+        200.0,
+        200.0,
+        17.0
+      ],
+      "solid_volume_cm3": 125.9831,
+      "group": "โครงสร้าง",
+      "material": "PETG",
+      "nozzle_mm_assumption": 0.4,
+      "layer_mm_assumption": 0.2,
+      "walls_assumption": 4,
+      "infill_percent_assumption": 40,
+      "orientation": "ใต้แผ่นลง ตามแผน14",
+      "automatic_orientation_requires_review": false,
+      "transform_from_fusion": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -25.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          200.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          2.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "bed_contact_area_mm2": 90.24,
+      "potential_downward_surface_mm2": 24199.9,
+      "supports": "ตรวจใน slicer (ไม่ได้สร้าง support/G-code)",
+      "brim": "ห้าม brim/skirt เพราะชิ้นกว้าง200mmเต็มเตียง",
+      "print_stage": 1,
+      "optional": false,
+      "watertight": true,
+      "mesh_solids": 1,
+      "sha256": "00a58d089b4756015dca8d3f22be8bd84e5350943c93b9cc0734afb34fdb402d",
+      "bytes": 634484
+    },
+    {
+      "index": 2,
+      "part": "Floor_B",
+      "quantity": 1,
+      "file": "STL/02_Floor_B.stl",
+      "source_version": 118,
+      "status": "รอผลก่อนพิมพ์เต็ม",
+      "gate": "รอเลือกขนาดรูอินเสิร์ตล้อประคองจากชิ้นทดลอง",
+      "size_mm": [
+        200.0,
+        70.0,
+        30.01
+      ],
+      "solid_volume_cm3": 154.2834,
+      "group": "โครงสร้าง",
+      "material": "PETG",
+      "nozzle_mm_assumption": 0.4,
+      "layer_mm_assumption": 0.2,
+      "walls_assumption": 4,
+      "infill_percent_assumption": 40,
+      "orientation": "ใต้แผ่นลง ตามแผน14",
+      "automatic_orientation_requires_review": false,
+      "transform_from_fusion": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -25.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          250.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.009999999776482582
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "bed_contact_area_mm2": 9168.87,
+      "potential_downward_surface_mm2": 3946.96,
+      "supports": "ตรวจใน slicer (ไม่ได้สร้าง support/G-code)",
+      "brim": "ห้าม brim/skirt เพราะชิ้นกว้าง200mmเต็มเตียง",
+      "print_stage": 2,
+      "optional": false,
+      "watertight": true,
+      "mesh_solids": 1,
+      "sha256": "5a5b39d1d31471d8f9076a066e652f8716409bb95701d8cba198d67f1a9c6a9f",
+      "bytes": 207584
+    },
+    {
+      "index": 3,
+      "part": "Deck_Front",
+      "quantity": 1,
+      "file": "STL/03_Deck_Front.stl",
+      "source_version": 118,
+      "status": "ตรวจใน slicer ก่อนพิมพ์",
+      "gate": "ต้องตรวจผิวชั้นแรก/รู/การพาดสะพาน/support ใน slicer",
+      "size_mm": [
+        200.0,
+        130.0,
+        14.0
+      ],
+      "solid_volume_cm3": 90.1001,
+      "group": "โครงสร้าง",
+      "material": "PETG",
+      "nozzle_mm_assumption": 0.4,
+      "layer_mm_assumption": 0.2,
+      "walls_assumption": 4,
+      "infill_percent_assumption": 40,
+      "orientation": "ใต้แผ่นลง ตามแผน14",
+      "automatic_orientation_requires_review": false,
+      "transform_from_fusion": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -25.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          140.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -50.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "bed_contact_area_mm2": 23229.88,
+      "potential_downward_surface_mm2": 103.35,
+      "supports": "ตรวจใน slicer (ไม่ได้สร้าง support/G-code)",
+      "brim": "ห้าม brim/skirt เพราะชิ้นกว้าง200mmเต็มเตียง",
+      "print_stage": 2,
+      "optional": false,
+      "watertight": true,
+      "mesh_solids": 1,
+      "sha256": "1fd846776a8901d57ddf4c223be3d3207840b93efe90e2f6c49436f4731de8a7",
+      "bytes": 676884
+    },
+    {
+      "index": 4,
+      "part": "Deck_Rear",
+      "quantity": 1,
+      "file": "STL/04_Deck_Rear.stl",
+      "source_version": 118,
+      "status": "รอผลก่อนพิมพ์เต็ม",
+      "gate": "รอตรวจวาง power board/HW-517 ใต้บอร์ด แนวไทร์และทางสายจริง",
+      "size_mm": [
+        200.0,
+        125.0,
+        14.0
+      ],
+      "solid_volume_cm3": 95.8915,
+      "group": "โครงสร้าง",
+      "material": "PETG",
+      "nozzle_mm_assumption": 0.4,
+      "layer_mm_assumption": 0.2,
+      "walls_assumption": 4,
+      "infill_percent_assumption": 40,
+      "orientation": "ใต้แผ่นลง ตามแผน14",
+      "automatic_orientation_requires_review": false,
+      "transform_from_fusion": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -25.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          245.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -50.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "bed_contact_area_mm2": 20322.1,
+      "potential_downward_surface_mm2": 3553.65,
+      "supports": "ตรวจใน slicer (ไม่ได้สร้าง support/G-code)",
+      "brim": "ห้าม brim/skirt เพราะชิ้นกว้าง200mmเต็มเตียง",
+      "print_stage": 2,
+      "optional": false,
+      "watertight": true,
+      "mesh_solids": 1,
+      "sha256": "97aa5fd084bbc220c805cc7d946ea13ad60052b9d78a44d5117f51a425f8291b",
+      "bytes": 319284
+    },
+    {
+      "index": 5,
+      "part": "Brush_Head_Holder",
+      "quantity": 1,
+      "file": "STL/05_Brush_Head_Holder.stl",
+      "source_version": 118,
+      "status": "ตรวจใน slicer ก่อนพิมพ์",
+      "gate": "ต้องตรวจผิวชั้นแรก/รู/การพาดสะพาน/support ใน slicer",
+      "size_mm": [
+        17.7,
+        37.0,
+        13.5
+      ],
+      "solid_volume_cm3": 3.1095,
+      "group": "โครงสร้าง",
+      "material": "PETG",
+      "nozzle_mm_assumption": 0.4,
+      "layer_mm_assumption": 0.2,
+      "walls_assumption": 4,
+      "infill_percent_assumption": 40,
+      "orientation": "จัดจากผิวระนาบที่สัมผัสเตียงมากสุด; ต้องตรวจทิศรูและ support ใน slicer",
+      "automatic_orientation_requires_review": true,
+      "transform_from_fusion": [
+        [
+          0.0,
+          0.0,
+          -1.0,
+          18.850000381469727
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          48.5
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          -34.5
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "bed_contact_area_mm2": 390.49,
+      "potential_downward_surface_mm2": 19.77,
+      "supports": "ตรวจใน slicer (ไม่ได้สร้าง support/G-code)",
+      "brim": "ตรวจการยึดเตียงใน slicer; ชิ้นสูง/หน้าสัมผัสน้อยอาจต้อง brim",
+      "print_stage": 3,
+      "optional": false,
+      "watertight": true,
+      "mesh_solids": 1,
+      "sha256": "c99d132f76a3efe0d85e82bef876c7a793e3826a55cc7e425d33609ba232c05d",
+      "bytes": 41684
+    },
+    {
+      "index": 6,
+      "part": "Brush_Motor_Holder_N20",
+      "quantity": 1,
+      "file": "STL/06_Brush_Motor_Holder_N20.stl",
+      "source_version": 118,
+      "status": "พิมพ์ทดลองสวม",
+      "gate": "ต้องตรวจผิวชั้นแรก/รู/การพาดสะพาน/support ใน slicer",
+      "size_mm": [
+        28.0,
+        34.0,
+        16.2
+      ],
+      "solid_volume_cm3": 4.9176,
+      "group": "โครงสร้าง",
+      "material": "PETG",
+      "nozzle_mm_assumption": 0.4,
+      "layer_mm_assumption": 0.2,
+      "walls_assumption": 4,
+      "infill_percent_assumption": 40,
+      "orientation": "จัดจากผิวระนาบที่สัมผัสเตียงมากสุด; ต้องตรวจทิศรูและ support ใน slicer",
+      "automatic_orientation_requires_review": true,
+      "transform_from_fusion": [
+        [
+          -1.0,
+          0.0,
+          0.0,
+          232.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          47.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          18.200000762939453
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "bed_contact_area_mm2": 515.2,
+      "potential_downward_surface_mm2": 880.31,
+      "supports": "ตรวจใน slicer (ไม่ได้สร้าง support/G-code)",
+      "brim": "ตรวจการยึดเตียงใน slicer; ชิ้นสูง/หน้าสัมผัสน้อยอาจต้อง brim",
+      "print_stage": 3,
+      "optional": false,
+      "watertight": true,
+      "mesh_solids": 1,
+      "sha256": "171e82a29b265cd95d8e65b8056e62f9cf6e33e05b008f756c5c9eb6c1a37c58",
+      "bytes": 30684
+    },
+    {
+      "index": 7,
+      "part": "Brush_Adapter",
+      "quantity": 1,
+      "file": "STL/07_Brush_Adapter.stl",
+      "source_version": 118,
+      "status": "พิมพ์ทดลองสวม",
+      "gate": "ต้องตรวจผิวชั้นแรก/รู/การพาดสะพาน/support ใน slicer",
+      "size_mm": [
+        5.0,
+        4.999,
+        10.01
+      ],
+      "solid_volume_cm3": 0.1712,
+      "group": "โครงสร้าง",
+      "material": "PETG",
+      "nozzle_mm_assumption": 0.4,
+      "layer_mm_assumption": 0.2,
+      "walls_assumption": 4,
+      "infill_percent_assumption": 40,
+      "orientation": "แกนรู D ตาม X ตั้งขึ้น; พิมพ์ทดลองสวมแกนก่อน",
+      "automatic_orientation_requires_review": false,
+      "transform_from_fusion": [
+        [
+          6.123233995736766e-17,
+          0.0,
+          -1.0,
+          12.499999999999988
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          32.4993896484375
+        ],
+        [
+          1.0,
+          0.0,
+          6.123233995736766e-17,
+          -192.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "bed_contact_area_mm2": 19.63,
+      "potential_downward_surface_mm2": 0.0,
+      "supports": "ตรวจใน slicer (ไม่ได้สร้าง support/G-code)",
+      "brim": "ตรวจการยึดเตียงใน slicer; ชิ้นสูง/หน้าสัมผัสน้อยอาจต้อง brim",
+      "print_stage": 3,
+      "optional": false,
+      "watertight": true,
+      "mesh_solids": 1,
+      "sha256": "39ee4b29515c4acec48cc31e14e7f72a73fc7cc2b9c5d8bc661045e8b5ff1ad1",
+      "bytes": 153684
+    },
+    {
+      "index": 8,
+      "part": "Debris_Tray",
+      "quantity": 1,
+      "file": "STL/08_Debris_Tray.stl",
+      "source_version": 118,
+      "status": "ตรวจใน slicer ก่อนพิมพ์",
+      "gate": "ต้องตรวจผิวชั้นแรก/รู/การพาดสะพาน/support ใน slicer",
+      "size_mm": [
+        22.5,
+        53.706,
+        174.0
+      ],
+      "solid_volume_cm3": 27.2305,
+      "group": "โครงสร้าง",
+      "material": "PETG",
+      "nozzle_mm_assumption": 0.4,
+      "layer_mm_assumption": 0.2,
+      "walls_assumption": 4,
+      "infill_percent_assumption": 40,
+      "orientation": "ตะแคงแกน X ตั้ง ตามแผน14; ตรวจ support/brim ใต้หูถาดใน slicer",
+      "automatic_orientation_requires_review": false,
+      "transform_from_fusion": [
+        [
+          6.123233995736766e-17,
+          0.0,
+          -1.0,
+          12.999999999999996
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          91.5
+        ],
+        [
+          1.0,
+          0.0,
+          6.123233995736766e-17,
+          -38.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "bed_contact_area_mm2": 42.0,
+      "potential_downward_surface_mm2": 1423.86,
+      "supports": "ตรวจใน slicer (ไม่ได้สร้าง support/G-code)",
+      "brim": "ตรวจการยึดเตียงใน slicer; ชิ้นสูง/หน้าสัมผัสน้อยอาจต้อง brim",
+      "print_stage": 3,
+      "optional": false,
+      "watertight": true,
+      "mesh_solids": 1,
+      "sha256": "eb01c75efe5bb401a21bbd69087d47193011186b4387f7a86d90373313b5cb37",
+      "bytes": 46084
+    },
+    {
+      "index": 9,
+      "part": "Brush_Guard",
+      "quantity": 1,
+      "file": "STL/09_Brush_Guard.stl",
+      "source_version": 118,
+      "status": "ตรวจใน slicer ก่อนพิมพ์",
+      "gate": "ต้องตรวจผิวชั้นแรก/รู/การพาดสะพาน/support ใน slicer",
+      "size_mm": [
+        170.0,
+        49.353,
+        28.992
+      ],
+      "solid_volume_cm3": 22.6439,
+      "group": "โครงสร้าง",
+      "material": "PETG",
+      "nozzle_mm_assumption": 0.4,
+      "layer_mm_assumption": 0.2,
+      "walls_assumption": 4,
+      "infill_percent_assumption": 40,
+      "orientation": "จัดจากผิวระนาบที่สัมผัสเตียงมากสุด; ต้องตรวจทิศรูและ support ใน slicer",
+      "automatic_orientation_requires_review": true,
+      "transform_from_fusion": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -40.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          52.5526237487793
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -5.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "bed_contact_area_mm2": 925.0,
+      "potential_downward_surface_mm2": 4963.96,
+      "supports": "ตรวจใน slicer (ไม่ได้สร้าง support/G-code)",
+      "brim": "ตรวจการยึดเตียงใน slicer; ชิ้นสูง/หน้าสัมผัสน้อยอาจต้อง brim",
+      "print_stage": 3,
+      "optional": false,
+      "watertight": true,
+      "mesh_solids": 1,
+      "sha256": "1d11326e53273f62d65277426111355d986271e9c6fd0f428cc6e78139cb7517",
+      "bytes": 88484
+    },
+    {
+      "index": 10,
+      "part": "Cover_Front",
+      "quantity": 1,
+      "file": "STL/10_Cover_Front.stl",
+      "source_version": 118,
+      "status": "ตรวจใน slicer ก่อนพิมพ์",
+      "gate": "ต้องตรวจผิวชั้นแรก/รู/การพาดสะพาน/support ใน slicer",
+      "size_mm": [
+        198.0,
+        120.4,
+        65.0
+      ],
+      "solid_volume_cm3": 131.5563,
+      "group": "เปลือก",
+      "material": "PETG",
+      "nozzle_mm_assumption": 0.4,
+      "layer_mm_assumption": 0.2,
+      "walls_assumption": 3,
+      "infill_percent_assumption": 20,
+      "orientation": "คว่ำหลังคาลง ตามแผน14",
+      "automatic_orientation_requires_review": false,
+      "transform_from_fusion": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -26.0
+        ],
+        [
+          0.0,
+          -1.0,
+          -1.2246467991473532e-16,
+          -7.599999904632555
+        ],
+        [
+          0.0,
+          1.2246467991473532e-16,
+          -1.0,
+          115.00000000000001
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "bed_contact_area_mm2": 17579.19,
+      "potential_downward_surface_mm2": 4321.1,
+      "supports": "ตรวจใน slicer (ไม่ได้สร้าง support/G-code)",
+      "brim": "ตรวจการยึดเตียงใน slicer; ชิ้นสูง/หน้าสัมผัสน้อยอาจต้อง brim",
+      "print_stage": 5,
+      "optional": false,
+      "watertight": true,
+      "mesh_solids": 1,
+      "sha256": "cfc79b3cbae61f60a52818039f8d0bc17c38d80fd3c3f9a8b99fd0c16051b338",
+      "bytes": 339084
+    },
+    {
+      "index": 11,
+      "part": "Cover_Rear",
+      "quantity": 1,
+      "file": "STL/11_Cover_Rear.stl",
+      "source_version": 118,
+      "status": "ตรวจใน slicer ก่อนพิมพ์",
+      "gate": "ต้องตรวจผิวชั้นแรก/รู/การพาดสะพาน/support ใน slicer",
+      "size_mm": [
+        198.0,
+        125.0,
+        61.0
+      ],
+      "solid_volume_cm3": 124.6596,
+      "group": "เปลือก",
+      "material": "PETG",
+      "nozzle_mm_assumption": 0.4,
+      "layer_mm_assumption": 0.2,
+      "walls_assumption": 3,
+      "infill_percent_assumption": 20,
+      "orientation": "คว่ำหลังคาลง ตามแผน14",
+      "automatic_orientation_requires_review": false,
+      "transform_from_fusion": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -26.0
+        ],
+        [
+          0.0,
+          -1.0,
+          -1.2246467991473532e-16,
+          -119.99999999999999
+        ],
+        [
+          0.0,
+          1.2246467991473532e-16,
+          -1.0,
+          115.00000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "bed_contact_area_mm2": 18492.53,
+      "potential_downward_surface_mm2": 951.59,
+      "supports": "ตรวจใน slicer (ไม่ได้สร้าง support/G-code)",
+      "brim": "ตรวจการยึดเตียงใน slicer; ชิ้นสูง/หน้าสัมผัสน้อยอาจต้อง brim",
+      "print_stage": 5,
+      "optional": false,
+      "watertight": true,
+      "mesh_solids": 1,
+      "sha256": "7b020a5a31ac3510ab513706fba0fce980aed2153f59f7cc467380a4607bfab5",
+      "bytes": 263184
+    },
+    {
+      "index": 12,
+      "part": "Skirt_FL",
+      "quantity": 1,
+      "file": "STL/12_Skirt_FL.stl",
+      "source_version": 118,
+      "status": "ตรวจใน slicer ก่อนพิมพ์",
+      "gate": "ต้องตรวจผิวชั้นแรก/รู/การพาดสะพาน/support ใน slicer",
+      "size_mm": [
+        54.0,
+        72.0,
+        26.4
+      ],
+      "solid_volume_cm3": 11.6062,
+      "group": "เปลือก",
+      "material": "PETG",
+      "nozzle_mm_assumption": 0.4,
+      "layer_mm_assumption": 0.2,
+      "walls_assumption": 3,
+      "infill_percent_assumption": 20,
+      "orientation": "จัดจากผิวระนาบที่สัมผัสเตียงมากสุด; ต้องตรวจทิศรูและ support ใน slicer",
+      "automatic_orientation_requires_review": true,
+      "transform_from_fusion": [
+        [
+          0.0,
+          0.0,
+          -1.0,
+          54.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          72.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          -22.600000381469727
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "bed_contact_area_mm2": 3117.63,
+      "potential_downward_surface_mm2": 603.39,
+      "supports": "ตรวจใน slicer (ไม่ได้สร้าง support/G-code)",
+      "brim": "ตรวจการยึดเตียงใน slicer; ชิ้นสูง/หน้าสัมผัสน้อยอาจต้อง brim",
+      "print_stage": 4,
+      "optional": false,
+      "watertight": true,
+      "mesh_solids": 1,
+      "sha256": "de2324e088b0bcaaa3267f6da05e741f1b75d7d02b21340c744a86cf4ea1df9f",
+      "bytes": 143884
+    },
+    {
+      "index": 13,
+      "part": "Skirt_FR",
+      "quantity": 1,
+      "file": "STL/13_Skirt_FR.stl",
+      "source_version": 118,
+      "status": "ตรวจใน slicer ก่อนพิมพ์",
+      "gate": "ต้องตรวจผิวชั้นแรก/รู/การพาดสะพาน/support ใน slicer",
+      "size_mm": [
+        54.0,
+        72.0,
+        34.4
+      ],
+      "solid_volume_cm3": 12.5371,
+      "group": "เปลือก",
+      "material": "PETG",
+      "nozzle_mm_assumption": 0.4,
+      "layer_mm_assumption": 0.2,
+      "walls_assumption": 3,
+      "infill_percent_assumption": 20,
+      "orientation": "จัดจากผิวระนาบที่สัมผัสเตียงมากสุด; ต้องตรวจทิศรูและ support ใน slicer",
+      "automatic_orientation_requires_review": true,
+      "transform_from_fusion": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          72.0
+        ],
+        [
+          -1.0,
+          0.0,
+          0.0,
+          235.39999389648438
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "bed_contact_area_mm2": 517.28,
+      "potential_downward_surface_mm2": 3227.75,
+      "supports": "ตรวจใน slicer (ไม่ได้สร้าง support/G-code)",
+      "brim": "ตรวจการยึดเตียงใน slicer; ชิ้นสูง/หน้าสัมผัสน้อยอาจต้อง brim",
+      "print_stage": 4,
+      "optional": false,
+      "watertight": true,
+      "mesh_solids": 1,
+      "sha256": "39bd4e1a88771764eb75f920045d92af18766300e7b23b980a4ca2e0c0346c8f",
+      "bytes": 178584
+    },
+    {
+      "index": 14,
+      "part": "Skirt_RL",
+      "quantity": 1,
+      "file": "STL/14_Skirt_RL.stl",
+      "source_version": 118,
+      "status": "ตรวจใน slicer ก่อนพิมพ์",
+      "gate": "ต้องตรวจผิวชั้นแรก/รู/การพาดสะพาน/support ใน slicer",
+      "size_mm": [
+        54.0,
+        102.0,
+        27.4
+      ],
+      "solid_volume_cm3": 17.2517,
+      "group": "เปลือก",
+      "material": "PETG",
+      "nozzle_mm_assumption": 0.4,
+      "layer_mm_assumption": 0.2,
+      "walls_assumption": 3,
+      "infill_percent_assumption": 20,
+      "orientation": "จัดจากผิวระนาบที่สัมผัสเตียงมากสุด; ต้องตรวจทิศรูและ support ใน slicer",
+      "automatic_orientation_requires_review": true,
+      "transform_from_fusion": [
+        [
+          0.0,
+          0.0,
+          -1.0,
+          54.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          250.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          -22.600000381469727
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "bed_contact_area_mm2": 4580.14,
+      "potential_downward_surface_mm2": 941.4,
+      "supports": "ตรวจใน slicer (ไม่ได้สร้าง support/G-code)",
+      "brim": "ตรวจการยึดเตียงใน slicer; ชิ้นสูง/หน้าสัมผัสน้อยอาจต้อง brim",
+      "print_stage": 4,
+      "optional": false,
+      "watertight": true,
+      "mesh_solids": 1,
+      "sha256": "b45a5beaa7afdaf570065f8eff1d2cd72f1b3e30b2680bec1e9bc3e35252ebee",
+      "bytes": 107684
+    },
+    {
+      "index": 15,
+      "part": "Skirt_RR",
+      "quantity": 1,
+      "file": "STL/15_Skirt_RR.stl",
+      "source_version": 118,
+      "status": "ตรวจใน slicer ก่อนพิมพ์",
+      "gate": "ต้องตรวจผิวชั้นแรก/รู/การพาดสะพาน/support ใน slicer",
+      "size_mm": [
+        54.0,
+        98.0,
+        20.4
+      ],
+      "solid_volume_cm3": 15.9101,
+      "group": "เปลือก",
+      "material": "PETG",
+      "nozzle_mm_assumption": 0.4,
+      "layer_mm_assumption": 0.2,
+      "walls_assumption": 3,
+      "infill_percent_assumption": 20,
+      "orientation": "จัดจากผิวระนาบที่สัมผัสเตียงมากสุด; ต้องตรวจทิศรูและ support ใน slicer",
+      "automatic_orientation_requires_review": true,
+      "transform_from_fusion": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          246.0
+        ],
+        [
+          -1.0,
+          0.0,
+          0.0,
+          227.39999389648438
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "bed_contact_area_mm2": 4579.31,
+      "potential_downward_surface_mm2": 694.02,
+      "supports": "ตรวจใน slicer (ไม่ได้สร้าง support/G-code)",
+      "brim": "ตรวจการยึดเตียงใน slicer; ชิ้นสูง/หน้าสัมผัสน้อยอาจต้อง brim",
+      "print_stage": 4,
+      "optional": false,
+      "watertight": true,
+      "mesh_solids": 1,
+      "sha256": "04c62cac83c22a824f125e40462862c15c4aa5ed973528223faa8d0c12d219f7",
+      "bytes": 129184
+    },
+    {
+      "index": 16,
+      "part": "Battery_Door",
+      "quantity": 1,
+      "file": "STL/16_Battery_Door.stl",
+      "source_version": 118,
+      "status": "ตรวจใน slicer ก่อนพิมพ์",
+      "gate": "ต้องตรวจผิวชั้นแรก/รู/การพาดสะพาน/support ใน slicer",
+      "size_mm": [
+        181.398,
+        38.8,
+        4.8
+      ],
+      "solid_volume_cm3": 27.6369,
+      "group": "เปลือก",
+      "material": "PETG",
+      "nozzle_mm_assumption": 0.4,
+      "layer_mm_assumption": 0.2,
+      "walls_assumption": 3,
+      "infill_percent_assumption": 20,
+      "orientation": "หน้าด้านหลังหุ่น/ด้านข้างมือจับลง ตามแผน14",
+      "automatic_orientation_requires_review": false,
+      "transform_from_fusion": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -41.20000076293945
+        ],
+        [
+          0.0,
+          6.123233995736766e-17,
+          -1.0,
+          54.000000000000014
+        ],
+        [
+          0.0,
+          1.0,
+          6.123233995736766e-17,
+          250.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "bed_contact_area_mm2": 6397.95,
+      "potential_downward_surface_mm2": 639.65,
+      "supports": "ตรวจใน slicer (ไม่ได้สร้าง support/G-code)",
+      "brim": "ตรวจการยึดเตียงใน slicer; ชิ้นสูง/หน้าสัมผัสน้อยอาจต้อง brim",
+      "print_stage": 4,
+      "optional": false,
+      "watertight": true,
+      "mesh_solids": 1,
+      "sha256": "34b6e74be90d9e2f27d4f9beaf061a72f79bb1119089b0fba6084518ef250d11",
+      "bytes": 37184
+    },
+    {
+      "index": 17,
+      "part": "Face_Plate",
+      "quantity": 1,
+      "file": "STL/17_Face_Plate.stl",
+      "source_version": 118,
+      "status": "ตรวจใน slicer ก่อนพิมพ์",
+      "gate": "ต้องตรวจผิวชั้นแรก/รู/การพาดสะพาน/support ใน slicer",
+      "size_mm": [
+        170.0,
+        51.0,
+        5.6
+      ],
+      "solid_volume_cm3": 19.7466,
+      "group": "ตกแต่ง",
+      "material": "PETG",
+      "nozzle_mm_assumption": 0.4,
+      "layer_mm_assumption": 0.2,
+      "walls_assumption": 2,
+      "infill_percent_assumption": 10,
+      "orientation": "หน้าด้านหน้าหุ่นลง ตามแผน14",
+      "automatic_orientation_requires_review": false,
+      "transform_from_fusion": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -40.0
+        ],
+        [
+          0.0,
+          6.123233995736766e-17,
+          1.0,
+          -57.0
+        ],
+        [
+          0.0,
+          -1.0,
+          6.123233995736766e-17,
+          -2.0000000000000036
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "bed_contact_area_mm2": 6076.49,
+      "potential_downward_surface_mm2": 0.0,
+      "supports": "ตรวจใน slicer (ไม่ได้สร้าง support/G-code)",
+      "brim": "ตรวจการยึดเตียงใน slicer; ชิ้นสูง/หน้าสัมผัสน้อยอาจต้อง brim",
+      "print_stage": 5,
+      "optional": false,
+      "watertight": true,
+      "mesh_solids": 1,
+      "sha256": "8eeae8f83daaeee29c8a93061075691545927a18899bcebaeea4bb29944897e3",
+      "bytes": 48284
+    },
+    {
+      "index": 18,
+      "part": "Eye_L",
+      "quantity": 1,
+      "file": "STL/18_Eye_L.stl",
+      "source_version": 118,
+      "status": "ตรวจใน slicer ก่อนพิมพ์",
+      "gate": "ต้องตรวจผิวชั้นแรก/รู/การพาดสะพาน/support ใน slicer",
+      "size_mm": [
+        8.0,
+        28.0,
+        3.6
+      ],
+      "solid_volume_cm3": 0.5967,
+      "group": "สีเน้น",
+      "material": "PETG",
+      "nozzle_mm_assumption": 0.4,
+      "layer_mm_assumption": 0.2,
+      "walls_assumption": 3,
+      "infill_percent_assumption": 100,
+      "orientation": "จัดจากผิวระนาบที่สัมผัสเตียงมากสุด; ต้องตรวจทิศรูและ support ใน slicer",
+      "automatic_orientation_requires_review": true,
+      "transform_from_fusion": [
+        [
+          0.0,
+          0.0,
+          -1.0,
+          98.0
+        ],
+        [
+          -1.0,
+          0.0,
+          0.0,
+          73.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          5.599999904632568
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "bed_contact_area_mm2": 224.0,
+      "potential_downward_surface_mm2": 0.0,
+      "supports": "ตรวจใน slicer (ไม่ได้สร้าง support/G-code)",
+      "brim": "ตรวจการยึดเตียงใน slicer; ชิ้นสูง/หน้าสัมผัสน้อยอาจต้อง brim",
+      "print_stage": 7,
+      "optional": false,
+      "watertight": true,
+      "mesh_solids": 1,
+      "sha256": "3da093918a2ce98236353370953c25f5d84b68a6e798042fd9d28807803a31cc",
+      "bytes": 1484
+    },
+    {
+      "index": 19,
+      "part": "Eye_R",
+      "quantity": 1,
+      "file": "STL/19_Eye_R.stl",
+      "source_version": 118,
+      "status": "ตรวจใน slicer ก่อนพิมพ์",
+      "gate": "ต้องตรวจผิวชั้นแรก/รู/การพาดสะพาน/support ใน slicer",
+      "size_mm": [
+        8.0,
+        28.0,
+        3.6
+      ],
+      "solid_volume_cm3": 0.5967,
+      "group": "สีเน้น",
+      "material": "PETG",
+      "nozzle_mm_assumption": 0.4,
+      "layer_mm_assumption": 0.2,
+      "walls_assumption": 3,
+      "infill_percent_assumption": 100,
+      "orientation": "จัดจากผิวระนาบที่สัมผัสเตียงมากสุด; ต้องตรวจทิศรูและ support ใน slicer",
+      "automatic_orientation_requires_review": true,
+      "transform_from_fusion": [
+        [
+          0.0,
+          0.0,
+          -1.0,
+          98.0
+        ],
+        [
+          -1.0,
+          0.0,
+          0.0,
+          205.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          5.599999904632568
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "bed_contact_area_mm2": 224.0,
+      "potential_downward_surface_mm2": 0.0,
+      "supports": "ตรวจใน slicer (ไม่ได้สร้าง support/G-code)",
+      "brim": "ตรวจการยึดเตียงใน slicer; ชิ้นสูง/หน้าสัมผัสน้อยอาจต้อง brim",
+      "print_stage": 7,
+      "optional": false,
+      "watertight": true,
+      "mesh_solids": 1,
+      "sha256": "88389cab292c6115ca5b985fc6e7046c047c43189b2fb775ac7e55324d2c2c99",
+      "bytes": 1484
+    },
+    {
+      "index": 20,
+      "part": "Front_Grille",
+      "quantity": 1,
+      "file": "STL/20_Front_Grille.stl",
+      "source_version": 118,
+      "status": "ตรวจใน slicer ก่อนพิมพ์",
+      "gate": "ต้องตรวจผิวชั้นแรก/รู/การพาดสะพาน/support ใน slicer",
+      "size_mm": [
+        152.0,
+        35.0,
+        18.0
+      ],
+      "solid_volume_cm3": 14.3521,
+      "group": "ตกแต่ง",
+      "material": "PETG",
+      "nozzle_mm_assumption": 0.4,
+      "layer_mm_assumption": 0.2,
+      "walls_assumption": 2,
+      "infill_percent_assumption": 10,
+      "orientation": "หน้าด้านหน้าหุ่นลง ตามแผน14",
+      "automatic_orientation_requires_review": false,
+      "transform_from_fusion": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -49.0
+        ],
+        [
+          0.0,
+          6.123233995736766e-17,
+          1.0,
+          -15.0
+        ],
+        [
+          0.0,
+          -1.0,
+          6.123233995736766e-17,
+          -9.18485099360515e-16
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "bed_contact_area_mm2": 4532.0,
+      "potential_downward_surface_mm2": 849.01,
+      "supports": "ตรวจใน slicer (ไม่ได้สร้าง support/G-code)",
+      "brim": "ตรวจการยึดเตียงใน slicer; ชิ้นสูง/หน้าสัมผัสน้อยอาจต้อง brim",
+      "print_stage": 5,
+      "optional": false,
+      "watertight": true,
+      "mesh_solids": 1,
+      "sha256": "305720abfbdccd2b6b80cdd8cf5daee2cb0a2ecf38a5935887ae0f7e27896129",
+      "bytes": 53884
+    },
+    {
+      "index": 21,
+      "part": "Fender_L",
+      "quantity": 1,
+      "file": "STL/21_Fender_L.stl",
+      "source_version": 118,
+      "status": "ตรวจใน slicer ก่อนพิมพ์",
+      "gate": "ต้องตรวจผิวชั้นแรก/รู/การพาดสะพาน/support ใน slicer",
+      "size_mm": [
+        54.498,
+        94.0,
+        27.2
+      ],
+      "solid_volume_cm3": 22.5739,
+      "group": "ตกแต่ง",
+      "material": "PETG",
+      "nozzle_mm_assumption": 0.4,
+      "layer_mm_assumption": 0.2,
+      "walls_assumption": 2,
+      "infill_percent_assumption": 10,
+      "orientation": "ด้านซ้ายหุ่นลง ตามแผน14",
+      "automatic_orientation_requires_review": false,
+      "transform_from_fusion": [
+        [
+          6.123233995736766e-17,
+          0.0,
+          -1.0,
+          78.49848937988281
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          157.0
+        ],
+        [
+          1.0,
+          0.0,
+          6.123233995736766e-17,
+          1.2000000476837143
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "bed_contact_area_mm2": 3036.85,
+      "potential_downward_surface_mm2": 1066.87,
+      "supports": "ตรวจใน slicer (ไม่ได้สร้าง support/G-code)",
+      "brim": "ตรวจการยึดเตียงใน slicer; ชิ้นสูง/หน้าสัมผัสน้อยอาจต้อง brim",
+      "print_stage": 5,
+      "optional": false,
+      "watertight": true,
+      "mesh_solids": 1,
+      "sha256": "58f30287a77eb66f60c32ac9d32a8c018a346181e4a7410c5df5f2437e325eb2",
+      "bytes": 152184
+    },
+    {
+      "index": 22,
+      "part": "Fender_R",
+      "quantity": 1,
+      "file": "STL/22_Fender_R.stl",
+      "source_version": 118,
+      "status": "ตรวจใน slicer ก่อนพิมพ์",
+      "gate": "ต้องตรวจผิวชั้นแรก/รู/การพาดสะพาน/support ใน slicer",
+      "size_mm": [
+        54.498,
+        94.0,
+        27.2
+      ],
+      "solid_volume_cm3": 22.5739,
+      "group": "ตกแต่ง",
+      "material": "PETG",
+      "nozzle_mm_assumption": 0.4,
+      "layer_mm_assumption": 0.2,
+      "walls_assumption": 2,
+      "infill_percent_assumption": 10,
+      "orientation": "ด้านขวาหุ่นลง ตามแผน14",
+      "automatic_orientation_requires_review": false,
+      "transform_from_fusion": [
+        [
+          6.123233995736766e-17,
+          0.0,
+          1.0,
+          -24.000000000000014
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          157.0
+        ],
+        [
+          -1.0,
+          0.0,
+          6.123233995736766e-17,
+          251.1999969482422
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "bed_contact_area_mm2": 3036.85,
+      "potential_downward_surface_mm2": 1066.87,
+      "supports": "ตรวจใน slicer (ไม่ได้สร้าง support/G-code)",
+      "brim": "ตรวจการยึดเตียงใน slicer; ชิ้นสูง/หน้าสัมผัสน้อยอาจต้อง brim",
+      "print_stage": 5,
+      "optional": false,
+      "watertight": true,
+      "mesh_solids": 1,
+      "sha256": "4517d80e823d05c3f7f8ae653f2faff2516b7836461ba9d8244a9b9b1fe66d76",
+      "bytes": 152184
+    },
+    {
+      "index": 23,
+      "part": "Camera_Window_Cap",
+      "quantity": 1,
+      "file": "STL/23_Camera_Window_Cap.stl",
+      "source_version": 118,
+      "status": "ตรวจใน slicer ก่อนพิมพ์",
+      "gate": "ต้องตรวจผิวชั้นแรก/รู/การพาดสะพาน/support ใน slicer",
+      "size_mm": [
+        101.2,
+        26.0,
+        24.0
+      ],
+      "solid_volume_cm3": 23.3948,
+      "group": "เปลือก",
+      "material": "PETG",
+      "nozzle_mm_assumption": 0.4,
+      "layer_mm_assumption": 0.2,
+      "walls_assumption": 3,
+      "infill_percent_assumption": 20,
+      "orientation": "หน้าด้านหน้าหุ่นลง ตามแผน14",
+      "automatic_orientation_requires_review": false,
+      "transform_from_fusion": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -74.4000015258789
+        ],
+        [
+          0.0,
+          6.123233995736766e-17,
+          1.0,
+          -82.0
+        ],
+        [
+          0.0,
+          -1.0,
+          6.123233995736766e-17,
+          -2.0000000000000053
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "bed_contact_area_mm2": 1845.76,
+      "potential_downward_surface_mm2": 789.59,
+      "supports": "ตรวจใน slicer (ไม่ได้สร้าง support/G-code)",
+      "brim": "ตรวจการยึดเตียงใน slicer; ชิ้นสูง/หน้าสัมผัสน้อยอาจต้อง brim",
+      "print_stage": 5,
+      "optional": false,
+      "watertight": true,
+      "mesh_solids": 1,
+      "sha256": "1dacc0135f52f85552940034d37b93fdff6fe00c3acef3d0056de47d777058ac",
+      "bytes": 29884
+    },
+    {
+      "index": 24,
+      "part": "Front_Bumper",
+      "quantity": 1,
+      "file": "STL/24_Front_Bumper.stl",
+      "source_version": 118,
+      "status": "ตรวจใน slicer ก่อนพิมพ์",
+      "gate": "ต้องตรวจผิวชั้นแรก/รู/การพาดสะพาน/support ใน slicer",
+      "size_mm": [
+        146.0,
+        12.0,
+        4.0
+      ],
+      "solid_volume_cm3": 5.5595,
+      "group": "เปลือก",
+      "material": "PETG",
+      "nozzle_mm_assumption": 0.4,
+      "layer_mm_assumption": 0.2,
+      "walls_assumption": 3,
+      "infill_percent_assumption": 20,
+      "orientation": "หน้าด้านหน้าหุ่นลง ตามแผน14",
+      "automatic_orientation_requires_review": false,
+      "transform_from_fusion": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -52.0
+        ],
+        [
+          0.0,
+          6.123233995736766e-17,
+          1.0,
+          -18.0
+        ],
+        [
+          0.0,
+          -1.0,
+          6.123233995736766e-17,
+          3.9999999999999987
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "bed_contact_area_mm2": 787.88,
+      "potential_downward_surface_mm2": 0.0,
+      "supports": "ตรวจใน slicer (ไม่ได้สร้าง support/G-code)",
+      "brim": "ตรวจการยึดเตียงใน slicer; ชิ้นสูง/หน้าสัมผัสน้อยอาจต้อง brim",
+      "print_stage": 5,
+      "optional": false,
+      "watertight": true,
+      "mesh_solids": 1,
+      "sha256": "6f2aee5f23e741126dea0760113fbe7c5cf226ecf874e47005bd0ceab301fece",
+      "bytes": 27884
+    },
+    {
+      "index": 25,
+      "part": "PanTilt_Shroud",
+      "quantity": 1,
+      "file": "STL/25_PanTilt_Shroud.stl",
+      "source_version": 118,
+      "status": "ตรวจใน slicer ก่อนพิมพ์",
+      "gate": "ต้องตรวจผิวชั้นแรก/รู/การพาดสะพาน/support ใน slicer",
+      "size_mm": [
+        71.0,
+        80.0,
+        48.0
+      ],
+      "solid_volume_cm3": 28.9837,
+      "group": "เปลือก",
+      "material": "PETG",
+      "nozzle_mm_assumption": 0.4,
+      "layer_mm_assumption": 0.2,
+      "walls_assumption": 3,
+      "infill_percent_assumption": 20,
+      "orientation": "คว่ำหลังคาลง ตามแผน14",
+      "automatic_orientation_requires_review": false,
+      "transform_from_fusion": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -90.0
+        ],
+        [
+          0.0,
+          -1.0,
+          -1.2246467991473532e-16,
+          -38.99999999999998
+        ],
+        [
+          0.0,
+          1.2246467991473532e-16,
+          -1.0,
+          193.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "bed_contact_area_mm2": 2830.0,
+      "potential_downward_surface_mm2": 291.99,
+      "supports": "ตรวจใน slicer (ไม่ได้สร้าง support/G-code)",
+      "brim": "ตรวจการยึดเตียงใน slicer; ชิ้นสูง/หน้าสัมผัสน้อยอาจต้อง brim",
+      "print_stage": 5,
+      "optional": true,
+      "watertight": true,
+      "mesh_solids": 1,
+      "sha256": "5dd3cce692639241dfeafae65ba044f79e20097eca02e071b1982b46e976cd58",
+      "bytes": 20084
+    },
+    {
+      "index": 26,
+      "part": "Top_Handle",
+      "quantity": 1,
+      "file": "STL/26_Top_Handle.stl",
+      "source_version": 118,
+      "status": "ตรวจใน slicer ก่อนพิมพ์",
+      "gate": "ต้องตรวจผิวชั้นแรก/รู/การพาดสะพาน/support ใน slicer",
+      "size_mm": [
+        90.0,
+        33.0,
+        14.0
+      ],
+      "solid_volume_cm3": 18.2095,
+      "group": "เปลือก",
+      "material": "PETG",
+      "nozzle_mm_assumption": 0.4,
+      "layer_mm_assumption": 0.2,
+      "walls_assumption": 3,
+      "infill_percent_assumption": 20,
+      "orientation": "หน้าด้านหลังหุ่น/ด้านข้างมือจับลง ตามแผน14",
+      "automatic_orientation_requires_review": false,
+      "transform_from_fusion": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -80.0
+        ],
+        [
+          0.0,
+          6.123233995736766e-17,
+          -1.0,
+          148.0
+        ],
+        [
+          0.0,
+          1.0,
+          6.123233995736766e-17,
+          199.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "bed_contact_area_mm2": 1320.0,
+      "potential_downward_surface_mm2": 50.04,
+      "supports": "ตรวจใน slicer (ไม่ได้สร้าง support/G-code)",
+      "brim": "ตรวจการยึดเตียงใน slicer; ชิ้นสูง/หน้าสัมผัสน้อยอาจต้อง brim",
+      "print_stage": 5,
+      "optional": false,
+      "watertight": true,
+      "mesh_solids": 1,
+      "sha256": "eca55ad5bb57f2b1d5f7dfa5540d2ca107cd97103bab7c5772f48c472ab8e84e",
+      "bytes": 28484
+    },
+    {
+      "index": 27,
+      "part": "Wheel_Liner_L",
+      "quantity": 1,
+      "file": "STL/27_Wheel_Liner_L.stl",
+      "source_version": 118,
+      "status": "ตรวจใน slicer ก่อนพิมพ์",
+      "gate": "ต้องตรวจผิวชั้นแรก/รู/การพาดสะพาน/support ใน slicer",
+      "size_mm": [
+        45.0,
+        79.2,
+        18.8
+      ],
+      "solid_volume_cm3": 6.4098,
+      "group": "ตกแต่ง",
+      "material": "PETG",
+      "nozzle_mm_assumption": 0.4,
+      "layer_mm_assumption": 0.2,
+      "walls_assumption": 2,
+      "infill_percent_assumption": 10,
+      "orientation": "ด้านซ้ายหุ่นลง ตามแผน14",
+      "automatic_orientation_requires_review": false,
+      "transform_from_fusion": [
+        [
+          6.123233995736766e-17,
+          0.0,
+          -1.0,
+          50.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          149.60000610351562
+        ],
+        [
+          1.0,
+          0.0,
+          6.123233995736766e-17,
+          -25.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "bed_contact_area_mm2": 144.0,
+      "potential_downward_surface_mm2": 2490.89,
+      "supports": "ตรวจใน slicer (ไม่ได้สร้าง support/G-code)",
+      "brim": "ตรวจการยึดเตียงใน slicer; ชิ้นสูง/หน้าสัมผัสน้อยอาจต้อง brim",
+      "print_stage": 5,
+      "optional": false,
+      "watertight": true,
+      "mesh_solids": 1,
+      "sha256": "055087093941c68d61f7033f3e73bc2081cf345e1471b99bd666f14f4793c25c",
+      "bytes": 23484
+    },
+    {
+      "index": 28,
+      "part": "Wheel_Liner_R",
+      "quantity": 1,
+      "file": "STL/28_Wheel_Liner_R.stl",
+      "source_version": 118,
+      "status": "ตรวจใน slicer ก่อนพิมพ์",
+      "gate": "ต้องตรวจผิวชั้นแรก/รู/การพาดสะพาน/support ใน slicer",
+      "size_mm": [
+        45.0,
+        79.2,
+        18.8
+      ],
+      "solid_volume_cm3": 6.4098,
+      "group": "ตกแต่ง",
+      "material": "PETG",
+      "nozzle_mm_assumption": 0.4,
+      "layer_mm_assumption": 0.2,
+      "walls_assumption": 2,
+      "infill_percent_assumption": 10,
+      "orientation": "ด้านขวาหุ่นลง ตามแผน14",
+      "automatic_orientation_requires_review": false,
+      "transform_from_fusion": [
+        [
+          6.123233995736766e-17,
+          0.0,
+          1.0,
+          -5.000000000000012
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          149.60000610351562
+        ],
+        [
+          -1.0,
+          0.0,
+          6.123233995736766e-17,
+          225.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "bed_contact_area_mm2": 144.0,
+      "potential_downward_surface_mm2": 2490.89,
+      "supports": "ตรวจใน slicer (ไม่ได้สร้าง support/G-code)",
+      "brim": "ตรวจการยึดเตียงใน slicer; ชิ้นสูง/หน้าสัมผัสน้อยอาจต้อง brim",
+      "print_stage": 5,
+      "optional": false,
+      "watertight": true,
+      "mesh_solids": 1,
+      "sha256": "aaf570e7334566d5a70c921b3b136aceefa7000c87d68c77177c203c10d6747c",
+      "bytes": 23484
+    },
+    {
+      "index": 29,
+      "part": "Fan_Cover",
+      "quantity": 1,
+      "file": "STL/29_Fan_Cover.stl",
+      "source_version": 118,
+      "status": "ตรวจใน slicer ก่อนพิมพ์",
+      "gate": "ต้องตรวจผิวชั้นแรก/รู/การพาดสะพาน/support ใน slicer",
+      "size_mm": [
+        48.0,
+        47.4,
+        4.0
+      ],
+      "solid_volume_cm3": 4.6272,
+      "group": "ตกแต่ง",
+      "material": "PETG",
+      "nozzle_mm_assumption": 0.4,
+      "layer_mm_assumption": 0.2,
+      "walls_assumption": 2,
+      "infill_percent_assumption": 10,
+      "orientation": "หน้าด้านหลังหุ่น/ด้านข้างมือจับลง ตามแผน14",
+      "automatic_orientation_requires_review": false,
+      "transform_from_fusion": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -38.0
+        ],
+        [
+          0.0,
+          6.123233995736766e-17,
+          -1.0,
+          102.40000152587892
+        ],
+        [
+          0.0,
+          1.0,
+          6.123233995736766e-17,
+          249.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "bed_contact_area_mm2": 1118.56,
+      "potential_downward_surface_mm2": 0.0,
+      "supports": "ตรวจใน slicer (ไม่ได้สร้าง support/G-code)",
+      "brim": "ตรวจการยึดเตียงใน slicer; ชิ้นสูง/หน้าสัมผัสน้อยอาจต้อง brim",
+      "print_stage": 5,
+      "optional": false,
+      "watertight": true,
+      "mesh_solids": 1,
+      "sha256": "b57c74a957a98ec277d2e88bdd8e1a615f3340d20a456d2d26c7ae0075d52aa1",
+      "bytes": 108084
+    },
+    {
+      "index": 30,
+      "part": "Stripe_L",
+      "quantity": 1,
+      "file": "STL/30_Stripe_L.stl",
+      "source_version": 118,
+      "status": "ตรวจใน slicer ก่อนพิมพ์",
+      "gate": "ต้องตรวจผิวชั้นแรก/รู/การพาดสะพาน/support ใน slicer",
+      "size_mm": [
+        31.35,
+        54.515,
+        1.2
+      ],
+      "solid_volume_cm3": 0.2858,
+      "group": "สีเน้น",
+      "material": "PETG",
+      "nozzle_mm_assumption": 0.4,
+      "layer_mm_assumption": 0.2,
+      "walls_assumption": 3,
+      "infill_percent_assumption": 100,
+      "orientation": "จัดจากผิวระนาบที่สัมผัสเตียงมากสุด; ต้องตรวจทิศรูและ support ใน slicer",
+      "automatic_orientation_requires_review": true,
+      "transform_from_fusion": [
+        [
+          0.0,
+          0.0,
+          -1.0,
+          96.67496490478516
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          205.7574005126953
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          -25.799999237060547
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "bed_contact_area_mm2": 238.17,
+      "potential_downward_surface_mm2": 0.0,
+      "supports": "ตรวจใน slicer (ไม่ได้สร้าง support/G-code)",
+      "brim": "ตรวจการยึดเตียงใน slicer; ชิ้นสูง/หน้าสัมผัสน้อยอาจต้อง brim",
+      "print_stage": 7,
+      "optional": false,
+      "watertight": true,
+      "mesh_solids": 1,
+      "sha256": "4b0296f924a850f47f32a276b2b3aad70d2e1d4cccc5c6de3755082a884f8d68",
+      "bytes": 684
+    },
+    {
+      "index": 31,
+      "part": "Stripe_R",
+      "quantity": 1,
+      "file": "STL/31_Stripe_R.stl",
+      "source_version": 118,
+      "status": "ตรวจใน slicer ก่อนพิมพ์",
+      "gate": "ต้องตรวจผิวชั้นแรก/รู/การพาดสะพาน/support ใน slicer",
+      "size_mm": [
+        31.35,
+        54.515,
+        1.2
+      ],
+      "solid_volume_cm3": 0.2858,
+      "group": "สีเน้น",
+      "material": "PETG",
+      "nozzle_mm_assumption": 0.4,
+      "layer_mm_assumption": 0.2,
+      "walls_assumption": 3,
+      "infill_percent_assumption": 100,
+      "orientation": "จัดจากผิวระนาบที่สัมผัสเตียงมากสุด; ต้องตรวจทิศรูและ support ใน slicer",
+      "automatic_orientation_requires_review": true,
+      "transform_from_fusion": [
+        [
+          0.0,
+          0.0,
+          -1.0,
+          96.67496490478516
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          205.7574005126953
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          -223.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "bed_contact_area_mm2": 238.17,
+      "potential_downward_surface_mm2": 0.0,
+      "supports": "ตรวจใน slicer (ไม่ได้สร้าง support/G-code)",
+      "brim": "ตรวจการยึดเตียงใน slicer; ชิ้นสูง/หน้าสัมผัสน้อยอาจต้อง brim",
+      "print_stage": 7,
+      "optional": false,
+      "watertight": true,
+      "mesh_solids": 1,
+      "sha256": "bf8ee5188adef594172ab79e40e0ee7a3efdf889cd96ef1647c3977f87bf1a38",
+      "bytes": 684
+    },
+    {
+      "index": 32,
+      "part": "Cover_Post_L",
+      "quantity": 1,
+      "file": "STL/32_Cover_Post_L.stl",
+      "source_version": 118,
+      "status": "ตรวจใน slicer ก่อนพิมพ์",
+      "gate": "ต้องตรวจผิวชั้นแรก/รู/การพาดสะพาน/support ใน slicer",
+      "size_mm": [
+        12.0,
+        11.998,
+        58.6
+      ],
+      "solid_volume_cm3": 6.4762,
+      "group": "โครงสร้าง",
+      "material": "PETG",
+      "nozzle_mm_assumption": 0.4,
+      "layer_mm_assumption": 0.2,
+      "walls_assumption": 4,
+      "infill_percent_assumption": 40,
+      "orientation": "ใต้แผ่นลง ตามแผน14",
+      "automatic_orientation_requires_review": false,
+      "transform_from_fusion": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -64.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          119.9992446899414
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -54.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "bed_contact_area_mm2": 83.89,
+      "potential_downward_surface_mm2": 29.13,
+      "supports": "ตรวจใน slicer (ไม่ได้สร้าง support/G-code)",
+      "brim": "ตรวจการยึดเตียงใน slicer; ชิ้นสูง/หน้าสัมผัสน้อยอาจต้อง brim",
+      "print_stage": 5,
+      "optional": false,
+      "watertight": true,
+      "mesh_solids": 1,
+      "sha256": "b4823881224924e94ef0fa88f565fc24113331fd024dafb3914543c00b93eaac",
+      "bytes": 110584
+    },
+    {
+      "index": 33,
+      "part": "Cover_Post_R",
+      "quantity": 1,
+      "file": "STL/33_Cover_Post_R.stl",
+      "source_version": 118,
+      "status": "ตรวจใน slicer ก่อนพิมพ์",
+      "gate": "ต้องตรวจผิวชั้นแรก/รู/การพาดสะพาน/support ใน slicer",
+      "size_mm": [
+        12.0,
+        11.998,
+        58.6
+      ],
+      "solid_volume_cm3": 6.4762,
+      "group": "โครงสร้าง",
+      "material": "PETG",
+      "nozzle_mm_assumption": 0.4,
+      "layer_mm_assumption": 0.2,
+      "walls_assumption": 4,
+      "infill_percent_assumption": 40,
+      "orientation": "ใต้แผ่นลง ตามแผน14",
+      "automatic_orientation_requires_review": false,
+      "transform_from_fusion": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -169.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          119.9992446899414
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -54.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "bed_contact_area_mm2": 83.89,
+      "potential_downward_surface_mm2": 29.13,
+      "supports": "ตรวจใน slicer (ไม่ได้สร้าง support/G-code)",
+      "brim": "ตรวจการยึดเตียงใน slicer; ชิ้นสูง/หน้าสัมผัสน้อยอาจต้อง brim",
+      "print_stage": 5,
+      "optional": false,
+      "watertight": true,
+      "mesh_solids": 1,
+      "sha256": "289236958143154e5dd912a1a60352eb4b3f2763e2ac7231c01901b683c06be2",
+      "bytes": 110584
+    }
+  ],
+  "physical_tests_not_recorded": [
+    "PETG insert pilot choice",
+    "IR AO/height/populated-module/screws/leads",
+    "Power board/HW-517 underside/tie/lead fit"
+  ]
+}

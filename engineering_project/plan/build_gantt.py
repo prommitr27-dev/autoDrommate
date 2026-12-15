@@ -231,7 +231,7 @@ ws.cell(lr+8,2,"แต่ละงานมี 2 แถว: บน = แผน, 
 # ---------- Assumptions ----------
 a=wb.create_sheet("สมมติฐาน")
 a["A1"]="ที่มาของตัวเลข / สมมติฐาน"; a["A1"].font=Font(name=F,bold=True,size=13)
-rows=[("CAD 15 ธ.ค. 2026","Fusion v117: ถาด power board 46x40x14 + อินเสิร์ต M3 OD4 L5 ครบ4 + HW-517 33x16x14; coupon3.6/3.8/4.0เตรียมแล้ว แต่รูนำ/fit/IRยังรอผลจริง M1ยังเปิด CAD90%","FACTS; CAD review242/246"),
+rows=[("CAD 15 ธ.ค. 2026","Fusion v118: ถาด/อินเสิร์ต/HW-517ตรงขนาดจริง; แก้จุดสัมผัสพิมพ์2ชิ้นแล้ว เตรียม33STLหุ่น+2STLcoupon/ZIP/HTML/CSV ตรวจmeshครบ ยังรอslicer/รูนำ/fit/IRจริง M1เปิด CAD90%","FACTS; print packagev118"),
 ("ช่วงเวลา","14 สัปดาห์ = 98 วัน นับจาก พ. 25 พ.ย. 2026 ถึง อ. 2 มี.ค. 2027 (สัปดาห์เริ่มวันพุธ)","Joo สั่ง 25 พ.ย."),
 ("วันแข่ง/ส่งงาน","ยังไม่รู้วันจริง วางไว้วันสุดท้ายของสัปดาห์ 14 (2 มี.ค. 2027)","[สมมติ] รอ Joo"),
 ("รอของส่ง","เผื่อ 10 วัน (ร้านจีนส่งไทย); ถ้าซื้อร้านไทยเร็วขึ้น ~2-3 วัน แผนข้อ 3.4, 1.3 เลื่อนมาได้","[สมมติ]"),
@@ -244,6 +244,7 @@ rows=[("CAD 15 ธ.ค. 2026","Fusion v117: ถาด power board 46x40x14 + อ
 for i,h in enumerate(["หัวข้อ","ค่าที่ใช้","ที่มา"],1):
     c=a.cell(3,i,h); c.font=Font(name=F,bold=True,color="FFFFFF"); c.fill=PatternFill("solid",fgColor="404040")
 for r,(x,y,z) in enumerate(rows,4):
+    if x.startswith("CAD 15 ธ.ค."): a.row_dimensions[r].height=75
     for i,v in enumerate((x,y,z),1):
         c=a.cell(r,i,v); c.font=Font(name=F,size=10); c.alignment=Alignment(wrap_text=True,vertical="top")
 a.column_dimensions["A"].width=16; a.column_dimensions["B"].width=90; a.column_dimensions["C"].width=26

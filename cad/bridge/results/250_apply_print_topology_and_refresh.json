@@ -1,0 +1,55 @@
+{
+  "status": "validated_save_requested",
+  "source_version": 117,
+  "planned_saved_version": 118,
+  "repairs": {
+    "Deck_Rear": {
+      "before_mm3": 95892.03188014518,
+      "candidate_mm3": 95891.51862257434,
+      "delta_mm3": -0.5132575708444165,
+      "bounds_mm": [
+        [
+          25.0,
+          225.0
+        ],
+        [
+          120.0,
+          245.0
+        ],
+        [
+          50.0,
+          64.0
+        ]
+      ],
+      "lumps": 1
+    },
+    "Cover_Front": {
+      "before_mm3": 131556.1838969169,
+      "candidate_mm3": 131556.29521470168,
+      "delta_mm3": 0.11131778478556953,
+      "bounds_mm": [
+        [
+          26.0,
+          224.0
+        ],
+        [
+          7.6,
+          128.0
+        ],
+        [
+          50.0,
+          115.0
+        ]
+      ],
+      "lumps": 1
+    }
+  },
+  "unrelated_bodies_unchanged": 381,
+  "solid_count": 383,
+  "reexported_parts": [
+    "Cover_Front",
+    "Deck_Rear"
+  ],
+  "unchanged_exports_reused": 31,
+  "package_directory": "C:\\Users\\admin\\Desktop\\robot\\autoDrommate\\cad\\print_packages\\v118_2026-12-15"
+}

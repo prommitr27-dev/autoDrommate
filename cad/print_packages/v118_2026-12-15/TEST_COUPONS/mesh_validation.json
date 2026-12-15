@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "coupons": [
+    {
+      "file": "M3_OD4_L5_THROUGH_5mm.stl",
+      "watertight": true,
+      "solid_count": 1,
+      "size_mm": [
+        64.0,
+        18.0,
+        5.0
+      ],
+      "mesh_volume_mm3": 5514.96165666237,
+      "brep_volume_mm3": 5514.568598542748,
+      "three_candidate_holes_checked": true
+    },
+    {
+      "file": "M3_OD4_L5_BLIND_6mm.stl",
+      "watertight": true,
+      "solid_count": 1,
+      "size_mm": [
+        64.0,
+        18.0,
+        8.0
+      ],
+      "mesh_volume_mm3": 8891.91353988598,
+      "brep_volume_mm3": 8891.4823182513,
+      "three_candidate_holes_checked": true
+    }
+  ],
+  "note": "Digital mesh/scale checks only; no physical installation test"
+}

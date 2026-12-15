@@ -1,0 +1,18 @@
+{
+  "status": "verified",
+  "version": 118,
+  "document_modified": false,
+  "solid_count": 383,
+  "robot_print_parts": 33,
+  "test_stl_files": 2,
+  "all_native_print_parts_match_manifest": true,
+  "archive_crc_and_stl_hashes_valid": true,
+  "archive_bytes": 1290140,
+  "archive_sha256": "d7eac908c10e41699affc51d81d77584f7597e5997b415c9025ad4865f632399",
+  "socket_ID_preserved_mm": 12.4,
+  "solid_print_volume_cm3": 1053.0469,
+  "original_bridge_entries_unchanged": true,
+  "pending_jobs": [],
+  "release_status": "Prepared for slicer review; pilot/IR/fit tests still pending; no G-code or final hardware release",
+  "scope": "No CAD edits, visibility/tab changes, save or old job replay"
+}

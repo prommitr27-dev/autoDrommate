@@ -10,3 +10,7 @@ cad/bridge/jobs/244_export_m3_insert_coupons.py text eol=lf
 cad/bridge/jobs/245_verify_insert_delivery.py text eol=lf
 cad/bridge/jobs/246_hw517_real_envelope.py text eol=lf
 cad/bridge/jobs/247_verify_hw517_and_handoff.py text eol=lf
+cad/bridge/jobs/248_export_v117_print_parts.py text eol=lf
+cad/bridge/jobs/249_preflight_print_topology.py text eol=lf
+cad/bridge/jobs/250_apply_print_topology_and_refresh.py text eol=lf
+cad/bridge/jobs/251_verify_v118_print_package.py text eol=lf

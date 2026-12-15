@@ -1,0 +1,3093 @@
+{
+  "status": "exported",
+  "source_design": "autoDrommate chassis v1",
+  "source_version": 117,
+  "units": "mm",
+  "expected_printed_parts": 33,
+  "parts": [
+    {
+      "index": 1,
+      "part": "Floor_A",
+      "quantity": 1,
+      "component": "Floor_A (200x190) v1",
+      "occurrence": "Floor_A (200x190) v1:1",
+      "body": "Floor_A",
+      "source_bounds_fusion_mm": [
+        [
+          25.0,
+          225.0
+        ],
+        [
+          -200.0,
+          0.0
+        ],
+        [
+          -2.0,
+          15.0
+        ]
+      ],
+      "brep_volume_mm3": 125983.0993114239,
+      "brep_lumps": 1,
+      "faces": 245,
+      "largest_planar_faces": [
+        {
+          "area_mm2": 24157.76411606148,
+          "outward_normal": [
+            -0.0,
+            -0.0,
+            -1.0
+          ]
+        },
+        {
+          "area_mm2": 17723.650461491645,
+          "outward_normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "area_mm2": 3904.479875367602,
+          "outward_normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "area_mm2": 2622.0,
+          "outward_normal": [
+            0.0,
+            1.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 1824.8374908491944,
+          "outward_normal": [
+            0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 957.5000000000001,
+          "outward_normal": [
+            -1.0,
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 834.38009122724,
+          "outward_normal": [
+            -0.0,
+            -0.0,
+            1.0
+          ]
+        },
+        {
+          "area_mm2": 834.38009122724,
+          "outward_normal": [
+            -0.0,
+            -0.0,
+            1.0
+          ]
+        }
+      ],
+      "raw_file": "_raw_fusion/01_Floor_A.stl",
+      "exported": true,
+      "bytes": 634484,
+      "sha256": "891b04473c11f2a06620ac5981ffe408b7d1340d2d8087dd47f5d14419a88cdb"
+    },
+    {
+      "index": 2,
+      "part": "Floor_B",
+      "quantity": 1,
+      "component": "Floor_B (200x60) v1",
+      "occurrence": "Floor_B (200x60) v1:1",
+      "body": "Floor_B",
+      "source_bounds_fusion_mm": [
+        [
+          25.0,
+          225.0
+        ],
+        [
+          -250.0,
+          -180.0
+        ],
+        [
+          -0.010000000000000009,
+          30.0
+        ]
+      ],
+      "brep_volume_mm3": 154283.38068595482,
+      "brep_lumps": 1,
+      "faces": 92,
+      "largest_planar_faces": [
+        {
+          "area_mm2": 8962.168678948306,
+          "outward_normal": [
+            -0.0,
+            -0.0,
+            -1.0
+          ]
+        },
+        {
+          "area_mm2": 7996.30334984711,
+          "outward_normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "area_mm2": 3904.479875367602,
+          "outward_normal": [
+            -0.0,
+            -0.0,
+            -1.0
+          ]
+        },
+        {
+          "area_mm2": 3238.490767103859,
+          "outward_normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "area_mm2": 2833.9598345399327,
+          "outward_normal": [
+            0.0,
+            1.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 2508.0,
+          "outward_normal": [
+            0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 1770.0,
+          "outward_normal": [
+            0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 1150.3474033540297,
+          "outward_normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "raw_file": "_raw_fusion/02_Floor_B.stl",
+      "exported": true,
+      "bytes": 207584,
+      "sha256": "8fb1f4341680bda7e9a87f29a2c679b8972074c24759be4aeff9f5ccb40054e4"
+    },
+    {
+      "index": 3,
+      "part": "Deck_Front",
+      "quantity": 1,
+      "component": "Deck_Front (200x120) v1",
+      "occurrence": "Deck_Front (200x120) v1:1",
+      "body": "Deck_Front",
+      "source_bounds_fusion_mm": [
+        [
+          25.0,
+          225.0
+        ],
+        [
+          -140.0,
+          -10.0
+        ],
+        [
+          50.0,
+          64.0
+        ]
+      ],
+      "brep_volume_mm3": 90100.13665854777,
+      "brep_lumps": 1,
+      "faces": 338,
+      "largest_planar_faces": [
+        {
+          "area_mm2": 23226.894172056058,
+          "outward_normal": [
+            -0.0,
+            -0.0,
+            -1.0
+          ]
+        },
+        {
+          "area_mm2": 18607.231323488184,
+          "outward_normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "area_mm2": 3440.564829753982,
+          "outward_normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "area_mm2": 791.723726686727,
+          "outward_normal": [
+            0.0,
+            1.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 352.00000000000193,
+          "outward_normal": [
+            0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 352.00000000000034,
+          "outward_normal": [
+            0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 239.99241114668516,
+          "outward_normal": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 231.79241114668514,
+          "outward_normal": [
+            -1.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "raw_file": "_raw_fusion/03_Deck_Front.stl",
+      "exported": true,
+      "bytes": 676884,
+      "sha256": "9f1554cc7b6fe30b4171ea468027a19d1b96ad1b40049a81a9050e38afc7a57d"
+    },
+    {
+      "index": 4,
+      "part": "Deck_Rear",
+      "quantity": 1,
+      "component": "Deck_Rear (200x115) v1",
+      "occurrence": "Deck_Rear (200x115) v1:1",
+      "body": "Deck_Rear",
+      "source_bounds_fusion_mm": [
+        [
+          25.0,
+          225.0
+        ],
+        [
+          -245.0,
+          -120.0
+        ],
+        [
+          50.0,
+          64.0
+        ]
+      ],
+      "brep_volume_mm3": 95892.03188014518,
+      "brep_lumps": 1,
+      "faces": 227,
+      "largest_planar_faces": [
+        {
+          "area_mm2": 20532.29445319955,
+          "outward_normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "area_mm2": 20321.602801335182,
+          "outward_normal": [
+            -0.0,
+            -0.0,
+            -1.0
+          ]
+        },
+        {
+          "area_mm2": 3440.564829753982,
+          "outward_normal": [
+            -0.0,
+            -0.0,
+            -1.0
+          ]
+        },
+        {
+          "area_mm2": 1618.8600000000026,
+          "outward_normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "area_mm2": 760.5240572695585,
+          "outward_normal": [
+            0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 379.4999999999997,
+          "outward_normal": [
+            -0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 352.00000000000034,
+          "outward_normal": [
+            0.0,
+            1.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 351.99999999999875,
+          "outward_normal": [
+            0.0,
+            1.0,
+            -0.0
+          ]
+        }
+      ],
+      "raw_file": "_raw_fusion/04_Deck_Rear.stl",
+      "exported": true,
+      "bytes": 348284,
+      "sha256": "e1f9a2e68562956a938a6cd0fbd2ce91086dff0e06366e9cbcdd5b0ba28a76ac"
+    },
+    {
+      "index": 5,
+      "part": "Brush_Head_Holder",
+      "quantity": 1,
+      "component": "Brush_Head_Holder v2",
+      "occurrence": "Brush_Head_Holder v2:1",
+      "body": "Brush_Head_Holder",
+      "source_bounds_fusion_mm": [
+        [
+          34.5,
+          48.0
+        ],
+        [
+          -48.5,
+          -11.500000000000004
+        ],
+        [
+          1.1499999999999977,
+          18.849999999999998
+        ]
+      ],
+      "brep_volume_mm3": 3109.530182454476,
+      "brep_lumps": 1,
+      "faces": 30,
+      "largest_planar_faces": [
+        {
+          "area_mm2": 390.4899999999999,
+          "outward_normal": [
+            -1.0,
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 238.94999999999987,
+          "outward_normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "area_mm2": 238.94999999999987,
+          "outward_normal": [
+            -0.0,
+            -0.0,
+            -1.0
+          ]
+        },
+        {
+          "area_mm2": 198.95000000000002,
+          "outward_normal": [
+            -0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 198.95,
+          "outward_normal": [
+            -0.0,
+            1.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 146.88000000000002,
+          "outward_normal": [
+            1.0,
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 139.37000000000003,
+          "outward_normal": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 135.45,
+          "outward_normal": [
+            -0.0,
+            -0.0,
+            -1.0
+          ]
+        }
+      ],
+      "raw_file": "_raw_fusion/05_Brush_Head_Holder.stl",
+      "exported": true,
+      "bytes": 41684,
+      "sha256": "5430f54847960c2cfd9b6455bfd3536a1106e297084ca0f29ad28fc33a753011"
+    },
+    {
+      "index": 6,
+      "part": "Brush_Motor_Holder_N20",
+      "quantity": 1,
+      "component": "Brush_Motor_Holder_N20 v2",
+      "occurrence": "Brush_Motor_Holder_N20 v2:1",
+      "body": "Brush_Motor_Holder_N20",
+      "source_bounds_fusion_mm": [
+        [
+          204.00000000000003,
+          232.0
+        ],
+        [
+          -47.0,
+          -12.999999999999998
+        ],
+        [
+          1.9999999999999998,
+          18.2
+        ]
+      ],
+      "brep_volume_mm3": 4917.622096840854,
+      "brep_lumps": 1,
+      "faces": 37,
+      "largest_planar_faces": [
+        {
+          "area_mm2": 515.1999999999995,
+          "outward_normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "area_mm2": 335.6799999999997,
+          "outward_normal": [
+            -0.0,
+            -0.0,
+            -1.0
+          ]
+        },
+        {
+          "area_mm2": 333.5999999999995,
+          "outward_normal": [
+            -0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 333.5999999999995,
+          "outward_normal": [
+            -0.0,
+            1.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 297.59999999999985,
+          "outward_normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "area_mm2": 273.59999999999997,
+          "outward_normal": [
+            -0.0,
+            -0.0,
+            -1.0
+          ]
+        },
+        {
+          "area_mm2": 273.59999999999997,
+          "outward_normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "area_mm2": 257.50800000000015,
+          "outward_normal": [
+            -0.0,
+            -0.0,
+            -1.0
+          ]
+        }
+      ],
+      "raw_file": "_raw_fusion/06_Brush_Motor_Holder_N20.stl",
+      "exported": true,
+      "bytes": 30684,
+      "sha256": "8e115ff6bc2223ea986ee6b5e247c4fd53aaadc722679884acdae6f64a7e246e"
+    },
+    {
+      "index": 7,
+      "part": "Brush_Adapter",
+      "quantity": 1,
+      "component": "Brush_Adapter N20-D5",
+      "occurrence": "Brush_Adapter N20-D5:1",
+      "body": "Brush_Adapter",
+      "source_bounds_fusion_mm": [
+        [
+          192.0,
+          202.01
+        ],
+        [
+          -32.5,
+          -27.5
+        ],
+        [
+          7.5,
+          12.5
+        ]
+      ],
+      "brep_volume_mm3": 171.19342844077244,
+      "brep_lumps": 1,
+      "faces": 8,
+      "largest_planar_faces": [
+        {
+          "area_mm2": 19.634954084936208,
+          "outward_normal": [
+            -1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 14.769710220583251,
+          "outward_normal": [
+            -0.0,
+            -0.0,
+            -1.0
+          ]
+        },
+        {
+          "area_mm2": 10.555751316061707,
+          "outward_normal": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 5.927279618278992,
+          "outward_normal": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 3.1519231505955076,
+          "outward_normal": [
+            1.0,
+            -0.0,
+            -0.0
+          ]
+        }
+      ],
+      "raw_file": "_raw_fusion/07_Brush_Adapter.stl",
+      "exported": true,
+      "bytes": 153684,
+      "sha256": "2365b27bd2e5198fe3d2da95cb294fe9acab580d4d4ff25b1cce0b5d8364c9ef"
+    },
+    {
+      "index": 8,
+      "part": "Debris_Tray",
+      "quantity": 1,
+      "component": "Debris_Tray v1",
+      "occurrence": "Debris_Tray v1:1",
+      "body": "Debris_Tray",
+      "source_bounds_fusion_mm": [
+        [
+          38.0,
+          212.00000000000003
+        ],
+        [
+          -91.5,
+          -37.79422863405995
+        ],
+        [
+          -9.5,
+          13.0
+        ]
+      ],
+      "brep_volume_mm3": 27230.466998304182,
+      "brep_lumps": 1,
+      "faces": 32,
+      "largest_planar_faces": [
+        {
+          "area_mm2": 6277.500000000001,
+          "outward_normal": [
+            -0.0,
+            -0.0,
+            -1.0
+          ]
+        },
+        {
+          "area_mm2": 5662.140000000001,
+          "outward_normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "area_mm2": 2945.0,
+          "outward_normal": [
+            -0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 2641.3199999999997,
+          "outward_normal": [
+            0.0,
+            1.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 1275.1200000000001,
+          "outward_normal": [
+            0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 1050.7327774940304,
+          "outward_normal": [
+            -0.0,
+            1.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 727.5000000000002,
+          "outward_normal": [
+            -1.0,
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 727.5000000000002,
+          "outward_normal": [
+            1.0,
+            -0.0,
+            -0.0
+          ]
+        }
+      ],
+      "raw_file": "_raw_fusion/08_Debris_Tray.stl",
+      "exported": true,
+      "bytes": 46084,
+      "sha256": "129d8b5841b3528257856c821cb7f3eb8b0d6d7d017e69beb7046cc80fbc5b3d"
+    },
+    {
+      "index": 9,
+      "part": "Brush_Guard",
+      "quantity": 1,
+      "component": "Brush_Guard v1",
+      "occurrence": "Brush_Guard v1:1",
+      "body": "Brush_Guard",
+      "source_bounds_fusion_mm": [
+        [
+          40.0,
+          210.0
+        ],
+        [
+          -52.5526228988618,
+          -3.200000000000003
+        ],
+        [
+          5.0,
+          34.0
+        ]
+      ],
+      "brep_volume_mm3": 22643.940255578116,
+      "brep_lumps": 1,
+      "faces": 17,
+      "largest_planar_faces": [
+        {
+          "area_mm2": 924.9150456136205,
+          "outward_normal": [
+            -0.0,
+            -0.0,
+            -1.0
+          ]
+        },
+        {
+          "area_mm2": 623.772167714198,
+          "outward_normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "area_mm2": 510.00000000000006,
+          "outward_normal": [
+            -0.0,
+            1.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 450.0000000000001,
+          "outward_normal": [
+            -0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 299.9999999999997,
+          "outward_normal": [
+            -0.0,
+            -0.3420201433256687,
+            -0.9396926207859084
+          ]
+        },
+        {
+          "area_mm2": 132.46130079158183,
+          "outward_normal": [
+            -1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 132.4613007915814,
+          "outward_normal": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 30.000000000000004,
+          "outward_normal": [
+            -0.0,
+            -1.0,
+            0.0
+          ]
+        }
+      ],
+      "raw_file": "_raw_fusion/09_Brush_Guard.stl",
+      "exported": true,
+      "bytes": 88484,
+      "sha256": "81b911c4be5bbd46f026fd5f12af472b4d3f2710a4d3b2311487e726a8d3dd55"
+    },
+    {
+      "index": 10,
+      "part": "Cover_Front",
+      "quantity": 1,
+      "component": "Cover_Front v2",
+      "occurrence": "Cover_Front v2:1",
+      "body": "Cover_Front",
+      "source_bounds_fusion_mm": [
+        [
+          25.999999999999996,
+          224.0
+        ],
+        [
+          -128.0,
+          -7.599999999999998
+        ],
+        [
+          50.0,
+          115.0
+        ]
+      ],
+      "brep_volume_mm3": 131556.1838969169,
+      "brep_lumps": 1,
+      "faces": 186,
+      "largest_planar_faces": [
+        {
+          "area_mm2": 17579.03009122723,
+          "outward_normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "area_mm2": 16201.976346061747,
+          "outward_normal": [
+            -0.0,
+            -0.0,
+            -1.0
+          ]
+        },
+        {
+          "area_mm2": 8942.872568420407,
+          "outward_normal": [
+            -0.0,
+            1.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 8286.179929008786,
+          "outward_normal": [
+            0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 3675.6495651862765,
+          "outward_normal": [
+            1.0,
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 3675.649565186273,
+          "outward_normal": [
+            -1.0,
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 3197.6972669534066,
+          "outward_normal": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 3197.697266953405,
+          "outward_normal": [
+            -1.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "raw_file": "_raw_fusion/10_Cover_Front.stl",
+      "exported": true,
+      "bytes": 338684,
+      "sha256": "4848e39de19ad0629f8b2906dbd367daccbe4c7d19af75675879b4451d0e8d87"
+    },
+    {
+      "index": 11,
+      "part": "Cover_Rear",
+      "quantity": 1,
+      "component": "Cover_Rear v2",
+      "occurrence": "Cover_Rear v2:1",
+      "body": "Cover_Rear",
+      "source_bounds_fusion_mm": [
+        [
+          25.999999999999996,
+          224.0
+        ],
+        [
+          -245.0,
+          -120.0
+        ],
+        [
+          53.99999999999999,
+          115.0
+        ]
+      ],
+      "brep_volume_mm3": 124659.59208614026,
+      "brep_lumps": 1,
+      "faces": 99,
+      "largest_planar_faces": [
+        {
+          "area_mm2": 18491.46621517907,
+          "outward_normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "area_mm2": 18147.61667747391,
+          "outward_normal": [
+            -0.0,
+            -0.0,
+            -1.0
+          ]
+        },
+        {
+          "area_mm2": 6934.704090295047,
+          "outward_normal": [
+            -0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 6710.136506956759,
+          "outward_normal": [
+            0.0,
+            1.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 4593.6063298042445,
+          "outward_normal": [
+            -1.0,
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 4561.648372183708,
+          "outward_normal": [
+            1.0,
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 3451.77422739959,
+          "outward_normal": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 3020.053062447756,
+          "outward_normal": [
+            -0.0,
+            -0.7071067811865476,
+            0.7071067811865476
+          ]
+        }
+      ],
+      "raw_file": "_raw_fusion/11_Cover_Rear.stl",
+      "exported": true,
+      "bytes": 263184,
+      "sha256": "38ca6b78bf6fd54ee96497b6a29f6e0258bd7ab43a1194c736cf602dbaf4401f"
+    },
+    {
+      "index": 12,
+      "part": "Skirt_FL",
+      "quantity": 1,
+      "component": "Skirt_FL v1",
+      "occurrence": "Skirt_FL v1:1",
+      "body": "Skirt_FL",
+      "source_bounds_fusion_mm": [
+        [
+          22.6,
+          49.0
+        ],
+        [
+          -72.0,
+          0.0
+        ],
+        [
+          0.0,
+          54.0
+        ]
+      ],
+      "brep_volume_mm3": 11606.179396907088,
+      "brep_lumps": 1,
+      "faces": 76,
+      "largest_planar_faces": [
+        {
+          "area_mm2": 3078.0,
+          "outward_normal": [
+            -1.0,
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 3018.577979898752,
+          "outward_normal": [
+            1.0,
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 294.81846260516875,
+          "outward_normal": [
+            -0.0,
+            1.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 283.4851533864201,
+          "outward_normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "area_mm2": 259.41385003415456,
+          "outward_normal": [
+            -0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 150.0458095751714,
+          "outward_normal": [
+            -0.0,
+            -0.0,
+            -1.0
+          ]
+        },
+        {
+          "area_mm2": 129.6000000000001,
+          "outward_normal": [
+            -0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 94.39999999999996,
+          "outward_normal": [
+            1.0,
+            -0.0,
+            -0.0
+          ]
+        }
+      ],
+      "raw_file": "_raw_fusion/12_Skirt_FL.stl",
+      "exported": true,
+      "bytes": 143884,
+      "sha256": "7d155572304d1aa9acfa8bd5962e93be5aab179d4b606c32e8854d4998c3fec8"
+    },
+    {
+      "index": 13,
+      "part": "Skirt_FR",
+      "quantity": 1,
+      "component": "Skirt_FR v1",
+      "occurrence": "Skirt_FR v1:1",
+      "body": "Skirt_FR",
+      "source_bounds_fusion_mm": [
+        [
+          201.0,
+          235.39999999999998
+        ],
+        [
+          -72.0,
+          0.0
+        ],
+        [
+          0.0,
+          54.0
+        ]
+      ],
+      "brep_volume_mm3": 12537.080321339557,
+      "brep_lumps": 1,
+      "faces": 98,
+      "largest_planar_faces": [
+        {
+          "area_mm2": 2588.7727644038946,
+          "outward_normal": [
+            -1.0,
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 2560.72,
+          "outward_normal": [
+            1.0,
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 517.2800000000002,
+          "outward_normal": [
+            1.0,
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 412.0799999999999,
+          "outward_normal": [
+            -1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 294.818462605169,
+          "outward_normal": [
+            -0.0,
+            1.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 283.370739894756,
+          "outward_normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "area_mm2": 259.4138500341549,
+          "outward_normal": [
+            -0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 195.20000000000024,
+          "outward_normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "raw_file": "_raw_fusion/13_Skirt_FR.stl",
+      "exported": true,
+      "bytes": 178584,
+      "sha256": "f5e6022d03258069ea5a6381411ccda600a4bc2ba8960d606b93e5769f2fbf84"
+    },
+    {
+      "index": 14,
+      "part": "Skirt_RL",
+      "quantity": 1,
+      "component": "Skirt_RL v1",
+      "occurrence": "Skirt_RL v1:1",
+      "body": "Skirt_RL",
+      "source_bounds_fusion_mm": [
+        [
+          22.599999999999998,
+          50.0
+        ],
+        [
+          -250.0,
+          -148.0
+        ],
+        [
+          0.0,
+          54.0
+        ]
+      ],
+      "brep_volume_mm3": 17251.692599689897,
+      "brep_lumps": 1,
+      "faces": 71,
+      "largest_planar_faces": [
+        {
+          "area_mm2": 4535.08408475892,
+          "outward_normal": [
+            -1.0,
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 4483.029312134136,
+          "outward_normal": [
+            1.0,
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 349.7075228068109,
+          "outward_normal": [
+            -0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 289.22599989992,
+          "outward_normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "area_mm2": 286.9575228068102,
+          "outward_normal": [
+            -0.0,
+            1.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 233.97600000000142,
+          "outward_normal": [
+            -1.0,
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 222.04580957517126,
+          "outward_normal": [
+            -0.0,
+            -0.0,
+            -1.0
+          ]
+        },
+        {
+          "area_mm2": 179.9999999999999,
+          "outward_normal": [
+            -0.0,
+            1.0,
+            -0.0
+          ]
+        }
+      ],
+      "raw_file": "_raw_fusion/14_Skirt_RL.stl",
+      "exported": true,
+      "bytes": 107684,
+      "sha256": "91d8fdd03cb4be9c2dde3c9e3ef7f9b657273a05e4ec5a294d6af33091337cf3"
+    },
+    {
+      "index": 15,
+      "part": "Skirt_RR",
+      "quantity": 1,
+      "component": "Skirt_RR v1",
+      "occurrence": "Skirt_RR v1:1",
+      "body": "Skirt_RR",
+      "source_bounds_fusion_mm": [
+        [
+          207.0,
+          227.39999999999998
+        ],
+        [
+          -245.99999999999997,
+          -148.0
+        ],
+        [
+          0.0,
+          54.0
+        ]
+      ],
+      "brep_volume_mm3": 15910.085541441815,
+      "brep_lumps": 1,
+      "faces": 73,
+      "largest_planar_faces": [
+        {
+          "area_mm2": 4535.08408475892,
+          "outward_normal": [
+            1.0,
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 4423.941704386708,
+          "outward_normal": [
+            -1.0,
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 610.0817687457267,
+          "outward_normal": [
+            -0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 301.91175622335305,
+          "outward_normal": [
+            -0.0,
+            1.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 291.9575228068101,
+          "outward_normal": [
+            -0.0,
+            1.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 258.00000000000017,
+          "outward_normal": [
+            -1.0,
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 239.45336108327032,
+          "outward_normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "area_mm2": 222.0458095751752,
+          "outward_normal": [
+            -0.0,
+            -0.0,
+            -1.0
+          ]
+        }
+      ],
+      "raw_file": "_raw_fusion/15_Skirt_RR.stl",
+      "exported": true,
+      "bytes": 129184,
+      "sha256": "a300a51e645334fc39712c2016597c3329f121289b50cd53f98958aa695f4f44"
+    },
+    {
+      "index": 16,
+      "part": "Battery_Door",
+      "quantity": 1,
+      "component": "Battery_Door v2",
+      "occurrence": "Battery_Door v2:1",
+      "body": "Battery_Door",
+      "source_bounds_fusion_mm": [
+        [
+          41.19999999999999,
+          222.5980390271856
+        ],
+        [
+          -250.0,
+          -245.19999999999996
+        ],
+        [
+          15.2,
+          54.0
+        ]
+      ],
+      "brep_volume_mm3": 27636.8836275856,
+      "brep_lumps": 1,
+      "faces": 20,
+      "largest_planar_faces": [
+        {
+          "area_mm2": 6389.22974542166,
+          "outward_normal": [
+            -0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 6264.524430316103,
+          "outward_normal": [
+            -0.0,
+            1.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 855.2126388166581,
+          "outward_normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "area_mm2": 714.389187214252,
+          "outward_normal": [
+            -0.0,
+            1.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 712.8140246882418,
+          "outward_normal": [
+            -0.0,
+            -0.0,
+            -1.0
+          ]
+        },
+        {
+          "area_mm2": 239.99999999999986,
+          "outward_normal": [
+            0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 158.39999999999966,
+          "outward_normal": [
+            -1.0,
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 142.3986141284162,
+          "outward_normal": [
+            -0.0,
+            -0.0,
+            -1.0
+          ]
+        }
+      ],
+      "raw_file": "_raw_fusion/16_Battery_Door.stl",
+      "exported": true,
+      "bytes": 37184,
+      "sha256": "1785cd8e2635516c5d9e3a7252e970ee3a8d89482b03f453fb961f028927644e"
+    },
+    {
+      "index": 17,
+      "part": "Face_Plate",
+      "quantity": 1,
+      "component": "Face_Plate v1",
+      "occurrence": "Face_Plate v1:1",
+      "body": "Face_Plate",
+      "source_bounds_fusion_mm": [
+        [
+          40.0,
+          210.0
+        ],
+        [
+          -7.599999999999999,
+          -2.000000000000001
+        ],
+        [
+          57.0,
+          108.0
+        ]
+      ],
+      "brep_volume_mm3": 19746.599412888118,
+      "brep_lumps": 1,
+      "faces": 42,
+      "largest_planar_faces": [
+        {
+          "area_mm2": 6076.241978703365,
+          "outward_normal": [
+            -0.0,
+            1.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 4842.2956736523,
+          "outward_normal": [
+            -0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 1284.2458515982705,
+          "outward_normal": [
+            -0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 873.599999999999,
+          "outward_normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "area_mm2": 857.1999999999999,
+          "outward_normal": [
+            -0.0,
+            -0.0,
+            -1.0
+          ]
+        },
+        {
+          "area_mm2": 526.3999999999997,
+          "outward_normal": [
+            -0.0,
+            -0.0,
+            -1.0
+          ]
+        },
+        {
+          "area_mm2": 526.3999999999997,
+          "outward_normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "area_mm2": 296.40000000000003,
+          "outward_normal": [
+            -0.0,
+            -0.0,
+            -1.0
+          ]
+        }
+      ],
+      "raw_file": "_raw_fusion/17_Face_Plate.stl",
+      "exported": true,
+      "bytes": 48284,
+      "sha256": "9342c40f4011811067d7fa17c6564ef875e131b721470d2b0b5bdd23a0decbba"
+    },
+    {
+      "index": 18,
+      "part": "Eye_L",
+      "quantity": 1,
+      "component": "Eye_L v1",
+      "occurrence": "Eye_L v1:1",
+      "body": "Eye_L",
+      "source_bounds_fusion_mm": [
+        [
+          45.0,
+          73.0
+        ],
+        [
+          -5.6000000000000005,
+          -1.9999999999999996
+        ],
+        [
+          90.0,
+          98.0
+        ]
+      ],
+      "brep_volume_mm3": 596.7359999999993,
+      "brep_lumps": 1,
+      "faces": 11,
+      "largest_planar_faces": [
+        {
+          "area_mm2": 224.00000000000026,
+          "outward_normal": [
+            -0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 143.3599999999996,
+          "outward_normal": [
+            -0.0,
+            1.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 80.64000000000065,
+          "outward_normal": [
+            -0.0,
+            1.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 66.55999999999995,
+          "outward_normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "area_mm2": 66.55999999999995,
+          "outward_normal": [
+            -0.0,
+            -0.0,
+            -1.0
+          ]
+        },
+        {
+          "area_mm2": 28.000000000000014,
+          "outward_normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "area_mm2": 28.000000000000014,
+          "outward_normal": [
+            -0.0,
+            -0.0,
+            -1.0
+          ]
+        },
+        {
+          "area_mm2": 14.559999999999967,
+          "outward_normal": [
+            -1.0,
+            -0.0,
+            -0.0
+          ]
+        }
+      ],
+      "raw_file": "_raw_fusion/18_Eye_L.stl",
+      "exported": true,
+      "bytes": 1484,
+      "sha256": "b016dc07a4eaf6c65ab4badb6b4b0978d98a7c8d06b6f547427ec9fc76333657"
+    },
+    {
+      "index": 19,
+      "part": "Eye_R",
+      "quantity": 1,
+      "component": "Eye_R v1",
+      "occurrence": "Eye_R v1:1",
+      "body": "Eye_R",
+      "source_bounds_fusion_mm": [
+        [
+          177.00000000000003,
+          205.0
+        ],
+        [
+          -5.6000000000000005,
+          -1.9999999999999996
+        ],
+        [
+          90.0,
+          98.0
+        ]
+      ],
+      "brep_volume_mm3": 596.7359999999996,
+      "brep_lumps": 1,
+      "faces": 11,
+      "largest_planar_faces": [
+        {
+          "area_mm2": 223.99999999999997,
+          "outward_normal": [
+            -0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 143.3599999999998,
+          "outward_normal": [
+            -0.0,
+            1.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 80.64000000000019,
+          "outward_normal": [
+            -0.0,
+            1.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 66.56000000000006,
+          "outward_normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "area_mm2": 66.56000000000006,
+          "outward_normal": [
+            -0.0,
+            -0.0,
+            -1.0
+          ]
+        },
+        {
+          "area_mm2": 27.99999999999998,
+          "outward_normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "area_mm2": 27.99999999999998,
+          "outward_normal": [
+            -0.0,
+            -0.0,
+            -1.0
+          ]
+        },
+        {
+          "area_mm2": 14.559999999999967,
+          "outward_normal": [
+            -1.0,
+            -0.0,
+            -0.0
+          ]
+        }
+      ],
+      "raw_file": "_raw_fusion/19_Eye_R.stl",
+      "exported": true,
+      "bytes": 1484,
+      "sha256": "56ce11dd5267109b345104fa2b931827f4c5595ca9705b94abc7cdca7428d713"
+    },
+    {
+      "index": 20,
+      "part": "Front_Grille",
+      "quantity": 1,
+      "component": "Front_Grille v1",
+      "occurrence": "Front_Grille v1:1",
+      "body": "Front_Grille",
+      "source_bounds_fusion_mm": [
+        [
+          49.0,
+          201.0
+        ],
+        [
+          -18.0,
+          0.0
+        ],
+        [
+          15.0,
+          50.0
+        ]
+      ],
+      "brep_volume_mm3": 14352.141611222509,
+      "brep_lumps": 1,
+      "faces": 45,
+      "largest_planar_faces": [
+        {
+          "area_mm2": 4999.915045613622,
+          "outward_normal": [
+            -0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 4531.957522806808,
+          "outward_normal": [
+            -0.0,
+            1.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 1388.7150456136203,
+          "outward_normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "area_mm2": 790.1600000000001,
+          "outward_normal": [
+            -0.0,
+            -0.0,
+            -1.0
+          ]
+        },
+        {
+          "area_mm2": 364.8,
+          "outward_normal": [
+            -0.0,
+            -0.0,
+            -1.0
+          ]
+        },
+        {
+          "area_mm2": 260.00000000000136,
+          "outward_normal": [
+            0.0,
+            1.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 260.0000000000002,
+          "outward_normal": [
+            0.0,
+            1.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 251.95752280681037,
+          "outward_normal": [
+            0.0,
+            1.0,
+            -0.0
+          ]
+        }
+      ],
+      "raw_file": "_raw_fusion/20_Front_Grille.stl",
+      "exported": true,
+      "bytes": 53884,
+      "sha256": "4a068a0c6df3edf1a152ca22e794b384634eab2f570eae679420695317ede66a"
+    },
+    {
+      "index": 21,
+      "part": "Fender_L",
+      "quantity": 1,
+      "component": "Fender_L v1",
+      "occurrence": "Fender_L v1:1",
+      "body": "Fender_L",
+      "source_bounds_fusion_mm": [
+        [
+          -1.2,
+          25.999999999999996
+        ],
+        [
+          -157.0,
+          -63.00000000000001
+        ],
+        [
+          24.0,
+          78.5
+        ]
+      ],
+      "brep_volume_mm3": 22573.85272847033,
+      "brep_lumps": 1,
+      "faces": 121,
+      "largest_planar_faces": [
+        {
+          "area_mm2": 3013.380061253742,
+          "outward_normal": [
+            -1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 2986.020985384027,
+          "outward_normal": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 890.6734232601236,
+          "outward_normal": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 530.2501357788284,
+          "outward_normal": [
+            -1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 299.3199999999998,
+          "outward_normal": [
+            -0.0,
+            -0.0,
+            -1.0
+          ]
+        },
+        {
+          "area_mm2": 132.41656596171475,
+          "outward_normal": [
+            -0.0,
+            -0.0,
+            -1.0
+          ]
+        },
+        {
+          "area_mm2": 132.41656596171472,
+          "outward_normal": [
+            -0.0,
+            -0.0,
+            -1.0
+          ]
+        },
+        {
+          "area_mm2": 113.79403630270701,
+          "outward_normal": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "raw_file": "_raw_fusion/21_Fender_L.stl",
+      "exported": true,
+      "bytes": 152184,
+      "sha256": "b3824f203dfcc2b32eed19d7f2df1d0649c275b7b27f660cf63d91ee8ac46b9e"
+    },
+    {
+      "index": 22,
+      "part": "Fender_R",
+      "quantity": 1,
+      "component": "Fender_R v1",
+      "occurrence": "Fender_R v1:1",
+      "body": "Fender_R",
+      "source_bounds_fusion_mm": [
+        [
+          224.00000000000003,
+          251.2
+        ],
+        [
+          -157.0,
+          -63.00000000000001
+        ],
+        [
+          24.0,
+          78.5
+        ]
+      ],
+      "brep_volume_mm3": 22573.852728470236,
+      "brep_lumps": 1,
+      "faces": 121,
+      "largest_planar_faces": [
+        {
+          "area_mm2": 3013.380061253742,
+          "outward_normal": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 2986.020985384027,
+          "outward_normal": [
+            -1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 890.6734232601236,
+          "outward_normal": [
+            -1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 530.2501357788284,
+          "outward_normal": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 299.3199999999968,
+          "outward_normal": [
+            -0.0,
+            -0.0,
+            -1.0
+          ]
+        },
+        {
+          "area_mm2": 132.41656596171453,
+          "outward_normal": [
+            -0.0,
+            -0.0,
+            -1.0
+          ]
+        },
+        {
+          "area_mm2": 132.4165659617145,
+          "outward_normal": [
+            -0.0,
+            -0.0,
+            -1.0
+          ]
+        },
+        {
+          "area_mm2": 113.79403630270701,
+          "outward_normal": [
+            -1.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "raw_file": "_raw_fusion/22_Fender_R.stl",
+      "exported": true,
+      "bytes": 152184,
+      "sha256": "574c10910a487f04a9733aaf8e0991549b4e7d2f38b2a75e7c10402732544d55"
+    },
+    {
+      "index": 23,
+      "part": "Camera_Window_Cap",
+      "quantity": 1,
+      "component": "Camera_Window_Cap v1",
+      "occurrence": "Camera_Window_Cap v1:1",
+      "body": "Camera_Window_Cap",
+      "source_bounds_fusion_mm": [
+        [
+          74.4,
+          175.6
+        ],
+        [
+          -25.999999999999996,
+          -2.0000000000000018
+        ],
+        [
+          82.0,
+          108.0
+        ]
+      ],
+      "brep_volume_mm3": 23394.758249911065,
+      "brep_lumps": 1,
+      "faces": 21,
+      "largest_planar_faces": [
+        {
+          "area_mm2": 2439.2,
+          "outward_normal": [
+            -0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 1845.7599999999989,
+          "outward_normal": [
+            -0.0,
+            1.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 1220.2950456136198,
+          "outward_normal": [
+            -0.0,
+            -0.0,
+            -1.0
+          ]
+        },
+        {
+          "area_mm2": 929.8592631676889,
+          "outward_normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "area_mm2": 785.4400000000024,
+          "outward_normal": [
+            -0.0,
+            1.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 716.8000000000001,
+          "outward_normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "area_mm2": 716.8000000000001,
+          "outward_normal": [
+            -0.0,
+            -0.0,
+            -1.0
+          ]
+        },
+        {
+          "area_mm2": 242.88000000000008,
+          "outward_normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "raw_file": "_raw_fusion/23_Camera_Window_Cap.stl",
+      "exported": true,
+      "bytes": 29884,
+      "sha256": "7e58be048ba2f3455204c1932427f0d7c19ca72648873a38f0e1970dc7c46572"
+    },
+    {
+      "index": 24,
+      "part": "Front_Bumper",
+      "quantity": 1,
+      "component": "Front_Bumper v1",
+      "occurrence": "Front_Bumper v1:1",
+      "body": "Front_Bumper",
+      "source_bounds_fusion_mm": [
+        [
+          52.0,
+          198.0
+        ],
+        [
+          0.0,
+          4.0
+        ],
+        [
+          18.0,
+          30.0
+        ]
+      ],
+      "brep_volume_mm3": 5559.5257095719835,
+      "brep_lumps": 1,
+      "faces": 20,
+      "largest_planar_faces": [
+        {
+          "area_mm2": 1735.9150456136206,
+          "outward_normal": [
+            -0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 619.0434612730792,
+          "outward_normal": [
+            0.0,
+            0.7071067811865476,
+            -0.7071067811865476
+          ]
+        },
+        {
+          "area_mm2": 619.0434612730792,
+          "outward_normal": [
+            -0.0,
+            0.7071067811865476,
+            0.7071067811865476
+          ]
+        },
+        {
+          "area_mm2": 448.59687781029487,
+          "outward_normal": [
+            -0.0,
+            1.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 169.5703581834034,
+          "outward_normal": [
+            -0.0,
+            1.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 169.57035818340302,
+          "outward_normal": [
+            -0.0,
+            1.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 146.00420044014103,
+          "outward_normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "area_mm2": 146.00420044014095,
+          "outward_normal": [
+            -0.0,
+            -0.0,
+            -1.0
+          ]
+        }
+      ],
+      "raw_file": "_raw_fusion/24_Front_Bumper.stl",
+      "exported": true,
+      "bytes": 27884,
+      "sha256": "e96ce46d6ab65e5b6b715730106bcc15ce5d33d8989c127b8454298bef86d55c"
+    },
+    {
+      "index": 25,
+      "part": "PanTilt_Shroud",
+      "quantity": 1,
+      "component": "PanTilt_Shroud v1",
+      "occurrence": "PanTilt_Shroud v1:1",
+      "body": "PanTilt_Shroud",
+      "source_bounds_fusion_mm": [
+        [
+          90.0,
+          161.0
+        ],
+        [
+          -119.0,
+          -39.0
+        ],
+        [
+          144.99999999999997,
+          192.99999999999997
+        ]
+      ],
+      "brep_volume_mm3": 28983.74513684079,
+      "brep_lumps": 1,
+      "faces": 28,
+      "largest_planar_faces": [
+        {
+          "area_mm2": 3365.9999999999995,
+          "outward_normal": [
+            -0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 3365.9999999999995,
+          "outward_normal": [
+            -0.0,
+            1.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 3082.000000000002,
+          "outward_normal": [
+            0.0,
+            1.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 3082.000000000002,
+          "outward_normal": [
+            0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 2830.0000000000005,
+          "outward_normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "area_mm2": 2783.9999999999995,
+          "outward_normal": [
+            1.0,
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 2507.999999999999,
+          "outward_normal": [
+            -1.0,
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 2484.0000000000023,
+          "outward_normal": [
+            -1.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "raw_file": "_raw_fusion/25_PanTilt_Shroud.stl",
+      "exported": true,
+      "bytes": 20084,
+      "sha256": "52a523a04169ad4e1ef0d4aedd750ae6d5176285fa73de62d4ccfcabd86a8cc7"
+    },
+    {
+      "index": 26,
+      "part": "Top_Handle",
+      "quantity": 1,
+      "component": "Top_Handle v1",
+      "occurrence": "Top_Handle v1:1",
+      "body": "Top_Handle",
+      "source_bounds_fusion_mm": [
+        [
+          80.0,
+          170.0
+        ],
+        [
+          -199.0,
+          -185.0
+        ],
+        [
+          115.0,
+          148.0
+        ]
+      ],
+      "brep_volume_mm3": 18209.479245707575,
+      "brep_lumps": 1,
+      "faces": 28,
+      "largest_planar_faces": [
+        {
+          "area_mm2": 1320.0000000000002,
+          "outward_normal": [
+            -0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 1320.0,
+          "outward_normal": [
+            -0.0,
+            1.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 1259.9999999999986,
+          "outward_normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "area_mm2": 923.9999999999993,
+          "outward_normal": [
+            -0.0,
+            -0.0,
+            -1.0
+          ]
+        },
+        {
+          "area_mm2": 461.99999999999966,
+          "outward_normal": [
+            -1.0,
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 461.99999999999966,
+          "outward_normal": [
+            1.0,
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 349.99999999999966,
+          "outward_normal": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 349.99999999999966,
+          "outward_normal": [
+            -1.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "raw_file": "_raw_fusion/26_Top_Handle.stl",
+      "exported": true,
+      "bytes": 28484,
+      "sha256": "d20c777278eb98f05f8e85e77899890569d975aaae71c49bb64292ba7131fcf5"
+    },
+    {
+      "index": 27,
+      "part": "Wheel_Liner_L",
+      "quantity": 1,
+      "component": "Wheel_Liner_L v1",
+      "occurrence": "Wheel_Liner_L v1:1",
+      "body": "Wheel_Liner_L",
+      "source_bounds_fusion_mm": [
+        [
+          25.0,
+          43.8
+        ],
+        [
+          -149.6,
+          -70.4
+        ],
+        [
+          5.0,
+          50.0
+        ]
+      ],
+      "brep_volume_mm3": 6409.810187760595,
+      "brep_lumps": 1,
+      "faces": 36,
+      "largest_planar_faces": [
+        {
+          "area_mm2": 2512.4999999999986,
+          "outward_normal": [
+            1.0,
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 2488.4999999999995,
+          "outward_normal": [
+            -1.0,
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 589.4999999999998,
+          "outward_normal": [
+            -0.0,
+            1.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 589.4999999999998,
+          "outward_normal": [
+            -0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 517.4999999999998,
+          "outward_normal": [
+            -0.0,
+            1.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 517.4999999999998,
+          "outward_normal": [
+            -0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 166.1175228068102,
+          "outward_normal": [
+            -0.0,
+            -0.0,
+            -1.0
+          ]
+        },
+        {
+          "area_mm2": 166.1175228068101,
+          "outward_normal": [
+            -0.0,
+            -0.0,
+            -1.0
+          ]
+        }
+      ],
+      "raw_file": "_raw_fusion/27_Wheel_Liner_L.stl",
+      "exported": true,
+      "bytes": 23484,
+      "sha256": "29fa0b4d0ccc06b366832e3d10de297496e3b790dceae4b3d6ea615129fee62f"
+    },
+    {
+      "index": 28,
+      "part": "Wheel_Liner_R",
+      "quantity": 1,
+      "component": "Wheel_Liner_R v1",
+      "occurrence": "Wheel_Liner_R v1:1",
+      "body": "Wheel_Liner_R",
+      "source_bounds_fusion_mm": [
+        [
+          206.20000000000002,
+          224.99999999999997
+        ],
+        [
+          -149.60000000000002,
+          -70.4
+        ],
+        [
+          5.0,
+          50.0
+        ]
+      ],
+      "brep_volume_mm3": 6409.810187760508,
+      "brep_lumps": 1,
+      "faces": 36,
+      "largest_planar_faces": [
+        {
+          "area_mm2": 2512.4999999999986,
+          "outward_normal": [
+            -1.0,
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 2488.4999999999995,
+          "outward_normal": [
+            1.0,
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 589.4999999999978,
+          "outward_normal": [
+            -0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 589.4999999999978,
+          "outward_normal": [
+            -0.0,
+            1.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 517.4999999999993,
+          "outward_normal": [
+            -0.0,
+            1.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 517.4999999999993,
+          "outward_normal": [
+            -0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 166.1175228068093,
+          "outward_normal": [
+            -0.0,
+            -0.0,
+            -1.0
+          ]
+        },
+        {
+          "area_mm2": 166.11752280680903,
+          "outward_normal": [
+            -0.0,
+            -0.0,
+            -1.0
+          ]
+        }
+      ],
+      "raw_file": "_raw_fusion/28_Wheel_Liner_R.stl",
+      "exported": true,
+      "bytes": 23484,
+      "sha256": "d9076f0d1c1f74f7973100b0fe3e7e2e036ff590e52db1fd6550a298c3131ff0"
+    },
+    {
+      "index": 29,
+      "part": "Fan_Cover",
+      "quantity": 1,
+      "component": "Fan_Cover v1",
+      "occurrence": "Fan_Cover v1:1",
+      "body": "Fan_Cover",
+      "source_bounds_fusion_mm": [
+        [
+          38.0,
+          86.0
+        ],
+        [
+          -249.0,
+          -245.0
+        ],
+        [
+          55.0,
+          102.40000000000002
+        ]
+      ],
+      "brep_volume_mm3": 4627.233231044187,
+      "brep_lumps": 1,
+      "faces": 65,
+      "largest_planar_faces": [
+        {
+          "area_mm2": 1151.3657693225157,
+          "outward_normal": [
+            -0.0,
+            1.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 1118.5555981444159,
+          "outward_normal": [
+            -0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 244.37610357806994,
+          "outward_normal": [
+            -0.0,
+            -0.7071067811865476,
+            0.7071067811865476
+          ]
+        },
+        {
+          "area_mm2": 244.37610357806994,
+          "outward_normal": [
+            0.0,
+            0.7071067811865476,
+            -0.7071067811865476
+          ]
+        },
+        {
+          "area_mm2": 244.37610357806994,
+          "outward_normal": [
+            -0.0,
+            -0.7071067811865476,
+            0.7071067811865476
+          ]
+        },
+        {
+          "area_mm2": 244.37610357806994,
+          "outward_normal": [
+            -0.0,
+            -0.7071067811865476,
+            0.7071067811865476
+          ]
+        },
+        {
+          "area_mm2": 244.37610357806994,
+          "outward_normal": [
+            0.0,
+            0.7071067811865476,
+            -0.7071067811865476
+          ]
+        },
+        {
+          "area_mm2": 244.37610357806994,
+          "outward_normal": [
+            -0.0,
+            -0.7071067811865476,
+            0.7071067811865476
+          ]
+        }
+      ],
+      "raw_file": "_raw_fusion/29_Fan_Cover.stl",
+      "exported": true,
+      "bytes": 108084,
+      "sha256": "0fbd7315a31b7f1af6f2266d0f5ddd832dfc09be4c98730f56ed0e2cae2c04d8"
+    },
+    {
+      "index": 30,
+      "part": "Stripe_L",
+      "quantity": 1,
+      "component": "Stripe_L v1",
+      "occurrence": "Stripe_L v1:1",
+      "body": "Stripe_L",
+      "source_bounds_fusion_mm": [
+        [
+          25.8,
+          27.0
+        ],
+        [
+          -205.75740338937638,
+          -151.24259661062365
+        ],
+        [
+          65.32503743847167,
+          96.67496256152833
+        ]
+      ],
+      "brep_volume_mm3": 285.79986375639874,
+      "brep_lumps": 1,
+      "faces": 6,
+      "largest_planar_faces": [
+        {
+          "area_mm2": 238.1665531303315,
+          "outward_normal": [
+            -1.0,
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 238.1665531303315,
+          "outward_normal": [
+            1.0,
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 71.44996593909949,
+          "outward_normal": [
+            -0.0,
+            -0.46712103309555225,
+            -0.8841933840737239
+          ]
+        },
+        {
+          "area_mm2": 71.44996593909944,
+          "outward_normal": [
+            0.0,
+            0.46712103309555225,
+            0.8841933840737239
+          ]
+        },
+        {
+          "area_mm2": 4.8000000000000185,
+          "outward_normal": [
+            -0.0,
+            -0.8841933840737239,
+            0.46712103309555225
+          ]
+        },
+        {
+          "area_mm2": 4.799999999999998,
+          "outward_normal": [
+            -0.0,
+            0.8841933840737239,
+            -0.46712103309555225
+          ]
+        }
+      ],
+      "raw_file": "_raw_fusion/30_Stripe_L.stl",
+      "exported": true,
+      "bytes": 684,
+      "sha256": "d57a425148c46a46abd272e00baa64230189f63a263328bd476f5d6022bd8805"
+    },
+    {
+      "index": 31,
+      "part": "Stripe_R",
+      "quantity": 1,
+      "component": "Stripe_R v1",
+      "occurrence": "Stripe_R v1:1",
+      "body": "Stripe_R",
+      "source_bounds_fusion_mm": [
+        [
+          223.0,
+          224.2
+        ],
+        [
+          -205.75740338937638,
+          -151.24259661062365
+        ],
+        [
+          65.32503743847167,
+          96.67496256152833
+        ]
+      ],
+      "brep_volume_mm3": 285.7998637563923,
+      "brep_lumps": 1,
+      "faces": 6,
+      "largest_planar_faces": [
+        {
+          "area_mm2": 238.1665531303315,
+          "outward_normal": [
+            -1.0,
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 238.1665531303315,
+          "outward_normal": [
+            1.0,
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 71.4499659390979,
+          "outward_normal": [
+            -0.0,
+            -0.46712103309555225,
+            -0.8841933840737239
+          ]
+        },
+        {
+          "area_mm2": 71.44996593909785,
+          "outward_normal": [
+            0.0,
+            0.46712103309555225,
+            0.8841933840737239
+          ]
+        },
+        {
+          "area_mm2": 4.799999999999911,
+          "outward_normal": [
+            -0.0,
+            -0.8841933840737239,
+            0.46712103309555225
+          ]
+        },
+        {
+          "area_mm2": 4.7999999999998915,
+          "outward_normal": [
+            -0.0,
+            0.8841933840737239,
+            -0.46712103309555225
+          ]
+        }
+      ],
+      "raw_file": "_raw_fusion/31_Stripe_R.stl",
+      "exported": true,
+      "bytes": 684,
+      "sha256": "0095b75e3625bbdca5fa00b348fbf4a51465391d401eccc111a6e3a69bc766e5"
+    },
+    {
+      "index": 32,
+      "part": "Cover_Post_L",
+      "quantity": 1,
+      "component": "Cover_Posts (printed, separate) v1",
+      "occurrence": "Cover_Posts (printed, separate) v1:1",
+      "body": "Cover_Post_L (70,114) D12x58.6 support post, M3 from under deck",
+      "source_bounds_fusion_mm": [
+        [
+          64.0,
+          76.0
+        ],
+        [
+          -120.0,
+          -108.0
+        ],
+        [
+          54.0,
+          112.6
+        ]
+      ],
+      "brep_volume_mm3": 6476.15853048016,
+      "brep_lumps": 1,
+      "faces": 12,
+      "largest_planar_faces": [
+        {
+          "area_mm2": 113.09733552923255,
+          "outward_normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "area_mm2": 83.96424094592415,
+          "outward_normal": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        {
+          "area_mm2": 21.090617390118606,
+          "outward_normal": [
+            -0.0,
+            -0.0,
+            -1.0
+          ]
+        },
+        {
+          "area_mm2": 8.706442059379508,
+          "outward_normal": [
+            0.8660254037844388,
+            -0.49999999999999983,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 8.706442059379508,
+          "outward_normal": [
+            -0.8660254037844388,
+            0.49999999999999983,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 8.706442059379507,
+          "outward_normal": [
+            0.8660254037844386,
+            0.5000000000000001,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 8.706442059379507,
+          "outward_normal": [
+            -0.8660254037844386,
+            -0.5000000000000001,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 8.7064420593795,
+          "outward_normal": [
+            0.0,
+            1.0,
+            -0.0
+          ]
+        }
+      ],
+      "raw_file": "_raw_fusion/32_Cover_Post_L.stl",
+      "exported": true,
+      "bytes": 110584,
+      "sha256": "131815cde997b01483702f13fa15d4a1c88488cd1363b405d6e14d025b098d26"
+    },
+    {
+      "index": 33,
+      "part": "Cover_Post_R",
+      "quantity": 1,
+      "component": "Cover_Posts (printed, separate) v1",
+      "occurrence": "Cover_Posts (printed, separate) v1:1",
+      "body": "Cover_Post_R (175,114) D12x58.6 support post, M3 from under deck",
+      "source_bounds_fusion_mm": [
+        [
+          169.0,
+          181.0
+        ],
+        [
+          -120.0,
+          -108.0
+        ],
+        [
+          54.0,
+          112.6
+        ]
+      ],
+      "brep_volume_mm3": 6476.158530480154,
+      "brep_lumps": 1,
+      "faces": 12,
+      "largest_planar_faces": [
+        {
+          "area_mm2": 113.09733552923255,
+          "outward_normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "area_mm2": 83.96424094592405,
+          "outward_normal": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        {
+          "area_mm2": 21.09061739011871,
+          "outward_normal": [
+            -0.0,
+            -0.0,
+            -1.0
+          ]
+        },
+        {
+          "area_mm2": 8.706442059379546,
+          "outward_normal": [
+            0.0,
+            1.0,
+            -0.0
+          ]
+        },
+        {
+          "area_mm2": 8.706442059379546,
+          "outward_normal": [
+            0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 8.706442059379508,
+          "outward_normal": [
+            0.8660254037844388,
+            -0.49999999999999983,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 8.706442059379508,
+          "outward_normal": [
+            -0.8660254037844388,
+            0.49999999999999983,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 8.706442059379507,
+          "outward_normal": [
+            0.8660254037844386,
+            0.5000000000000001,
+            -0.0
+          ]
+        }
+      ],
+      "raw_file": "_raw_fusion/33_Cover_Post_R.stl",
+      "exported": true,
+      "bytes": 110584,
+      "sha256": "fe383331ab1d2ff246d709a8f546bab8f1e7669bbe064167382422243664151f"
+    }
+  ],
+  "excludes": "All bought parts, electronics/fasteners/stand-ins, reused old Pan-Tilt; no G-code",
+  "release_status": "STL preparation snapshot, physical fit/IR/insert pilot selection still pending",
+  "missing_or_ambiguous": [],
+  "source_document_modified_after": false,
+  "export_count": 33
+}

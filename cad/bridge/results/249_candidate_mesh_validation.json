@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "part": "Deck_Rear",
+      "watertight": true,
+      "solids": 1,
+      "volume_positive": true,
+      "mesh_volume": 95896.01326956355,
+      "brep_candidate_volume": 95891.51862257434
+    },
+    {
+      "part": "Cover_Front",
+      "watertight": true,
+      "solids": 1,
+      "volume_positive": true,
+      "mesh_volume": 131518.26652644598,
+      "brep_candidate_volume": 131556.29521470168
+    }
+  ]
+}
