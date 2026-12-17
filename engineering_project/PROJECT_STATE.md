@@ -1,5 +1,10 @@
 # PROJECT_STATE (สถานะล่าสุด 2026-12-17)
 
+## 2026-12-17 — วางแผน SolidWorks รอ template (DRAFT-04)
+- โจแจ้งจะส่งtemplateและงานต้องแปลงไปSolidWorks แล้วให้ทำแผนไว้ก่อน; เพิ่มขั้นตอนใน[แม่แบบDrawingเดิม](../course_deliverables/02_Engineering_Drawing/TEMPLATE.md): ยืนยันnative → STEP → SolidWorksPart/Assembly → Drawingตามtemplate → PDF พร้อมตรวจหน่วย/geometry/reference/BOM
+- ขนาดกระดาษ/กรอบ/วิธีฉายรอtemplateจริง ชุดเก่าใช้ดูการจัดเนื้อหา; คงลำดับGภาพรวม → Aชุดใหญ่พร้อมBOM → Pรายชิ้น และแผน33ตำแหน่ง/29แบบโดยตรวจคู่ใช้ร่วมอีกครั้งก่อนทำจริง
+- รอบนี้เอกสารเท่านั้น ยังไม่แปลง/export/เปิดSolidWorksหรือFusion/คิวCAD และไม่มีผลประกอบหรืออินเสิร์ตใหม่ **M1ยังเปิด**
+
 ## 2026-12-17 — พบ Drawing เก่าใน archive (DRAFT-03)
 - โจทักให้ตรวจ Drawingเก่าก่อน พบ `C:/Users/admin/Desktop/robot_archive_2026-12-15/pdf/ROBOT DRAWING SET 670610769.pdf` 15หน้า พร้อม `drawings/ROBOT DRAWINGS.SLDDRW`, `ROBOT BOM.SLDDRW` และแบบรายชิ้น01–12; ไฟล์อยู่นอกrepoใหม่ตามreference/old_robot/README ไม่ได้หมายความว่าไม่มีต้นฉบับเก่า
 - อ่านข้อความPDF15หน้าและตรวจภาพหน้า2/4/7แล้ว: A4แนวนอน, ภาพ+balloon/BOM, ชุดBASEพร้อมตาราง, รายชิ้นTop/Front/Right-side+section ใช้เป็นต้นแบบจัดหน้าใน[แผนDrawing DRAFT-03](../course_deliverables/02_Engineering_Drawing/TEMPLATE.md)โดยไม่คัดมิติ/BOMเก่าทับv118
