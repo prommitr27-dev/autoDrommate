@@ -1,5 +1,11 @@
 # PROJECT_STATE (สถานะล่าสุด 2026-12-17)
 
+## 2026-12-17 — ชุดสำรองย้ายเครื่อง JOOO
+- โจสั่งตรวจและpush4commit: 20a2021/7350bbe/ed9a186/f18ff6c เปลี่ยนเอกสารDrawing/สถานะ5ไฟล์ ตรวจdiff/check_staleแล้ว push mainถึงf18ff6c ไม่แก้CAD/วงจร
+- [ชุดย้ายเครื่องและวิธีกู้](environment/migration/JOOO_2026-12-17/RESTORE.md): เก็บ3MF/G-code/receipt, Process+MaterialPETG_Test_0.20mm, GlobalSkill/agents/profiles/AGENTS, Drawingเก่า/PDFและZIPพิมพ์v118 พร้อมmanifest SHA256 สคริปต์กู้คืนdry-runและป้องกันทับไฟล์ต่างเดิม
+- ตรวจโปรไฟล์จากไฟล์จริง: FlashStudio1.7.24/AD5MPro0.4/TexturedPEI,240/75°C,layer0.2,4walls,top/bottom5,Gyroid40%,fanปิดสองชั้นแรกแล้ว30%; Slice1h3m36s/13.64gเป็นประมาณ โจเริ่มทดลองพิมพ์แล้วแต่ผลฝังยังรอ **M1เปิด**
+- Local chatsไม่ได้รวมในGitและชุดนี้ไม่ย้ายประวัติสนทนา NativeFusionv118อยู่cloud,dependentPart/AssemblyของDrawingเก่านอกdrawingsไม่ได้รวม ไม่มีการexport/เปิดคิวCADใหม่
+
 ## 2026-12-17 — วางแผน SolidWorks รอ template (DRAFT-04)
 - โจแจ้งจะส่งtemplateและงานต้องแปลงไปSolidWorks แล้วให้ทำแผนไว้ก่อน; เพิ่มขั้นตอนใน[แม่แบบDrawingเดิม](../course_deliverables/02_Engineering_Drawing/TEMPLATE.md): ยืนยันnative → STEP → SolidWorksPart/Assembly → Drawingตามtemplate → PDF พร้อมตรวจหน่วย/geometry/reference/BOM
 - ขนาดกระดาษ/กรอบ/วิธีฉายรอtemplateจริง ชุดเก่าใช้ดูการจัดเนื้อหา; คงลำดับGภาพรวม → Aชุดใหญ่พร้อมBOM → Pรายชิ้น และแผน33ตำแหน่ง/29แบบโดยตรวจคู่ใช้ร่วมอีกครั้งก่อนทำจริง

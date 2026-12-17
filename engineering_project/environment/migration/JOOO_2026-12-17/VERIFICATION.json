@@ -1,0 +1,20 @@
+{
+  "archive": "WARDEN_JOOO_TRANSFER_2026-12-17.zip",
+  "archive_sha256": "da25ccb1f0e0e3ca07c2cb3100d4485330a9be6830b69e2f68a44def06c84aa5",
+  "archive_bytes": 27066273,
+  "payload_files": 67,
+  "source_files_unchanged": true,
+  "crc_and_payload_sha256": "passed",
+  "base_commit": "f18ff6cb26b812e6b0022ceb0398d2322a1d0da5",
+  "restore_tests": {
+    "manifest_payloads_verified": 67,
+    "restored_settings_files": 21,
+    "dry_run_no_writes": true,
+    "apply_hash_matches": true,
+    "idempotent_second_apply": true,
+    "conflict_stops_before_any_writes": true,
+    "corruption_stops_before_any_writes": true,
+    "target": "temporary directories only; not a new physical machine",
+    "production_settings_modified": false
+  }
+}

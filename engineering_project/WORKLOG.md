@@ -1,5 +1,12 @@
 # WORKLOG
 
+## 2026-12-17 — สำรองย้ายเครื่องตามคำสั่งโจ
+- ตรวจ4commit20a2021/7350bbe/ed9a186/f18ff6c: เฉพาะDrawing/สถานะ5ไฟล์ ไม่มีวงจร/CAD; check_staleผ่านและpushถึงf18ff6cแล้ว
+- เก็บโปรเจกต์3MF/G-code/verificationที่อยู่นอกrepo, Process+FilamentPETG_Test_0.20mmจริง4ไฟล์, GlobalSkillพร้อมagent/profile/AGENTS, Drawing/PDFเก่าที่แผนใหม่อ้าง และZIPชุดพิมพ์v118เข้าtransferZIPพร้อมSHA256รายไฟล์
+- เพิ่มวิธีกู้และscriptdry-run: ตรวจhashทุกpayloadก่อนเขียน ไม่ทับไฟล์เดิมที่ต่างกัน ไม่รวมauth.json/config.tomlทั้งไฟล์หรือsessions; ค่าmodel/effortเดิมเก็บเฉพาะ2fieldเป็นreferenceไม่restoreอัตโนมัติ
+- ทดสอบกู้คืนในtemporarytarget รวมdry-run/apply/idempotence/conflict และตรวจZIP/manifest/ต้นฉบับคงเดิม ผลตรวจอยู่ในโฟลเดอร์migration ไม่มีการติดตั้งลงเครื่องปลายทางจริงหรือเปิดคิวCAD
+- โจแจ้งเริ่มลองพิมพ์แล้ว ไม่ได้หมายถึงรูนำ/ประกอบผ่าน M1ยังเปิด งานSolidWorksยังรอtemplate ไม่มีการทำวงจรหรือreplay236/237
+
 ## 2026-12-17 — แก้เอกสารสถานะ/ชิ้นทดลองและเชื่อมบัญชี
 - Jooอนุญาตแก้หลังรอบอ่านอย่างเดียว: ตรวจmain8112ea5ตรงGitHub, trackedสะอาด, โฟลเดอร์แตกZIP44ไฟล์ตรงต้นฉบับ; 236/237ไม่พบเฉพาะjobs/results/jobs_hold ไม่รันซ้ำ ไม่ขวางv118
 - แก้NEXT_STEPSให้ใช้v118/ผลjob251แทนข้อความเก่า และอธิบายตารางcouponว่าเป็นผลฝังจริงซึ่งยังรอ ไม่ใช่meshผ่าน=พิมพ์ผ่าน; มี2ชิ้น x3รูสำหรับFloor_A/Bอยู่แล้ว

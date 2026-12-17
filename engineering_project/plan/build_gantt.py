@@ -51,7 +51,7 @@ T04=(D(2026,12,4),D(2026,12,4))
 T08=(D(2026,12,8),D(2026,12,8))
 T15=(D(2026,12,15),D(2026,12,15))
 T17=(D(2026,12,17),D(2026,12,17))
-# 10.1 actual 17 Dec: reconcile current docs, coupon instructions, printer profile and expense-sheet link.
+# 10.1 actual 17 Dec: reconcile docs/coupons/profile/accounting; drawing plan and verified machine-transfer backup. No new physical test progress.
 # Ten inserts received per Joo: six test holes plus four real locations; no physical test completion.
 # 1.1/10.1 actual 15 Dec: saved v114 power-board edge tray + geometry verification/docs.
 # Keep CAD progress 90%: real solder/tie fit, J4/J4b and print readiness remain open.
@@ -235,7 +235,7 @@ ws.cell(lr+8,2,"แต่ละงานมี 2 แถว: บน = แผน, 
 a=wb.create_sheet("สมมติฐาน")
 a["A1"]="ที่มาของตัวเลข / สมมติฐาน"; a["A1"].font=Font(name=F,bold=True,size=13)
 rows=[("CAD 15 ธ.ค. 2026","Fusion v118: ถาด/อินเสิร์ต/HW-517ตรงขนาดจริง; แก้จุดสัมผัสพิมพ์2ชิ้นแล้ว เตรียม33STLหุ่น+2STLcoupon/ZIP/HTML/CSV ตรวจmeshครบ ยังรอslicer/รูนำ/fit/IRจริง M1เปิด CAD90%","FACTS; print packagev118"),
-("เอกสาร 17 ธ.ค.","แก้สถานะเก่า/คู่มือชิ้นเทส; โปรไฟล์ในภาพ Adventurer5MPro 0.4 ฐาน220³ตามสเปก แบ่งชิ้นกรอบ200³; อินเสิร์ตได้รับ10 ทดลอง6+ใช้จริง4=10 ไม่มีสำรอง ยังไม่ทดสอบจริง; บัญชีใช้Google SheetsภายนอกGit","FACTS; NEXT_STEPS; SHOPPING_LIST"),
+("เอกสาร 17 ธ.ค.","แก้สถานะ/คู่มือ; FlashStudio1.7.24บันทึกโปรไฟล์ทดสอบAD5MPro0.4แล้ว; อินเสิร์ต10 ทดลอง6+ใช้จริง4 ไม่มีสำรอง ยังรอผลจริง; DrawingDRAFT-04รอtemplate; จัดชุดย้ายเครื่องพร้อมSHA256/restoreไม่ทับไฟล์; บัญชีGoogleSheetsภายนอกGit M1เปิด","FACTS; NEXT_STEPS; migration/RESTORE"),
 ("ช่วงเวลา","14 สัปดาห์ = 98 วัน นับจาก พ. 25 พ.ย. 2026 ถึง อ. 2 มี.ค. 2027 (สัปดาห์เริ่มวันพุธ)","Joo สั่ง 25 พ.ย."),
 ("วันแข่ง/ส่งงาน","ยังไม่รู้วันจริง วางไว้วันสุดท้ายของสัปดาห์ 14 (2 มี.ค. 2027)","[สมมติ] รอ Joo"),
 ("รอของส่ง","เผื่อ 10 วัน (ร้านจีนส่งไทย); ถ้าซื้อร้านไทยเร็วขึ้น ~2-3 วัน แผนข้อ 3.4, 1.3 เลื่อนมาได้","[สมมติ]"),

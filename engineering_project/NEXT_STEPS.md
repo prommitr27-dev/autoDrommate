@@ -1,5 +1,9 @@
 # NEXT STEPS (อัปเดต 2026-12-17 — v118 เตรียมไฟล์แล้ว; M1 ยังเปิด)
 
+## ย้ายเครื่อง
+- ใช้[ชุดสำรองJOOO](environment/migration/JOOO_2026-12-17/RESTORE.md)และGitHubmainที่syncแล้ว ตรวจmanifest/restoreแบบdry-runก่อน ไม่มีauth/sessionหรือPythonenvในชุด และไม่ถือว่าประวัติแชตตามไปด้วย
+- เครื่องใหม่อ่านAGENTS/FACTS/PROJECT_STATE/NEXT_STEPS/WORKLOG: DrawingDRAFT-04รอtemplateจากโจ; พิมพ์/CADรอผลอินเสิร์ตจริง ไม่สร้างงานเดิมซ้ำหรือปิดM1
+
 ## งานเอกสาร/Drawing คู่ขนาน (ไม่เปิดคิว CAD)
 - โจแจ้งเริ่มทดลองพิมพ์ชิ้นเทสแล้ว ยังไม่มีผลฝังอินเสิร์ต; งานหลักด้านชิ้นเทส/IR/fitด้านล่างยังคงเดิม M1ยังเปิด
 - [แผนDrawing DRAFT-04](../course_deliverables/02_Engineering_Drawing/TEMPLATE.md) คงทั้งหุ่น → ชุดใหญ่/ชั้นพร้อมBOM → รายชิ้น: G00/G01, A01ฐานล่าง/ระบบกวาด, A02ชั้นบน/แท่นอุปกรณ์, A03เปลือก/ฝาครอบ รวม33ชิ้นพิมพ์ใช้29แบบรายชิ้นตามแผน; couponแยก Drawingเก่าPDF15หน้า/SLDDRWเป็นreference ยังไม่มีPDFฉบับส่งใหม่

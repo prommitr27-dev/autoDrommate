@@ -1,0 +1,353 @@
+{
+  "schema_version": 1,
+  "snapshot_date": "2026-12-17",
+  "source_machine": "JOOO",
+  "repository": "https://github.com/prommitr27-dev/autoDrommate.git",
+  "repository_base_commit": "f18ff6cb26b812e6b0022ceb0398d2322a1d0da5",
+  "cad_revision": 118,
+  "reviewed_commits": [
+    "20a2021",
+    "7350bbe",
+    "ed9a186",
+    "f18ff6c"
+  ],
+  "physical_insert_fit": "not yet confirmed",
+  "manifest_excludes_itself": true,
+  "files": [
+    {
+      "path": "RESTORE.md",
+      "bytes": 9324,
+      "sha256": "031a5e6d9644db34ab76d11595dad1ee433686d4e2a37088d36bfb881446c70f"
+    },
+    {
+      "path": "cad_print_package/autoDrommate_v118_PRINT_PREP_2026-12-17.zip",
+      "bytes": 1293935,
+      "sha256": "fbfd1acf133dd01ba28d0d0ed1d1a7232dc345ac9ac7663cd8bada6c3308d5c6"
+    },
+    {
+      "path": "codex/AGENTS.md",
+      "bytes": 505,
+      "sha256": "a6ffa521dc5a91e947c78bb751d6e8a58b04c2285680fa9a95728152b4a04c74"
+    },
+    {
+      "path": "codex/agents/amr_l0.toml",
+      "bytes": 655,
+      "sha256": "1c31590d4243b2310fd6da11c3084639915f1943de8d8f45889f65ecdddf240b"
+    },
+    {
+      "path": "codex/agents/amr_l1.toml",
+      "bytes": 569,
+      "sha256": "344d0991802e2524147202943f632b392876bec57df74af16e4ef5bc9320aa89"
+    },
+    {
+      "path": "codex/agents/amr_l2.toml",
+      "bytes": 582,
+      "sha256": "0c09f1e6c45abb5b3b7524e1874280c80ebfadde7c4a2fe8ae86c1a3770a432d"
+    },
+    {
+      "path": "codex/agents/amr_l3.toml",
+      "bytes": 583,
+      "sha256": "1fea6774b0bf01f18fafd0164620cf8e411cbd00c98eee5a7c5ef52b351a0da7"
+    },
+    {
+      "path": "codex/agents/amr_l4.toml",
+      "bytes": 653,
+      "sha256": "394945d22564566e0daf24bc220ce697b8e36622733dddb9f1cbdaf233cf1e6f"
+    },
+    {
+      "path": "codex/amr-l0.config.toml",
+      "bytes": 54,
+      "sha256": "eddcd84f0a37ed5dcea0d2d58366c0c154607106a6e47ba2bc98299161cfdd67"
+    },
+    {
+      "path": "codex/amr-l1.config.toml",
+      "bytes": 54,
+      "sha256": "eddcd84f0a37ed5dcea0d2d58366c0c154607106a6e47ba2bc98299161cfdd67"
+    },
+    {
+      "path": "codex/amr-l2.config.toml",
+      "bytes": 55,
+      "sha256": "0c90147960c3a13d56b0dbfff1c9da8c1e2cb26d77c720952041206104f336ab"
+    },
+    {
+      "path": "codex/amr-l3.config.toml",
+      "bytes": 56,
+      "sha256": "bfdd1d1cd2bf06975ea3efb18840b3800146f9c77452eb5e4481e771ce2c7151"
+    },
+    {
+      "path": "codex/amr-l4.config.toml",
+      "bytes": 58,
+      "sha256": "5203f1e4b2f0e598a0344980e44b04428955ec40bc48d9bfcfc6d51af3068557"
+    },
+    {
+      "path": "codex/skills/adaptive-model-router/SKILL.md",
+      "bytes": 7753,
+      "sha256": "0c85c1af521d686166fbe5935fae056defedb98f8558fec11dbf74b949896157"
+    },
+    {
+      "path": "codex/skills/adaptive-model-router/agents/openai.yaml",
+      "bytes": 317,
+      "sha256": "b851a159a09d925a6952adfd54453521de4fef3e49dc619fb1f8ddf5db0d6f77"
+    },
+    {
+      "path": "codex/skills/adaptive-model-router/references/capabilities.json",
+      "bytes": 1959,
+      "sha256": "2481bd79f4c23b8e0a07f2ad34f2827e6daecd32f6766df64d9aa9db7b1b3184"
+    },
+    {
+      "path": "codex/skills/adaptive-model-router/references/installation-validation.json",
+      "bytes": 2455,
+      "sha256": "430e7809fd63a5a1aa45d02430a87ad15601d21a49bb75e9416f2a0e11017fcc"
+    },
+    {
+      "path": "codex/skills/adaptive-model-router/references/runtime.md",
+      "bytes": 3727,
+      "sha256": "4fc40889e630063062a0cd2a5bca4f6d14f188d4c32517786ab04f8c3988fb8b"
+    },
+    {
+      "path": "codex/skills/adaptive-model-router/scripts/route.py",
+      "bytes": 1972,
+      "sha256": "38c82e8c8a770794aab77e0fc23078f2e05aea60d1d10ab581923d87f258c1d9"
+    },
+    {
+      "path": "legacy_drawing_reference/drawings/01 BOTTOM LAYER.PNG",
+      "bytes": 5498,
+      "sha256": "f5a84957f432bc74064c18441ae97a95645ae931c43fadc0a15094ad6560d049"
+    },
+    {
+      "path": "legacy_drawing_reference/drawings/01 BOTTOM LAYER.SLDDRW",
+      "bytes": 141776,
+      "sha256": "9029d04674c07b396d2f943236b16567273da384385a44d261bb55876c5edeed"
+    },
+    {
+      "path": "legacy_drawing_reference/drawings/02 SECOND LAYER.PNG",
+      "bytes": 5382,
+      "sha256": "2fec1b794da9850bc76e8ee21d0cb3e10c89c4b705729bd6360fba9e4135592f"
+    },
+    {
+      "path": "legacy_drawing_reference/drawings/02 SECOND LAYER.SLDDRW",
+      "bytes": 121448,
+      "sha256": "f7f5e68c833e03840242d6f280284e238c46c459298a9741e716f6e179944681"
+    },
+    {
+      "path": "legacy_drawing_reference/drawings/03 TOP COVER.PNG",
+      "bytes": 4485,
+      "sha256": "d9ae074da92ea208db7ba5b2c921f2e8732a85438d5324ebebe11badbf27e0d3"
+    },
+    {
+      "path": "legacy_drawing_reference/drawings/03 TOP COVER.SLDDRW",
+      "bytes": 77983,
+      "sha256": "24ce113622025207bac2887b2907a7302193a032d2837fa88051b7c62536acfd"
+    },
+    {
+      "path": "legacy_drawing_reference/drawings/04 FILAMENT SCOOP.PNG",
+      "bytes": 4602,
+      "sha256": "1545ecf570074abec80b12c4eebb2c6622e2dd5ef8f19df75bda3812a09594ac"
+    },
+    {
+      "path": "legacy_drawing_reference/drawings/04 FILAMENT SCOOP.SLDDRW",
+      "bytes": 59751,
+      "sha256": "6f9460418bfc1ce7660ee9ac53d1c5a79b9dbb03ada6ea4b7249db542e5f634c"
+    },
+    {
+      "path": "legacy_drawing_reference/drawings/05 FILAMENT GUARD.PNG",
+      "bytes": 4286,
+      "sha256": "089ac1b070e0cc18fc37361021d2af7ea1aaec720f69dcd3eb5c20d7a29e8d02"
+    },
+    {
+      "path": "legacy_drawing_reference/drawings/05 FILAMENT GUARD.SLDDRW",
+      "bytes": 53398,
+      "sha256": "7d64003afa26d99fcb001eff9d4e8851eb38e0140a2765ff41d0184deddc6ea8"
+    },
+    {
+      "path": "legacy_drawing_reference/drawings/06 SERVO BASE.PNG",
+      "bytes": 4815,
+      "sha256": "5c805d94bc7311def0cdfdb14389967af0b7d7eaaba43d9695004c2ff0758c8d"
+    },
+    {
+      "path": "legacy_drawing_reference/drawings/06 SERVO BASE.SLDDRW",
+      "bytes": 82145,
+      "sha256": "5ad1a4d102063a30c0c586e11d36d82d4f5b557f35e64292b4e52c9e4763287b"
+    },
+    {
+      "path": "legacy_drawing_reference/drawings/07 SERVO FRAME.PNG",
+      "bytes": 5941,
+      "sha256": "ba1681148ca566aaf2128a4ea77bcc900e8695fd962f44da08f8e18b55992652"
+    },
+    {
+      "path": "legacy_drawing_reference/drawings/07 SERVO FRAME.SLDDRW",
+      "bytes": 104449,
+      "sha256": "d6bc9d875abc8889db9f28f34e12fc5d20811ed769ac4ab604643ceda7013665"
+    },
+    {
+      "path": "legacy_drawing_reference/drawings/08 SERVO BASE COVER.PNG",
+      "bytes": 4494,
+      "sha256": "649b174d24da225ed401e26dd296f04158becfd68b6c39fc5586e777b2f04b3b"
+    },
+    {
+      "path": "legacy_drawing_reference/drawings/08 SERVO BASE COVER.SLDDRW",
+      "bytes": 52048,
+      "sha256": "548472761bef62c21ec4d12b6b43a468ba618c49d3067eee89cae930cd7d3c92"
+    },
+    {
+      "path": "legacy_drawing_reference/drawings/09 SCOOP PIN A.PNG",
+      "bytes": 5422,
+      "sha256": "36e7eba6e98fa7b20f3cd6fd746e154598b5f78e0f0056e455426b9a9fe5a51d"
+    },
+    {
+      "path": "legacy_drawing_reference/drawings/09 SCOOP PIN A.SLDDRW",
+      "bytes": 122821,
+      "sha256": "b964a2b4ed47612fdc9d8fd87be22ed1b1388d71b03ffb123f1a606e2bfcf32a"
+    },
+    {
+      "path": "legacy_drawing_reference/drawings/10 SCOOP PIN B.PNG",
+      "bytes": 5402,
+      "sha256": "05382a74dc8696d3d186a6dccc91533474e770a1ed62628d35cf8b4a2630046c"
+    },
+    {
+      "path": "legacy_drawing_reference/drawings/10 SCOOP PIN B.SLDDRW",
+      "bytes": 118325,
+      "sha256": "f66725c2d8b3d641db2554eedc5eaeb5751cf6863af27d4d0cc1a468cda3bd3a"
+    },
+    {
+      "path": "legacy_drawing_reference/drawings/11 BRUSH MOTOR ADAPTER.PNG",
+      "bytes": 5004,
+      "sha256": "b40d5b04206bed82c406efc28f031e3d8e839f7c97b944bbc86cd306fcc413a8"
+    },
+    {
+      "path": "legacy_drawing_reference/drawings/11 BRUSH MOTOR ADAPTER.SLDDRW",
+      "bytes": 52051,
+      "sha256": "37256afdce0a3003178ec49ded4a6ac65357e12f4225db483f4244d71be585cf"
+    },
+    {
+      "path": "legacy_drawing_reference/drawings/12 BRUSH.PNG",
+      "bytes": 4548,
+      "sha256": "b3d3f082fc8322fb34273aefb727bf1eb9dea6676130dd0d2b1df8c17275d1af"
+    },
+    {
+      "path": "legacy_drawing_reference/drawings/12 BRUSH.SLDDRW",
+      "bytes": 53863,
+      "sha256": "a626d73f687d7332c3a88d2edf740eb83708133e973d323146d511fede3f9fbe"
+    },
+    {
+      "path": "legacy_drawing_reference/drawings/ROBOT BOM.SLDDRW",
+      "bytes": 20709315,
+      "sha256": "447cd8c0c1c32b0f5ba395d138a504b777e45e3f77536d4b77ec71dab833e332"
+    },
+    {
+      "path": "legacy_drawing_reference/drawings/ROBOT DRAWINGS.SLDDRW",
+      "bytes": 1793216,
+      "sha256": "5d0c014096daa3196c662ea8b034c41dcaaa2134e5fbd9d1559c9f1fad44bddc"
+    },
+    {
+      "path": "legacy_drawing_reference/drawings/_trial.SLDDRW",
+      "bytes": 237769,
+      "sha256": "1b00896a63cc498720c7c6180ef6c744a7328fedd7c37cff7c6409e956100cf6"
+    },
+    {
+      "path": "legacy_drawing_reference/drawings/a4 - landscape_REAI.slddrt",
+      "bytes": 25411,
+      "sha256": "21c318eb942f2b52765e486a0f95c5ffaea97e7402fd1c50ecce1cd2bccdafef"
+    },
+    {
+      "path": "legacy_drawing_reference/pdf/ROBOT BOM.PDF",
+      "bytes": 610971,
+      "sha256": "dbf89cabf5aad94319fc1b5cf84bc79f8befad9a5df64d8d048c85ac47aeaea6"
+    },
+    {
+      "path": "legacy_drawing_reference/pdf/ROBOT DRAWING SET 670610769.pdf",
+      "bytes": 989422,
+      "sha256": "e82ecc7713ddaca28cfa25a860248e2f2e9d24a3f78fa2f8f81cd2624c810d9b"
+    },
+    {
+      "path": "legacy_drawing_reference/pdf/ROBOT PARTS.PDF",
+      "bytes": 298605,
+      "sha256": "d344343750efced48db6c98f2c655d0c4df141be6cb8ed5d52acdd560387ac03"
+    },
+    {
+      "path": "print_jobs/PETG_Test_0.20mm_2026-12-17.3mf",
+      "bytes": 46478,
+      "sha256": "c067c3d46d4086820b56dd0a527693f3d00aa7b6f32a3943a70aeaf5b154fbc5"
+    },
+    {
+      "path": "print_jobs/PETG_Test_0.20mm_2026-12-17.gcode",
+      "bytes": 3819471,
+      "sha256": "d88c4f8c8bfa21905b0c8be1fa79913eebe7607ed03318f0441bb2d87654c86c"
+    },
+    {
+      "path": "print_jobs/PETG_Test_0.20mm_2026-12-17_verification.json",
+      "bytes": 1837,
+      "sha256": "31bffdf10211e7f056448d150a98e3ffde0653ffc17b6e1fb8dc9d30cf3fe41d"
+    },
+    {
+      "path": "repo_context/AGENTS.md",
+      "bytes": 2872,
+      "sha256": "752891b861bc939dffbd954671acc20552f52ea9506106410317b202378b553e"
+    },
+    {
+      "path": "repo_context/course_deliverables/02_Engineering_Drawing/PART_REUSE_AUDIT.json",
+      "bytes": 11844,
+      "sha256": "8b794e2e4ba82f5da3edc1f426f859f0a79a4f8187f4630612a0c96e1a52e986"
+    },
+    {
+      "path": "repo_context/course_deliverables/02_Engineering_Drawing/README.md",
+      "bytes": 4589,
+      "sha256": "aaf50982c93f349f2f94c0f368aca85824b99de0f8df186e432736bce74c54dd"
+    },
+    {
+      "path": "repo_context/course_deliverables/02_Engineering_Drawing/TEMPLATE.md",
+      "bytes": 61289,
+      "sha256": "9a98a9e7447a01c4cfeff0ed0a8071c83b8b27e0b128e954e992467a1490868c"
+    },
+    {
+      "path": "repo_context/engineering_project/FACTS.md",
+      "bytes": 21900,
+      "sha256": "a782fd340acf332a59d1f67809ef84a78f0677cde653519686ec660e180d16af"
+    },
+    {
+      "path": "repo_context/engineering_project/NEXT_STEPS.md",
+      "bytes": 22157,
+      "sha256": "a63591de6c8475f1bea71e72b630059ce0fa3adc9f9f126fd9e135d5643dde05"
+    },
+    {
+      "path": "repo_context/engineering_project/PROJECT_STATE.md",
+      "bytes": 33544,
+      "sha256": "f5561b74cdfd0131f8cf8796701eb39ea8652da7c28b99debc34d42cd773c958"
+    },
+    {
+      "path": "repo_context/engineering_project/WORKLOG.md",
+      "bytes": 83492,
+      "sha256": "1eac1028fbba4a949a3a7c9c1199dd3e4fdc76c081865a3804872c2f8b8c2b1d"
+    },
+    {
+      "path": "restore_personal_setup.py",
+      "bytes": 3460,
+      "sha256": "f0a78f1165e84219cf3dae72ede58fadd2f448494fb57915bf57d86238d238c1"
+    },
+    {
+      "path": "settings_reference/model_defaults.toml",
+      "bytes": 55,
+      "sha256": "d07a1b4ad2cb84d293d1700819004488b4c17dcbd40e21ca7681e4e486462e45"
+    },
+    {
+      "path": "slicer_profiles/filament/PETG_Test_0.20mm.info",
+      "bytes": 93,
+      "sha256": "7a3559585362e0efb499285729b474d6ee553b24ca552d5f13d4c0d34e015b2e"
+    },
+    {
+      "path": "slicer_profiles/filament/PETG_Test_0.20mm.json",
+      "bytes": 675,
+      "sha256": "b8632e90c1f44875a436b32c0219bce64c11fdfac79cbaf37793be08dd0a3591"
+    },
+    {
+      "path": "slicer_profiles/process/PETG_Test_0.20mm.info",
+      "bytes": 93,
+      "sha256": "9c3e78ef1a66ec101b9101d06912e0c2f11274de54e4b44da84eccb4dee5e1cb"
+    },
+    {
+      "path": "slicer_profiles/process/PETG_Test_0.20mm.json",
+      "bytes": 659,
+      "sha256": "54ce6d9827f130b0e099b653dc2f3dce383dc95f2b0f9cabb58fd0f5a2be42a1"
+    }
+  ]
+}
