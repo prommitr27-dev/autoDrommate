@@ -37,7 +37,7 @@ Docs in `engineering_project/` are the source of truth. If two docs disagree, th
 ## 4. CAD rules (Fusion via ClaudeBridge)
 - Push a job to `cad/bridge/jobs/NNN_name.py`; the PC with Fusion pulls and runs it; results return in `cad/bridge/results/` (see `cad/bridge/README.md`). Next job number = highest existing + 1.
 - Every part must be makeable. Printed parts blue, stand-ins orange; every dummy body named with what it is.
-- M3 clearance 3.2 mm; fasten with bolt + nut or heat-set insert, never self-tap. Printer 200 x 200 x 200, PETG.
+- M3 clearance 3.2 mm; fasten with bolt + nut or heat-set insert, never self-tap. PETG; parts fit the 200 x 200 x 200 mm design envelope. Current selected printer profile/actual bed constraints: FACTS and doc 14 (Adventurer 5M Pro profile seen 2026-12-17).
 - Fusion CG is unusable → use `engineering_project/tools/cg_*.py`. STEP to SolidWorks only for drawings.
 
 ## 5. After any progress (Joo's standing rule)

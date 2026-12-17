@@ -25,6 +25,8 @@ def markdown_files():
 
 # (regex, what replaced it)
 RETIRED = [
+    (r"จำนวนที่ซื้อแล้วไม่ได้ยืนยัน|4 ในแบบ \(ซื้อ ≥ 10 เผื่อเสีย\)", "Joo confirmed 10 M3 OD4 L5 inserts received 2026-12-17; six coupon holes plus four robot locations consume ten, leaving zero spare if all six are tested once."),
+    (r"PETG, เครื่องพิมพ์ 200³|Printer 200 x 200 x 200, PETG|แบบ CAD ตอนนี้ \(job 125\)|ความสูงช่อง IR → ขวาง export STL|Claude ทำที่ยึดบอร์ดบนพื้น A \(ตำแหน่งจาก job 227\)", "Current v118 STL files are prepared; 200 mm is the design envelope, selected Adventurer 5M Pro profile has 220 mm spec bed (FACTS/14, 2026-12-17); TCRT237 exists, recovery does not block v118; physical IR/insert/fit results still pending."),
     (r"STL ทุกชิ้น \(31 ไฟล์\) export แล้ว|\*\*27 ชิ้นพิมพ์ใหม่\*\*|## 1\. ชิ้นพิมพ์ .* — 16 ชิ้น", "Current v118 print preparation has 33 robot STL parts plus 2 insert-test STLs; job248/250/251, 2026-12-15. Older print counts are historical."),
     (r"ไม่มีรูยึด → ต้องทำแท่นล็อกด้วย M3 \(รอแก้ CAD\)|แก้ราง 34 x 17 x 12 เป็นแท่นล็อก M3|ต้องทำแท่นล็อก M3", "MOSFET/MINI560 retain existing tie channels per Joo 2026-12-12; HW-517 actual 33x16x14 reference/clearance audit, not a new M3 clamp"),
     (r"heat-set M3x4 โต 5|heat-set insert M3x4x5|insert 5x4 \(OD 5\)|heat-set M3: ถาดฝุ่น 2 \+ ครอบล้อ 4|heat-set M3 \| 8 \(ครอบล้อ 4", "Joo confirmed M3 thread, OD 4 mm, length 5 mm (2026-12-15); 4 inserts in current CAD: debris tray 2 + caster 2, fenders through-bolted since job 160"),

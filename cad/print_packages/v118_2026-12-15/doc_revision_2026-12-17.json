@@ -1,0 +1,161 @@
+{
+  "revision": "documentation-only 2026-12-17",
+  "source_cad_version": 118,
+  "source_archive": "autoDrommate_v118_PRINT_PREP_2026-12-15.zip",
+  "source_archive_sha256": "d7eac908c10e41699affc51d81d77584f7597e5997b415c9025ad4865f632399",
+  "revised_archive": "autoDrommate_v118_PRINT_PREP_2026-12-17.zip",
+  "changed_documents": [
+    "PRINT_LIST.csv",
+    "print_manifest.json",
+    "README.md",
+    "START_HERE.html",
+    "TEST_COUPONS/README.md"
+  ],
+  "stl_count": 35,
+  "all_35_stl_byte_identical_to_source_archive": true,
+  "unchanged_stl": [
+    {
+      "file": "STL/01_Floor_A.stl",
+      "sha256": "00a58d089b4756015dca8d3f22be8bd84e5350943c93b9cc0734afb34fdb402d"
+    },
+    {
+      "file": "STL/02_Floor_B.stl",
+      "sha256": "5a5b39d1d31471d8f9076a066e652f8716409bb95701d8cba198d67f1a9c6a9f"
+    },
+    {
+      "file": "STL/03_Deck_Front.stl",
+      "sha256": "1fd846776a8901d57ddf4c223be3d3207840b93efe90e2f6c49436f4731de8a7"
+    },
+    {
+      "file": "STL/04_Deck_Rear.stl",
+      "sha256": "97aa5fd084bbc220c805cc7d946ea13ad60052b9d78a44d5117f51a425f8291b"
+    },
+    {
+      "file": "STL/05_Brush_Head_Holder.stl",
+      "sha256": "c99d132f76a3efe0d85e82bef876c7a793e3826a55cc7e425d33609ba232c05d"
+    },
+    {
+      "file": "STL/06_Brush_Motor_Holder_N20.stl",
+      "sha256": "171e82a29b265cd95d8e65b8056e62f9cf6e33e05b008f756c5c9eb6c1a37c58"
+    },
+    {
+      "file": "STL/07_Brush_Adapter.stl",
+      "sha256": "39ee4b29515c4acec48cc31e14e7f72a73fc7cc2b9c5d8bc661045e8b5ff1ad1"
+    },
+    {
+      "file": "STL/08_Debris_Tray.stl",
+      "sha256": "eb01c75efe5bb401a21bbd69087d47193011186b4387f7a86d90373313b5cb37"
+    },
+    {
+      "file": "STL/09_Brush_Guard.stl",
+      "sha256": "1d11326e53273f62d65277426111355d986271e9c6fd0f428cc6e78139cb7517"
+    },
+    {
+      "file": "STL/10_Cover_Front.stl",
+      "sha256": "cfc79b3cbae61f60a52818039f8d0bc17c38d80fd3c3f9a8b99fd0c16051b338"
+    },
+    {
+      "file": "STL/11_Cover_Rear.stl",
+      "sha256": "7b020a5a31ac3510ab513706fba0fce980aed2153f59f7cc467380a4607bfab5"
+    },
+    {
+      "file": "STL/12_Skirt_FL.stl",
+      "sha256": "de2324e088b0bcaaa3267f6da05e741f1b75d7d02b21340c744a86cf4ea1df9f"
+    },
+    {
+      "file": "STL/13_Skirt_FR.stl",
+      "sha256": "39bd4e1a88771764eb75f920045d92af18766300e7b23b980a4ca2e0c0346c8f"
+    },
+    {
+      "file": "STL/14_Skirt_RL.stl",
+      "sha256": "b45a5beaa7afdaf570065f8eff1d2cd72f1b3e30b2680bec1e9bc3e35252ebee"
+    },
+    {
+      "file": "STL/15_Skirt_RR.stl",
+      "sha256": "04c62cac83c22a824f125e40462862c15c4aa5ed973528223faa8d0c12d219f7"
+    },
+    {
+      "file": "STL/16_Battery_Door.stl",
+      "sha256": "34b6e74be90d9e2f27d4f9beaf061a72f79bb1119089b0fba6084518ef250d11"
+    },
+    {
+      "file": "STL/17_Face_Plate.stl",
+      "sha256": "8eeae8f83daaeee29c8a93061075691545927a18899bcebaeea4bb29944897e3"
+    },
+    {
+      "file": "STL/18_Eye_L.stl",
+      "sha256": "3da093918a2ce98236353370953c25f5d84b68a6e798042fd9d28807803a31cc"
+    },
+    {
+      "file": "STL/19_Eye_R.stl",
+      "sha256": "88389cab292c6115ca5b985fc6e7046c047c43189b2fb775ac7e55324d2c2c99"
+    },
+    {
+      "file": "STL/20_Front_Grille.stl",
+      "sha256": "305720abfbdccd2b6b80cdd8cf5daee2cb0a2ecf38a5935887ae0f7e27896129"
+    },
+    {
+      "file": "STL/21_Fender_L.stl",
+      "sha256": "58f30287a77eb66f60c32ac9d32a8c018a346181e4a7410c5df5f2437e325eb2"
+    },
+    {
+      "file": "STL/22_Fender_R.stl",
+      "sha256": "4517d80e823d05c3f7f8ae653f2faff2516b7836461ba9d8244a9b9b1fe66d76"
+    },
+    {
+      "file": "STL/23_Camera_Window_Cap.stl",
+      "sha256": "1dacc0135f52f85552940034d37b93fdff6fe00c3acef3d0056de47d777058ac"
+    },
+    {
+      "file": "STL/24_Front_Bumper.stl",
+      "sha256": "6f2aee5f23e741126dea0760113fbe7c5cf226ecf874e47005bd0ceab301fece"
+    },
+    {
+      "file": "STL/25_PanTilt_Shroud.stl",
+      "sha256": "5dd3cce692639241dfeafae65ba044f79e20097eca02e071b1982b46e976cd58"
+    },
+    {
+      "file": "STL/26_Top_Handle.stl",
+      "sha256": "eca55ad5bb57f2b1d5f7dfa5540d2ca107cd97103bab7c5772f48c472ab8e84e"
+    },
+    {
+      "file": "STL/27_Wheel_Liner_L.stl",
+      "sha256": "055087093941c68d61f7033f3e73bc2081cf345e1471b99bd666f14f4793c25c"
+    },
+    {
+      "file": "STL/28_Wheel_Liner_R.stl",
+      "sha256": "aaf570e7334566d5a70c921b3b136aceefa7000c87d68c77177c203c10d6747c"
+    },
+    {
+      "file": "STL/29_Fan_Cover.stl",
+      "sha256": "b57c74a957a98ec277d2e88bdd8e1a615f3340d20a456d2d26c7ae0075d52aa1"
+    },
+    {
+      "file": "STL/30_Stripe_L.stl",
+      "sha256": "4b0296f924a850f47f32a276b2b3aad70d2e1d4cccc5c6de3755082a884f8d68"
+    },
+    {
+      "file": "STL/31_Stripe_R.stl",
+      "sha256": "bf8ee5188adef594172ab79e40e0ee7a3efdf889cd96ef1647c3977f87bf1a38"
+    },
+    {
+      "file": "STL/32_Cover_Post_L.stl",
+      "sha256": "b4823881224924e94ef0fa88f565fc24113331fd024dafb3914543c00b93eaac"
+    },
+    {
+      "file": "STL/33_Cover_Post_R.stl",
+      "sha256": "289236958143154e5dd912a1a60352eb4b3f2763e2ac7231c01901b683c06be2"
+    },
+    {
+      "file": "TEST_COUPONS/M3_OD4_L5_BLIND_6mm.stl",
+      "sha256": "8a5fccd5aead4c89e5483fdfc7e91567ef378750ede5b96ad24686be96cbe920"
+    },
+    {
+      "file": "TEST_COUPONS/M3_OD4_L5_THROUGH_5mm.stl",
+      "sha256": "7a42ae798314a93628c957eb83e744d7d2bb4cf6ae86014a2317e07386b1927f"
+    }
+  ],
+  "physical_tests": "not performed; M1 open",
+  "notes": "Joo confirmed 10 inserts; 6 trial holes plus 4 robot locations leaves no spare. No CAD jobs/export/slicing/printing.",
+  "revised_archive_sha256": "fbfd1acf133dd01ba28d0d0ed1d1a7232dc345ac9ac7663cd8bada6c3308d5c6"
+}

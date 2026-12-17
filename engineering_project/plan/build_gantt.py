@@ -50,11 +50,14 @@ T03=(D(2026,12,3),D(2026,12,3))
 T04=(D(2026,12,4),D(2026,12,4))
 T08=(D(2026,12,8),D(2026,12,8))
 T15=(D(2026,12,15),D(2026,12,15))
+T17=(D(2026,12,17),D(2026,12,17))
+# 10.1 actual 17 Dec: reconcile current docs, coupon instructions, printer profile and expense-sheet link.
+# Ten inserts received per Joo: six test holes plus four real locations; no physical test completion.
 # 1.1/10.1 actual 15 Dec: saved v114 power-board edge tray + geometry verification/docs.
 # Keep CAD progress 90%: real solder/tie fit, J4/J4b and print readiness remain open.
 # 1.3/5.1: IR switched to 4-pin TCRT5000 module (sensor wired into old floor pocket), probe job 227 for board spot, schematic updated 2026-12-04
 # 1.1/1.2: ชั้นบน v5e + ตรวจชน 374 ชิ้น + CG v10 (jobs 204-218) 2026-12-01
-ACTUAL={"1.1":[T25,T26,T01,T04,T08,T15],"1.2":[T25,T01],"3.1":[T25],"5.1":[T25,T04],"10.1":[T25,T01,T02,T03,T04,T15],"8.1":[T25,T26,T01,T02],"1.3":[T26,T04],"3.2":[T02],"3.3":[T02],"6.1":[T02],"2.1":[T03,T04,T08],"2.2":[T04,T08],"2.4":[(D(2026,11,28),D(2026,11,29)),(D(2026,12,4),D(2026,12,12))],"2.3":[(D(2026,11,29),D(2026,11,29))],"5.2":[(D(2026,12,12),D(2026,12,12))]}
+ACTUAL={"1.1":[T25,T26,T01,T04,T08,T15],"1.2":[T25,T01],"3.1":[T25],"5.1":[T25,T04],"10.1":[T25,T01,T02,T03,T04,T15,T17],"8.1":[T25,T26,T01,T02],"1.3":[T26,T04],"3.2":[T02],"3.3":[T02],"6.1":[T02],"2.1":[T03,T04,T08],"2.2":[T04,T08],"2.4":[(D(2026,11,28),D(2026,11,29)),(D(2026,12,4),D(2026,12,12))],"2.3":[(D(2026,11,29),D(2026,11,29))],"5.2":[(D(2026,12,12),D(2026,12,12))]}
 START=D(2026,11,25); NDAY=98; DC=11  # day columns start at K
 sections=[
  ("1. ออกแบบ / CAD","4472C4",[
@@ -232,10 +235,11 @@ ws.cell(lr+8,2,"แต่ละงานมี 2 แถว: บน = แผน, 
 a=wb.create_sheet("สมมติฐาน")
 a["A1"]="ที่มาของตัวเลข / สมมติฐาน"; a["A1"].font=Font(name=F,bold=True,size=13)
 rows=[("CAD 15 ธ.ค. 2026","Fusion v118: ถาด/อินเสิร์ต/HW-517ตรงขนาดจริง; แก้จุดสัมผัสพิมพ์2ชิ้นแล้ว เตรียม33STLหุ่น+2STLcoupon/ZIP/HTML/CSV ตรวจmeshครบ ยังรอslicer/รูนำ/fit/IRจริง M1เปิด CAD90%","FACTS; print packagev118"),
+("เอกสาร 17 ธ.ค.","แก้สถานะเก่า/คู่มือชิ้นเทส; โปรไฟล์ในภาพ Adventurer5MPro 0.4 ฐาน220³ตามสเปก แบ่งชิ้นกรอบ200³; อินเสิร์ตได้รับ10 ทดลอง6+ใช้จริง4=10 ไม่มีสำรอง ยังไม่ทดสอบจริง; บัญชีใช้Google SheetsภายนอกGit","FACTS; NEXT_STEPS; SHOPPING_LIST"),
 ("ช่วงเวลา","14 สัปดาห์ = 98 วัน นับจาก พ. 25 พ.ย. 2026 ถึง อ. 2 มี.ค. 2027 (สัปดาห์เริ่มวันพุธ)","Joo สั่ง 25 พ.ย."),
 ("วันแข่ง/ส่งงาน","ยังไม่รู้วันจริง วางไว้วันสุดท้ายของสัปดาห์ 14 (2 มี.ค. 2027)","[สมมติ] รอ Joo"),
 ("รอของส่ง","เผื่อ 10 วัน (ร้านจีนส่งไทย); ถ้าซื้อร้านไทยเร็วขึ้น ~2-3 วัน แผนข้อ 3.4, 1.3 เลื่อนมาได้","[สมมติ]"),
-("เวลาพิมพ์ 3D","ชิ้นพิมพ์ 27 ชิ้น 671 cm³ ใช้ 37-62 ชม. (ที่ 5 และ 3 mm³/s) วางไว้ ~4 สัปดาห์ (2-29 ธ.ค.) รวมเวลาประกอบ/ทดสอบระหว่างชุด","doc 14 [สมมติ อัตราไหล]"),
+("เวลาพิมพ์ 3D","ชุดv118มี33ชิ้น + 2coupon ปริมาตรทึบ1053.0469cm³ ไม่ใช่ปริมาณเส้นจริง; เวลาต้องอ่านจากslicer ตัวเลข37-62ชม.เป็นประมาณของแบบเก่า ยังไม่ยืนยันชุดนี้","doc 14; print packagev118"),
 ("ลำดับพิมพ์","coupon → Floor_A → Floor_B/Decks → แปรง/ถาด → กระโปรง/ฝาแบต → ฝาหน้า/หลัง → ตกแต่ง (เสี่ยงก่อน)","doc 14 §3"),
 ("งานของ Joo","J1-J9 ใน NEXT_STEPS.md วางไว้สัปดาห์ 1-3","NEXT_STEPS 25 พ.ย."),
 ("เป้าเวลา","ภารกิจ ≤ 2:40 จาก 3:00 นาที, OCR ≥ 95 %, เก็บเศษ ≥ 27/30, ถอดแบต ≤ 30 s","01_REQUIREMENTS"),
@@ -245,6 +249,7 @@ for i,h in enumerate(["หัวข้อ","ค่าที่ใช้","ที
     c=a.cell(3,i,h); c.font=Font(name=F,bold=True,color="FFFFFF"); c.fill=PatternFill("solid",fgColor="404040")
 for r,(x,y,z) in enumerate(rows,4):
     if x.startswith("CAD 15 ธ.ค."): a.row_dimensions[r].height=75
+    if x.startswith("เอกสาร 17 ธ.ค."): a.row_dimensions[r].height=75
     for i,v in enumerate((x,y,z),1):
         c=a.cell(r,i,v); c.font=Font(name=F,size=10); c.alignment=Alignment(wrap_text=True,vertical="top")
 a.column_dimensions["A"].width=16; a.column_dimensions["B"].width=90; a.column_dimensions["C"].width=26

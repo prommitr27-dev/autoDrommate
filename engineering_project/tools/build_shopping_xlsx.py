@@ -41,6 +41,9 @@ wb = Workbook(); ws = wb.active; ws.title = 'ของที่ต้องซ�
 ws['A1'] = 'รายการของที่ต้องซื้อ — autoDrommate'; ws['A1'].font = Font(name=F, bold=True, size=14)
 ws['A2'] = 'สร้างจาก engineering_project/SHOPPING_LIST.md · ราคา = ราคาเว็บ 23 พ.ย. 2026 [ต้องเช็กอีกครั้ง] ยกเว้น A0 = ราคาจริงตามออเดอร์ 3 ธ.ค. · ช่องเหลือง = กรอกเองได้'
 ws['A2'].font = Font(name=F, size=9, italic=True)
+ws['A3'] = 'บัญชีรายจ่าย: ตารางบันทึกรายจ่าย_หาร3 (ภายนอก Git; รายการนี้เป็นแผนซื้อ)'
+ws['A3'].hyperlink = 'https://docs.google.com/spreadsheets/d/1wDNVgA-la2651TVkEt3lhcoY6j3q00uALXXpvXfmnJU/edit'
+ws['A3'].font = Font(name=F, size=10, color='0563C1', underline='single')
 H = ['ซื้อแล้ว', 'หมวด', 'ของ', 'จำนวน', 'ราคาประมาณ (ข้อความ)', 'ราคาต่ำ ฿', 'ราคาสูง ฿', 'ราคาจริง ฿', 'ร้าน / ลิงก์', 'หมายเหตุ']
 for i, h in enumerate(H, 1):
     c = ws.cell(4, i, h); c.font = Font(name=F, bold=True, color='FFFFFF'); c.fill = PatternFill('solid', fgColor='404040')
@@ -86,5 +89,10 @@ txt = next((l for l in lines if l.startswith('Pi 5 (')), '')
 for i, it in enumerate([x.strip() for x in txt.split('·') if x.strip()], 3):
     w2.cell(i, 1, clean(it)).font = Font(name=F, size=10)
 w2.column_dimensions['A'].width = 90
+insert_row = w2.max_row + 2
+w2.cell(insert_row, 1, 'อินเสิร์ต M3 OD4 L5: ได้รับ10ตัว [Joo17ธ.ค.2026]; ทดลอง6รู+ใช้จริง4=10 ไม่มีสำรอง')
+w2.cell(insert_row, 1).font = Font(name=F, size=10)
+w2.cell(insert_row, 1).alignment = Alignment(wrap_text=True, vertical='top')
+w2.row_dimensions[insert_row].height = 32
 wb.save(OUT)
 print('รายการ', len(rows), '→', OUT)

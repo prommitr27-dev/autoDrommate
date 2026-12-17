@@ -60,7 +60,7 @@
       "bed_contact_area_mm2": 90.24,
       "potential_downward_surface_mm2": 24199.9,
       "supports": "ตรวจใน slicer (ไม่ได้สร้าง support/G-code)",
-      "brim": "ห้าม brim/skirt เพราะชิ้นกว้าง200mmเต็มเตียง",
+      "brim": "ฐาน200: ไม่มีขอบเผื่อ brim/skirt; โปรไฟล์5MProฐาน220: ตรวจ usable bed/ทาง brim/skirt ใน preview ห้ามย่อสเกล",
       "print_stage": 1,
       "optional": false,
       "watertight": true,
@@ -119,7 +119,7 @@
       "bed_contact_area_mm2": 9168.87,
       "potential_downward_surface_mm2": 3946.96,
       "supports": "ตรวจใน slicer (ไม่ได้สร้าง support/G-code)",
-      "brim": "ห้าม brim/skirt เพราะชิ้นกว้าง200mmเต็มเตียง",
+      "brim": "ฐาน200: ไม่มีขอบเผื่อ brim/skirt; โปรไฟล์5MProฐาน220: ตรวจ usable bed/ทาง brim/skirt ใน preview ห้ามย่อสเกล",
       "print_stage": 2,
       "optional": false,
       "watertight": true,
@@ -178,7 +178,7 @@
       "bed_contact_area_mm2": 23229.88,
       "potential_downward_surface_mm2": 103.35,
       "supports": "ตรวจใน slicer (ไม่ได้สร้าง support/G-code)",
-      "brim": "ห้าม brim/skirt เพราะชิ้นกว้าง200mmเต็มเตียง",
+      "brim": "ฐาน200: ไม่มีขอบเผื่อ brim/skirt; โปรไฟล์5MProฐาน220: ตรวจ usable bed/ทาง brim/skirt ใน preview ห้ามย่อสเกล",
       "print_stage": 2,
       "optional": false,
       "watertight": true,
@@ -237,7 +237,7 @@
       "bed_contact_area_mm2": 20322.1,
       "potential_downward_surface_mm2": 3553.65,
       "supports": "ตรวจใน slicer (ไม่ได้สร้าง support/G-code)",
-      "brim": "ห้าม brim/skirt เพราะชิ้นกว้าง200mmเต็มเตียง",
+      "brim": "ฐาน200: ไม่มีขอบเผื่อ brim/skirt; โปรไฟล์5MProฐาน220: ตรวจ usable bed/ทาง brim/skirt ใน preview ห้ามย่อสเกล",
       "print_stage": 2,
       "optional": false,
       "watertight": true,
@@ -1961,5 +1961,6 @@
     "PETG insert pilot choice",
     "IR AO/height/populated-module/screws/leads",
     "Power board/HW-517 underside/tie/lead fit"
-  ]
+  ],
+  "documentation_revision": "2026-12-17; no STL or CAD changes; selected FlashPrint profile from Joo screenshot, not a physical print result"
 }
