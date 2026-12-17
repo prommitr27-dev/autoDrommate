@@ -1,0 +1,348 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-17",
+  "source_model_version": 118,
+  "reference_git_commit": "20a2021",
+  "purpose": "Drawing planning reuse check only; no CAD opened, changed, exported or queued.",
+  "method": {
+    "source_sha256": "All 33 STL hashes match the existing print_manifest.json.",
+    "candidate_screen": "All pairs among 33 parts; recorded BRep volume difference <=0.001 mm3. Candidates are not inferred equivalent from volume.",
+    "alignment": "Undo recorded print transform; test 24 proper axis rotations (determinant +1), with translation. Reflections cannot qualify.",
+    "surface_check": "For each candidate alignment, compare vertices in both directions, then nearest triangle-surface distance in both directions at all vertices, triangle centroids and edge midpoints.",
+    "diagnostic_distance_limit_mm": 0.0001,
+    "diagnostic_limit_is_drawing_or_manufacturing_tolerance": false,
+    "limits": "Sampled mesh comparison supports a shared planned drawing; verify native features, materials, tolerances and orientation before releasing actual drawings. Failure to prove congruence means keep separate."
+  },
+  "physical_robot_parts": 33,
+  "planned_unique_robot_part_drawings": 29,
+  "shared_pair_count": 4,
+  "checks": [
+    {
+      "parts": [
+        "Eye_L",
+        "Eye_R"
+      ],
+      "same_recorded_brep_volume_and_face_count": true,
+      "best_bidirectional_vertex_distance_mm": 3.814697265625e-06,
+      "proper_rotation_matrix_source_axes": [
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ]
+      ],
+      "rotation_determinant": 1,
+      "max_bidirectional_sampled_surface_distance_mm": 3.814697265625e-06,
+      "same_triangles_at_0_001mm_rounding": false,
+      "decision": "share_one_planned_part_drawing"
+    },
+    {
+      "parts": [
+        "Fender_L",
+        "Fender_R"
+      ],
+      "same_recorded_brep_volume_and_face_count": true,
+      "best_bidirectional_vertex_distance_mm": 2.0083490162512385,
+      "decision": "keep_separate",
+      "reason": "Matching recorded volume alone does not establish congruent geometry."
+    },
+    {
+      "parts": [
+        "Wheel_Liner_L",
+        "Wheel_Liner_R"
+      ],
+      "same_recorded_brep_volume_and_face_count": true,
+      "best_bidirectional_vertex_distance_mm": 1.9073486328125e-05,
+      "proper_rotation_matrix_source_axes": [
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "rotation_determinant": 1,
+      "max_bidirectional_sampled_surface_distance_mm": 1.9054067918598592e-05,
+      "same_triangles_at_0_001mm_rounding": false,
+      "decision": "share_one_planned_part_drawing"
+    },
+    {
+      "parts": [
+        "Stripe_L",
+        "Stripe_R"
+      ],
+      "same_recorded_brep_volume_and_face_count": true,
+      "best_bidirectional_vertex_distance_mm": 3.814697265625e-06,
+      "proper_rotation_matrix_source_axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ]
+      ],
+      "rotation_determinant": 1,
+      "max_bidirectional_sampled_surface_distance_mm": 3.814697265625e-06,
+      "same_triangles_at_0_001mm_rounding": true,
+      "decision": "share_one_planned_part_drawing"
+    },
+    {
+      "parts": [
+        "Cover_Post_L",
+        "Cover_Post_R"
+      ],
+      "same_recorded_brep_volume_and_face_count": true,
+      "best_bidirectional_vertex_distance_mm": 7.62939453125e-06,
+      "proper_rotation_matrix_source_axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "rotation_determinant": 1,
+      "max_bidirectional_sampled_surface_distance_mm": 7.62939453125e-06,
+      "same_triangles_at_0_001mm_rounding": false,
+      "decision": "share_one_planned_part_drawing"
+    }
+  ],
+  "skirt_decision": "Keep all four quadrants separate: recorded volumes, faces and source bounds differ.",
+  "source_files": [
+    {
+      "index": 1,
+      "part": "Floor_A",
+      "file": "cad/print_packages/v118_2026-12-15/STL/01_Floor_A.stl",
+      "sha256": "00a58d089b4756015dca8d3f22be8bd84e5350943c93b9cc0734afb34fdb402d"
+    },
+    {
+      "index": 2,
+      "part": "Floor_B",
+      "file": "cad/print_packages/v118_2026-12-15/STL/02_Floor_B.stl",
+      "sha256": "5a5b39d1d31471d8f9076a066e652f8716409bb95701d8cba198d67f1a9c6a9f"
+    },
+    {
+      "index": 3,
+      "part": "Deck_Front",
+      "file": "cad/print_packages/v118_2026-12-15/STL/03_Deck_Front.stl",
+      "sha256": "1fd846776a8901d57ddf4c223be3d3207840b93efe90e2f6c49436f4731de8a7"
+    },
+    {
+      "index": 4,
+      "part": "Deck_Rear",
+      "file": "cad/print_packages/v118_2026-12-15/STL/04_Deck_Rear.stl",
+      "sha256": "97aa5fd084bbc220c805cc7d946ea13ad60052b9d78a44d5117f51a425f8291b"
+    },
+    {
+      "index": 5,
+      "part": "Brush_Head_Holder",
+      "file": "cad/print_packages/v118_2026-12-15/STL/05_Brush_Head_Holder.stl",
+      "sha256": "c99d132f76a3efe0d85e82bef876c7a793e3826a55cc7e425d33609ba232c05d"
+    },
+    {
+      "index": 6,
+      "part": "Brush_Motor_Holder_N20",
+      "file": "cad/print_packages/v118_2026-12-15/STL/06_Brush_Motor_Holder_N20.stl",
+      "sha256": "171e82a29b265cd95d8e65b8056e62f9cf6e33e05b008f756c5c9eb6c1a37c58"
+    },
+    {
+      "index": 7,
+      "part": "Brush_Adapter",
+      "file": "cad/print_packages/v118_2026-12-15/STL/07_Brush_Adapter.stl",
+      "sha256": "39ee4b29515c4acec48cc31e14e7f72a73fc7cc2b9c5d8bc661045e8b5ff1ad1"
+    },
+    {
+      "index": 8,
+      "part": "Debris_Tray",
+      "file": "cad/print_packages/v118_2026-12-15/STL/08_Debris_Tray.stl",
+      "sha256": "eb01c75efe5bb401a21bbd69087d47193011186b4387f7a86d90373313b5cb37"
+    },
+    {
+      "index": 9,
+      "part": "Brush_Guard",
+      "file": "cad/print_packages/v118_2026-12-15/STL/09_Brush_Guard.stl",
+      "sha256": "1d11326e53273f62d65277426111355d986271e9c6fd0f428cc6e78139cb7517"
+    },
+    {
+      "index": 10,
+      "part": "Cover_Front",
+      "file": "cad/print_packages/v118_2026-12-15/STL/10_Cover_Front.stl",
+      "sha256": "cfc79b3cbae61f60a52818039f8d0bc17c38d80fd3c3f9a8b99fd0c16051b338"
+    },
+    {
+      "index": 11,
+      "part": "Cover_Rear",
+      "file": "cad/print_packages/v118_2026-12-15/STL/11_Cover_Rear.stl",
+      "sha256": "7b020a5a31ac3510ab513706fba0fce980aed2153f59f7cc467380a4607bfab5"
+    },
+    {
+      "index": 12,
+      "part": "Skirt_FL",
+      "file": "cad/print_packages/v118_2026-12-15/STL/12_Skirt_FL.stl",
+      "sha256": "de2324e088b0bcaaa3267f6da05e741f1b75d7d02b21340c744a86cf4ea1df9f"
+    },
+    {
+      "index": 13,
+      "part": "Skirt_FR",
+      "file": "cad/print_packages/v118_2026-12-15/STL/13_Skirt_FR.stl",
+      "sha256": "39bd4e1a88771764eb75f920045d92af18766300e7b23b980a4ca2e0c0346c8f"
+    },
+    {
+      "index": 14,
+      "part": "Skirt_RL",
+      "file": "cad/print_packages/v118_2026-12-15/STL/14_Skirt_RL.stl",
+      "sha256": "b45a5beaa7afdaf570065f8eff1d2cd72f1b3e30b2680bec1e9bc3e35252ebee"
+    },
+    {
+      "index": 15,
+      "part": "Skirt_RR",
+      "file": "cad/print_packages/v118_2026-12-15/STL/15_Skirt_RR.stl",
+      "sha256": "04c62cac83c22a824f125e40462862c15c4aa5ed973528223faa8d0c12d219f7"
+    },
+    {
+      "index": 16,
+      "part": "Battery_Door",
+      "file": "cad/print_packages/v118_2026-12-15/STL/16_Battery_Door.stl",
+      "sha256": "34b6e74be90d9e2f27d4f9beaf061a72f79bb1119089b0fba6084518ef250d11"
+    },
+    {
+      "index": 17,
+      "part": "Face_Plate",
+      "file": "cad/print_packages/v118_2026-12-15/STL/17_Face_Plate.stl",
+      "sha256": "8eeae8f83daaeee29c8a93061075691545927a18899bcebaeea4bb29944897e3"
+    },
+    {
+      "index": 18,
+      "part": "Eye_L",
+      "file": "cad/print_packages/v118_2026-12-15/STL/18_Eye_L.stl",
+      "sha256": "3da093918a2ce98236353370953c25f5d84b68a6e798042fd9d28807803a31cc"
+    },
+    {
+      "index": 19,
+      "part": "Eye_R",
+      "file": "cad/print_packages/v118_2026-12-15/STL/19_Eye_R.stl",
+      "sha256": "88389cab292c6115ca5b985fc6e7046c047c43189b2fb775ac7e55324d2c2c99"
+    },
+    {
+      "index": 20,
+      "part": "Front_Grille",
+      "file": "cad/print_packages/v118_2026-12-15/STL/20_Front_Grille.stl",
+      "sha256": "305720abfbdccd2b6b80cdd8cf5daee2cb0a2ecf38a5935887ae0f7e27896129"
+    },
+    {
+      "index": 21,
+      "part": "Fender_L",
+      "file": "cad/print_packages/v118_2026-12-15/STL/21_Fender_L.stl",
+      "sha256": "58f30287a77eb66f60c32ac9d32a8c018a346181e4a7410c5df5f2437e325eb2"
+    },
+    {
+      "index": 22,
+      "part": "Fender_R",
+      "file": "cad/print_packages/v118_2026-12-15/STL/22_Fender_R.stl",
+      "sha256": "4517d80e823d05c3f7f8ae653f2faff2516b7836461ba9d8244a9b9b1fe66d76"
+    },
+    {
+      "index": 23,
+      "part": "Camera_Window_Cap",
+      "file": "cad/print_packages/v118_2026-12-15/STL/23_Camera_Window_Cap.stl",
+      "sha256": "1dacc0135f52f85552940034d37b93fdff6fe00c3acef3d0056de47d777058ac"
+    },
+    {
+      "index": 24,
+      "part": "Front_Bumper",
+      "file": "cad/print_packages/v118_2026-12-15/STL/24_Front_Bumper.stl",
+      "sha256": "6f2aee5f23e741126dea0760113fbe7c5cf226ecf874e47005bd0ceab301fece"
+    },
+    {
+      "index": 25,
+      "part": "PanTilt_Shroud",
+      "file": "cad/print_packages/v118_2026-12-15/STL/25_PanTilt_Shroud.stl",
+      "sha256": "5dd3cce692639241dfeafae65ba044f79e20097eca02e071b1982b46e976cd58"
+    },
+    {
+      "index": 26,
+      "part": "Top_Handle",
+      "file": "cad/print_packages/v118_2026-12-15/STL/26_Top_Handle.stl",
+      "sha256": "eca55ad5bb57f2b1d5f7dfa5540d2ca107cd97103bab7c5772f48c472ab8e84e"
+    },
+    {
+      "index": 27,
+      "part": "Wheel_Liner_L",
+      "file": "cad/print_packages/v118_2026-12-15/STL/27_Wheel_Liner_L.stl",
+      "sha256": "055087093941c68d61f7033f3e73bc2081cf345e1471b99bd666f14f4793c25c"
+    },
+    {
+      "index": 28,
+      "part": "Wheel_Liner_R",
+      "file": "cad/print_packages/v118_2026-12-15/STL/28_Wheel_Liner_R.stl",
+      "sha256": "aaf570e7334566d5a70c921b3b136aceefa7000c87d68c77177c203c10d6747c"
+    },
+    {
+      "index": 29,
+      "part": "Fan_Cover",
+      "file": "cad/print_packages/v118_2026-12-15/STL/29_Fan_Cover.stl",
+      "sha256": "b57c74a957a98ec277d2e88bdd8e1a615f3340d20a456d2d26c7ae0075d52aa1"
+    },
+    {
+      "index": 30,
+      "part": "Stripe_L",
+      "file": "cad/print_packages/v118_2026-12-15/STL/30_Stripe_L.stl",
+      "sha256": "4b0296f924a850f47f32a276b2b3aad70d2e1d4cccc5c6de3755082a884f8d68"
+    },
+    {
+      "index": 31,
+      "part": "Stripe_R",
+      "file": "cad/print_packages/v118_2026-12-15/STL/31_Stripe_R.stl",
+      "sha256": "bf8ee5188adef594172ab79e40e0ee7a3efdf889cd96ef1647c3977f87bf1a38"
+    },
+    {
+      "index": 32,
+      "part": "Cover_Post_L",
+      "file": "cad/print_packages/v118_2026-12-15/STL/32_Cover_Post_L.stl",
+      "sha256": "b4823881224924e94ef0fa88f565fc24113331fd024dafb3914543c00b93eaac"
+    },
+    {
+      "index": 33,
+      "part": "Cover_Post_R",
+      "file": "cad/print_packages/v118_2026-12-15/STL/33_Cover_Post_R.stl",
+      "sha256": "289236958143154e5dd912a1a60352eb4b3f2763e2ac7231c01901b683c06be2"
+    }
+  ]
+}
