@@ -51,13 +51,14 @@ T04=(D(2026,12,4),D(2026,12,4))
 T08=(D(2026,12,8),D(2026,12,8))
 T15=(D(2026,12,15),D(2026,12,15))
 T17=(D(2026,12,17),D(2026,12,17))
+T18=(D(2026,12,18),D(2026,12,18))
 # 10.1 actual 17 Dec: reconcile docs/coupons/profile/accounting; drawing plan and verified machine-transfer backup. No new physical test progress.
 # Ten inserts received per Joo: six test holes plus four real locations; no physical test completion.
 # 1.1/10.1 actual 15 Dec: saved v114 power-board edge tray + geometry verification/docs.
 # Keep CAD progress 90%: real solder/tie fit, J4/J4b and print readiness remain open.
 # 1.3/5.1: IR switched to 4-pin TCRT5000 module (sensor wired into old floor pocket), probe job 227 for board spot, schematic updated 2026-12-04
 # 1.1/1.2: ชั้นบน v5e + ตรวจชน 374 ชิ้น + CG v10 (jobs 204-218) 2026-12-01
-ACTUAL={"1.1":[T25,T26,T01,T04,T08,T15],"1.2":[T25,T01],"3.1":[T25],"5.1":[T25,T04],"10.1":[T25,T01,T02,T03,T04,T15,T17],"8.1":[T25,T26,T01,T02],"1.3":[T26,T04],"3.2":[T02],"3.3":[T02],"6.1":[T02],"2.1":[T03,T04,T08],"2.2":[T04,T08],"2.4":[(D(2026,11,28),D(2026,11,29)),(D(2026,12,4),D(2026,12,12))],"2.3":[(D(2026,11,29),D(2026,11,29))],"5.2":[(D(2026,12,12),D(2026,12,12))]}
+ACTUAL={"1.1":[T25,T26,T01,T04,T08,T15],"1.2":[T25,T01],"3.1":[T25],"5.1":[T25,T04],"10.1":[T25,T01,T02,T03,T04,T15,T17,T18],"8.1":[T25,T26,T01,T02],"1.3":[T26,T04],"3.2":[T02],"3.3":[T02],"6.1":[T02],"2.1":[T03,T04,T08],"2.2":[T04,T08],"2.4":[(D(2026,11,28),D(2026,11,29)),(D(2026,12,4),D(2026,12,12))],"2.3":[(D(2026,11,29),D(2026,11,29))],"5.2":[(D(2026,12,12),D(2026,12,12))]}
 START=D(2026,11,25); NDAY=98; DC=11  # day columns start at K
 sections=[
  ("1. ออกแบบ / CAD","4472C4",[
@@ -235,6 +236,7 @@ ws.cell(lr+8,2,"แต่ละงานมี 2 แถว: บน = แผน, 
 a=wb.create_sheet("สมมติฐาน")
 a["A1"]="ที่มาของตัวเลข / สมมติฐาน"; a["A1"].font=Font(name=F,bold=True,size=13)
 rows=[("CAD 15 ธ.ค. 2026","Fusion v118: ถาด/อินเสิร์ต/HW-517ตรงขนาดจริง; แก้จุดสัมผัสพิมพ์2ชิ้นแล้ว เตรียม33STLหุ่น+2STLcoupon/ZIP/HTML/CSV ตรวจmeshครบ ยังรอslicer/รูนำ/fit/IRจริง M1เปิด CAD90%","FACTS; print packagev118"),
+("ผลอินเสิร์ต 18 ธ.ค.","โจเลือกรู4.0ทั้งตัน/ทะลุจากลองฝังและลองขันสกรู มีภาพในNotebook; ไม่ทดสอบแรงยึดเพิ่ม ไม่แก้CADเดิม4.0/วงจร M1ยังเปิดรอIR/fitอื่น","Notebook; FACTS; NEXT_STEPS"),
 ("เอกสาร 17 ธ.ค.","แก้สถานะ/คู่มือ; FlashStudio1.7.24บันทึกโปรไฟล์ทดสอบAD5MPro0.4แล้ว; อินเสิร์ต10 ทดลอง6+ใช้จริง4 ไม่มีสำรอง ยังรอผลจริง; DrawingDRAFT-04รอtemplate; จัดชุดย้ายเครื่องพร้อมSHA256/restoreไม่ทับไฟล์; บัญชีGoogleSheetsภายนอกGit M1เปิด","FACTS; NEXT_STEPS; migration/RESTORE"),
 ("ช่วงเวลา","14 สัปดาห์ = 98 วัน นับจาก พ. 25 พ.ย. 2026 ถึง อ. 2 มี.ค. 2027 (สัปดาห์เริ่มวันพุธ)","Joo สั่ง 25 พ.ย."),
 ("วันแข่ง/ส่งงาน","ยังไม่รู้วันจริง วางไว้วันสุดท้ายของสัปดาห์ 14 (2 มี.ค. 2027)","[สมมติ] รอ Joo"),
