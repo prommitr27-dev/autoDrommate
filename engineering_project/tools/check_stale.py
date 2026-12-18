@@ -25,6 +25,7 @@ def markdown_files():
 
 # (regex, what replaced it)
 RETIRED = [
+    (r"ยังไม่ได้สั่ง[^\n|]*(?:ฟิวส์ใบมีด[^\n|]*กระบอกฟิวส์|ตัวเก็บประจุ)|ซื้อพร้อมกันได้[^\n]*(?:ตัวเก็บประจุ|กระบอกฟิวส์)|เหลือซื้อ:[^\n]*(?:ตัวเก็บประจุ|กระบอก)", "Joo confirmed fuse holder with blade fuse and capacitors received 2026-12-18; ratings, values, counts and dimensions remain unverified. Receipt is not an installation, fit or test result."),
     (r"\| โปรไฟล์พิมพ์ที่เห็นล่าสุด \|", "Saved test presets now use Flash Studio V1.7.24 PETG_Test_0.20mm; UI/G-code verified 2026-12-17, migration kit preserves originals. Earlier FlashPrint screenshot is historical evidence."),
     (r"จำนวนที่ซื้อแล้วไม่ได้ยืนยัน|4 ในแบบ \(ซื้อ ≥ 10 เผื่อเสีย\)", "Joo confirmed 10 M3 OD4 L5 inserts received 2026-12-17; six coupon holes plus four robot locations consume ten, leaving zero spare if all six are tested once."),
     (r"PETG, เครื่องพิมพ์ 200³|Printer 200 x 200 x 200, PETG|แบบ CAD ตอนนี้ \(job 125\)|ความสูงช่อง IR → ขวาง export STL|Claude ทำที่ยึดบอร์ดบนพื้น A \(ตำแหน่งจาก job 227\)", "Current v118 STL files are prepared; 200 mm is the design envelope, selected Adventurer 5M Pro profile has 220 mm spec bed (FACTS/14, 2026-12-17); TCRT237 exists, recovery does not block v118; physical IR/insert/fit results still pending."),
