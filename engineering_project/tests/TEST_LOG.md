@@ -1,5 +1,11 @@
 # TEST LOG — WARDEN hardware tests
 
+## 2026-12-18 — เตรียม J4 IR (ยังไม่มีผลฮาร์ดแวร์)
+- Compileผ่านFQBN esp32:esp32:esp32/core3.3.7 flash291472bytes/RAM22156bytes ยังไม่upload/ไม่ทดสอบจริง
+- โจรายงานสายE-stop/KCD4ต่อครบ ไม่ใช่ผลทดสอบไฟ; เตรียมir_tcrt5000_benchอ่านADC32/33ด้วย3V3ตามPinmap19 ไม่มีthresholdหรือผลผ่านอัตโนมัติ
+- ใช้Serial115200 เก็บค่า4สภาพกระเบื้อง/เทปดำ×5/8mm รอผลจริงจากโจ ไม่ย้ายสถานะM1หรืออ้างว่าตัดไฟผ่าน
+
+
 รูปแบบตาม skill hardware-validation · ค่าที่วัดเอง = [จริง]
 
 ## 2026-12-02 — J5/J6 ผลแรก: MDD3A ขับได้ + sweep encoder (ล้อลอย) [จริง Joo 13:35]
