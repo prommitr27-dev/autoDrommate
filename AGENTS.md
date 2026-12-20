@@ -13,6 +13,8 @@ Before you read, plan or change anything, ask the user — **"คุณคือ
 
 Anyone else → read-only, tell them to ask Joo.
 
+For status checks, resuming work, and handoffs, follow [autodrommate-system](.claude/skills/autodrommate-system/SKILL.md). Check recent decisions and actual results before using a plan to decide what comes next.
+
 ## Who owns which folder
 | Folder | Owner | What lives there |
 |---|---|---|
