@@ -1,46 +1,204 @@
-import { useCallback, useEffect, useRef, useState } from "react";
-import { Link } from "react-router-dom";
+import { useCallback, useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
 
-import { adminApi, robotApi } from "../api/client";
-import type { MeterType, RobotCapture, RobotStatus, Room } from "../api/types";
+import { ApiError, robotApi } from "../api/client";
+import type { MissionMeter, MissionState, MissionStatus } from "../api/types";
 import { useAuth } from "../auth/AuthContext";
-import { Dialog } from "../components/Dialog";
 import { Notice } from "../components/Notice";
-import { EmptyState, LoadingState } from "../components/PageState";
+import { LoadingState } from "../components/PageState";
 import { ProtectedImage } from "../components/ProtectedImage";
-import { formatDate } from "../i18n";
 
-const movementKeys: Record<string, [string, string]> = {
-  w: ["MOVE_FORWARD_START", "MOVE_FORWARD_STOP"], s: ["MOVE_BACKWARD_START", "MOVE_BACKWARD_STOP"],
-  a: ["TURN_LEFT_START", "TURN_LEFT_STOP"], d: ["TURN_RIGHT_START", "TURN_RIGHT_STOP"],
-};
+/** Meters 1-3 are water, 4-6 electricity, read in order (engineering_project/FACTS.md). */
+const METER_KINDS: MissionMeter["kind"][] = ["water", "water", "water", "electricity", "electricity", "electricity"];
+/** Below this the robot will not start (doc 20 §4 INIT: battery > 10.5 V). */
+const LOW_BATTERY_V = 10.5;
+/** No new snapshot for this long means the phone lost the robot's Wi-Fi. */
+const STALE_AFTER_S = 10;
+const POLL_MS = 2000;
+
+type Tone = "idle" | "running" | "waiting" | "stopped" | "fault" | "done";
+type Action = "start" | "stop";
+
+const RUNNING: MissionState[] = ["PERIMETER", "METER_STOP", "SWEEP", "ROW_END"];
+
+function toneFor(state: MissionState | null): Tone {
+  if (state === null || state === "INIT" || state === "READY") return "idle";
+  if (RUNNING.includes(state)) return "running";
+  if (state === "OBSTACLE_WAIT") return "waiting";
+  if (state === "STOPPED") return "stopped";
+  if (state === "FAULT") return "fault";
+  return "done";
+}
+
+/** Points on the schematic map: tape corner, then the stop in front of each meter. */
+const TAPE_START: [number, number] = [44, 216];
+const METER_STOPS: [number, number][] = [[96, 216], [156, 216], [216, 216], [302, 176], [302, 126], [302, 76]];
+const METER_PINS: [number, number][] = [[96, 240], [156, 240], [216, 240], [326, 176], [326, 126], [326, 76]];
+
+function robotPoint(state: MissionState | null, current: number | null, readCount: number): [number, number] {
+  if (state === "DONE" || state === "SWEEP" || state === "ROW_END" || state === "INIT" || state === "READY") return TAPE_START;
+  const target = current ?? Math.min(readCount + 1, 6);
+  const stop = METER_STOPS[target - 1];
+  if (state === "METER_STOP") return stop;
+  const before = target === 1 ? TAPE_START : METER_STOPS[target - 2];
+  if (target === 4) return [285, 216];
+  return [Math.round((before[0] + stop[0]) / 2), Math.round((before[1] + stop[1]) / 2)];
+}
+
+function routeTo(point: [number, number]): string {
+  const path: [number, number][] = [TAPE_START];
+  if (point[0] >= 302 && point[1] < 216) path.push([302, 216]);
+  path.push(point);
+  return path.map(([x, y], index) => `${index ? "L" : "M"}${x} ${y}`).join(" ");
+}
+
+function FieldMap({ meters, state, current }: { meters: MissionMeter[]; state: MissionState | null; current: number | null }) {
+  const { t } = useTranslation();
+  const readCount = meters.filter((meter) => meter.value !== null).length;
+  const robot = robotPoint(state, current, readCount);
+  const next = state === null || state === "DONE" ? null : current ?? (readCount < 6 ? readCount + 1 : null);
+  return <figure className="field-map">
+    <svg role="img" aria-label={t("mission.mapLabel", { count: readCount })} viewBox="0 0 346 262">
+      <rect className="field-floor" x="8" y="8" width="330" height="246" rx="6" />
+      <path className="field-tape" d="M44 216 H302 V44 H44 Z" />
+      {state !== null && robot !== TAPE_START && <path className="field-route" d={routeTo(robot)} />}
+      {METER_PINS.map(([x, y], index) => {
+        const n = index + 1;
+        const done = meters[index]?.value !== null;
+        const kind = done ? "done" : n === next ? "next" : "todo";
+        return <g key={n} className={`field-pin ${kind}`}><circle cx={x} cy={y} r="13" /><text x={x} y={y + 5}>{n}</text></g>;
+      })}
+      {state !== null && <g className="field-robot" transform={`translate(${robot[0] - 13} ${robot[1] - 13})`}><rect width="26" height="26" rx="6" /><path d="M8 13 h10 M14 8 l5 5 -5 5" /></g>}
+    </svg>
+    <figcaption>
+      <span><i className="key done" />{t("mission.keyDone")}</span>
+      <span><i className="key next" />{t("mission.keyNext")}</span>
+      <span><i className="key tape" />{t("mission.keyTape")}</span>
+      <span className="field-note">{t("mission.mapApprox")}</span>
+    </figcaption>
+  </figure>;
+}
+
+function Drums({ value }: { value: string }) {
+  return <span className="drums" aria-hidden="true">{value.split("").map((char, index) => <span key={index} className={char === "." ? "drum dot" : "drum"}>{char}</span>)}</span>;
+}
+
+function secondsSince(iso: string | null, now: number): number | null {
+  return iso ? Math.max(0, Math.round((now - new Date(iso).getTime()) / 1000)) : null;
+}
 
 export function RobotPage() {
-  const { t, i18n } = useTranslation(); const { token } = useAuth();
-  const [status, setStatus] = useState<RobotStatus | null>(null); const [captures, setCaptures] = useState<RobotCapture[]>([]);
-  const [selectedId, setSelectedId] = useState<number | null>(null); const [rooms, setRooms] = useState<Room[]>([]); const [roomNumber, setRoomNumber] = useState(""); const [meterType, setMeterType] = useState<MeterType>("electricity");
-  const [busy, setBusy] = useState<string | null>(null); const [error, setError] = useState(""); const [success, setSuccess] = useState(""); const [discardOpen, setDiscardOpen] = useState(false); const activeMovement = useRef<string | null>(null);
-  const refresh = useCallback(async () => { if (!token) return; try { const [nextStatus, nextCaptures, nextRooms] = await Promise.all([robotApi.status(token), robotApi.captures(token), adminApi.rooms(token)]); setStatus(nextStatus); setCaptures(nextCaptures); setRooms(nextRooms); setSelectedId((current) => current ?? nextCaptures[0]?.id ?? null); } catch { setError(t("robot.loadError")); } }, [t, token]);
-  useEffect(() => { void refresh(); const timer = window.setInterval(() => void refresh(), 5000); return () => window.clearInterval(timer); }, [refresh]);
-  const send = useCallback(async (command: string) => { if (!token) return false; try { await robotApi.command(token, command); return true; } catch { setError(t("robot.commandError")); return false; } }, [t, token]);
-  const stop = useCallback((forceStop = false) => { if (activeMovement.current) { const release = activeMovement.current; activeMovement.current = null; void send(forceStop ? "STOP" : release); } }, [send]);
-  const startMovement = useCallback((command: string, release: string) => { if (!status?.esp32.connected || activeMovement.current) return; activeMovement.current = release; void send(command); }, [send, status?.esp32.connected]);
-  useEffect(() => { const onUp = () => stop(); const onBlur = () => stop(true); const onVisibility = () => { if (document.hidden) stop(true); }; const onKeyDown = (event: KeyboardEvent) => { if ((event.target as HTMLElement)?.matches("input, textarea, select") || event.repeat) return; if (event.key === " ") { event.preventDefault(); stop(true); return; } const pair = movementKeys[event.key.toLowerCase()]; if (pair) { event.preventDefault(); startMovement(pair[0], pair[1]); } }; const onKeyUp = (event: KeyboardEvent) => { if (movementKeys[event.key.toLowerCase()]) stop(); }; window.addEventListener("pointerup", onUp); window.addEventListener("blur", onBlur); document.addEventListener("visibilitychange", onVisibility); window.addEventListener("keydown", onKeyDown); window.addEventListener("keyup", onKeyUp); return () => { window.removeEventListener("pointerup", onUp); window.removeEventListener("blur", onBlur); document.removeEventListener("visibilitychange", onVisibility); window.removeEventListener("keydown", onKeyDown); window.removeEventListener("keyup", onKeyUp); stop(true); }; }, [startMovement, stop]);
-  const selected = captures.find((capture) => capture.id === selectedId) ?? captures[0];
-  const takePicture = async () => { if (!token || !status?.pi.connected) return; setBusy("picture"); setError(""); try { await robotApi.takePicture(token); setSuccess(t("robot.waiting")); window.setTimeout(() => void refresh(), 1200); } catch { setError(t("robot.actionError")); } finally { setBusy(null); } };
-  const serverOcr = async () => { if (!token || !selected) return; setBusy("ocr"); try { await robotApi.serverOcr(token, selected.id); await refresh(); } catch { setError(t("robot.actionError")); } finally { setBusy(null); } };
-  const submit = async () => { if (!token || !selected || !roomNumber) return; setBusy("submit"); try { const result = await robotApi.submitCapture(token, selected.id, roomNumber, meterType); setSuccess(t("robot.assignSuccess")); setCaptures((items) => items.map((item) => item.id === selected.id ? result.capture : item)); await refresh(); } catch { setError(t("robot.actionError")); } finally { setBusy(null); } };
-  const discard = async () => { if (!token || !selected) return; setBusy("discard"); try { await robotApi.discardCapture(token, selected.id); setDiscardOpen(false); await refresh(); } catch { setError(t("robot.actionError")); } finally { setBusy(null); } };
-  const device = (name: string, item: RobotStatus["esp32"] | undefined) => <article className="robot-device"><strong>{name}</strong><span className={`badge ${item?.connected ? "active" : "inactive"}`}>{item?.connected ? t("robot.connected") : t("robot.offline")}</span><small>{item?.last_seen ? t("robot.lastSeen", { value: formatDate(item.last_seen, i18n.language, { dateStyle: "short", timeStyle: "short" }) }) : t("robot.lastSeen", { value: "—" })}</small></article>;
-  const commandButton = (label: string, command: string) => <button className="button secondary" disabled={!status?.esp32.connected || busy !== null} onClick={() => void send(command)}>{label}</button>;
-  if (!status) return <LoadingState />;
-  return <><header className="page-header"><div><h1>{t("robot.title")}</h1><p>{t("robot.subtitle")}</p></div></header>{error && <Notice>{error}</Notice>}{success && <Notice tone="success">{success}</Notice>}
-    <section className="robot-status panel"><h2>{t("robot.title")}</h2>{device(t("robot.esp32"), status.esp32)}{device(t("robot.pi"), status.pi)}</section>
-    <div className="robot-grid"><section className="panel"><h2>{t("robot.camera")}</h2><button className="button" disabled={!status.pi.connected || busy === "picture"} onClick={() => void takePicture()}>{busy === "picture" ? t("robot.waiting") : t("robot.takePicture")}</button>{!status.pi.connected && <p className="helper">{t("robot.cameraOffline")}</p>}</section>
-      <section className="panel robot-controls"><h2>{t("robot.movement")}</h2>{!status.esp32.connected && <p className="helper">{t("robot.controlsOffline")}</p>}<div className="movement-pad"><button className="button" disabled={!status.esp32.connected} onPointerDown={() => startMovement("MOVE_FORWARD_START", "MOVE_FORWARD_STOP")}>{t("robot.forward")}</button><button className="button secondary" disabled={!status.esp32.connected} onPointerDown={() => startMovement("TURN_LEFT_START", "TURN_LEFT_STOP")}>{t("robot.turnLeft")}</button><button className="button danger robot-stop" disabled={!status.esp32.connected} onClick={() => stop(true)}>{t("robot.stop")}</button><button className="button secondary" disabled={!status.esp32.connected} onPointerDown={() => startMovement("TURN_RIGHT_START", "TURN_RIGHT_STOP")}>{t("robot.turnRight")}</button><button className="button" disabled={!status.esp32.connected} onPointerDown={() => startMovement("MOVE_BACKWARD_START", "MOVE_BACKWARD_STOP")}>{t("robot.backward")}</button></div></section>
-      <section className="panel"><h2>{t("robot.collector")}</h2><div className="robot-actions">{commandButton(t("robot.collectorOn"), "COLLECTOR_ON")}{commandButton(t("robot.collectorOff"), "COLLECTOR_OFF")}</div><h2>{t("robot.cameraActuator")}</h2><div className="robot-actions">{commandButton(t("robot.panLeft"), "CAMERA_PAN_LEFT")}{commandButton(t("robot.panRight"), "CAMERA_PAN_RIGHT")}{commandButton(t("robot.tiltUp"), "CAMERA_TILT_UP")}{commandButton(t("robot.tiltDown"), "CAMERA_TILT_DOWN")}</div></section></div>
-    <section className="panel"><h2>{t("robot.latestCapture")}</h2>{selected ? <div className="robot-capture"><ProtectedImage path={selected.image_url} token={token ?? ""} alt={t("robot.latestCapture")} /><div><p><strong>{t("robot.captureStatus")}:</strong> {t(`robot.${selected.status}`)}</p><p>{t("robot.piOcr")}: {selected.pi_ocr_value ?? "—"}</p><p>{t("robot.confidence")}: {selected.pi_ocr_confidence ? `${Number(selected.pi_ocr_confidence) * 100}%` : "—"}</p>{selected.server_ocr_value && <p>{t("robot.serverOcr")}: {selected.server_ocr_value}</p>}<p>{t("robot.capturedAt")}: {formatDate(selected.captured_at, i18n.language, { dateStyle: "medium", timeStyle: "short" })}</p>{selected.status === "unassigned" && <><label>{t("robot.room")}<select value={roomNumber} onChange={(event) => setRoomNumber(event.target.value)}><option value="">—</option>{rooms.filter((room) => room.is_active).map((room) => <option key={room.id} value={room.room_number}>{room.room_number}</option>)}</select></label><fieldset><legend>{t("robot.meter")}</legend><label><input type="radio" checked={meterType === "electricity"} onChange={() => setMeterType("electricity")} /> {t("robot.electricity")}</label><label><input type="radio" checked={meterType === "water"} onChange={() => setMeterType("water")} /> {t("robot.water")}</label></fieldset><div className="robot-actions"><button className="button" disabled={!roomNumber || busy !== null} onClick={() => void submit()}>{t("robot.assign")}</button><button className="button secondary" disabled={busy !== null} onClick={() => void serverOcr()}>{t("robot.runServerOcr")}</button><button className="button danger" disabled={busy !== null} onClick={() => setDiscardOpen(true)}>{t("robot.discard")}</button></div></>}{selected.status === "submitted" && <><p>{t("robot.readingId", { id: selected.submitted_reading_id })}</p><Link className="button secondary" to="/admin/meter-readings">{t("robot.openReview")}</Link><button className="button secondary" disabled={busy !== null} onClick={() => void serverOcr()}>{t("robot.runServerOcr")}</button></>}</div></div> : <EmptyState>{t("robot.noCaptures")}</EmptyState>}</section>
-    <section className="panel"><h2>{t("robot.captureHistory")}</h2><div className="robot-history">{captures.map((capture) => <button key={capture.id} className={capture.id === selected?.id ? "active" : ""} onClick={() => setSelectedId(capture.id)}>#{capture.id} · {capture.pi_ocr_value ?? "—"}<small>{t(`robot.${capture.status}`)} · {formatDate(capture.captured_at, i18n.language, { dateStyle: "short", timeStyle: "short" })}</small></button>)}</div></section>
-    {discardOpen && <Dialog title={t("robot.discardTitle")} onClose={() => setDiscardOpen(false)} onSubmit={(event) => { event.preventDefault(); void discard(); }} submitLabel={t("robot.discard")} isSubmitting={busy === "discard"} destructive><p>{t("robot.discardWarning")}</p></Dialog>}</>;
+  const { t } = useTranslation();
+  const { token } = useAuth();
+  const [mission, setMission] = useState<MissionStatus | null>(null);
+  const [loadFailed, setLoadFailed] = useState(false);
+  const [busy, setBusy] = useState<Action | null>(null);
+  const [actionError, setActionError] = useState("");
+  const [now, setNow] = useState(() => Date.now());
+
+  const refresh = useCallback(async () => {
+    if (!token) return;
+    try { setMission(await robotApi.mission(token)); setLoadFailed(false); } catch { setLoadFailed(true); }
+  }, [token]);
+
+  useEffect(() => {
+    void refresh();
+    const poll = window.setInterval(() => void refresh(), POLL_MS);
+    const clock = window.setInterval(() => setNow(Date.now()), 1000);
+    return () => { window.clearInterval(poll); window.clearInterval(clock); };
+  }, [refresh]);
+
+  const act = async (action: Action) => {
+    if (!token) return;
+    setBusy(action); setActionError("");
+    try { await (action === "start" ? robotApi.start(token) : robotApi.stop(token)); await refresh(); }
+    catch (error) { setActionError(error instanceof ApiError && error.status === 409 ? t("mission.errorOffline") : t(action === "start" ? "mission.errorStart" : "mission.errorStop")); }
+    finally { setBusy(null); }
+  };
+
+  if (!mission && !loadFailed) return <LoadingState />;
+
+  const state = mission?.state ?? null;
+  const tone = toneFor(state);
+  const meters: MissionMeter[] = METER_KINDS.map((kind, index) => mission?.meters.find((meter) => meter.index === index + 1) ?? { index: index + 1, kind, value: null, image_url: null });
+  const readCount = meters.filter((meter) => meter.value !== null).length;
+  const current = state === null ? null : mission?.current_meter ?? (readCount < 6 ? readCount + 1 : null);
+  const age = secondsSince(mission?.updated_at ?? null, now);
+  const stale = state !== null && age !== null && age > STALE_AFTER_S;
+  const piOnline = mission?.pi_connected ?? false;
+
+  const headline = state === null ? t("mission.headNoData")
+    : state === "INIT" ? t("mission.headInit")
+    : state === "READY" ? t("mission.headReady")
+    : state === "METER_STOP" ? t("mission.headReading", { n: current })
+    : state === "PERIMETER" ? t("mission.headGoing", { n: current })
+    : state === "SWEEP" || state === "ROW_END" ? t("mission.headSweep")
+    : state === "OBSTACLE_WAIT" ? t("mission.headBlocked")
+    : state === "STOPPED" ? t("mission.headStopped")
+    : state === "FAULT" ? t("mission.headFault")
+    : t("mission.headDone");
+  const subline = state === null ? t("mission.subNoData")
+    : state === "OBSTACLE_WAIT" ? t("mission.subBlocked")
+    : state === "FAULT" ? (mission?.fault ? t("mission.subFaultWith", { reason: mission.fault }) : t("mission.subFault"))
+    : state === "DONE" ? t("mission.subDone")
+    : t("mission.subCount", { done: readCount, left: 6 - readCount });
+
+  const showStop = tone === "running" || tone === "waiting";
+  const primary: Action = showStop ? "stop" : "start";
+  const primaryLabel = showStop ? t("mission.stop") : tone === "done" ? t("mission.startAgain") : tone === "stopped" || tone === "fault" ? t("mission.restart") : t("mission.start");
+  const primaryHint = showStop ? t("mission.hintStop") : tone === "fault" ? t("mission.hintFault") : t("mission.hintStart");
+  const primaryDisabled = busy !== null || (!showStop && (!piOnline || state === null || state === "INIT"));
+
+  const battery = mission?.battery_v ?? null;
+  const focusMeter = tone !== "done" && state !== null && current !== null ? meters[current - 1] : null;
+
+  return <div className={`mission tone-${tone}`}>
+    <section className="mission-top">
+      <div className="mission-status">
+        <header aria-live="polite">
+          <h1>{headline}</h1>
+          <p>{subline}</p>
+        </header>
+        <div className="mission-action">
+          <button className={`button mission-primary ${primary === "stop" ? "danger" : ""}`} disabled={primaryDisabled} onClick={() => void act(primary)}>{busy ? t("mission.sending") : primaryLabel}</button>
+          <p className="helper">{!showStop && !piOnline ? t("mission.hintOffline") : primaryHint}</p>
+        </div>
+        {actionError && <Notice>{actionError}</Notice>}
+        {loadFailed && <Notice>{t("mission.loadError")}</Notice>}
+        {stale && <Notice tone="info">{t("mission.stale", { seconds: age })}</Notice>}
+        <dl className="mission-facts">
+          <div><dt>{t("mission.battery")}</dt><dd>{battery === null ? "-" : `${battery.toFixed(1)} V`}{battery !== null && battery < LOW_BATTERY_V && <span className="fact-warn">{t("mission.batteryLow")}</span>}</dd></div>
+          <div><dt>{t("mission.updated")}</dt><dd>{age === null ? "-" : t("mission.secondsAgo", { seconds: age })}</dd></div>
+        </dl>
+      </div>
+      <FieldMap meters={meters} state={state} current={current} />
+    </section>
+
+    {focusMeter && <section className="mission-focus" aria-label={t("mission.focusLabel")}>
+      <p>{state === "METER_STOP" ? t("mission.focusReading") : tone === "running" ? t("mission.focusGoing") : t("mission.focusNext")}</p>
+      <h2>{t("mission.meterName", { n: focusMeter.index, kind: t(`mission.kind.${focusMeter.kind}`) })}</h2>
+      <span className="drums empty" aria-hidden="true">{[0, 1, 2, 3].map((slot) => <span key={slot} className="drum" />)}</span>
+      <p className="helper">{t("mission.focusHelp")}</p>
+    </section>}
+
+    <section className="mission-ledger" aria-label={t("mission.ledger")}>
+      <div className="ledger-head"><h2>{t("mission.ledger")}</h2><span>{t("mission.readOf", { done: readCount })}</span></div>
+      <ol>
+        {meters.map((meter) => {
+          const done = meter.value !== null;
+          return <li key={meter.index} className={done ? "done" : ""}>
+            <div className="ledger-row">
+              <span className="ledger-name">{t("mission.meterName", { n: meter.index, kind: t(`mission.kind.${meter.kind}`) })}</span>
+              {done && meter.image_url && token
+                ? <ProtectedImage path={meter.image_url} token={token} alt={t("mission.photoOf", { n: meter.index })} unavailableLabel={t("mission.noPhoto")} />
+                : !done && <span className="ledger-note">{meter.index === current && tone !== "done" ? t("mission.next") : t("mission.notYet")}</span>}
+            </div>
+            {done && meter.value && <p className="ledger-value"><Drums value={meter.value} /><span className="sr-only">{meter.value}</span><span className="unit">{t(`mission.unit.${meter.kind}`)}</span></p>}
+          </li>;
+        })}
+      </ol>
+    </section>
+
+    <p className="mission-footnote">{t("mission.footnote")}</p>
+  </div>;
 }

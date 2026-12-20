@@ -177,3 +177,16 @@ export interface RobotCapture {
   image_url: string;
   submitted_reading_id: number | null;
 }
+
+/** Pi mission state names from engineering_project/20_SOFTWARE_AGV_PLAN.md §4 (proposal: pi/REQUESTS.md). */
+export type MissionState = "INIT" | "READY" | "PERIMETER" | "METER_STOP" | "SWEEP" | "ROW_END" | "OBSTACLE_WAIT" | "STOPPED" | "FAULT" | "DONE";
+export interface MissionMeter { index: number; kind: "water" | "electricity"; value: string | null; image_url: string | null; }
+export interface MissionStatus {
+  state: MissionState | null;
+  current_meter: number | null;
+  battery_v: number | null;
+  fault: string | null;
+  meters: MissionMeter[];
+  updated_at: string | null;
+  pi_connected: boolean;
+}

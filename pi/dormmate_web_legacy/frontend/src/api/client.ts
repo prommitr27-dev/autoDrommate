@@ -1,4 +1,4 @@
-import type { Assignment, Bill, BillingCycle, BillingRate, CurrentUser, MaintenanceRequest, MaintenanceStatus, Meter, MeterEvidence, MeterReading, MeterReadingsPage, MeterType, NotificationDelivery, Payment, Resident, ResidentBill, ResidentDetail, ResidentPayment, ResidentProfile, ResidentRoom, ResidentsPage, RobotCapture, RobotStatus, Room, TokenResponse, UsagePoint, VerificationStatus } from "./types";
+import type { Assignment, Bill, BillingCycle, BillingRate, CurrentUser, MaintenanceRequest, MaintenanceStatus, Meter, MeterEvidence, MeterReading, MeterReadingsPage, MeterType, NotificationDelivery, Payment, Resident, ResidentBill, ResidentDetail, ResidentPayment, ResidentProfile, ResidentRoom, ResidentsPage, MissionStatus, Room, TokenResponse, UsagePoint, VerificationStatus } from "./types";
 
 const configuredBaseUrl = import.meta.env.VITE_API_BASE_URL;
 // The production/demo SPA is served by FastAPI, whose APIs are mounted under
@@ -173,11 +173,7 @@ export const residentApi = {
 
 
 export const robotApi = {
-  status: (token: string) => request<RobotStatus>("/robot/status", {}, token),
-  captures: (token: string) => request<RobotCapture[]>("/robot/captures", {}, token),
-  command: (token: string, command: string) => request<{ accepted: boolean }>("/robot/esp32/command", { method: "POST", body: JSON.stringify({ command }) }, token),
-  takePicture: (token: string) => request<{ accepted: boolean }>("/robot/pi/capture", { method: "POST" }, token),
-  submitCapture: (token: string, id: number, room_number: string, meter_type: MeterType) => request<{ capture: RobotCapture; reading_id: number }>(`/robot/captures/${id}/submit`, { method: "POST", body: JSON.stringify({ room_number, meter_type }) }, token),
-  discardCapture: (token: string, id: number) => request<RobotCapture>(`/robot/captures/${id}/discard`, { method: "POST" }, token),
-  serverOcr: (token: string, id: number) => request<RobotCapture>(`/robot/captures/${id}/server-ocr`, { method: "POST" }, token),
+  mission: (token: string) => request<MissionStatus>("/robot/mission", {}, token),
+  start: (token: string) => request<{ accepted: boolean }>("/robot/mission/start", { method: "POST" }, token),
+  stop: (token: string) => request<{ accepted: boolean }>("/robot/mission/stop", { method: "POST" }, token),
 };
