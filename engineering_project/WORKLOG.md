@@ -1,5 +1,13 @@
 # WORKLOG
 
+## 2026-12-21 — ตรวจ Deck_Rear/ฝาแบตก่อนแก้ ได้candidateที่ผ่านแต่พักapplyเพราะสถานะแก้ค้าง
+- โจสั่งแก้สองจุด ตรวจGit16aba31และคิวเดิมว่าง รักษาGantt3ไฟล์/IR1ไฟล์ที่ค้างของแชตอื่น 258หยุดที่guardก่อนแตะต้นฉบับ 259ยืนยันFusionv119/latest119,modified=true,383solids,timeline978,33nativepartsvolume/faces/occurrenceยังตรงเดิม ไม่มีfeatureใหม่ ขอให้โจระบุสิ่งที่แก้ค้าง ไม่เดาหรือdiscard/saveทับ
+- 260ทำcandidateในtemporarydocและตรวจsourcefullsnapshot/modified/timelineคงเดิมหลังปิดtemp:Deck_RearAตัดD7แนวดิ่งเหนือผิวz54,Bหลบรางขวาเต็ม2mmและเชื่อมช่องขาดเดิม ตัดรวม74.158006mm³คงฐาน/รูเสา/ช่องไทร์/บ่าน็อตยึดฝา ตรวจD3/6/6.4/7เหนือแผ่นผ่าน D7เป็นขนาดออกแบบไม่ใช่ผลวัดฮาร์ดแวร์จริง
+- พบสาเหตุฝาแบตจากงาน168:plugอุดรูเริ่มy245.95ชนบ่าจบ246 วงแหวนØ6.4/รูØ3.2ล้ำ0.05mm=1.2063716mm³ต่อข้าง ตัดเฉพาะฝาด้วยSkirtเดิมรวม2.412743mm³ คงแกนM3และหน้าขันชิด ไม่เพิ่มgap/ไม่แก้Skirt
+- `verify_deck_door_clearance.py`ตรวจcandidateexportผ่านหลังเทียบชนิดgeometryให้ถูก:STLfacetD6.98ติดเล็ก0.001076mm³จึงscreeninscribedD6.94ตามsurfaceTol0.03/nativeD7ยัง0,การแบ่งรูØ3.2ใหม่ต่างmeshฐาน0.008538แม้nativeฐานไม่เปลี่ยน,และreferenceฝาใช้ระนาบclamping246แทนmeshcylinderที่แบ่งผิวไม่ตรงกัน ไม่ลดเกณฑ์native ข้อจำกัดและค่าดิบอยู่[รายงาน](../cad/review/deck_door_candidate_2026-12-21.md)
+- Candidateทั้งสองหนึ่งsolid/watertight/ขนาดเดิม ระยะผิวเทียบอิสระDeck0.010280mm/ฝา0.000052mm คัดกรอง63คู่ไม่เพิ่มclashใหม่ (แยกจุดmeshเล็กเดิมและฝา/RR0.009522ที่native0) SHA33ฐาน/N20v119คงเดิม สร้างภาพจุดหลบและ[ชุดcandidate](../cad/print_candidates/Deck_Door_clearance_2026-12-21/README.md)
+- เตรียม261ในjobs_holdและตรวจsyntax คง381solids/การแสดงผลและมีrollbackเฉพาะfeatureใหม่ **ไม่เข้าคิว/ไม่แก้หรือsaveต้นฉบับ/ไม่มีv120ใหม่** รอคำตอบโจเรื่องสถานะแก้ค้างแล้วตรวจสดต่อ อัปเดตFACTS/STATE/NEXT/Notebook/BOM/Drawingแหล่งงานค้าง ไม่สั่งพิมพ์หรือข้ามทั้งหุ่น M1เปิด
+
 ## 2026-12-21 — ตรวจงานก่อนแก้ N20; Fusion v119 และ STL รุ่นแก้ผ่านตรวจ
 - โจเปิดโมเดลแล้วสั่งตรวจงานก่อนแก้ ตรวจUIและBridge:253ยืนยันv118ไม่มีงานแก้ค้าง/latest118,383solids/timeline976,33nativepartsและSHAชุดฐานตรงครบ ผล[253](../cad/bridge/results/253_inspect_v118_before_n20_edit.json)
 - NativeยืนยันN20/Floor_A30.6024mm³ที่z4.88–5.00; คู่เล็ก4คู่จากmeshauditมีnativeintersection0 จึงไม่ใช้เป็นเหตุพัก/พิมพ์ซ้ำ ฝาแบต/Skirt_RL,RRมีnativeซ้อนข้างละ1.2063716mm³ยังต้องจำแนกรอยต่อ ไม่แก้ในรอบนี้

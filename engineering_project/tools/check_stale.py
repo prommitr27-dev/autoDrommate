@@ -25,6 +25,7 @@ def markdown_files():
 
 # (regex, what replaced it)
 RETIRED = [
+    (r"\| ตรวจประกอบ native ล่าสุด \| ตรวจv118ก่อนแก้ผ่านงาน253:", "Current inspection260 has verified Deck_Rear/Battery_Door candidates; source remains v119 with pre-existing unsaved state. Hold apply261 until Joo identifies those changes; no physical fit or M1 closure."),
     (r"^- autoDrommate อยู่ในขั้น Conceptual Design$", "Current M1 print/fit work with saved Fusion v119; use PROJECT_STATE/NEXT_STEPS, not the old conceptual-design status."),
     (r"\| N20 รุ่นแก้จุดซ้อน Floor_A \| \*\*mesh candidate เท่านั้น\*\*|ล่าสุด Fusion v118|ชิ้นพิมพ์ล่าสุด v118, 2026-12-15", "N20 native repair saved and verified as Fusion v119 (256/257, 2026-12-21); use the v119 N20 STL plus the 32 unchanged v118 parts. Digital geometry only; slicer/physical fit and M1 remain open."),
     (r"โจแจ้งว่าคาดว่าพิมพ์แล้ว|โจคาดว่าพิมพ์ `Deck_Rear` แล้ว", "Joo confirmed Deck_Rear has been printed on 2026-12-21. Actual print date/settings and physical fit are unverified; do not request part-name confirmation again. M1 stays open."),

@@ -1,5 +1,7 @@
 # Engineering Drawing — Draft
 
+**อัปเดต21ธ.ค.:** Deck_Rear/Battery_Doorมี[candidateหลบรูและplug](../../cad/review/deck_door_candidate_2026-12-21.md)ผ่านตรวจแล้ว แต่ยังไม่แก้/saveต้นฉบับเพราะรอข้อมูลสถานะแก้ค้าง Nativeที่เซฟยังv119 อย่าออกDrawingผลิตสองชิ้นนี้จากcandidateจนยืนยันrevisionจริง Skirtและแกนรูคงเดิม
+
 ## ภาพรวมประกอบ
 
 **WARDEN / autoDrommate — แผนจัดทำ Drawing วันที่ 2026-12-17; อัปเดตแหล่งnative21ธ.ค.2026**

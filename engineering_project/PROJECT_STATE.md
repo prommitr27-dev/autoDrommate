@@ -1,5 +1,11 @@
 # PROJECT_STATE (สถานะล่าสุด 2026-12-21)
 
+## 2026-12-21 — candidate Deck_Rear/ฝาแบตผ่าน; รอข้อมูลสถานะแก้ค้างก่อน apply
+- โจสั่งแก้จุดที่เหลือโดยตรวจงานก่อนแก้ 258หยุดก่อนแตะแบบเพราะFusionmodified=true;259ยืนยันv119/latest119,383solids,timeline978 ชิ้นพิมพ์33ชิ้นยังตรงเดิม ไม่มีfeatureใหม่ แต่ยังไม่ทราบสาเหตุแก้ค้าง ขอข้อมูลโจแล้ว ไม่discard/reset/saveโดยเดา
+- 260ตรวจcandidateในtemporarydocโดยรักษาสถานะเดิม ต้นฉบับยังไม่แก้/save: Deck_RearทางØ7A/Bผ่าน คงแผ่นz50–54/รูเสา/ช่องไทร์/บ่าน็อตฝา ตัดnative74.158006mm³ รางขวาหลบเต็มความหนาเชื่อมช่องขาดเดิม ไม่เหลือขอบบาง ฝาแบตเล็มannularplugล้ำผิว0.05mmรวม2.412743mm³ทำให้ไม่ซ้อนSkirt ไม่ต้องแก้Skirt
+- [Candidate2ชิ้นและภาพ](../cad/print_candidates/Deck_Door_clearance_2026-12-21/README.md)ผ่านหนึ่งsolid/watertight/ขนาดเดิม/เทียบการตัดอิสระ/63คู่ที่เกี่ยว ไม่มีclashใหม่จากการคัดกรอง รายงานแยกmeshchorderrorออกจากnativeD7ที่ตรวจ0 ไม่อ้างfitจริงหรือหัวน็อตจริงØ7
+- งาน261พร้อมในjobs_hold/syntaxผ่าน แต่ยังไม่เข้าคิว รอข้อมูลสถานะค้างแล้วตรวจสดก่อนapply/save/exportรุ่นใหม่ ไม่มีv120ที่เซฟหรือSTLproductionรุ่นใหม่ในรอบนี้ คงplate3ของโจและN20v119 ไม่แตะGantt/IRอีกแชต **M1ยังเปิด**
+
 ## 2026-12-21 — ตรวจต้นฉบับก่อนแก้และเซฟ N20 เป็น Fusion v119 แล้ว
 - โจเปิดโมเดลและให้ตรวจงานก่อนแก้ งาน253ยืนยันoriginalv118ไม่มีงานแก้ค้าง383solids/timeline976,33nativepartsตรงmanifest/SHA33STLฐานตรงครบ Bridgeทำงาน ไม่มีคิวงานเก่าค้าง
 - NativeยืนยันN20/Floor_Aซ้อน30.6024mm³จริงหนา0.12mm; อีก4คู่เล็กจากmeshauditมีnativeintersection0 ส่วนBattery_Door/Skirt_RL,RRมีnativeซ้อนข้างละ1.2063716mm³ต้องทบทวนรอยต่อ ยังไม่แก้ รวมDeck_Rearทางหัวสกรูคงค้าง
