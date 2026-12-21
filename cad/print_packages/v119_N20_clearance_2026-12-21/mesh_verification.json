@@ -1,0 +1,191 @@
+{
+  "status": "passed",
+  "raw_file": "cad\\print_packages\\v119_N20_clearance_2026-12-21\\_raw_fusion\\Brush_Motor_Holder_N20.stl",
+  "raw_sha256": "cad6c4ec0b28df97e11a8218fe22d356ba7d5aa025825e7a795c424f1755212b",
+  "print_file": "cad\\print_packages\\v119_N20_clearance_2026-12-21\\STL\\06_Brush_Motor_Holder_N20_v119.stl",
+  "print_sha256": "6009e50377e46467f376a5d9f10720e8340fd9316a228008c128ede93a7fff55",
+  "mesh_volume_mm3": 4887.115186892899,
+  "removed_mesh_mm3": 30.602372129057585,
+  "added_mesh_mm3": 0.0,
+  "removed_world_bounds_mm": [
+    [
+      204.5,
+      23.780000686645508,
+      4.880000114440918
+    ],
+    [
+      225.0,
+      36.220001220703125,
+      5.0
+    ]
+  ],
+  "v118_mesh_minus_brep_volume_mm3": 0.09546218110244808,
+  "candidate_mesh_minus_brep_volume_mm3": 0.09548810984506417,
+  "independent_candidate_symmetric_difference_mm3": 0.0,
+  "print_size_mm": [
+    28.0,
+    34.0,
+    16.200000762939453
+  ],
+  "watertight": true,
+  "connected_solids": 1,
+  "floor_intersection_mm3": 0.0,
+  "other_32_print_part_intersections": [
+    {
+      "part": "Floor_A",
+      "intersection_mm3": 0.0
+    },
+    {
+      "part": "Floor_B",
+      "intersection_mm3": 0.0
+    },
+    {
+      "part": "Deck_Front",
+      "intersection_mm3": 0.0
+    },
+    {
+      "part": "Deck_Rear",
+      "intersection_mm3": 0.0
+    },
+    {
+      "part": "Brush_Head_Holder",
+      "intersection_mm3": 0.0
+    },
+    {
+      "part": "Brush_Adapter",
+      "intersection_mm3": 0.0
+    },
+    {
+      "part": "Debris_Tray",
+      "intersection_mm3": 0.0
+    },
+    {
+      "part": "Brush_Guard",
+      "intersection_mm3": 0.0
+    },
+    {
+      "part": "Cover_Front",
+      "intersection_mm3": 0.0
+    },
+    {
+      "part": "Cover_Rear",
+      "intersection_mm3": 0.0
+    },
+    {
+      "part": "Skirt_FL",
+      "intersection_mm3": 0.0
+    },
+    {
+      "part": "Skirt_FR",
+      "intersection_mm3": 0.0
+    },
+    {
+      "part": "Skirt_RL",
+      "intersection_mm3": 0.0
+    },
+    {
+      "part": "Skirt_RR",
+      "intersection_mm3": 0.0
+    },
+    {
+      "part": "Battery_Door",
+      "intersection_mm3": 0.0
+    },
+    {
+      "part": "Face_Plate",
+      "intersection_mm3": 0.0
+    },
+    {
+      "part": "Eye_L",
+      "intersection_mm3": 0.0
+    },
+    {
+      "part": "Eye_R",
+      "intersection_mm3": 0.0
+    },
+    {
+      "part": "Front_Grille",
+      "intersection_mm3": 0.0
+    },
+    {
+      "part": "Fender_L",
+      "intersection_mm3": 0.0
+    },
+    {
+      "part": "Fender_R",
+      "intersection_mm3": 0.0
+    },
+    {
+      "part": "Camera_Window_Cap",
+      "intersection_mm3": 0.0
+    },
+    {
+      "part": "Front_Bumper",
+      "intersection_mm3": 0.0
+    },
+    {
+      "part": "PanTilt_Shroud",
+      "intersection_mm3": 0.0
+    },
+    {
+      "part": "Top_Handle",
+      "intersection_mm3": 0.0
+    },
+    {
+      "part": "Wheel_Liner_L",
+      "intersection_mm3": 0.0
+    },
+    {
+      "part": "Wheel_Liner_R",
+      "intersection_mm3": 0.0
+    },
+    {
+      "part": "Fan_Cover",
+      "intersection_mm3": 0.0
+    },
+    {
+      "part": "Stripe_L",
+      "intersection_mm3": 0.0
+    },
+    {
+      "part": "Stripe_R",
+      "intersection_mm3": 0.0
+    },
+    {
+      "part": "Cover_Post_L",
+      "intersection_mm3": 0.0
+    },
+    {
+      "part": "Cover_Post_R",
+      "intersection_mm3": 0.0
+    }
+  ],
+  "original_33_stl_sha256_unchanged": true,
+  "transform_from_fusion": [
+    [
+      -1.0,
+      0.0,
+      0.0,
+      232.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      47.0
+    ],
+    [
+      0.0,
+      0.0,
+      -1.0,
+      18.200000762939453
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "limitations": "Digital geometry checks only; slicer/support and physical fit remain pending."
+}

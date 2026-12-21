@@ -2,7 +2,7 @@
 
 ## ภาพรวมประกอบ
 
-**WARDEN / autoDrommate — แผนจัดทำ Drawing วันที่ 2026-12-17**
+**WARDEN / autoDrommate — แผนจัดทำ Drawing วันที่ 2026-12-17; อัปเดตแหล่งnative21ธ.ค.2026**
 
 เอกสารนี้ต่อยอดแม่แบบเดิมเป็นรายการแผ่นแบบ มุมมอง และมิติที่ต้องใส่ ยังไม่มีภาพฉายหรือ PDF ฉบับส่ง สถานะทั้งชุดเป็น **DRAFT / รอตรวจ** ไม่ใช่แบบอนุมัติผลิต และไม่ใช้ปิด M1
 
@@ -16,17 +16,17 @@
 |---|---|---|
 | S1 | [FACTS](../../engineering_project/FACTS.md) | ค่าปัจจุบันและคำยืนยันของโจ; ใช้ก่อนเอกสารเก่าที่ขัดกัน |
 | S2 | [PROJECT_STATE](../../engineering_project/PROJECT_STATE.md), [NEXT_STEPS](../../engineering_project/NEXT_STEPS.md) | สถานะ M1 และผลจริงที่ยังขาด |
-| S3 | [PRINT_LIST.csv](../../cad/print_packages/v118_2026-12-15/PRINT_LIST.csv), [native export manifest](../../cad/print_packages/v118_2026-12-15/fusion_export_manifest.json) | ชื่อ/จำนวนชิ้นพิมพ์ v118 และการตามกลับต้นทาง |
+| S3 | [PRINT_LIST.csv](../../cad/print_packages/v118_2026-12-15/PRINT_LIST.csv), [native export manifest](../../cad/print_packages/v118_2026-12-15/fusion_export_manifest.json) | ฐานv118สำหรับ32ชิ้นไม่เปลี่ยน; N20ใช้[v119 delta](../../cad/print_packages/v119_N20_clearance_2026-12-21/native_export_manifest.json)แทน จำนวนหุ่น33เท่าเดิม |
 | S4 | [ตรวจชุดพิมพ์ v118](../../cad/review/250_print_preparation_2026-12-15.md), [ผล job251](../../cad/bridge/results/251_verify_v118_print_package.json) | ยืนยัน revision/33 ชิ้นจากหลักฐานที่บันทึกแล้ว |
 | S5 | [audit รูอินเสิร์ต](../../cad/review/241_heatset_audit_2026-12-15.md), [อินเสิร์ตยืนยันแล้ว](../../cad/review/242_confirmed_inserts_2026-12-15.md) | พิกัดรู ความลึก และ OD4 L5; สถานะเก่าใน audit ใช้เฉพาะส่วนที่ไม่ถูกแทน |
 | S6 | [ถาด power board](../../cad/review/239_power_board_tray_2026-12-15.md), [HW-517](../../cad/review/246_hw517_2026-12-15.md) | รูปแบบยึดเชิงกล ระยะรองรับ และข้อค้าง fit |
 | S7 | [ตรวจที่ยึด TCRT](../../engineering_project/environment/CAD_RECOVERY_236_237_2026-12-15.md) | ที่ยึดมีอยู่แล้วตั้งแต่ v113; ไม่สร้างซ้ำ |
-| S8 | [ชิ้นทดลองอินเสิร์ตและตารางผล](../../cad/prototypes/heatset_M3_OD4_L5_2026-12-15/README.md) | ภาคผนวก coupon; ผลฝังจริงยังรอ |
+| S8 | [ชิ้นทดลองอินเสิร์ตและตารางผล](../../cad/prototypes/heatset_M3_OD4_L5_2026-12-15/README.md) | ภาคผนวกcoupon; โจเลือกØ4.0ทั้งสองแบบแล้ว18ธ.ค.จากลองฝัง/เริ่มขัน ไม่ใช่ผลแรงยึด |
 | S9 | [BOM ปัจจุบัน §1](../../engineering_project/10_BOM_PRINT_LIST.md), [รายการซื้อ/น็อตหมวด F](../../engineering_project/SHOPPING_LIST.md) | BOM ประกอบและชนิดสกรูล่าสุด; ตรวจส่วนประวัติก่อนนำมาใช้ |
 | S10 | [ผลตรวจชิ้นที่ใช้แบบร่วมกัน](PART_REUSE_AUDIT.json) | ตรวจ SHA256 ของ STL33ไฟล์ และเทียบคู่ชิ้นเพื่อวางแผนใช้แบบรายชิ้นร่วมกัน; ไม่ใช่ผลประกอบหรือ tolerance ผลิต |
 | S11 | [PDF Drawing เก่า15หน้า](<C:/Users/admin/Desktop/robot_archive_2026-12-15/pdf/ROBOT DRAWING SET 670610769.pdf>), [SolidWorks Drawing](<C:/Users/admin/Desktop/robot_archive_2026-12-15/drawings/ROBOT DRAWINGS.SLDDRW>), [SolidWorks BOM](<C:/Users/admin/Desktop/robot_archive_2026-12-15/drawings/ROBOT BOM.SLDDRW>) | ใช้รูปแบบจัดหน้า/ตาราง/มุมมองจากPDFเป็นต้นแบบ พบต้นฉบับSLDDRWแล้วแต่ไม่ได้เปิด CAD; ไฟล์อยู่archiveนอกrepo |
 
-Git ตั้งต้น `83f05d9`; หลักฐาน CAD ล่าสุดใน repo คือ Fusion **v118 / job251 (2026-12-15)** ไม่ได้ตรวจ Fusion สดรอบนี้ โจแจ้งใน thread วันที่ 17 ธ.ค. ว่าเริ่มทดลองพิมพ์ชิ้นเทสแล้ว แต่ยังไม่มีผลฝังอินเสิร์ตหรือหลักฐานปิด M1
+Gitตั้งต้นแผน83f05d9เป็นประวัติ17ธ.ค.; **แหล่งnativeล่าสุดFusionv119 / งาน257 (21ธ.ค.)** เซฟและตรวจสดแล้ว แก้เฉพาะN20ลบFloor_A30.6024mm³ คงขนาด/รู อีก32ชิ้นตรงmanifestv118เดิม DrawingN20ต้องใช้nativev119 ไม่ใช้STLเก่า;ยังไม่มีSTEP/SolidWorksDrawing/PDFใหม่และยังรอtemplateโจ ผลcoupon18ธ.ค.เลือกØ4.0แล้ว ส่วนM1ยังเปิด ดู[รายงาน](../../cad/review/v119_n20_clearance_2026-12-21.md)
 
 ภาพรวมที่ต้องจัดทำภายหลัง: ภาพประกอบปิดฝาครบพร้อมกล้อง Brio 1 ตัวบน Pan-Tilt, ภาพเปิดฝาแสดงการวางชิ้นส่วน และภาพระเบิดพร้อม balloon/BOM ชิ้นซื้อกับ Pan-Tilt เดิมให้แสดงเป็นชิ้นซื้อ/ของเดิม ภาพ job125 เป็นประวัติ ไม่ใช้แทนภาพ v118
 

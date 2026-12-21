@@ -1,7 +1,7 @@
 # AI Context
 งานวางแผนหลัก (gate G0-G7) อยู่ใน engineering_project/ ถ้าขัดกับไฟล์ใน docs/ ให้ยึด engineering_project/01_REQUIREMENTS.md
 ## ข้อกำหนดยืนยันจากแชต
-- autoDrommate อยู่ในขั้น Conceptual Design
+- autoDrommate อยู่ระหว่าง M1 พิมพ์ทดลอง/ลองสวม: nativeล่าสุดFusionv119แก้N20หลบFloor_Aแล้ว21ธ.ค.2026 อีก32ชิ้นใช้STLฐานv118เดิม ดู[สถานะปัจจุบัน](engineering_project/PROJECT_STATE.md); งานIR/fitและจุดค้างยังเปิด ไม่เริ่มโครงการใหม่หรือข้ามไปทดสอบทั้งหุ่น
 - กว้าง × ยาวรวมไม่เกิน 25 × 25 ซม.
 - โครง PETG แบบ Modular
 - Brio 4K มี 2 ตัว ติดตั้ง 1 ตัวบน Pan-Tilt (2026-11-25, engineering_project/18)

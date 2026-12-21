@@ -423,7 +423,17 @@ Brio ตัวเดียวบน Pan-Tilt ก้มอ่านมิเต�
 
 พักเริ่มพิมพ์ชิ้นที่เกี่ยวตามNEXT_STEPS ไม่ฝืนขัน ไม่ขยายรูเอง ไม่ใช้meshปิดแทนความพร้อมประกอบ ทุกผลเป็นการตรวจดิจิทัลและรายงานโจ ยังไม่มีการแก้แบบ/ผลขันหรือfitผ่าน **M1ยังเปิด**
 
-## 21 DEC 2026 — เตรียมแก้ N20 และเลือก plate สามชิ้น
+## 21 DEC 2026 — ตรวจ native ก่อนแก้และบันทึก N20 v119
+
+โจเปิดโมเดลและให้ตรวจงานก่อนแก้ Bridge253ยืนยันv118ไม่มีงานแก้ค้าง/latestcloud118,383solids,timeline976 และnative33ชิ้นตรงmanifestเดิม [รายงานพร้อมผลและข้อจำกัด](../cad/review/v119_n20_clearance_2026-12-21.md)
+
+พบN20/Floor_Aซ้อนจริง30.6024mm³หนา0.12mm ส่วน4คู่เล็กจากmeshauditมีnativeintersection0 ฝาแบต/Skirtท้ายซ้อนข้างละ1.2063716mm³คงรอจำแนกรอยต่อ ไม่แก้ในงานนี้ ตรวจcandidateจากnativeและเทียบcandidateอิสระผ่านก่อนใช้256แก้เฉพาะholderลบFloor_A คงขนาด/รู/แกนและอีก382solidsเดิม งาน257ยืนยันเซฟ **v119/latestcloud ไม่มีงานแก้ค้าง383solids,timeline978**
+
+ไฟล์ใหม่[06_Brush_Motor_Holder_N20_v119.stl](../cad/print_packages/v119_N20_clearance_2026-12-21/STL/06_Brush_Motor_Holder_N20_v119.stl) หนึ่งsolid/watertight ขนาด28×34×16.2mm ซ้อนFloor_A0/อีก32ชิ้น0 ไม่มีเนื้อเพิ่ม/เปลี่ยนตำแหน่ง/scale ตรงcandidateอิสระ ไฟล์ฐาน33STL/ZIPเดิมคงทุกSHA; อีก32ชิ้นไม่exportซ้ำ
+
+252หยุดที่exporttemporaryและ255หยุดที่fileguardก่อนแก้ เก็บหลักฐานเดิม ไม่replay ทั้งสองปัญหาแก้ในงานใหม่254/256ตามรายงาน ยังไม่Slice/สร้างG-code/พิมพ์หรือfitจริง ไม่เพิ่มN20เข้าplate3ที่โจเลือกเอง **M1ยังเปิด** Drawingอัปเดตแหล่งnativev119แต่ยังรอtemplateSolidWorks Ganttที่อีกแชตแก้คงไว้
+
+## 21 DEC 2026 — เตรียมแก้ N20 และเลือก plate สามชิ้น (ก่อนตรวจ native; ผลต่อเนื่องด้านบน)
 
 โจยืนยันล่าสุดว่า plate4 **ยังไม่เริ่ม** แทนคำตอบก่อนหน้าว่ากำลังพิมพ์ แล้วเลือก Floor_B + Brush Adapter + Brush_Head_Holderก่อน เอาN20ออก [ภาพPreviewและคำอธิบาย](evidence/brush_print/README.md) เป็นหลักฐานเตรียมพิมพ์เท่านั้น ตัวเลข9h43m/42.61mเป็นของplate4 ต้องSliceใหม่ ไม่ใช่ผลพิมพ์จริง
 

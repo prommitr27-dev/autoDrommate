@@ -1,6 +1,6 @@
 # N20 × Floor_A — candidate 21 DEC 2026
 
-**ยังไม่ใช่รุ่น Fusion ที่เซฟแล้ว และยังไม่อนุมัติให้ใส่ใน plate ใช้งานจริง**
+**เก็บเป็นหลักฐานcandidateก่อนแก้ — รุ่นใช้งานต่อคือ [native v119 ที่เซฟและตรวจแล้ว](../../print_packages/v119_N20_clearance_2026-12-21/README.md)** ตัวcandidateนี้ไม่ใช่ไฟล์แทนรุ่นใหม่
 
 สร้าง `06_Brush_Motor_Holder_N20_floor_clearance_CANDIDATE.stl` จาก STL v118 เดิม โดยลบเฉพาะเนื้อที่ซ้อน Floor_A ไม่ย้าย/หมุน/ย่อขยาย ไม่เพิ่มค่าเผื่อหรือเนื้อใหม่ ขนาดยัง 28 × 34 × 16.2 mm เดิม ไม่เขียนทับชุดพิมพ์ v118
 
@@ -8,6 +8,6 @@
 
 [ผลตรวจและ SHA256](verification.json) · [เครื่องมือสร้าง](../../../engineering_project/tools/prepare_n20_floor_candidate.py)
 
-ขั้นถัดไป: เปิด original `autoDrommate chassis v1` ที่เซฟ v118 และไม่มีงานแก้ค้าง → รัน **งานใหม่** preflight252 ที่เตรียมใน jobs_hold เมื่อพร้อม → ตรวจ native candidate → งาน apply/save แยกที่มี guard → export ชิ้นเปลี่ยนเข้ารุ่นใหม่ ตรวจ Slice ก่อนส่งพิมพ์ ห้ามรันงานเก่า/รีเซ็ต done-state ชุด 3 ชิ้น Floor_B + Brush Adapter + Brush_Head_Holder ใช้ v118 เดิมตามโจได้ โดยยังต้องตรวจ Preview ของ plate ใหม่
+ผลต่อเนื่อง: ตรวจnative253/254 → แก้/save256 → ยืนยันv119/export257แล้ว ไม่ต้องรัน252ซ้ำ (252หยุดที่temporaryexportและเก็บlogไว้) ใช้STLv119จากลิงก์ด้านบนเพื่อตรวจSlice ไม่ใช้candidateนี้แทนไฟล์จากnative ชุด3ชิ้นของโจคงเดิม
 
 M1 ยังเปิด; จุด Deck_Rear/ฝาแบต/Skirt และ J4 คงค้างตาม NEXT_STEPS ไม่ใช่ส่วนที่แก้ใน candidate นี้

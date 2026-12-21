@@ -25,6 +25,8 @@ def markdown_files():
 
 # (regex, what replaced it)
 RETIRED = [
+    (r"^- autoDrommate อยู่ในขั้น Conceptual Design$", "Current M1 print/fit work with saved Fusion v119; use PROJECT_STATE/NEXT_STEPS, not the old conceptual-design status."),
+    (r"\| N20 รุ่นแก้จุดซ้อน Floor_A \| \*\*mesh candidate เท่านั้น\*\*|ล่าสุด Fusion v118|ชิ้นพิมพ์ล่าสุด v118, 2026-12-15", "N20 native repair saved and verified as Fusion v119 (256/257, 2026-12-21); use the v119 N20 STL plus the 32 unchanged v118 parts. Digital geometry only; slicer/physical fit and M1 remain open."),
     (r"โจแจ้งว่าคาดว่าพิมพ์แล้ว|โจคาดว่าพิมพ์ `Deck_Rear` แล้ว", "Joo confirmed Deck_Rear has been printed on 2026-12-21. Actual print date/settings and physical fit are unverified; do not request part-name confirmation again. M1 stays open."),
     (r"รู Ø4\.0 เป็นแบบปัจจุบัน ไม่ใช่ขนาดรูนำที่ยืนยันกับอินเสิร์ตจริง", "Joo selected 4.0 mm for blind and through coupons on 2026-12-18; insertion/screw-start evidence only, no strength test requested, M1 remains open."),
     (r"ยังไม่ได้สั่ง[^\n|]*(?:ฟิวส์ใบมีด[^\n|]*กระบอกฟิวส์|ตัวเก็บประจุ)|ซื้อพร้อมกันได้[^\n]*(?:ตัวเก็บประจุ|กระบอกฟิวส์)|เหลือซื้อ:[^\n]*(?:ตัวเก็บประจุ|กระบอก)", "Joo confirmed receipt against the existing list on 2026-12-18: ATO 10 A fuse plus holder (one set), 1000 uF 16 V and 470 uF 16 V capacitors (one each). Connections are documented in guide22; physical dimensions and fit remain pending, with no new installation or test result."),

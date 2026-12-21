@@ -1,5 +1,13 @@
 # WORKLOG
 
+## 2026-12-21 — ตรวจงานก่อนแก้ N20; Fusion v119 และ STL รุ่นแก้ผ่านตรวจ
+- โจเปิดโมเดลแล้วสั่งตรวจงานก่อนแก้ ตรวจUIและBridge:253ยืนยันv118ไม่มีงานแก้ค้าง/latest118,383solids/timeline976,33nativepartsและSHAชุดฐานตรงครบ ผล[253](../cad/bridge/results/253_inspect_v118_before_n20_edit.json)
+- NativeยืนยันN20/Floor_A30.6024mm³ที่z4.88–5.00; คู่เล็ก4คู่จากmeshauditมีnativeintersection0 จึงไม่ใช้เป็นเหตุพัก/พิมพ์ซ้ำ ฝาแบต/Skirt_RL,RRมีnativeซ้อนข้างละ1.2063716mm³ยังต้องจำแนกรอยต่อ ไม่แก้ในรอบนี้
+- 252exporttemporaryไม่ผ่านเพราะชื่อbodyหลังBaseFeatureเป็นBody1;finallyปิดtempไม่saveต้นฉบับ 253ตรวจซ้ำคงเดิม 254ใช้resultbodyจริงexportcandidateผ่าน; ตัวตรวจmeshครั้งแรกหยุดจากการเทียบSTLกับBRepตรงๆ แก้ตรวจส่วนเปลี่ยนเทียบbaselineผิวโค้งv118ต่างBRep0.095462mm³ และcandidateอิสระ symmetricdifference0 จึงผ่าน ไม่ลดchecks
+- 255หยุดที่relativepathguardก่อนแตะCAD งานใหม่256ระบุabsolutepathภายในrepo แก้เฉพาะN20ลบFloor_A30.6024mm³ ไม่เพิ่มเนื้อ/ย้ายรู/scale อีก382solidsคงbounds/volume/facesเดิม timeline976→978 แล้วsave งาน257ยืนยันv119latestcloudไม่มีงานแก้ค้างและexportเฉพาะN20 ไม่replay252/255หรือแก้done-state
+- [ชุดdelta v119](../cad/print_packages/v119_N20_clearance_2026-12-21/README.md):หนึ่งSTLใหม่ ขนาด28×34×16.2mm,watertight/หนึ่งsolid,Floor_Aและ32คู่ซ้อน0 ไม่มีเนื้อเพิ่ม ตรงcandidateอิสระ SHA6009e50377e46467f376a5d9f10720e8340fd9316a228008c128ede93a7fff55;อีก32ชิ้นอ้างชุดฐานv118เดิม SHA33ฐานคงเดิม ไม่มีZIPซ้ำ/G-code/Slice/สั่งพิมพ์หรือfitจริง
+- อัปเดตFACTS/STATE/NEXT/Notebook/BOM/คู่มือพิมพ์และแหล่งDrawingตามผลจริง M1เปิด แผนplate3ของโจคงFloor_B+Adapter+HeadHolderเดิม ไม่แตะGanttอีกแชต/IR/firmware/วงจรหรือทดสอบทั้งหุ่น ดู[รายงาน](../cad/review/v119_n20_clearance_2026-12-21.md)
+
 ## 2026-12-21 — แก้สถานะplate4; เตรียมN20 candidate และเลือกพิมพ์3ชิ้นก่อน
 - โจส่ง[Preview4ชิ้น](evidence/brush_print/2026-12-21_four_part_preview_NOT_STARTED.png) ยืนยันชิ้นเล็กคือAdapter/HeadHolder/N20 แต่แก้คำตอบจากกำลังพิมพ์เป็น**ยังไม่เริ่ม** แล้วเลือกFloor_B+Adapter+HeadHolderก่อน เอาN20ออก ยังไม่มีผลเริ่มหรือเสร็จชุดใหม่ Screenshotเก็บbyte-identical;9h43m/42.61mเป็นประมาณplate4 ไม่อ้างplate3
 - สร้างcandidateด้วย`prepare_n20_floor_candidate.py`: holderลบactualFloor_Aจากmeshv118 ตัด30.602372mm³ที่x204.5–225,y23.78–36.22,z4.88–5.00 ไม่ย้าย/scale ไม่มีเนื้อเพิ่ม คงbounds28×34×16.2 หนึ่งsolid/watertight/windingถูกต้องหลังexport/reload ตรวจ32คู่ไม่เหลือintersectionและ33SHAเดิมไม่เปลี่ยน ดู[verification](../cad/print_candidates/N20_floor_clearance_2026-12-21/verification.json)

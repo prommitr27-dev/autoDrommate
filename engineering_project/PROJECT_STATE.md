@@ -1,5 +1,12 @@
 # PROJECT_STATE (สถานะล่าสุด 2026-12-21)
 
+## 2026-12-21 — ตรวจต้นฉบับก่อนแก้และเซฟ N20 เป็น Fusion v119 แล้ว
+- โจเปิดโมเดลและให้ตรวจงานก่อนแก้ งาน253ยืนยันoriginalv118ไม่มีงานแก้ค้าง383solids/timeline976,33nativepartsตรงmanifest/SHA33STLฐานตรงครบ Bridgeทำงาน ไม่มีคิวงานเก่าค้าง
+- NativeยืนยันN20/Floor_Aซ้อน30.6024mm³จริงหนา0.12mm; อีก4คู่เล็กจากmeshauditมีnativeintersection0 ส่วนBattery_Door/Skirt_RL,RRมีnativeซ้อนข้างละ1.2063716mm³ต้องทบทวนรอยต่อ ยังไม่แก้ รวมDeck_Rearทางหัวสกรูคงค้าง
+- ตรวจcandidate254/meshก่อนแก้แล้ว งาน256แก้เฉพาะN20 งาน257ยืนยัน **v119เซฟแล้ว/latestcloud,document_modified=false,383solids,timeline978** อีก382solidsคงเดิม [รายงานและข้อผิดพลาดที่แก้ระหว่างตรวจ](../cad/review/v119_n20_clearance_2026-12-21.md)
+- [STL N20 v119](../cad/print_packages/v119_N20_clearance_2026-12-21/README.md)หนึ่งsolid/watertight ขนาด28×34×16.2เดิม ไม่มีเนื้อเพิ่ม ซ้อนFloor_A0/อีก32ชิ้น0 ตรงcandidateอิสระ พร้อมตรวจSlice ยังไม่มีG-code/ผลพิมพ์หรือfitผ่าน ไม่เขียนทับSTL/ZIPv118 ไม่มีreplayหรือรีเซ็ตdone-state
+- แผนโจยังคงFloor_B+Adapter+HeadHolderก่อน ใช้ไฟล์เดิมทั้ง3 ไม่เพิ่มN20เข้าplateเอง ยังไม่ยืนยันเริ่ม/เสร็จ M1เปิด J4/fitDeck_Rear/รอยต่ออื่นค้าง Ganttของอีกแชตไม่ทับ;Drawingอัปเดตแหล่งnativev119แต่ยังรอtemplateSolidWorks
+
 ## 2026-12-21 — plate4ยังไม่เริ่ม; โจเลือกพิมพ์3ชิ้น และ N20มีmesh candidate
 - คำตอบล่าสุดของโจว่า **ยังไม่เริ่ม** แทนคำตอบก่อนหน้าว่ากำลังพิมพ์ ยืนยันสามชิ้นเล็กใน[ภาพplateเดิม](evidence/brush_print/README.md)มีN20; ต่อมาเลือกพิมพ์Floor_B+Brush Adapter+Brush_Head_Holderก่อน เอาN20ออก ยังไม่มีผลเริ่ม/เสร็จใหม่ เวลาประมาณจากplate4ไม่ใช่plate3
 - สร้าง[mesh candidate N20](../cad/print_candidates/N20_floor_clearance_2026-12-21/README.md): ลบเนื้อซ้อนFloor_A30.602372mm³เฉพาะบริเวณล่าง0.12mm ขนาด/ตำแหน่งเดิม หนึ่งsolid/watertight ซ้อนFloor_Aเหลือ0 ไม่มีคู่ซ้อนกับ32ชิ้น ไม่เขียนทับ33STLเดิม ไม่ใช่ผลfitจริงหรือnative revisionใหม่

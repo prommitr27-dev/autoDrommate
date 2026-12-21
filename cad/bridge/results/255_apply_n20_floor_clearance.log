@@ -1,0 +1,16 @@
+ok=False time=0.1s at=2026-12-21 16:49:22
+
+Traceback (most recent call last):
+  File "C:/Users/admin/Desktop/robot/autoDrommate/cad/fusion_addins/ClaudeBridge/ClaudeBridge.py", line 44, in _run_job
+    exec(compile(src, path, 'exec'), g)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\robot\autoDrommate\cad\bridge\jobs\255_apply_n20_floor_clearance.py", line 17, in <module>
+    assert hashlib.sha256(Path(checked['raw_file']).read_bytes()).hexdigest() == checked['raw_sha256']
+                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\admin\AppData\Local\Autodesk\webdeploy\production\dad436f0fa7ae4c40cb28318de703cf712be1dc7\Python\lib\pathlib\__init__.py", line 777, in read_bytes
+    with self.open(mode='rb', buffering=0) as f:
+         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\AppData\Local\Autodesk\webdeploy\production\dad436f0fa7ae4c40cb28318de703cf712be1dc7\Python\lib\pathlib\__init__.py", line 771, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'cad\\print_candidates\\N20_floor_clearance_2026-12-21\\_native_preflight_254\\Brush_Motor_Holder_N20_fusion_candidate_raw.stl'

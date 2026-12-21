@@ -1,0 +1,13 @@
+{
+  "status": "native_candidate_exported_source_unchanged",
+  "source_version": 118,
+  "cloud_latest_version": 118,
+  "candidate_mm3": 4887.019696840854,
+  "lumps": 1,
+  "exported_body_name_in_temporary_document": "Body1",
+  "candidate_raw_file": "C:\\Users\\admin\\Desktop\\robot\\autoDrommate\\cad\\print_candidates\\N20_floor_clearance_2026-12-21\\_native_preflight_254\\Brush_Motor_Holder_N20_fusion_candidate_raw.stl",
+  "candidate_raw_sha256": "e1353dd0a1d855e62d99013c46758d605ec23f63671e1f1804118d36511f12c3",
+  "source_document_modified": false,
+  "source_bodies_unchanged": 383,
+  "next": "Validate raw native candidate mesh before any source editing/save."
+}

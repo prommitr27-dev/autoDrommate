@@ -1,0 +1,12 @@
+ok=False time=2.3s at=2026-12-21 16:44:15
+
+Traceback (most recent call last):
+  File "C:/Users/admin/Desktop/robot/autoDrommate/cad/fusion_addins/ClaudeBridge/ClaudeBridge.py", line 44, in _run_job
+    exec(compile(src, path, 'exec'), g)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\robot\autoDrommate\cad\bridge\jobs\252_preflight_n20_floor_clearance.py", line 91, in <module>
+    options = target.exportManager.createSTLExportOptions(body, str(target_path))
+  File "C:\Users/admin/AppData/Local/Autodesk/webdeploy/production/dad436f0fa7ae4c40cb28318de703cf712be1dc7/Api/Python/packages\adsk\fusion.py", line 42446, in createSTLExportOptions
+    return _fusion.ExportManager_createSTLExportOptions(self, *args)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+RuntimeError: 3 : Invalid parameters: geometry is null
