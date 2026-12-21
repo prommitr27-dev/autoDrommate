@@ -1,5 +1,10 @@
 # WORKLOG
 
+## 2026-12-21 — ส่งภาพตำแหน่งบอร์ด Deck_Rear ให้โจลองสวม
+- สร้างrenders/2026-12-21_Deck_Rear_board_fit_map.pngด้วยtools/render_deck_rear_fit_map.py จากSTLv118ตรวจSHAและตำแหน่งในหลักฐาน239/238/247 มีหมายเลขpower board/MINI560servo/HW-517และช่องไทร์ ไม่แก้geometryหรือเปิดคิวCAD
+- เพิ่มภาพ/ที่มาลงNotebookและลิงก์งานถัดไป เตรียมevidence/deck_rear_fitสำหรับรูปด้านบน/ด้านข้าง/ไทร์และสาย ยังไม่มีผลfitจริง ไม่ปิดM1 ไม่แก้โค้ดIRหรือไฟล์Ganttที่อีกแชตกำลังทำ
+
+
 ## 2026-12-21 — sync GitHub และยืนยันชิ้นพิมพ์ Deck_Rear
 - ตรวจremote prommitr27-dev/autoDrommate และGitHubmain aa4ef72808f5ae20f06103070311c86af239e449 (mergePR4/63f019f) อ่านการเปลี่ยนแปลงAGENTS/skill/สถานะแล้ว fast-forwardจาก158231f โดยไม่stash/resetหรือทับโค้ดIRที่โจแก้ค้าง; ตรวจSHA256ก่อน/หลังตรงกัน โฟลเดอร์แตกSTLเดิมคงไว้
 - โจยืนยันล่าสุดว่า **ชิ้นหุ่นที่พิมพ์แล้วคือDeck_Rear** แทนรายงานคาดว่าด้านล่าง ไม่ใช่ผลตรวจชิ้นงาน/ลองสวมผ่าน วันพิมพ์จริงและค่าพิมพ์ที่ใช้ไม่ได้ระบุ ไม่เหมาว่าใช้support/G-codeที่เคยSliceในแชต
