@@ -1,5 +1,11 @@
 # WORKLOG
 
+## 2026-12-21 — แก้สถานะplate4; เตรียมN20 candidate และเลือกพิมพ์3ชิ้นก่อน
+- โจส่ง[Preview4ชิ้น](evidence/brush_print/2026-12-21_four_part_preview_NOT_STARTED.png) ยืนยันชิ้นเล็กคือAdapter/HeadHolder/N20 แต่แก้คำตอบจากกำลังพิมพ์เป็น**ยังไม่เริ่ม** แล้วเลือกFloor_B+Adapter+HeadHolderก่อน เอาN20ออก ยังไม่มีผลเริ่มหรือเสร็จชุดใหม่ Screenshotเก็บbyte-identical;9h43m/42.61mเป็นประมาณplate4 ไม่อ้างplate3
+- สร้างcandidateด้วย`prepare_n20_floor_candidate.py`: holderลบactualFloor_Aจากmeshv118 ตัด30.602372mm³ที่x204.5–225,y23.78–36.22,z4.88–5.00 ไม่ย้าย/scale ไม่มีเนื้อเพิ่ม คงbounds28×34×16.2 หนึ่งsolid/watertight/windingถูกต้องหลังexport/reload ตรวจ32คู่ไม่เหลือintersectionและ33SHAเดิมไม่เปลี่ยน ดู[verification](../cad/print_candidates/N20_floor_clearance_2026-12-21/verification.json)
+- Candidateไม่ใช่nativeรุ่นใหม่/ผลfitจริง โจเปิดFusionให้ พบUIHome/กล่องOpenมีโมเดลเดิม แต่การโฟกัสหน้าต่างล้มเหลวและลองกู้แล้วยังไม่ได้ ขอให้โจเปิดโมเดล ยังไม่แก้/saveต้นฉบับ เตรียมpreflight252แบบread-onlyในjobs_hold ตรวจsyntaxผ่าน **ไม่เปิดคิวและไม่แตะdone-state** ตรวจ120งานเดิมไม่มีhashค้างก่อนเตรียม
+- GitHubmainตรวจตรง7e75f8aและไม่มีopenissueจากCLI;M1ยังเปิดตามสถานะโครงการ ไม่แก้Ganttอีกแชต/IRที่ค้าง ไม่ทำวงจร/ทดสอบทั้งหุ่น บันทึกNotebookและงานถัดไปตามผลจริง
+
 ## 2026-12-21 — ตรวจ mesh33ชิ้นและทางหัวสกรูหลังโจพบจุดบังรู
 - โจระบุว่าน่าจะเป็นรูใต้ก้อนยึดฝาใกล้ถาดpower board ถึงฝืนใส่ได้ก็ควรไม่บัง ตรวจofflineSTLv118ครบ33 SHA/พิกัดประกอบ/meshผ่าน ไม่แก้CAD/export/คิวBridge
 - [รายงาน](../cad/review/v118_offline_clearance_2026-12-21.md): A(210,182)ก้อนฝาและB(205,150)รางHW-517ไม่บังแกนØ3 แต่ชนพื้นที่สมมติØ6เหนือแผ่น5.166/14.914mm³ ตามลำดับ Aสอดคล้องรายงานโจ Bยังเป็นจุดคัดกรองไม่ใช่ผลขันจริง

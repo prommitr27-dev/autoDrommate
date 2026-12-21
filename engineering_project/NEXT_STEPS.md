@@ -1,5 +1,10 @@
 # NEXT STEPS (อัปเดต 2026-12-21 — v118 เตรียมไฟล์แล้ว; M1 ยังเปิด)
 
+## แผนพิมพ์ล่าสุด — โจเลือก3ชิ้นก่อน (21ธ.ค.)
+1. ใช้Floor_B + Brush Adapter + Brush_Head_Holderเดิมอย่างละ1ตามโจ เอาN20ออกจากplate4ที่**ยังไม่เริ่ม** แล้วSliceใหม่ ตรวจPreview/supportและค่าพิมพ์ คงScale100% ไม่ใช้9h43m/42.61mจากplate4อ้างplate3 ยังไม่มีผลเริ่มหรือเสร็จของชุดนี้
+2. N20: [mesh candidate](../cad/print_candidates/N20_floor_clearance_2026-12-21/README.md)ผ่านการตรวจดิจิทัลขั้นแรก พักพิมพ์ต่อ เปิดoriginal`autoDrommate chassis v1`v118ที่ไม่มีงานแก้ค้าง (UIค้างโฟกัสกล่องOpen; ขอให้โจเปิดโมเดล) → งานใหม่252ที่เตรียมในjobs_hold → ตรวจnativecandidate → apply/saveด้วยguardแยก → exportเฉพาะชิ้นเปลี่ยนและตรวจSlice ห้ามreplayงานเก่าหรือรีเซ็ตdone-state
+3. ผลพิมพ์/ลองสวมส่งภาพที่[evidence/brush_print](evidence/brush_print/README.md) ส่วนDeck_Rearเดิมยังรอfitบอร์ด/ไทร์/สาย M1ยังเปิด จัดลำดับนี้ก่อนกลับไปงานที่เกี่ยว ไม่ข้ามไปทั้งหุ่น
+
 ## ทำก่อนพิมพ์เพิ่ม — ตรวจทางหัวสกรูและคู่ประกอบ (อัปเดต21ธ.ค.)
 - ใช้[รายงาน33STL](../cad/review/v118_offline_clearance_2026-12-21.md)ทบทวนก้อนฝา/รางข้างรูเสาDeck_Rear A/B และคู่N20holder/Floor_A รวมบ่าฝาแบต/Skirtท้ายก่อนรับรองชิ้นเหล่านี้พร้อมพิมพ์ ไม่ใช้ผลmeshปิดแทนfitผ่าน
 - **พักเริ่มพิมพ์N20holder,Floor_A,Battery_Door,Skirt_RL/RRเพิ่ม** จนทบทวนจุดที่พบ; แกนสกรูผ่านไม่ได้แปลว่าหัว/ไขควงเข้าถึง Deck_Rearเดิมใช้ลองวางบอร์ดได้ตามโจ ไม่ฝืนขันหรือพิมพ์ซ้ำตอนนี้ ยังไม่แก้CAD/exportใหม่ **M1ยังเปิด**

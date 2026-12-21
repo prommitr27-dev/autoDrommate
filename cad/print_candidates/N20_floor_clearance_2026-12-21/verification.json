@@ -1,0 +1,247 @@
+{
+  "status": "mesh_candidate_only_native_Fusion_not_updated_not_printed",
+  "source_version": 118,
+  "method": "holder minus actual Floor_A mesh; no translation, scaling, added material or tolerance offset",
+  "units": "mm",
+  "output_file": "06_Brush_Motor_Holder_N20_floor_clearance_CANDIDATE.stl",
+  "output_sha256": "ce5428203a9d08a814c6b33cd23543e3165111b3140a7180d39b410db5dca84b",
+  "original_33_sha256_unchanged": {
+    "Floor_A": "00a58d089b4756015dca8d3f22be8bd84e5350943c93b9cc0734afb34fdb402d",
+    "Floor_B": "5a5b39d1d31471d8f9076a066e652f8716409bb95701d8cba198d67f1a9c6a9f",
+    "Deck_Front": "1fd846776a8901d57ddf4c223be3d3207840b93efe90e2f6c49436f4731de8a7",
+    "Deck_Rear": "97aa5fd084bbc220c805cc7d946ea13ad60052b9d78a44d5117f51a425f8291b",
+    "Brush_Head_Holder": "c99d132f76a3efe0d85e82bef876c7a793e3826a55cc7e425d33609ba232c05d",
+    "Brush_Motor_Holder_N20": "171e82a29b265cd95d8e65b8056e62f9cf6e33e05b008f756c5c9eb6c1a37c58",
+    "Brush_Adapter": "39ee4b29515c4acec48cc31e14e7f72a73fc7cc2b9c5d8bc661045e8b5ff1ad1",
+    "Debris_Tray": "eb01c75efe5bb401a21bbd69087d47193011186b4387f7a86d90373313b5cb37",
+    "Brush_Guard": "1d11326e53273f62d65277426111355d986271e9c6fd0f428cc6e78139cb7517",
+    "Cover_Front": "cfc79b3cbae61f60a52818039f8d0bc17c38d80fd3c3f9a8b99fd0c16051b338",
+    "Cover_Rear": "7b020a5a31ac3510ab513706fba0fce980aed2153f59f7cc467380a4607bfab5",
+    "Skirt_FL": "de2324e088b0bcaaa3267f6da05e741f1b75d7d02b21340c744a86cf4ea1df9f",
+    "Skirt_FR": "39bd4e1a88771764eb75f920045d92af18766300e7b23b980a4ca2e0c0346c8f",
+    "Skirt_RL": "b45a5beaa7afdaf570065f8eff1d2cd72f1b3e30b2680bec1e9bc3e35252ebee",
+    "Skirt_RR": "04c62cac83c22a824f125e40462862c15c4aa5ed973528223faa8d0c12d219f7",
+    "Battery_Door": "34b6e74be90d9e2f27d4f9beaf061a72f79bb1119089b0fba6084518ef250d11",
+    "Face_Plate": "8eeae8f83daaeee29c8a93061075691545927a18899bcebaeea4bb29944897e3",
+    "Eye_L": "3da093918a2ce98236353370953c25f5d84b68a6e798042fd9d28807803a31cc",
+    "Eye_R": "88389cab292c6115ca5b985fc6e7046c047c43189b2fb775ac7e55324d2c2c99",
+    "Front_Grille": "305720abfbdccd2b6b80cdd8cf5daee2cb0a2ecf38a5935887ae0f7e27896129",
+    "Fender_L": "58f30287a77eb66f60c32ac9d32a8c018a346181e4a7410c5df5f2437e325eb2",
+    "Fender_R": "4517d80e823d05c3f7f8ae653f2faff2516b7836461ba9d8244a9b9b1fe66d76",
+    "Camera_Window_Cap": "1dacc0135f52f85552940034d37b93fdff6fe00c3acef3d0056de47d777058ac",
+    "Front_Bumper": "6f2aee5f23e741126dea0760113fbe7c5cf226ecf874e47005bd0ceab301fece",
+    "PanTilt_Shroud": "5dd3cce692639241dfeafae65ba044f79e20097eca02e071b1982b46e976cd58",
+    "Top_Handle": "eca55ad5bb57f2b1d5f7dfa5540d2ca107cd97103bab7c5772f48c472ab8e84e",
+    "Wheel_Liner_L": "055087093941c68d61f7033f3e73bc2081cf345e1471b99bd666f14f4793c25c",
+    "Wheel_Liner_R": "aaf570e7334566d5a70c921b3b136aceefa7000c87d68c77177c203c10d6747c",
+    "Fan_Cover": "b57c74a957a98ec277d2e88bdd8e1a615f3340d20a456d2d26c7ae0075d52aa1",
+    "Stripe_L": "4b0296f924a850f47f32a276b2b3aad70d2e1d4cccc5c6de3755082a884f8d68",
+    "Stripe_R": "bf8ee5188adef594172ab79e40e0ee7a3efdf889cd96ef1647c3977f87bf1a38",
+    "Cover_Post_L": "b4823881224924e94ef0fa88f565fc24113331fd024dafb3914543c00b93eaac",
+    "Cover_Post_R": "289236958143154e5dd912a1a60352eb4b3f2763e2ac7231c01901b683c06be2"
+  },
+  "before_volume_mm3": 4917.717559021957,
+  "candidate_volume_mm3": 4887.115186892899,
+  "removed_volume_mm3": 30.602372129057585,
+  "removed_world_bounds_mm": [
+    [
+      204.5,
+      23.780000686645508,
+      4.880000114440918
+    ],
+    [
+      225.0,
+      36.220001220703125,
+      5.0
+    ]
+  ],
+  "world_bounds_unchanged_mm": [
+    [
+      204.0,
+      13.0,
+      2.0
+    ],
+    [
+      232.0,
+      47.0,
+      18.200000762939453
+    ]
+  ],
+  "print_size_mm": [
+    28.0,
+    34.0,
+    16.200000762939453
+  ],
+  "connected_solids": 1,
+  "watertight": true,
+  "winding_consistent": true,
+  "floor_intersection_after_export_mm3": 0.0,
+  "neighbour_intersections": [
+    {
+      "part": "Floor_A",
+      "before_mm3": 30.602372129057546,
+      "after_mm3": 0.0
+    },
+    {
+      "part": "Floor_B",
+      "before_mm3": 0.0,
+      "after_mm3": 0.0
+    },
+    {
+      "part": "Deck_Front",
+      "before_mm3": 0.0,
+      "after_mm3": 0.0
+    },
+    {
+      "part": "Deck_Rear",
+      "before_mm3": 0.0,
+      "after_mm3": 0.0
+    },
+    {
+      "part": "Brush_Head_Holder",
+      "before_mm3": 0.0,
+      "after_mm3": 0.0
+    },
+    {
+      "part": "Brush_Adapter",
+      "before_mm3": 0.0,
+      "after_mm3": 0.0
+    },
+    {
+      "part": "Debris_Tray",
+      "before_mm3": 0.0,
+      "after_mm3": 0.0
+    },
+    {
+      "part": "Brush_Guard",
+      "before_mm3": 0.0,
+      "after_mm3": 0.0
+    },
+    {
+      "part": "Cover_Front",
+      "before_mm3": 0.0,
+      "after_mm3": 0.0
+    },
+    {
+      "part": "Cover_Rear",
+      "before_mm3": 0.0,
+      "after_mm3": 0.0
+    },
+    {
+      "part": "Skirt_FL",
+      "before_mm3": 0.0,
+      "after_mm3": 0.0
+    },
+    {
+      "part": "Skirt_FR",
+      "before_mm3": 0.0,
+      "after_mm3": 0.0
+    },
+    {
+      "part": "Skirt_RL",
+      "before_mm3": 0.0,
+      "after_mm3": 0.0
+    },
+    {
+      "part": "Skirt_RR",
+      "before_mm3": 0.0,
+      "after_mm3": 0.0
+    },
+    {
+      "part": "Battery_Door",
+      "before_mm3": 0.0,
+      "after_mm3": 0.0
+    },
+    {
+      "part": "Face_Plate",
+      "before_mm3": 0.0,
+      "after_mm3": 0.0
+    },
+    {
+      "part": "Eye_L",
+      "before_mm3": 0.0,
+      "after_mm3": 0.0
+    },
+    {
+      "part": "Eye_R",
+      "before_mm3": 0.0,
+      "after_mm3": 0.0
+    },
+    {
+      "part": "Front_Grille",
+      "before_mm3": 0.0,
+      "after_mm3": 0.0
+    },
+    {
+      "part": "Fender_L",
+      "before_mm3": 0.0,
+      "after_mm3": 0.0
+    },
+    {
+      "part": "Fender_R",
+      "before_mm3": 0.0,
+      "after_mm3": 0.0
+    },
+    {
+      "part": "Camera_Window_Cap",
+      "before_mm3": 0.0,
+      "after_mm3": 0.0
+    },
+    {
+      "part": "Front_Bumper",
+      "before_mm3": 0.0,
+      "after_mm3": 0.0
+    },
+    {
+      "part": "PanTilt_Shroud",
+      "before_mm3": 0.0,
+      "after_mm3": 0.0
+    },
+    {
+      "part": "Top_Handle",
+      "before_mm3": 0.0,
+      "after_mm3": 0.0
+    },
+    {
+      "part": "Wheel_Liner_L",
+      "before_mm3": 0.0,
+      "after_mm3": 0.0
+    },
+    {
+      "part": "Wheel_Liner_R",
+      "before_mm3": 0.0,
+      "after_mm3": 0.0
+    },
+    {
+      "part": "Fan_Cover",
+      "before_mm3": 0.0,
+      "after_mm3": 0.0
+    },
+    {
+      "part": "Stripe_L",
+      "before_mm3": 0.0,
+      "after_mm3": 0.0
+    },
+    {
+      "part": "Stripe_R",
+      "before_mm3": 0.0,
+      "after_mm3": 0.0
+    },
+    {
+      "part": "Cover_Post_L",
+      "before_mm3": 0.0,
+      "after_mm3": 0.0
+    },
+    {
+      "part": "Cover_Post_R",
+      "before_mm3": 0.0,
+      "after_mm3": 0.0
+    }
+  ],
+  "limitations": [
+    "No live Fusion/BRep verification or saved new native revision.",
+    "Only nominal geometry clearance: no print tolerance or strength proof.",
+    "Other Deck_Rear, battery/skirt and IR findings remain open; M1 remains open.",
+    "Hold this candidate from the production plate until native reconciliation and slicer review."
+  ]
+}

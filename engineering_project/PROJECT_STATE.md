@@ -1,5 +1,10 @@
 # PROJECT_STATE (สถานะล่าสุด 2026-12-21)
 
+## 2026-12-21 — plate4ยังไม่เริ่ม; โจเลือกพิมพ์3ชิ้น และ N20มีmesh candidate
+- คำตอบล่าสุดของโจว่า **ยังไม่เริ่ม** แทนคำตอบก่อนหน้าว่ากำลังพิมพ์ ยืนยันสามชิ้นเล็กใน[ภาพplateเดิม](evidence/brush_print/README.md)มีN20; ต่อมาเลือกพิมพ์Floor_B+Brush Adapter+Brush_Head_Holderก่อน เอาN20ออก ยังไม่มีผลเริ่ม/เสร็จใหม่ เวลาประมาณจากplate4ไม่ใช่plate3
+- สร้าง[mesh candidate N20](../cad/print_candidates/N20_floor_clearance_2026-12-21/README.md): ลบเนื้อซ้อนFloor_A30.602372mm³เฉพาะบริเวณล่าง0.12mm ขนาด/ตำแหน่งเดิม หนึ่งsolid/watertight ซ้อนFloor_Aเหลือ0 ไม่มีคู่ซ้อนกับ32ชิ้น ไม่เขียนทับ33STLเดิม ไม่ใช่ผลfitจริงหรือnative revisionใหม่
+- โจเปิดFusionให้แล้ว พบหน้าHomeและเปิดกล่องOpenเห็นโมเดลเดิม แต่เครื่องมือUIโฟกัสกล่องไม่ได้หลังลองกู้ ยังไม่เปิดโมเดล/แก้หรือsaveผ่านBridge เตรียม**งานใหม่252**แบบread-onlyไว้jobs_holdเท่านั้น รอเปิดoriginalv118ที่ไม่มีงานแก้ค้างก่อนตรวจnative/candidateและapplyแยก ไม่มีการรันงานเก่าหรือแก้done-state M1ยังเปิด Ganttที่อีกแชตกำลังแก้คงไว้
+
 ## 2026-12-21 — พบจุดใกล้หัวสกรูและคู่meshซ้อน ต้องทบทวนก่อนพิมพ์เพิ่ม
 - โจรายงานDeck_Rearบังรูน็อตคาดว่าใต้ก้อนฝาใกล้ถาด ตรวจ33STLเดิมแบบofflineแล้ว ดู[รายงาน](../cad/review/v118_offline_clearance_2026-12-21.md)และ[ภาพA/B](renders/2026-12-21_Deck_Rear_screw_clearance_audit.png)
 - แกนØ3ของรูเสาA/Bผ่าน แต่envelopeสมมติØ6เหนือพื้นชนก้อนฝา/รางตามลำดับ ไม่ใช่ผลขนาดหัวจริง; พบmeshN20holder/Floor_Aซ้อนบาง0.12mm และฝาแบต/Skirtท้ายซ้อนเล็กต้องnativeทบทวน
