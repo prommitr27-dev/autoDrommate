@@ -1,0 +1,5298 @@
+{
+  "source": "original v118 33 STL files; no live Fusion query",
+  "methodology": "SHA verification; reconstruct source assembly via manifest transforms; Manifold boolean volumes",
+  "verified_parts": [
+    {
+      "part": "Floor_A",
+      "sha256": "00a58d089b4756015dca8d3f22be8bd84e5350943c93b9cc0734afb34fdb402d",
+      "world_bounds_mm": [
+        [
+          25.0,
+          0.0,
+          -2.0
+        ],
+        [
+          225.0,
+          200.0,
+          15.0
+        ]
+      ],
+      "manifold_status": "NoError",
+      "volume_mm3": 125990.42766410422
+    },
+    {
+      "part": "Floor_B",
+      "sha256": "5a5b39d1d31471d8f9076a066e652f8716409bb95701d8cba198d67f1a9c6a9f",
+      "world_bounds_mm": [
+        [
+          25.0,
+          180.0,
+          -0.009999999776482582
+        ],
+        [
+          225.0,
+          250.0,
+          30.000000229105353
+        ]
+      ],
+      "manifold_status": "NoError",
+      "volume_mm3": 154295.9086081522
+    },
+    {
+      "part": "Deck_Front",
+      "sha256": "1fd846776a8901d57ddf4c223be3d3207840b93efe90e2f6c49436f4731de8a7",
+      "world_bounds_mm": [
+        [
+          25.0,
+          10.0,
+          50.0
+        ],
+        [
+          225.0,
+          140.0,
+          64.0
+        ]
+      ],
+      "manifold_status": "NoError",
+      "volume_mm3": 90104.39094516177
+    },
+    {
+      "part": "Deck_Rear",
+      "sha256": "97aa5fd084bbc220c805cc7d946ea13ad60052b9d78a44d5117f51a425f8291b",
+      "world_bounds_mm": [
+        [
+          25.0,
+          120.0,
+          50.0
+        ],
+        [
+          225.0,
+          245.0,
+          64.0
+        ]
+      ],
+      "manifold_status": "NoError",
+      "volume_mm3": 95896.01326956355
+    },
+    {
+      "part": "Brush_Head_Holder",
+      "sha256": "c99d132f76a3efe0d85e82bef876c7a793e3826a55cc7e425d33609ba232c05d",
+      "world_bounds_mm": [
+        [
+          34.5,
+          11.5,
+          1.1499996185302734
+        ],
+        [
+          48.0,
+          48.5,
+          18.850000381469727
+        ]
+      ],
+      "manifold_status": "NoError",
+      "volume_mm3": 3109.643504856773
+    },
+    {
+      "part": "Brush_Motor_Holder_N20",
+      "sha256": "171e82a29b265cd95d8e65b8056e62f9cf6e33e05b008f756c5c9eb6c1a37c58",
+      "world_bounds_mm": [
+        [
+          204.0,
+          13.0,
+          2.0
+        ],
+        [
+          232.0,
+          47.0,
+          18.200000762939453
+        ]
+      ],
+      "manifold_status": "NoError",
+      "volume_mm3": 4917.717559021957
+    },
+    {
+      "part": "Brush_Adapter",
+      "sha256": "39ee4b29515c4acec48cc31e14e7f72a73fc7cc2b9c5d8bc661045e8b5ff1ad1",
+      "world_bounds_mm": [
+        [
+          192.0,
+          27.500612258911133,
+          7.5
+        ],
+        [
+          202.00999450683594,
+          32.4993896484375,
+          12.5
+        ]
+      ],
+      "manifold_status": "NoError",
+      "volume_mm3": 171.14445935956363
+    },
+    {
+      "part": "Debris_Tray",
+      "sha256": "eb01c75efe5bb401a21bbd69087d47193011186b4387f7a86d90373313b5cb37",
+      "world_bounds_mm": [
+        [
+          38.0,
+          37.794227600097656,
+          -9.500000000000002
+        ],
+        [
+          212.0,
+          91.5,
+          13.0
+        ]
+      ],
+      "manifold_status": "NoError",
+      "volume_mm3": 27234.20570579003
+    },
+    {
+      "part": "Brush_Guard",
+      "sha256": "1d11326e53273f62d65277426111355d986271e9c6fd0f428cc6e78139cb7517",
+      "world_bounds_mm": [
+        [
+          40.0,
+          3.200000762939453,
+          5.0
+        ],
+        [
+          210.0,
+          52.5526237487793,
+          33.99168395996094
+        ]
+      ],
+      "manifold_status": "NoError",
+      "volume_mm3": 22638.984251757855
+    },
+    {
+      "part": "Cover_Front",
+      "sha256": "cfc79b3cbae61f60a52818039f8d0bc17c38d80fd3c3f9a8b99fd0c16051b338",
+      "world_bounds_mm": [
+        [
+          26.0,
+          7.599999904632568,
+          50.000000000000014
+        ],
+        [
+          224.0,
+          128.00000143051147,
+          115.0
+        ]
+      ],
+      "manifold_status": "NoError",
+      "volume_mm3": 131518.2664911888
+    },
+    {
+      "part": "Cover_Rear",
+      "sha256": "7b020a5a31ac3510ab513706fba0fce980aed2153f59f7cc467380a4607bfab5",
+      "world_bounds_mm": [
+        [
+          26.0,
+          120.0,
+          54.0
+        ],
+        [
+          224.0,
+          245.0,
+          115.0
+        ]
+      ],
+      "manifold_status": "NoError",
+      "volume_mm3": 124631.8577867127
+    },
+    {
+      "part": "Skirt_FL",
+      "sha256": "de2324e088b0bcaaa3267f6da05e741f1b75d7d02b21340c744a86cf4ea1df9f",
+      "world_bounds_mm": [
+        [
+          22.600000381469727,
+          0.0,
+          0.0
+        ],
+        [
+          49.0,
+          72.0,
+          54.0
+        ]
+      ],
+      "manifold_status": "NoError",
+      "volume_mm3": 11605.023468204818
+    },
+    {
+      "part": "Skirt_FR",
+      "sha256": "39bd4e1a88771764eb75f920045d92af18766300e7b23b980a4ca2e0c0346c8f",
+      "world_bounds_mm": [
+        [
+          201.0,
+          0.0,
+          0.0
+        ],
+        [
+          235.39999389648438,
+          72.0,
+          54.0
+        ]
+      ],
+      "manifold_status": "NoError",
+      "volume_mm3": 12536.27710595522
+    },
+    {
+      "part": "Skirt_RL",
+      "sha256": "b45a5beaa7afdaf570065f8eff1d2cd72f1b3e30b2680bec1e9bc3e35252ebee",
+      "world_bounds_mm": [
+        [
+          22.600000381469727,
+          148.0,
+          0.0
+        ],
+        [
+          50.0,
+          250.0,
+          54.0
+        ]
+      ],
+      "manifold_status": "NoError",
+      "volume_mm3": 17250.984976269363
+    },
+    {
+      "part": "Skirt_RR",
+      "sha256": "04c62cac83c22a824f125e40462862c15c4aa5ed973528223faa8d0c12d219f7",
+      "world_bounds_mm": [
+        [
+          207.0,
+          148.0,
+          0.0
+        ],
+        [
+          227.39999389648438,
+          246.0,
+          54.0
+        ]
+      ],
+      "manifold_status": "NoError",
+      "volume_mm3": 15909.086129164642
+    },
+    {
+      "part": "Battery_Door",
+      "sha256": "34b6e74be90d9e2f27d4f9beaf061a72f79bb1119089b0fba6084518ef250d11",
+      "world_bounds_mm": [
+        [
+          41.20000076293945,
+          245.1999969482422,
+          15.200000762939453
+        ],
+        [
+          222.59804153442383,
+          250.0,
+          54.0
+        ]
+      ],
+      "manifold_status": "NoError",
+      "volume_mm3": 27634.815409670417
+    },
+    {
+      "part": "Face_Plate",
+      "sha256": "8eeae8f83daaeee29c8a93061075691545927a18899bcebaeea4bb29944897e3",
+      "world_bounds_mm": [
+        [
+          40.0,
+          1.9999999999999998,
+          57.0
+        ],
+        [
+          210.0,
+          7.599999904632568,
+          108.0
+        ]
+      ],
+      "manifold_status": "NoError",
+      "volume_mm3": 19746.623293581306
+    },
+    {
+      "part": "Eye_L",
+      "sha256": "3da093918a2ce98236353370953c25f5d84b68a6e798042fd9d28807803a31cc",
+      "world_bounds_mm": [
+        [
+          45.0,
+          2.0,
+          90.0
+        ],
+        [
+          73.0,
+          5.599999904632568,
+          98.0
+        ]
+      ],
+      "manifold_status": "NoError",
+      "volume_mm3": 596.7364259033404
+    },
+    {
+      "part": "Eye_R",
+      "sha256": "88389cab292c6115ca5b985fc6e7046c047c43189b2fb775ac7e55324d2c2c99",
+      "world_bounds_mm": [
+        [
+          177.0,
+          2.0,
+          90.0
+        ],
+        [
+          205.0,
+          5.599999904632568,
+          98.0
+        ]
+      ],
+      "manifold_status": "NoError",
+      "volume_mm3": 596.736481445391
+    },
+    {
+      "part": "Front_Grille",
+      "sha256": "305720abfbdccd2b6b80cdd8cf5daee2cb0a2ecf38a5935887ae0f7e27896129",
+      "world_bounds_mm": [
+        [
+          49.0,
+          -5.206761231219126e-23,
+          15.0
+        ],
+        [
+          201.0,
+          17.999999999999996,
+          50.0
+        ]
+      ],
+      "manifold_status": "NoError",
+      "volume_mm3": 14352.810900558668
+    },
+    {
+      "part": "Fender_L",
+      "sha256": "58f30287a77eb66f60c32ac9d32a8c018a346181e4a7410c5df5f2437e325eb2",
+      "world_bounds_mm": [
+        [
+          -1.200000047683716,
+          63.0,
+          24.0
+        ],
+        [
+          26.000000715255734,
+          157.0,
+          78.49848937988281
+        ]
+      ],
+      "manifold_status": "NoError",
+      "volume_mm3": 22571.265663620805
+    },
+    {
+      "part": "Fender_R",
+      "sha256": "4517d80e823d05c3f7f8ae653f2faff2516b7836461ba9d8244a9b9b1fe66d76",
+      "world_bounds_mm": [
+        [
+          224.0,
+          63.0,
+          24.0
+        ],
+        [
+          251.1999969482422,
+          157.0,
+          78.49848937988281
+        ]
+      ],
+      "manifold_status": "NoError",
+      "volume_mm3": 22571.260214562357
+    },
+    {
+      "part": "Camera_Window_Cap",
+      "sha256": "1dacc0135f52f85552940034d37b93fdff6fe00c3acef3d0056de47d777058ac",
+      "world_bounds_mm": [
+        [
+          74.4000015258789,
+          2.0000000000000004,
+          82.0
+        ],
+        [
+          175.60000610351562,
+          26.0,
+          108.0
+        ]
+      ],
+      "manifold_status": "NoError",
+      "volume_mm3": 23394.954619562854
+    },
+    {
+      "part": "Front_Bumper",
+      "sha256": "6f2aee5f23e741126dea0760113fbe7c5cf226ecf874e47005bd0ceab301fece",
+      "world_bounds_mm": [
+        [
+          52.0,
+          -4.0,
+          18.0
+        ],
+        [
+          198.0,
+          4.440892098500626e-16,
+          30.0
+        ]
+      ],
+      "manifold_status": "NoError",
+      "volume_mm3": 5559.875371848334
+    },
+    {
+      "part": "PanTilt_Shroud",
+      "sha256": "5dd3cce692639241dfeafae65ba044f79e20097eca02e071b1982b46e976cd58",
+      "world_bounds_mm": [
+        [
+          90.0,
+          38.99999999999999,
+          145.0
+        ],
+        [
+          161.0,
+          119.0,
+          193.0
+        ]
+      ],
+      "manifold_status": "NoError",
+      "volume_mm3": 28983.976737712095
+    },
+    {
+      "part": "Top_Handle",
+      "sha256": "eca55ad5bb57f2b1d5f7dfa5540d2ca107cd97103bab7c5772f48c472ab8e84e",
+      "world_bounds_mm": [
+        [
+          80.0,
+          185.0,
+          115.0
+        ],
+        [
+          170.0,
+          199.0,
+          148.0
+        ]
+      ],
+      "manifold_status": "NoError",
+      "volume_mm3": 18209.88648089541
+    },
+    {
+      "part": "Wheel_Liner_L",
+      "sha256": "055087093941c68d61f7033f3e73bc2081cf345e1471b99bd666f14f4793c25c",
+      "world_bounds_mm": [
+        [
+          25.0,
+          70.4000015258789,
+          5.0
+        ],
+        [
+          43.79999923706055,
+          149.60000610351562,
+          50.0
+        ]
+      ],
+      "manifold_status": "NoError",
+      "volume_mm3": 6409.839066385249
+    },
+    {
+      "part": "Wheel_Liner_R",
+      "sha256": "aaf570e7334566d5a70c921b3b136aceefa7000c87d68c77177c203c10d6747c",
+      "world_bounds_mm": [
+        [
+          206.1999969482422,
+          70.4000015258789,
+          4.999999999999999
+        ],
+        [
+          225.0,
+          149.60000610351562,
+          50.0
+        ]
+      ],
+      "manifold_status": "NoError",
+      "volume_mm3": 6409.858699003471
+    },
+    {
+      "part": "Fan_Cover",
+      "sha256": "b57c74a957a98ec277d2e88bdd8e1a615f3340d20a456d2d26c7ae0075d52aa1",
+      "world_bounds_mm": [
+        [
+          38.0,
+          245.0,
+          55.0
+        ],
+        [
+          86.0,
+          249.0,
+          102.4000015258789
+        ]
+      ],
+      "manifold_status": "NoError",
+      "volume_mm3": 4627.261250518568
+    },
+    {
+      "part": "Stripe_L",
+      "sha256": "4b0296f924a850f47f32a276b2b3aad70d2e1d4cccc5c6de3755082a884f8d68",
+      "world_bounds_mm": [
+        [
+          25.799999237060547,
+          151.2425994873047,
+          65.32503509521484
+        ],
+        [
+          27.0,
+          205.7574005126953,
+          96.67496490478516
+        ]
+      ],
+      "manifold_status": "NoError",
+      "volume_mm3": 285.8000510334445
+    },
+    {
+      "part": "Stripe_R",
+      "sha256": "bf8ee5188adef594172ab79e40e0ee7a3efdf889cd96ef1647c3977f87bf1a38",
+      "world_bounds_mm": [
+        [
+          223.0,
+          151.2425994873047,
+          65.32503509521484
+        ],
+        [
+          224.1999969482422,
+          205.7574005126953,
+          96.67496490478516
+        ]
+      ],
+      "manifold_status": "NoError",
+      "volume_mm3": 285.79914250013036
+    },
+    {
+      "part": "Cover_Post_L",
+      "sha256": "b4823881224924e94ef0fa88f565fc24113331fd024dafb3914543c00b93eaac",
+      "world_bounds_mm": [
+        [
+          64.0,
+          108.0007553100586,
+          54.0
+        ],
+        [
+          76.0,
+          119.9992446899414,
+          112.5999984741211
+        ]
+      ],
+      "manifold_status": "NoError",
+      "volume_mm3": 6472.163167890456
+    },
+    {
+      "part": "Cover_Post_R",
+      "sha256": "289236958143154e5dd912a1a60352eb4b3f2763e2ac7231c01901b683c06be2",
+      "world_bounds_mm": [
+        [
+          169.0,
+          108.0007553100586,
+          54.0
+        ],
+        [
+          181.0,
+          119.9992446899414,
+          112.5999984741211
+        ]
+      ],
+      "manifold_status": "NoError",
+      "volume_mm3": 6472.162917785308
+    }
+  ],
+  "pair_candidates": 71,
+  "part_intersections": [
+    {
+      "parts": [
+        "Floor_A",
+        "Brush_Motor_Holder_N20"
+      ],
+      "intersection_mm3": 30.602372,
+      "intersection_bounds_mm": [
+        204.5,
+        23.780000686645508,
+        4.880000114440918,
+        225.0,
+        36.220001220703125,
+        5.0
+      ]
+    },
+    {
+      "parts": [
+        "Skirt_RR",
+        "Battery_Door"
+      ],
+      "intersection_mm3": 1.211405,
+      "intersection_bounds_mm": [
+        208.8000030517578,
+        245.1999969482422,
+        26.808948516845703,
+        219.79730224609375,
+        246.0,
+        54.0
+      ]
+    },
+    {
+      "parts": [
+        "Skirt_RL",
+        "Battery_Door"
+      ],
+      "intersection_mm3": 1.201936,
+      "intersection_bounds_mm": [
+        41.79999923706055,
+        245.9499969482422,
+        26.808948516845703,
+        48.20000076293945,
+        246.0,
+        33.1910514831543
+      ]
+    },
+    {
+      "parts": [
+        "Deck_Rear",
+        "Skirt_RL"
+      ],
+      "intersection_mm3": 0.015719,
+      "intersection_bounds_mm": [
+        25.039002428741433,
+        235.93540513093538,
+        50.0,
+        29.943368280195006,
+        245.0,
+        54.0
+      ]
+    },
+    {
+      "parts": [
+        "Floor_A",
+        "Skirt_FL"
+      ],
+      "intersection_mm3": 0.013508,
+      "intersection_bounds_mm": [
+        33.75812530517578,
+        2.433666191702571,
+        5.0,
+        36.731346376273336,
+        3.0,
+        15.0
+      ]
+    },
+    {
+      "parts": [
+        "Floor_A",
+        "Skirt_FR"
+      ],
+      "intersection_mm3": 0.013443,
+      "intersection_bounds_mm": [
+        213.26858504002524,
+        2.4336636971502705,
+        5.0,
+        216.2418670654297,
+        3.0,
+        15.0
+      ]
+    },
+    {
+      "parts": [
+        "Deck_Rear",
+        "Skirt_RR"
+      ],
+      "intersection_mm3": 0.013096,
+      "intersection_bounds_mm": [
+        220.0566287637258,
+        235.93538321893251,
+        50.0,
+        224.96100188668558,
+        245.0,
+        54.0
+      ]
+    }
+  ],
+  "deck_rear_standoff_screen": [
+    {
+      "part": "Deck_Rear",
+      "axis_xy_mm": [
+        40,
+        182
+      ],
+      "envelope": "shaft_D3",
+      "side": "through_deck",
+      "intersection_mm3": 0.0
+    },
+    {
+      "part": "Deck_Rear",
+      "axis_xy_mm": [
+        40,
+        182
+      ],
+      "envelope": "shaft_D3",
+      "side": "above_deck",
+      "intersection_mm3": 0.0
+    },
+    {
+      "part": "Deck_Rear",
+      "axis_xy_mm": [
+        40,
+        182
+      ],
+      "envelope": "head_or_driver_D6_SCREEN_ONLY",
+      "side": "through_deck",
+      "intersection_mm3": 64.852382
+    },
+    {
+      "part": "Deck_Rear",
+      "axis_xy_mm": [
+        40,
+        182
+      ],
+      "envelope": "head_or_driver_D6_SCREEN_ONLY",
+      "side": "above_deck",
+      "intersection_mm3": 0.0
+    },
+    {
+      "part": "Deck_Rear",
+      "axis_xy_mm": [
+        210,
+        182
+      ],
+      "envelope": "shaft_D3",
+      "side": "through_deck",
+      "intersection_mm3": 0.0
+    },
+    {
+      "part": "Deck_Rear",
+      "axis_xy_mm": [
+        210,
+        182
+      ],
+      "envelope": "shaft_D3",
+      "side": "above_deck",
+      "intersection_mm3": 0.0
+    },
+    {
+      "part": "Deck_Rear",
+      "axis_xy_mm": [
+        210,
+        182
+      ],
+      "envelope": "head_or_driver_D6_SCREEN_ONLY",
+      "side": "through_deck",
+      "intersection_mm3": 64.912448
+    },
+    {
+      "part": "Deck_Rear",
+      "axis_xy_mm": [
+        210,
+        182
+      ],
+      "envelope": "head_or_driver_D6_SCREEN_ONLY",
+      "side": "above_deck",
+      "intersection_mm3": 5.166172
+    },
+    {
+      "part": "Deck_Rear",
+      "axis_xy_mm": [
+        45,
+        150
+      ],
+      "envelope": "shaft_D3",
+      "side": "through_deck",
+      "intersection_mm3": 0.0
+    },
+    {
+      "part": "Deck_Rear",
+      "axis_xy_mm": [
+        45,
+        150
+      ],
+      "envelope": "shaft_D3",
+      "side": "above_deck",
+      "intersection_mm3": 0.0
+    },
+    {
+      "part": "Deck_Rear",
+      "axis_xy_mm": [
+        45,
+        150
+      ],
+      "envelope": "head_or_driver_D6_SCREEN_ONLY",
+      "side": "through_deck",
+      "intersection_mm3": 80.36405
+    },
+    {
+      "part": "Deck_Rear",
+      "axis_xy_mm": [
+        45,
+        150
+      ],
+      "envelope": "head_or_driver_D6_SCREEN_ONLY",
+      "side": "above_deck",
+      "intersection_mm3": 0.0
+    },
+    {
+      "part": "Deck_Rear",
+      "axis_xy_mm": [
+        205,
+        150
+      ],
+      "envelope": "shaft_D3",
+      "side": "through_deck",
+      "intersection_mm3": 0.0
+    },
+    {
+      "part": "Deck_Rear",
+      "axis_xy_mm": [
+        205,
+        150
+      ],
+      "envelope": "shaft_D3",
+      "side": "above_deck",
+      "intersection_mm3": 0.0
+    },
+    {
+      "part": "Deck_Rear",
+      "axis_xy_mm": [
+        205,
+        150
+      ],
+      "envelope": "head_or_driver_D6_SCREEN_ONLY",
+      "side": "through_deck",
+      "intersection_mm3": 80.364122
+    },
+    {
+      "part": "Deck_Rear",
+      "axis_xy_mm": [
+        205,
+        150
+      ],
+      "envelope": "head_or_driver_D6_SCREEN_ONLY",
+      "side": "above_deck",
+      "intersection_mm3": 14.913593
+    }
+  ],
+  "legacy_hole_screens": [
+    {
+      "legacy_axis": 0,
+      "axis": "x",
+      "q_mm": [
+        0.0,
+        30.0,
+        10.0
+      ],
+      "part": "Brush_Adapter",
+      "historical_hole_extent_mm": [
+        194.0,
+        202.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.13044,
+      "D6_approach_intersection_mm3": {
+        "negative": 38.864443,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 1,
+      "axis": "x",
+      "q_mm": [
+        0.0,
+        36.0,
+        59.0
+      ],
+      "part": "Cover_Front",
+      "historical_hole_extent_mm": [
+        27.5,
+        222.5
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 14.251161,
+        "positive": 14.251088
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 1,
+      "axis": "x",
+      "q_mm": [
+        0.0,
+        36.0,
+        59.0
+      ],
+      "part": "Deck_Front",
+      "historical_hole_extent_mm": [
+        28.7,
+        221.3
+      ],
+      "center_shaft_D1_3_material_mm3": 2.11766,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 2,
+      "axis": "x",
+      "q_mm": [
+        0.0,
+        41.2,
+        39.4
+      ],
+      "part": "Skirt_FR",
+      "historical_hole_extent_mm": [
+        222.0,
+        225.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.006604,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 67.100617
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 3,
+      "axis": "x",
+      "q_mm": [
+        0.0,
+        53.8,
+        39.4
+      ],
+      "part": "Skirt_FR",
+      "historical_hole_extent_mm": [
+        222.0,
+        225.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.006604,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 67.100617
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 4,
+      "axis": "x",
+      "q_mm": [
+        0.0,
+        100.0,
+        74.0
+      ],
+      "part": "Fender_L",
+      "historical_hole_extent_mm": [
+        18.0,
+        26.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 4,
+      "axis": "x",
+      "q_mm": [
+        0.0,
+        100.0,
+        74.0
+      ],
+      "part": "Cover_Front",
+      "historical_hole_extent_mm": [
+        26.0,
+        224.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 4,
+      "axis": "x",
+      "q_mm": [
+        0.0,
+        100.0,
+        74.0
+      ],
+      "part": "Fender_R",
+      "historical_hole_extent_mm": [
+        224.0,
+        232.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 8,
+      "axis": "x",
+      "q_mm": [
+        0.0,
+        122.0,
+        74.0
+      ],
+      "part": "Fender_L",
+      "historical_hole_extent_mm": [
+        18.0,
+        26.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 8,
+      "axis": "x",
+      "q_mm": [
+        0.0,
+        122.0,
+        74.0
+      ],
+      "part": "Fender_R",
+      "historical_hole_extent_mm": [
+        224.0,
+        232.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 9,
+      "axis": "x",
+      "q_mm": [
+        0.0,
+        158.0,
+        16.0
+      ],
+      "part": "Skirt_RL",
+      "historical_hole_extent_mm": [
+        24.1,
+        28.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 14.219042,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 9,
+      "axis": "x",
+      "q_mm": [
+        0.0,
+        158.0,
+        16.0
+      ],
+      "part": "Skirt_RR",
+      "historical_hole_extent_mm": [
+        222.0,
+        225.9
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 14.216349
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 10,
+      "axis": "x",
+      "q_mm": [
+        0.0,
+        178.0,
+        16.0
+      ],
+      "part": "Skirt_RL",
+      "historical_hole_extent_mm": [
+        24.1,
+        28.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 14.219042,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 10,
+      "axis": "x",
+      "q_mm": [
+        0.0,
+        178.0,
+        16.0
+      ],
+      "part": "Skirt_RR",
+      "historical_hole_extent_mm": [
+        222.0,
+        225.9
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 14.216349
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 11,
+      "axis": "x",
+      "q_mm": [
+        0.0,
+        185.0,
+        59.0
+      ],
+      "part": "Deck_Rear",
+      "historical_hole_extent_mm": [
+        213.5,
+        221.3
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 70.740901,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 12,
+      "axis": "x",
+      "q_mm": [
+        0.0,
+        228.7,
+        39.4
+      ],
+      "part": "Skirt_RR",
+      "historical_hole_extent_mm": [
+        222.0,
+        225.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.006604,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 67.100627
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 13,
+      "axis": "x",
+      "q_mm": [
+        0.0,
+        241.3,
+        39.4
+      ],
+      "part": "Skirt_RR",
+      "historical_hole_extent_mm": [
+        222.0,
+        223.9
+      ],
+      "center_shaft_D1_3_material_mm3": 0.780674,
+      "D6_approach_intersection_mm3": {
+        "negative": 138.318108,
+        "positive": 54.766964
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 18,
+      "axis": "y",
+      "q_mm": [
+        32.6,
+        0.0,
+        39.4
+      ],
+      "part": "Skirt_FL",
+      "historical_hole_extent_mm": [
+        2.4,
+        3.9
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 33.268316,
+        "positive": 4.203485
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 19,
+      "axis": "y",
+      "q_mm": [
+        40.5,
+        0.0,
+        25.5
+      ],
+      "part": "Skirt_FL",
+      "historical_hole_extent_mm": [
+        1.5,
+        5.4
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 14.20735,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 20,
+      "axis": "y",
+      "q_mm": [
+        40.5,
+        0.0,
+        45.5
+      ],
+      "part": "Skirt_FL",
+      "historical_hole_extent_mm": [
+        1.5,
+        5.4
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 14.207333,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 21,
+      "axis": "y",
+      "q_mm": [
+        45.0,
+        0.0,
+        30.0
+      ],
+      "part": "Skirt_RL",
+      "historical_hole_extent_mm": [
+        238.0,
+        246.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 21,
+      "axis": "y",
+      "q_mm": [
+        45.0,
+        0.0,
+        30.0
+      ],
+      "part": "Battery_Door",
+      "historical_hole_extent_mm": [
+        245.9,
+        250.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 22,
+      "axis": "y",
+      "q_mm": [
+        45.0,
+        0.0,
+        105.0
+      ],
+      "part": "Face_Plate",
+      "historical_hole_extent_mm": [
+        2.0,
+        7.6
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 22,
+      "axis": "y",
+      "q_mm": [
+        45.0,
+        0.0,
+        105.0
+      ],
+      "part": "Cover_Front",
+      "historical_hole_extent_mm": [
+        7.6,
+        10.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 23,
+      "axis": "y",
+      "q_mm": [
+        45.4,
+        0.0,
+        39.4
+      ],
+      "part": "Skirt_FL",
+      "historical_hole_extent_mm": [
+        2.4,
+        5.4
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 59.295299,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 24,
+      "axis": "y",
+      "q_mm": [
+        46.0,
+        0.0,
+        96.0
+      ],
+      "part": "Fan_Cover",
+      "historical_hole_extent_mm": [
+        245.0,
+        249.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 27,
+      "axis": "y",
+      "q_mm": [
+        78.0,
+        0.0,
+        96.0
+      ],
+      "part": "Fan_Cover",
+      "historical_hole_extent_mm": [
+        245.0,
+        249.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 28,
+      "axis": "y",
+      "q_mm": [
+        85.0,
+        0.0,
+        24.0
+      ],
+      "part": "Front_Bumper",
+      "historical_hole_extent_mm": [
+        -2.5,
+        0.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 14.219906,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 28,
+      "axis": "y",
+      "q_mm": [
+        85.0,
+        0.0,
+        24.0
+      ],
+      "part": "Front_Grille",
+      "historical_hole_extent_mm": [
+        0.0,
+        2.4
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 29,
+      "axis": "y",
+      "q_mm": [
+        88.0,
+        0.0,
+        59.0
+      ],
+      "part": "Deck_Rear",
+      "historical_hole_extent_mm": [
+        234.5,
+        242.3
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 21.991007,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 30,
+      "axis": "y",
+      "q_mm": [
+        125.0,
+        0.0,
+        61.0
+      ],
+      "part": "Face_Plate",
+      "historical_hole_extent_mm": [
+        2.0,
+        7.6
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 30,
+      "axis": "y",
+      "q_mm": [
+        125.0,
+        0.0,
+        61.0
+      ],
+      "part": "Cover_Front",
+      "historical_hole_extent_mm": [
+        7.6,
+        10.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 31,
+      "axis": "y",
+      "q_mm": [
+        165.0,
+        0.0,
+        24.0
+      ],
+      "part": "Front_Bumper",
+      "historical_hole_extent_mm": [
+        -2.5,
+        0.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 14.219934,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 31,
+      "axis": "y",
+      "q_mm": [
+        165.0,
+        0.0,
+        24.0
+      ],
+      "part": "Front_Grille",
+      "historical_hole_extent_mm": [
+        0.0,
+        2.4
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 32,
+      "axis": "y",
+      "q_mm": [
+        190.0,
+        0.0,
+        59.0
+      ],
+      "part": "Deck_Rear",
+      "historical_hole_extent_mm": [
+        234.5,
+        242.3
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 21.991028,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 33,
+      "axis": "y",
+      "q_mm": [
+        204.7,
+        0.0,
+        39.4
+      ],
+      "part": "Skirt_FR",
+      "historical_hole_extent_mm": [
+        2.4,
+        5.4
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 58.35317,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 34,
+      "axis": "y",
+      "q_mm": [
+        205.0,
+        0.0,
+        105.0
+      ],
+      "part": "Face_Plate",
+      "historical_hole_extent_mm": [
+        2.0,
+        7.6
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 34,
+      "axis": "y",
+      "q_mm": [
+        205.0,
+        0.0,
+        105.0
+      ],
+      "part": "Cover_Front",
+      "historical_hole_extent_mm": [
+        7.6,
+        10.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 35,
+      "axis": "y",
+      "q_mm": [
+        209.5,
+        0.0,
+        25.5
+      ],
+      "part": "Skirt_FR",
+      "historical_hole_extent_mm": [
+        1.5,
+        5.4
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 14.207807,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 36,
+      "axis": "y",
+      "q_mm": [
+        209.5,
+        0.0,
+        45.5
+      ],
+      "part": "Skirt_FR",
+      "historical_hole_extent_mm": [
+        1.5,
+        5.4
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 14.20779,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 37,
+      "axis": "y",
+      "q_mm": [
+        212.0,
+        0.0,
+        30.0
+      ],
+      "part": "Skirt_RR",
+      "historical_hole_extent_mm": [
+        238.0,
+        246.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 37,
+      "axis": "y",
+      "q_mm": [
+        212.0,
+        0.0,
+        30.0
+      ],
+      "part": "Battery_Door",
+      "historical_hole_extent_mm": [
+        245.9,
+        250.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 38,
+      "axis": "y",
+      "q_mm": [
+        217.3,
+        0.0,
+        39.4
+      ],
+      "part": "Skirt_FR",
+      "historical_hole_extent_mm": [
+        2.4,
+        3.9
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 33.392251,
+        "positive": 3.688904
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 39,
+      "axis": "z",
+      "q_mm": [
+        28.0,
+        25.0,
+        0.0
+      ],
+      "part": "Skirt_FL",
+      "historical_hole_extent_mm": [
+        47.6,
+        50.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.495581,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 39,
+      "axis": "z",
+      "q_mm": [
+        28.0,
+        25.0,
+        0.0
+      ],
+      "part": "Deck_Front",
+      "historical_hole_extent_mm": [
+        50.0,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 40,
+      "axis": "z",
+      "q_mm": [
+        28.0,
+        49.0,
+        0.0
+      ],
+      "part": "Skirt_FL",
+      "historical_hole_extent_mm": [
+        47.6,
+        50.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.495581,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 40,
+      "axis": "z",
+      "q_mm": [
+        28.0,
+        49.0,
+        0.0
+      ],
+      "part": "Deck_Front",
+      "historical_hole_extent_mm": [
+        50.0,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 41,
+      "axis": "z",
+      "q_mm": [
+        28.0,
+        165.0,
+        0.0
+      ],
+      "part": "Skirt_RL",
+      "historical_hole_extent_mm": [
+        47.6,
+        50.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.495648,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 41,
+      "axis": "z",
+      "q_mm": [
+        28.0,
+        165.0,
+        0.0
+      ],
+      "part": "Deck_Rear",
+      "historical_hole_extent_mm": [
+        50.0,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 42,
+      "axis": "z",
+      "q_mm": [
+        28.0,
+        225.0,
+        0.0
+      ],
+      "part": "Skirt_RL",
+      "historical_hole_extent_mm": [
+        47.6,
+        50.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.495648,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 42,
+      "axis": "z",
+      "q_mm": [
+        28.0,
+        225.0,
+        0.0
+      ],
+      "part": "Deck_Rear",
+      "historical_hole_extent_mm": [
+        50.0,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 43,
+      "axis": "z",
+      "q_mm": [
+        32.0,
+        60.0,
+        0.0
+      ],
+      "part": "Floor_A",
+      "historical_hole_extent_mm": [
+        0.0,
+        5.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 43,
+      "axis": "z",
+      "q_mm": [
+        32.0,
+        60.0,
+        0.0
+      ],
+      "part": "Deck_Front",
+      "historical_hole_extent_mm": [
+        50.0,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 44,
+      "axis": "z",
+      "q_mm": [
+        36.5,
+        153.5,
+        0.0
+      ],
+      "part": "Deck_Rear",
+      "historical_hole_extent_mm": [
+        50.0,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 45,
+      "axis": "z",
+      "q_mm": [
+        36.5,
+        202.5,
+        0.0
+      ],
+      "part": "Deck_Rear",
+      "historical_hole_extent_mm": [
+        50.0,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 46,
+      "axis": "z",
+      "q_mm": [
+        38.0,
+        16.5,
+        0.0
+      ],
+      "part": "Floor_A",
+      "historical_hole_extent_mm": [
+        0.0,
+        5.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 46,
+      "axis": "z",
+      "q_mm": [
+        38.0,
+        16.5,
+        0.0
+      ],
+      "part": "Brush_Head_Holder",
+      "historical_hole_extent_mm": [
+        5.0,
+        9.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 47,
+      "axis": "z",
+      "q_mm": [
+        38.0,
+        43.5,
+        0.0
+      ],
+      "part": "Floor_A",
+      "historical_hole_extent_mm": [
+        0.0,
+        5.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 47,
+      "axis": "z",
+      "q_mm": [
+        38.0,
+        43.5,
+        0.0
+      ],
+      "part": "Brush_Head_Holder",
+      "historical_hole_extent_mm": [
+        5.0,
+        9.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 48,
+      "axis": "z",
+      "q_mm": [
+        40.0,
+        182.0,
+        0.0
+      ],
+      "part": "Floor_A",
+      "historical_hole_extent_mm": [
+        0.0,
+        2.5
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 7.628605
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 48,
+      "axis": "z",
+      "q_mm": [
+        40.0,
+        182.0,
+        0.0
+      ],
+      "part": "Floor_B",
+      "historical_hole_extent_mm": [
+        2.5,
+        5.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 48,
+      "axis": "z",
+      "q_mm": [
+        40.0,
+        182.0,
+        0.0
+      ],
+      "part": "Deck_Rear",
+      "historical_hole_extent_mm": [
+        50.0,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 49,
+      "axis": "z",
+      "q_mm": [
+        40.7,
+        102.0,
+        0.0
+      ],
+      "part": "Floor_A",
+      "historical_hole_extent_mm": [
+        0.0,
+        3.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 50,
+      "axis": "z",
+      "q_mm": [
+        40.7,
+        118.0,
+        0.0
+      ],
+      "part": "Floor_A",
+      "historical_hole_extent_mm": [
+        0.0,
+        3.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 51,
+      "axis": "z",
+      "q_mm": [
+        41.0,
+        65.0,
+        0.0
+      ],
+      "part": "Debris_Tray",
+      "historical_hole_extent_mm": [
+        -3.0,
+        0.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 51,
+      "axis": "z",
+      "q_mm": [
+        41.0,
+        65.0,
+        0.0
+      ],
+      "part": "Floor_A",
+      "historical_hole_extent_mm": [
+        0.0,
+        5.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 52,
+      "axis": "z",
+      "q_mm": [
+        41.1,
+        84.0,
+        0.0
+      ],
+      "part": "Floor_A",
+      "historical_hole_extent_mm": [
+        0.0,
+        5.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.958507
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 52,
+      "axis": "z",
+      "q_mm": [
+        41.1,
+        84.0,
+        0.0
+      ],
+      "part": "Wheel_Liner_L",
+      "historical_hole_extent_mm": [
+        5.0,
+        5.5
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 3.465495
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 53,
+      "axis": "z",
+      "q_mm": [
+        41.1,
+        136.0,
+        0.0
+      ],
+      "part": "Floor_A",
+      "historical_hole_extent_mm": [
+        0.0,
+        5.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 53,
+      "axis": "z",
+      "q_mm": [
+        41.1,
+        136.0,
+        0.0
+      ],
+      "part": "Wheel_Liner_L",
+      "historical_hole_extent_mm": [
+        5.0,
+        5.5
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 3.465634
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 54,
+      "axis": "z",
+      "q_mm": [
+        43.5,
+        6.3,
+        0.0
+      ],
+      "part": "Floor_A",
+      "historical_hole_extent_mm": [
+        0.0,
+        5.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 1.023898,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 54,
+      "axis": "z",
+      "q_mm": [
+        43.5,
+        6.3,
+        0.0
+      ],
+      "part": "Brush_Guard",
+      "historical_hole_extent_mm": [
+        5.0,
+        8.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 55,
+      "axis": "z",
+      "q_mm": [
+        45.0,
+        150.0,
+        0.0
+      ],
+      "part": "Floor_A",
+      "historical_hole_extent_mm": [
+        0.0,
+        5.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 55,
+      "axis": "z",
+      "q_mm": [
+        45.0,
+        150.0,
+        0.0
+      ],
+      "part": "Deck_Rear",
+      "historical_hole_extent_mm": [
+        50.0,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 56,
+      "axis": "z",
+      "q_mm": [
+        45.0,
+        235.0,
+        0.0
+      ],
+      "part": "Deck_Rear",
+      "historical_hole_extent_mm": [
+        50.0,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 57,
+      "axis": "z",
+      "q_mm": [
+        48.0,
+        18.0,
+        0.0
+      ],
+      "part": "Deck_Front",
+      "historical_hole_extent_mm": [
+        51.8,
+        59.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 14.312935,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 58,
+      "axis": "z",
+      "q_mm": [
+        48.0,
+        49.0,
+        0.0
+      ],
+      "part": "Deck_Front",
+      "historical_hole_extent_mm": [
+        51.8,
+        59.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 14.312907,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 59,
+      "axis": "z",
+      "q_mm": [
+        50.0,
+        124.0,
+        0.0
+      ],
+      "part": "Deck_Front",
+      "historical_hole_extent_mm": [
+        50.0,
+        52.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 59,
+      "axis": "z",
+      "q_mm": [
+        50.0,
+        124.0,
+        0.0
+      ],
+      "part": "Deck_Rear",
+      "historical_hole_extent_mm": [
+        52.0,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 60,
+      "axis": "z",
+      "q_mm": [
+        50.0,
+        136.0,
+        0.0
+      ],
+      "part": "Deck_Front",
+      "historical_hole_extent_mm": [
+        50.0,
+        52.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 60,
+      "axis": "z",
+      "q_mm": [
+        50.0,
+        136.0,
+        0.0
+      ],
+      "part": "Deck_Rear",
+      "historical_hole_extent_mm": [
+        52.0,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 61,
+      "axis": "z",
+      "q_mm": [
+        50.0,
+        184.0,
+        0.0
+      ],
+      "part": "Floor_A",
+      "historical_hole_extent_mm": [
+        0.0,
+        2.5
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 61,
+      "axis": "z",
+      "q_mm": [
+        50.0,
+        184.0,
+        0.0
+      ],
+      "part": "Floor_B",
+      "historical_hole_extent_mm": [
+        2.5,
+        5.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 62,
+      "axis": "z",
+      "q_mm": [
+        50.0,
+        196.0,
+        0.0
+      ],
+      "part": "Floor_A",
+      "historical_hole_extent_mm": [
+        0.0,
+        2.5
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 62,
+      "axis": "z",
+      "q_mm": [
+        50.0,
+        196.0,
+        0.0
+      ],
+      "part": "Floor_B",
+      "historical_hole_extent_mm": [
+        2.5,
+        15.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.013236,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 65,
+      "axis": "z",
+      "q_mm": [
+        54.7,
+        102.0,
+        0.0
+      ],
+      "part": "Floor_A",
+      "historical_hole_extent_mm": [
+        0.0,
+        3.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 66,
+      "axis": "z",
+      "q_mm": [
+        54.7,
+        118.0,
+        0.0
+      ],
+      "part": "Floor_A",
+      "historical_hole_extent_mm": [
+        0.0,
+        3.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 67,
+      "axis": "z",
+      "q_mm": [
+        60.0,
+        124.0,
+        0.0
+      ],
+      "part": "Cover_Front",
+      "historical_hole_extent_mm": [
+        109.6,
+        112.6
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 68,
+      "axis": "z",
+      "q_mm": [
+        70.0,
+        114.0,
+        0.0
+      ],
+      "part": "Deck_Front",
+      "historical_hole_extent_mm": [
+        51.5,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 14.251165,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 69,
+      "axis": "z",
+      "q_mm": [
+        72.0,
+        130.0,
+        0.0
+      ],
+      "part": "Deck_Front",
+      "historical_hole_extent_mm": [
+        50.0,
+        52.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 69,
+      "axis": "z",
+      "q_mm": [
+        72.0,
+        130.0,
+        0.0
+      ],
+      "part": "Deck_Rear",
+      "historical_hole_extent_mm": [
+        52.0,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 70,
+      "axis": "z",
+      "q_mm": [
+        72.0,
+        190.0,
+        0.0
+      ],
+      "part": "Floor_A",
+      "historical_hole_extent_mm": [
+        0.0,
+        2.5
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 70,
+      "axis": "z",
+      "q_mm": [
+        72.0,
+        190.0,
+        0.0
+      ],
+      "part": "Floor_B",
+      "historical_hole_extent_mm": [
+        2.5,
+        5.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 281.372845
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 71,
+      "axis": "z",
+      "q_mm": [
+        75.5,
+        55.0,
+        0.0
+      ],
+      "part": "Cover_Front",
+      "historical_hole_extent_mm": [
+        109.6,
+        115.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 72,
+      "axis": "z",
+      "q_mm": [
+        75.5,
+        99.0,
+        0.0
+      ],
+      "part": "Cover_Front",
+      "historical_hole_extent_mm": [
+        109.6,
+        115.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 73,
+      "axis": "z",
+      "q_mm": [
+        86.0,
+        192.0,
+        0.0
+      ],
+      "part": "Top_Handle",
+      "historical_hole_extent_mm": [
+        117.6,
+        125.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 1.486827,
+        "positive": 281.372939
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 74,
+      "axis": "z",
+      "q_mm": [
+        94.5,
+        153.5,
+        0.0
+      ],
+      "part": "Deck_Rear",
+      "historical_hole_extent_mm": [
+        50.0,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 75,
+      "axis": "z",
+      "q_mm": [
+        94.5,
+        202.5,
+        0.0
+      ],
+      "part": "Deck_Rear",
+      "historical_hole_extent_mm": [
+        50.0,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 76,
+      "axis": "z",
+      "q_mm": [
+        95.0,
+        20.0,
+        0.0
+      ],
+      "part": "Cover_Front",
+      "historical_hole_extent_mm": [
+        79.0,
+        82.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 76,
+      "axis": "z",
+      "q_mm": [
+        95.0,
+        20.0,
+        0.0
+      ],
+      "part": "Camera_Window_Cap",
+      "historical_hole_extent_mm": [
+        82.0,
+        82.9
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 14.212988
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 77,
+      "axis": "z",
+      "q_mm": [
+        95.0,
+        124.0,
+        0.0
+      ],
+      "part": "Deck_Front",
+      "historical_hole_extent_mm": [
+        50.0,
+        52.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 77,
+      "axis": "z",
+      "q_mm": [
+        95.0,
+        124.0,
+        0.0
+      ],
+      "part": "Deck_Rear",
+      "historical_hole_extent_mm": [
+        52.0,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 78,
+      "axis": "z",
+      "q_mm": [
+        95.0,
+        136.0,
+        0.0
+      ],
+      "part": "Deck_Front",
+      "historical_hole_extent_mm": [
+        50.0,
+        52.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 78,
+      "axis": "z",
+      "q_mm": [
+        95.0,
+        136.0,
+        0.0
+      ],
+      "part": "Deck_Rear",
+      "historical_hole_extent_mm": [
+        52.0,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 79,
+      "axis": "z",
+      "q_mm": [
+        95.0,
+        184.0,
+        0.0
+      ],
+      "part": "Floor_A",
+      "historical_hole_extent_mm": [
+        0.0,
+        2.5
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 79,
+      "axis": "z",
+      "q_mm": [
+        95.0,
+        184.0,
+        0.0
+      ],
+      "part": "Floor_B",
+      "historical_hole_extent_mm": [
+        2.5,
+        15.1
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 30.699019
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 80,
+      "axis": "z",
+      "q_mm": [
+        95.0,
+        196.0,
+        0.0
+      ],
+      "part": "Floor_A",
+      "historical_hole_extent_mm": [
+        0.0,
+        2.5
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 80,
+      "axis": "z",
+      "q_mm": [
+        95.0,
+        196.0,
+        0.0
+      ],
+      "part": "Floor_B",
+      "historical_hole_extent_mm": [
+        2.5,
+        15.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 81,
+      "axis": "z",
+      "q_mm": [
+        100.0,
+        14.0,
+        0.0
+      ],
+      "part": "Front_Grille",
+      "historical_hole_extent_mm": [
+        46.0,
+        50.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 81,
+      "axis": "z",
+      "q_mm": [
+        100.0,
+        14.0,
+        0.0
+      ],
+      "part": "Deck_Front",
+      "historical_hole_extent_mm": [
+        50.0,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 82,
+      "axis": "z",
+      "q_mm": [
+        100.0,
+        77.0,
+        0.0
+      ],
+      "part": "Deck_Front",
+      "historical_hole_extent_mm": [
+        50.5,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 13.532937,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 83,
+      "axis": "z",
+      "q_mm": [
+        103.4,
+        138.7,
+        0.0
+      ],
+      "part": "Floor_A",
+      "historical_hole_extent_mm": [
+        0.0,
+        5.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 84,
+      "axis": "z",
+      "q_mm": [
+        103.4,
+        175.3,
+        0.0
+      ],
+      "part": "Floor_A",
+      "historical_hole_extent_mm": [
+        0.0,
+        5.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 87,
+      "axis": "z",
+      "q_mm": [
+        106.2,
+        230.0,
+        0.0
+      ],
+      "part": "Floor_B",
+      "historical_hole_extent_mm": [
+        4.0,
+        10.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 112.21085,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 88,
+      "axis": "z",
+      "q_mm": [
+        107.0,
+        40.0,
+        0.0
+      ],
+      "part": "Deck_Front",
+      "historical_hole_extent_mm": [
+        50.0,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 89,
+      "axis": "z",
+      "q_mm": [
+        107.0,
+        96.0,
+        0.0
+      ],
+      "part": "Deck_Front",
+      "historical_hole_extent_mm": [
+        50.0,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 90,
+      "axis": "z",
+      "q_mm": [
+        109.0,
+        18.0,
+        0.0
+      ],
+      "part": "Deck_Front",
+      "historical_hole_extent_mm": [
+        51.8,
+        59.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 14.312933,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 91,
+      "axis": "z",
+      "q_mm": [
+        109.0,
+        49.0,
+        0.0
+      ],
+      "part": "Deck_Front",
+      "historical_hole_extent_mm": [
+        51.8,
+        59.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 14.312905,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 92,
+      "axis": "z",
+      "q_mm": [
+        114.8,
+        103.1,
+        0.0
+      ],
+      "part": "Floor_A",
+      "historical_hole_extent_mm": [
+        0.0,
+        5.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.006618,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 144.363327
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 93,
+      "axis": "z",
+      "q_mm": [
+        114.8,
+        120.9,
+        0.0
+      ],
+      "part": "Floor_A",
+      "historical_hole_extent_mm": [
+        0.0,
+        5.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.006618,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 144.363327
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 94,
+      "axis": "z",
+      "q_mm": [
+        115.0,
+        101.0,
+        0.0
+      ],
+      "part": "Deck_Front",
+      "historical_hole_extent_mm": [
+        50.0,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 95,
+      "axis": "z",
+      "q_mm": [
+        115.0,
+        109.0,
+        0.0
+      ],
+      "part": "Deck_Front",
+      "historical_hole_extent_mm": [
+        50.0,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 96,
+      "axis": "z",
+      "q_mm": [
+        115.5,
+        40.1,
+        0.0
+      ],
+      "part": "Deck_Front",
+      "historical_hole_extent_mm": [
+        50.0,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 97,
+      "axis": "z",
+      "q_mm": [
+        115.5,
+        95.9,
+        0.0
+      ],
+      "part": "Deck_Front",
+      "historical_hole_extent_mm": [
+        50.0,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 99,
+      "axis": "z",
+      "q_mm": [
+        122.5,
+        40.1,
+        0.0
+      ],
+      "part": "Deck_Front",
+      "historical_hole_extent_mm": [
+        50.0,
+        59.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 100,
+      "axis": "z",
+      "q_mm": [
+        122.5,
+        95.9,
+        0.0
+      ],
+      "part": "Deck_Front",
+      "historical_hole_extent_mm": [
+        50.0,
+        59.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 101,
+      "axis": "z",
+      "q_mm": [
+        125.0,
+        45.0,
+        0.0
+      ],
+      "part": "PanTilt_Shroud",
+      "historical_hole_extent_mm": [
+        145.0,
+        148.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 102,
+      "axis": "z",
+      "q_mm": [
+        125.0,
+        113.0,
+        0.0
+      ],
+      "part": "PanTilt_Shroud",
+      "historical_hole_extent_mm": [
+        145.0,
+        148.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 106,
+      "axis": "z",
+      "q_mm": [
+        134.5,
+        40.1,
+        0.0
+      ],
+      "part": "Deck_Front",
+      "historical_hole_extent_mm": [
+        50.0,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 107,
+      "axis": "z",
+      "q_mm": [
+        134.5,
+        95.9,
+        0.0
+      ],
+      "part": "Deck_Front",
+      "historical_hole_extent_mm": [
+        50.0,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 108,
+      "axis": "z",
+      "q_mm": [
+        135.0,
+        101.0,
+        0.0
+      ],
+      "part": "Deck_Front",
+      "historical_hole_extent_mm": [
+        50.0,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 109,
+      "axis": "z",
+      "q_mm": [
+        135.0,
+        109.0,
+        0.0
+      ],
+      "part": "Deck_Front",
+      "historical_hole_extent_mm": [
+        50.0,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 110,
+      "axis": "z",
+      "q_mm": [
+        135.2,
+        103.1,
+        0.0
+      ],
+      "part": "Floor_A",
+      "historical_hole_extent_mm": [
+        0.0,
+        5.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.006618,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 144.363344
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 111,
+      "axis": "z",
+      "q_mm": [
+        135.2,
+        120.9,
+        0.0
+      ],
+      "part": "Floor_A",
+      "historical_hole_extent_mm": [
+        0.0,
+        5.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.006618,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 144.363344
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 113,
+      "axis": "z",
+      "q_mm": [
+        141.5,
+        40.1,
+        0.0
+      ],
+      "part": "Deck_Front",
+      "historical_hole_extent_mm": [
+        50.0,
+        59.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 114,
+      "axis": "z",
+      "q_mm": [
+        141.5,
+        95.9,
+        0.0
+      ],
+      "part": "Deck_Front",
+      "historical_hole_extent_mm": [
+        50.0,
+        59.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 115,
+      "axis": "z",
+      "q_mm": [
+        143.0,
+        40.0,
+        0.0
+      ],
+      "part": "Deck_Front",
+      "historical_hole_extent_mm": [
+        50.0,
+        53.5
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 79.474329
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 116,
+      "axis": "z",
+      "q_mm": [
+        143.0,
+        96.0,
+        0.0
+      ],
+      "part": "Deck_Front",
+      "historical_hole_extent_mm": [
+        50.0,
+        53.5
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 79.474367
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 117,
+      "axis": "z",
+      "q_mm": [
+        143.0,
+        236.0,
+        0.0
+      ],
+      "part": "Deck_Rear",
+      "historical_hole_extent_mm": [
+        50.0,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 118,
+      "axis": "z",
+      "q_mm": [
+        143.0,
+        232.0,
+        0.0
+      ],
+      "part": "Deck_Rear",
+      "historical_hole_extent_mm": [
+        50.0,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 119,
+      "axis": "z",
+      "q_mm": [
+        143.8,
+        230.0,
+        0.0
+      ],
+      "part": "Floor_B",
+      "historical_hole_extent_mm": [
+        4.0,
+        10.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 112.21086,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 120,
+      "axis": "z",
+      "q_mm": [
+        146.6,
+        138.7,
+        0.0
+      ],
+      "part": "Floor_A",
+      "historical_hole_extent_mm": [
+        0.0,
+        5.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 121,
+      "axis": "z",
+      "q_mm": [
+        146.6,
+        175.3,
+        0.0
+      ],
+      "part": "Floor_A",
+      "historical_hole_extent_mm": [
+        0.0,
+        5.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 122,
+      "axis": "z",
+      "q_mm": [
+        150.0,
+        14.0,
+        0.0
+      ],
+      "part": "Front_Grille",
+      "historical_hole_extent_mm": [
+        46.0,
+        50.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 122,
+      "axis": "z",
+      "q_mm": [
+        150.0,
+        14.0,
+        0.0
+      ],
+      "part": "Deck_Front",
+      "historical_hole_extent_mm": [
+        50.0,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 123,
+      "axis": "z",
+      "q_mm": [
+        150.0,
+        77.0,
+        0.0
+      ],
+      "part": "Deck_Front",
+      "historical_hole_extent_mm": [
+        50.5,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 13.53295,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 124,
+      "axis": "z",
+      "q_mm": [
+        155.0,
+        20.0,
+        0.0
+      ],
+      "part": "Cover_Front",
+      "historical_hole_extent_mm": [
+        79.0,
+        82.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 124,
+      "axis": "z",
+      "q_mm": [
+        155.0,
+        20.0,
+        0.0
+      ],
+      "part": "Camera_Window_Cap",
+      "historical_hole_extent_mm": [
+        82.0,
+        82.9
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 14.211361
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 125,
+      "axis": "z",
+      "q_mm": [
+        155.0,
+        124.0,
+        0.0
+      ],
+      "part": "Deck_Front",
+      "historical_hole_extent_mm": [
+        50.0,
+        52.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 125,
+      "axis": "z",
+      "q_mm": [
+        155.0,
+        124.0,
+        0.0
+      ],
+      "part": "Deck_Rear",
+      "historical_hole_extent_mm": [
+        52.0,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 126,
+      "axis": "z",
+      "q_mm": [
+        155.0,
+        136.0,
+        0.0
+      ],
+      "part": "Deck_Front",
+      "historical_hole_extent_mm": [
+        50.0,
+        52.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 126,
+      "axis": "z",
+      "q_mm": [
+        155.0,
+        136.0,
+        0.0
+      ],
+      "part": "Deck_Rear",
+      "historical_hole_extent_mm": [
+        52.0,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 127,
+      "axis": "z",
+      "q_mm": [
+        155.0,
+        184.0,
+        0.0
+      ],
+      "part": "Floor_A",
+      "historical_hole_extent_mm": [
+        0.0,
+        2.5
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 127,
+      "axis": "z",
+      "q_mm": [
+        155.0,
+        184.0,
+        0.0
+      ],
+      "part": "Floor_B",
+      "historical_hole_extent_mm": [
+        2.5,
+        15.1
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 30.699002
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 128,
+      "axis": "z",
+      "q_mm": [
+        155.0,
+        196.0,
+        0.0
+      ],
+      "part": "Floor_A",
+      "historical_hole_extent_mm": [
+        0.0,
+        2.5
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 128,
+      "axis": "z",
+      "q_mm": [
+        155.0,
+        196.0,
+        0.0
+      ],
+      "part": "Floor_B",
+      "historical_hole_extent_mm": [
+        2.5,
+        15.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 129,
+      "axis": "z",
+      "q_mm": [
+        159.0,
+        200.0,
+        0.0
+      ],
+      "part": "Deck_Rear",
+      "historical_hole_extent_mm": [
+        51.8,
+        59.0
+      ],
+      "center_shaft_D1_3_material_mm3": 2.905165,
+      "D6_approach_intersection_mm3": {
+        "negative": 46.92507,
+        "positive": 4.530322
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 130,
+      "axis": "z",
+      "q_mm": [
+        160.5,
+        25.7,
+        0.0
+      ],
+      "part": "Deck_Front",
+      "historical_hole_extent_mm": [
+        50.0,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 5.280911,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 131,
+      "axis": "z",
+      "q_mm": [
+        161.5,
+        68.3,
+        0.0
+      ],
+      "part": "Deck_Front",
+      "historical_hole_extent_mm": [
+        50.0,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 132,
+      "axis": "z",
+      "q_mm": [
+        164.0,
+        192.0,
+        0.0
+      ],
+      "part": "Top_Handle",
+      "historical_hole_extent_mm": [
+        117.6,
+        125.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 1.486888,
+        "positive": 281.373209
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 133,
+      "axis": "z",
+      "q_mm": [
+        165.5,
+        78.2,
+        0.0
+      ],
+      "part": "Deck_Front",
+      "historical_hole_extent_mm": [
+        50.0,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 5.280909,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 134,
+      "axis": "z",
+      "q_mm": [
+        167.0,
+        232.0,
+        0.0
+      ],
+      "part": "Deck_Rear",
+      "historical_hole_extent_mm": [
+        50.0,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 135,
+      "axis": "z",
+      "q_mm": [
+        167.0,
+        236.0,
+        0.0
+      ],
+      "part": "Deck_Rear",
+      "historical_hole_extent_mm": [
+        50.0,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 136,
+      "axis": "z",
+      "q_mm": [
+        174.4,
+        20.3,
+        0.0
+      ],
+      "part": "Deck_Front",
+      "historical_hole_extent_mm": [
+        50.0,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 137,
+      "axis": "z",
+      "q_mm": [
+        174.5,
+        55.0,
+        0.0
+      ],
+      "part": "Cover_Front",
+      "historical_hole_extent_mm": [
+        109.6,
+        115.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 138,
+      "axis": "z",
+      "q_mm": [
+        174.5,
+        99.0,
+        0.0
+      ],
+      "part": "Cover_Front",
+      "historical_hole_extent_mm": [
+        109.6,
+        115.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 139,
+      "axis": "z",
+      "q_mm": [
+        175.0,
+        114.0,
+        0.0
+      ],
+      "part": "Deck_Front",
+      "historical_hole_extent_mm": [
+        51.5,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 14.251184,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 140,
+      "axis": "z",
+      "q_mm": [
+        178.0,
+        130.0,
+        0.0
+      ],
+      "part": "Deck_Front",
+      "historical_hole_extent_mm": [
+        50.0,
+        52.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 140,
+      "axis": "z",
+      "q_mm": [
+        178.0,
+        130.0,
+        0.0
+      ],
+      "part": "Deck_Rear",
+      "historical_hole_extent_mm": [
+        52.0,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 141,
+      "axis": "z",
+      "q_mm": [
+        178.0,
+        190.0,
+        0.0
+      ],
+      "part": "Floor_A",
+      "historical_hole_extent_mm": [
+        0.0,
+        2.5
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 141,
+      "axis": "z",
+      "q_mm": [
+        178.0,
+        190.0,
+        0.0
+      ],
+      "part": "Floor_B",
+      "historical_hole_extent_mm": [
+        2.5,
+        5.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 281.373115
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 144,
+      "axis": "z",
+      "q_mm": [
+        190.0,
+        124.0,
+        0.0
+      ],
+      "part": "Cover_Front",
+      "historical_hole_extent_mm": [
+        109.6,
+        112.6
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 145,
+      "axis": "z",
+      "q_mm": [
+        193.0,
+        86.0,
+        0.0
+      ],
+      "part": "Deck_Front",
+      "historical_hole_extent_mm": [
+        50.0,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 146,
+      "axis": "z",
+      "q_mm": [
+        193.0,
+        90.0,
+        0.0
+      ],
+      "part": "Deck_Front",
+      "historical_hole_extent_mm": [
+        50.0,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 147,
+      "axis": "z",
+      "q_mm": [
+        193.5,
+        78.2,
+        0.0
+      ],
+      "part": "Deck_Front",
+      "historical_hole_extent_mm": [
+        50.0,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 5.280909,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 148,
+      "axis": "z",
+      "q_mm": [
+        195.3,
+        102.0,
+        0.0
+      ],
+      "part": "Floor_A",
+      "historical_hole_extent_mm": [
+        0.0,
+        3.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 149,
+      "axis": "z",
+      "q_mm": [
+        195.3,
+        118.0,
+        0.0
+      ],
+      "part": "Floor_A",
+      "historical_hole_extent_mm": [
+        0.0,
+        3.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 150,
+      "axis": "z",
+      "q_mm": [
+        200.0,
+        124.0,
+        0.0
+      ],
+      "part": "Deck_Front",
+      "historical_hole_extent_mm": [
+        50.0,
+        52.0
+      ],
+      "center_shaft_D1_3_material_mm3": 2.63384,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 150,
+      "axis": "z",
+      "q_mm": [
+        200.0,
+        124.0,
+        0.0
+      ],
+      "part": "Deck_Rear",
+      "historical_hole_extent_mm": [
+        52.0,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 2.63384,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.90076
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 151,
+      "axis": "z",
+      "q_mm": [
+        200.0,
+        136.0,
+        0.0
+      ],
+      "part": "Deck_Front",
+      "historical_hole_extent_mm": [
+        50.0,
+        52.0
+      ],
+      "center_shaft_D1_3_material_mm3": 2.633838,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 151,
+      "axis": "z",
+      "q_mm": [
+        200.0,
+        136.0,
+        0.0
+      ],
+      "part": "Deck_Rear",
+      "historical_hole_extent_mm": [
+        52.0,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 2.633838,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 17.95559
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 152,
+      "axis": "z",
+      "q_mm": [
+        200.0,
+        184.0,
+        0.0
+      ],
+      "part": "Floor_A",
+      "historical_hole_extent_mm": [
+        0.0,
+        2.5
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 152,
+      "axis": "z",
+      "q_mm": [
+        200.0,
+        184.0,
+        0.0
+      ],
+      "part": "Floor_B",
+      "historical_hole_extent_mm": [
+        2.5,
+        5.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 153,
+      "axis": "z",
+      "q_mm": [
+        200.0,
+        196.0,
+        0.0
+      ],
+      "part": "Floor_A",
+      "historical_hole_extent_mm": [
+        0.0,
+        2.5
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 153,
+      "axis": "z",
+      "q_mm": [
+        200.0,
+        196.0,
+        0.0
+      ],
+      "part": "Floor_B",
+      "historical_hole_extent_mm": [
+        2.5,
+        15.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.013236,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 154,
+      "axis": "z",
+      "q_mm": [
+        201.0,
+        200.0,
+        0.0
+      ],
+      "part": "Deck_Rear",
+      "historical_hole_extent_mm": [
+        51.8,
+        59.0
+      ],
+      "center_shaft_D1_3_material_mm3": 2.905165,
+      "D6_approach_intersection_mm3": {
+        "negative": 46.92507,
+        "positive": 4.530322
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 155,
+      "axis": "z",
+      "q_mm": [
+        201.4,
+        20.3,
+        0.0
+      ],
+      "part": "Deck_Front",
+      "historical_hole_extent_mm": [
+        50.0,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 156,
+      "axis": "z",
+      "q_mm": [
+        205.0,
+        90.0,
+        0.0
+      ],
+      "part": "Deck_Front",
+      "historical_hole_extent_mm": [
+        50.0,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 157,
+      "axis": "z",
+      "q_mm": [
+        205.0,
+        86.0,
+        0.0
+      ],
+      "part": "Deck_Front",
+      "historical_hole_extent_mm": [
+        50.0,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 158,
+      "axis": "z",
+      "q_mm": [
+        205.0,
+        150.0,
+        0.0
+      ],
+      "part": "Floor_A",
+      "historical_hole_extent_mm": [
+        0.0,
+        5.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 158,
+      "axis": "z",
+      "q_mm": [
+        205.0,
+        150.0,
+        0.0
+      ],
+      "part": "Deck_Rear",
+      "historical_hole_extent_mm": [
+        50.0,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 14.863704
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 159,
+      "axis": "z",
+      "q_mm": [
+        205.0,
+        235.0,
+        0.0
+      ],
+      "part": "Deck_Rear",
+      "historical_hole_extent_mm": [
+        50.0,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 160,
+      "axis": "z",
+      "q_mm": [
+        206.5,
+        6.3,
+        0.0
+      ],
+      "part": "Floor_A",
+      "historical_hole_extent_mm": [
+        0.0,
+        5.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 1.023924,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 160,
+      "axis": "z",
+      "q_mm": [
+        206.5,
+        6.3,
+        0.0
+      ],
+      "part": "Brush_Guard",
+      "historical_hole_extent_mm": [
+        5.0,
+        8.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 161,
+      "axis": "z",
+      "q_mm": [
+        207.5,
+        68.3,
+        0.0
+      ],
+      "part": "Deck_Front",
+      "historical_hole_extent_mm": [
+        50.0,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 162,
+      "axis": "z",
+      "q_mm": [
+        208.9,
+        27.4,
+        0.0
+      ],
+      "part": "Deck_Front",
+      "historical_hole_extent_mm": [
+        50.0,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 5.2809,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 163,
+      "axis": "z",
+      "q_mm": [
+        208.9,
+        84.0,
+        0.0
+      ],
+      "part": "Floor_A",
+      "historical_hole_extent_mm": [
+        0.0,
+        5.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.958583
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 163,
+      "axis": "z",
+      "q_mm": [
+        208.9,
+        84.0,
+        0.0
+      ],
+      "part": "Wheel_Liner_R",
+      "historical_hole_extent_mm": [
+        5.0,
+        5.5
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 3.465469
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 164,
+      "axis": "z",
+      "q_mm": [
+        208.9,
+        136.0,
+        0.0
+      ],
+      "part": "Floor_A",
+      "historical_hole_extent_mm": [
+        0.0,
+        5.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 164,
+      "axis": "z",
+      "q_mm": [
+        208.9,
+        136.0,
+        0.0
+      ],
+      "part": "Wheel_Liner_R",
+      "historical_hole_extent_mm": [
+        5.0,
+        5.5
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 3.465608
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 165,
+      "axis": "z",
+      "q_mm": [
+        209.0,
+        65.0,
+        0.0
+      ],
+      "part": "Debris_Tray",
+      "historical_hole_extent_mm": [
+        -3.0,
+        0.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 165,
+      "axis": "z",
+      "q_mm": [
+        209.0,
+        65.0,
+        0.0
+      ],
+      "part": "Floor_A",
+      "historical_hole_extent_mm": [
+        0.0,
+        5.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 166,
+      "axis": "z",
+      "q_mm": [
+        209.3,
+        102.0,
+        0.0
+      ],
+      "part": "Floor_A",
+      "historical_hole_extent_mm": [
+        0.0,
+        3.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 167,
+      "axis": "z",
+      "q_mm": [
+        209.3,
+        118.0,
+        0.0
+      ],
+      "part": "Floor_A",
+      "historical_hole_extent_mm": [
+        0.0,
+        3.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 168,
+      "axis": "z",
+      "q_mm": [
+        210.0,
+        182.0,
+        0.0
+      ],
+      "part": "Floor_A",
+      "historical_hole_extent_mm": [
+        0.0,
+        2.5
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 7.628609
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 168,
+      "axis": "z",
+      "q_mm": [
+        210.0,
+        182.0,
+        0.0
+      ],
+      "part": "Floor_B",
+      "historical_hole_extent_mm": [
+        2.5,
+        5.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 168,
+      "axis": "z",
+      "q_mm": [
+        210.0,
+        182.0,
+        0.0
+      ],
+      "part": "Deck_Rear",
+      "historical_hole_extent_mm": [
+        50.0,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 5.161
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 169,
+      "axis": "z",
+      "q_mm": [
+        216.0,
+        17.5,
+        0.0
+      ],
+      "part": "Floor_A",
+      "historical_hole_extent_mm": [
+        0.0,
+        5.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 169,
+      "axis": "z",
+      "q_mm": [
+        216.0,
+        17.5,
+        0.0
+      ],
+      "part": "Brush_Motor_Holder_N20",
+      "historical_hole_extent_mm": [
+        5.0,
+        8.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 170,
+      "axis": "z",
+      "q_mm": [
+        216.0,
+        42.5,
+        0.0
+      ],
+      "part": "Floor_A",
+      "historical_hole_extent_mm": [
+        0.0,
+        5.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 170,
+      "axis": "z",
+      "q_mm": [
+        216.0,
+        42.5,
+        0.0
+      ],
+      "part": "Brush_Motor_Holder_N20",
+      "historical_hole_extent_mm": [
+        5.0,
+        8.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 171,
+      "axis": "z",
+      "q_mm": [
+        218.0,
+        60.0,
+        0.0
+      ],
+      "part": "Floor_A",
+      "historical_hole_extent_mm": [
+        0.0,
+        5.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 171,
+      "axis": "z",
+      "q_mm": [
+        218.0,
+        60.0,
+        0.0
+      ],
+      "part": "Deck_Front",
+      "historical_hole_extent_mm": [
+        50.0,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 172,
+      "axis": "z",
+      "q_mm": [
+        222.0,
+        25.0,
+        0.0
+      ],
+      "part": "Skirt_FR",
+      "historical_hole_extent_mm": [
+        47.6,
+        50.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.495577,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 172,
+      "axis": "z",
+      "q_mm": [
+        222.0,
+        25.0,
+        0.0
+      ],
+      "part": "Deck_Front",
+      "historical_hole_extent_mm": [
+        50.0,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 173,
+      "axis": "z",
+      "q_mm": [
+        222.0,
+        49.0,
+        0.0
+      ],
+      "part": "Skirt_FR",
+      "historical_hole_extent_mm": [
+        47.6,
+        50.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 2.169649,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 173,
+      "axis": "z",
+      "q_mm": [
+        222.0,
+        49.0,
+        0.0
+      ],
+      "part": "Deck_Front",
+      "historical_hole_extent_mm": [
+        50.0,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 174,
+      "axis": "z",
+      "q_mm": [
+        222.0,
+        185.0,
+        0.0
+      ],
+      "part": "Skirt_RR",
+      "historical_hole_extent_mm": [
+        47.6,
+        50.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.495645,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 174,
+      "axis": "z",
+      "q_mm": [
+        222.0,
+        185.0,
+        0.0
+      ],
+      "part": "Deck_Rear",
+      "historical_hole_extent_mm": [
+        50.0,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 79.021245
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 175,
+      "axis": "z",
+      "q_mm": [
+        222.0,
+        228.0,
+        0.0
+      ],
+      "part": "Skirt_RR",
+      "historical_hole_extent_mm": [
+        47.6,
+        50.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 35.158014,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    },
+    {
+      "legacy_axis": 175,
+      "axis": "z",
+      "q_mm": [
+        222.0,
+        228.0,
+        0.0
+      ],
+      "part": "Deck_Rear",
+      "historical_hole_extent_mm": [
+        50.0,
+        54.0
+      ],
+      "center_shaft_D1_3_material_mm3": 0.0,
+      "D6_approach_intersection_mm3": {
+        "negative": 0.0,
+        "positive": 0.0
+      },
+      "interpretation": "screen only: historical axis; D6 envelope assumed, verify current hardware and insertion direction"
+    }
+  ],
+  "limitations": [
+    "Meshes exclude purchased hardware, wiring, tool shape and tolerances.",
+    "Positive volume is not automatically a defect: designed contacts/overlaps need classification.",
+    "v108 axes can be obsolete; D6 is a screening envelope and not a measured screw or driver.",
+    "No edits, re-export, physical assembly pass or milestone closure."
+  ]
+}
