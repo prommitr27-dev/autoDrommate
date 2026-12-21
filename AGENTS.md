@@ -15,6 +15,10 @@ Anyone else → read-only, tell them to ask Joo.
 
 For status checks, resuming work, and handoffs, follow [autodrommate-system](.claude/skills/autodrommate-system/SKILL.md). Check recent decisions and actual results before using a plan to decide what comes next.
 
+## Automatic documentation updates (Joo, 2026-12-21)
+Joo authorizes updating relevant project documents whenever authorized work finishes or Joo provides a new result, without asking for a separate documentation instruction. Before the final reply, record the result and next action using the wrap-up workflow in `autodrommate-system`; update Notebook, Gantt, Drawing/BOM, or test logs only where the evidence affects them. The active task chat can make these related updates within Joo's ownership scope; separate document chats do not require Joo to repeat the same result. This authorization does not start background work or automatically wake other chats.
+Preserve another chat's edits and do not write the same file concurrently. If a required document is being edited elsewhere, complete unaffected updates and explicitly report the remaining update. Never invent test outcomes, dates, percentages, or milestone completion to make documents look complete.
+
 ## Who owns which folder
 | Folder | Owner | What lives there |
 |---|---|---|
