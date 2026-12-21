@@ -1,5 +1,12 @@
 # WORKLOG
 
+## 2026-12-21 — โจชี้แจงสถานะแก้ค้าง; ใช้ candidate และเซฟ Deck_Rear/ฝาแบต v120 สำเร็จ
+- หลังพักapply โจตอบว่าเปลี่ยนเพียงซ่อน/แสดงชิ้นส่วนหรือมุมมอง จึงบันทึกคำชี้แจงใน261 ตรวจsource119/latest119/สถานะตรงpreflightและSHAcandidateสด รักษาทั้งbody/occurrencevisibility,appearance/materialและcameraไว้ก่อนsave ไม่discardหรือรีเซ็ต
+- 261แก้เฉพาะDeck_RearและBattery_DoorตรงcandidateBRep(<0.001mm³),ขนาดและหนึ่งlumpเดิม อีก381solidsคงbounds/volume/faces/visibility สี่localcutเพิ่มtimeline978→986 ตรวจD7A/B/ฝาSkirt0และฐาน/บ่าน็อตคงเดิม แล้วsave [ผล261](../cad/bridge/results/261_apply_deck_door_clearance.json)
+- 262ยืนยัน **v120/latest120,document_modified=false,383solids,timeline986** ตรวจ31printpartsที่ไม่เปลี่ยนตรงเดิม เก็บN20v119/Skirtและการแสดงผลไว้ คิวว่าง/entriesเก่าคงเดิม Exportเพียงสองชิ้นเข้า[ชุดv120](../cad/print_packages/v120_Deck_Door_clearance_2026-12-21/README.md) [ผล262](../cad/bridge/results/262_verify_v120_export_deck_door.json)
+- ตรวจSTLหลังreloadผ่าน1solid/watertight/ขนาดเดิมทั้งคู่ ทรงตรงcandidateอิสระและSHAตรงcandidateที่ผ่านก่อนแก้:Deck8f2145db554dbc345e32d218e1520996dd5f55ac50e4e63ad12682194ddd09d0;ฝา85dbac5de1271fbf48d9febd9584a0ee71f901c13e7032c8e159362106086c36 คัดกรอง63คู่ไม่เพิ่มclashใหม่ แยกfaceterrorตามรายงาน NativeD7/ฝาSkirt0 ไม่ใช่ผลfitจริง
+- ชุดไฟล์33ชิ้นใช้2v120+N20v119หนึ่ง+30v118และ2couponเดิม ไม่เขียนทับไฟล์/ZIP ไม่ทำZIPซ้ำ ไม่Slice/G-code/สั่งพิมพ์ใหม่ ไม่ให้ทิ้งหรือพิมพ์Deck_Rearเก่าใหม่อัตโนมัติ คงplate3เดิม อัปเดตFACTS/STATE/NEXT/Notebook/BOM/คู่มือ/แหล่งDrawing M1เปิด J4/fitจริงยังค้าง Gantt/IRอีกแชตคงเดิม
+
 ## 2026-12-21 — ตรวจ Deck_Rear/ฝาแบตก่อนแก้ ได้candidateที่ผ่านแต่พักapplyเพราะสถานะแก้ค้าง
 - โจสั่งแก้สองจุด ตรวจGit16aba31และคิวเดิมว่าง รักษาGantt3ไฟล์/IR1ไฟล์ที่ค้างของแชตอื่น 258หยุดที่guardก่อนแตะต้นฉบับ 259ยืนยันFusionv119/latest119,modified=true,383solids,timeline978,33nativepartsvolume/faces/occurrenceยังตรงเดิม ไม่มีfeatureใหม่ ขอให้โจระบุสิ่งที่แก้ค้าง ไม่เดาหรือdiscard/saveทับ
 - 260ทำcandidateในtemporarydocและตรวจsourcefullsnapshot/modified/timelineคงเดิมหลังปิดtemp:Deck_RearAตัดD7แนวดิ่งเหนือผิวz54,Bหลบรางขวาเต็ม2mmและเชื่อมช่องขาดเดิม ตัดรวม74.158006mm³คงฐาน/รูเสา/ช่องไทร์/บ่าน็อตยึดฝา ตรวจD3/6/6.4/7เหนือแผ่นผ่าน D7เป็นขนาดออกแบบไม่ใช่ผลวัดฮาร์ดแวร์จริง

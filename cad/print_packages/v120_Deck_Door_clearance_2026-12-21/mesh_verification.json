@@ -1,0 +1,83 @@
+{
+  "status": "passed",
+  "receipt": "C:\\Users\\admin\\Desktop\\robot\\autoDrommate\\cad\\bridge\\results\\262_verify_v120_export_deck_door.json",
+  "parts": {
+    "Battery_Door": {
+      "raw_file": "C:\\Users\\admin\\Desktop\\robot\\autoDrommate\\cad\\print_packages\\v120_Deck_Door_clearance_2026-12-21\\_raw_fusion\\Battery_Door.stl",
+      "raw_sha256": "1fc4de832209a2ab50321e09ef1f6e9691b58f87b6734b6f390f19be2498503c",
+      "print_file": "C:\\Users\\admin\\Desktop\\robot\\autoDrommate\\cad\\print_packages\\v120_Deck_Door_clearance_2026-12-21\\STL\\16_Battery_Door_v120.stl",
+      "print_sha256": "85dbac5de1271fbf48d9febd9584a0ee71f901c13e7032c8e159362106086c36",
+      "print_size_mm": [
+        181.3980369567871,
+        38.80000019073486,
+        4.8000030517578125
+      ],
+      "watertight": true,
+      "connected_solids": 1,
+      "mesh_added_mm3": 0.0008375772075492679,
+      "mesh_removed_mm3": 2.4053666014119113,
+      "native_removed_mm3": 2.4127431579583027,
+      "independent_mesh_symmetric_difference_mm3": 0.0012396481709302087,
+      "sampled_surface_difference_mm": 5.161217979325763e-05,
+      "mesh_volume_mm3": 27632.410883711564
+    },
+    "Deck_Rear": {
+      "raw_file": "C:\\Users\\admin\\Desktop\\robot\\autoDrommate\\cad\\print_packages\\v120_Deck_Door_clearance_2026-12-21\\_raw_fusion\\Deck_Rear.stl",
+      "raw_sha256": "9dd7f17d9681e504ae1d63e0ae96c963c66750762dfee4d4d7f76d4e3efcda76",
+      "print_file": "C:\\Users\\admin\\Desktop\\robot\\autoDrommate\\cad\\print_packages\\v120_Deck_Door_clearance_2026-12-21\\STL\\04_Deck_Rear_v120.stl",
+      "print_sha256": "8f2145db554dbc345e32d218e1520996dd5f55ac50e4e63ad12682194ddd09d0",
+      "print_size_mm": [
+        200.0,
+        125.0,
+        14.0
+      ],
+      "watertight": true,
+      "connected_solids": 1,
+      "mesh_added_mm3": 0.0028749766086510154,
+      "mesh_removed_mm3": 73.83633647746794,
+      "native_removed_mm3": 74.15800624283659,
+      "independent_mesh_symmetric_difference_mm3": 0.3396492650526941,
+      "sampled_surface_difference_mm": 0.010279781939026787,
+      "mesh_volume_mm3": 95822.17980806269,
+      "unchanged_native_base_mesh_retessellation_mm3": 0.008537940023831103
+    }
+  },
+  "pair_screens_with_nonzero_mesh_volume": [
+    {
+      "parts": [
+        "Deck_Rear",
+        "Skirt_RL"
+      ],
+      "before_mesh_mm3": 0.015719455120861547,
+      "after_mesh_mm3": 0.015719455120861547
+    },
+    {
+      "parts": [
+        "Deck_Rear",
+        "Skirt_RR"
+      ],
+      "before_mesh_mm3": 0.013095942142841951,
+      "after_mesh_mm3": 0.013095942142841951
+    },
+    {
+      "parts": [
+        "Skirt_RL",
+        "Battery_Door"
+      ],
+      "before_mesh_mm3": 1.2019359276744603,
+      "after_mesh_mm3": 0.0
+    },
+    {
+      "parts": [
+        "Skirt_RR",
+        "Battery_Door"
+      ],
+      "before_mesh_mm3": 1.2114045978293235,
+      "after_mesh_mm3": 0.009522476614567376
+    }
+  ],
+  "original_33_v118_hashes_unchanged": true,
+  "v119_n20_hash_unchanged": true,
+  "other_changed_part_pair_checks": 63,
+  "limits": "Native D7 clearance exact; STL inscribed screens at D6.94 derive from the 0.03mm checked surface tolerance. Existing tiny mesh contacts are not native clashes. Physical hardware, print tolerance, strength and slicer settings not validated."
+}

@@ -1,22 +1,22 @@
-# 10 — รายการชิ้นพิมพ์และของที่ต้องซื้อ (N20 v119 + ฐานv118, 2026-12-21)
+# 10 — รายการชิ้นพิมพ์และของที่ต้องซื้อ (Deck_Rear/ฝาแบตv120 + N20v119 + ฐานv118, 2026-12-21)
 
-**21ธ.ค.ล่าสุด:** CandidateDeck_Rear/ฝาแบตตรวจผ่านแล้ว แต่ยังไม่ใช้กับต้นฉบับเพราะรอข้อมูลสถานะแก้ค้างในFusion Nativeที่เซฟยังv119 ไม่ต้องแก้Skirt ดู[ผลตรวจและไฟล์ร่าง](../cad/print_candidates/Deck_Door_clearance_2026-12-21/README.md) คงชุดพิมพ์3ชิ้นของโจเดิม
+**21ธ.ค.ล่าสุด:** Deck_Rear/ฝาแบตแก้และเซฟv120 ตรวจหลังexportผ่านแล้ว [STLรุ่นใหม่2ชิ้น](../cad/print_packages/v120_Deck_Door_clearance_2026-12-21/README.md) N20คงรุ่นแก้v119 อีก30ชิ้นฐานv118เดิม รวม33เท่าเดิม ไม่แก้Skirt คงplate3ของโจ ยังไม่มีผลลองสวมรุ่นใหม่
 
-ที่มา: N20แก้ในFusionv119งาน256/257และ[manifestเฉพาะชิ้นเปลี่ยน](../cad/print_packages/v119_N20_clearance_2026-12-21/print_manifest.json); อีก32ชิ้นใช้CADฐานv118/manifest248–251เดิม; ตารางv1จากสคริปต์ถึงคอมมิต2c57ba5เก็บเป็นประวัติด้านล่าง น็อต/ของซื้อดูFACTSและSHOPPING_LISTล่าสุด
+ที่มา: Nativeล่าสุดFusionv120งาน261/262;Deck_Rear/ฝาแบตใช้[manifest120](../cad/print_packages/v120_Deck_Door_clearance_2026-12-21/print_manifest.json),N20ใช้manifestv119,อีก30ชิ้นใช้ฐานv118เดิม ตารางv1ด้านล่างเป็นประวัติ ของซื้อดูFACTS/SHOPPING_LISTล่าสุด
 ป้ายค่า: **[จริง]** วัด/รันแล้ว, **[สเปก]** จาก datasheet, **[สมมติ]** ยังต้องยืนยัน
 
-## 1. ชิ้นพิมพ์ล่าสุด — 33 ชิ้น (N20 v119 + อีก32ชิ้นฐานv118, 2026-12-21)
+## 1. ชิ้นพิมพ์ล่าสุด — 33 ชิ้น (2v120 + 1v119 + 30v118, 2026-12-21)
 
 [ZIP/คู่มือชุดเตรียมพิมพ์](../cad/print_packages/v118_2026-12-15/README.md) · [HTML](../cad/print_packages/v118_2026-12-15/START_HERE.html) · [CSV](../cad/print_packages/v118_2026-12-15/PRINT_LIST.csv)
 
-ฐานv118ปริมาตรทึบจากCADรวม1053.0469cm³ [จริงCAD]; v119ลบเฉพาะN20อีก0.0306024cm³ ไม่ใช่ปริมาณเส้นจริงหลังinfill/support ทุกไฟล์หน่วยmmและเป็น1solidปิด จัดทิศแล้วแต่ยังต้องตรวจslicer: Floor_AรอJ4/fit, Deck_Rearพิมพ์แล้วรอfitบอร์ด/สาย, โจเลือกFloor_B+Adapter+HeadHolderพิมพ์ก่อน; รูนำ4.0เลือกแล้ว18ธ.ค. มีชิ้นทดสอบอินเสิร์ต2STLแยก ไม่รวมPan-Tiltเก่าหรืออุปกรณ์ซื้อ
+ฐานv118ปริมาตรทึบจากCADรวม1053.0469cm³ [จริงCAD]; v119ลบN20อีก0.0306024cm³ และv120ลบDeck_Rear/ฝาแบตรวม0.0765707494cm³ ไม่ใช่ปริมาณเส้นจริงหลังinfill/support ทุกไฟล์หน่วยmmและเป็น1solidปิด จัดทิศแล้วแต่ยังต้องตรวจslicer: Floor_AรอJ4/fit, Deck_Rearพิมพ์แล้วรอfitบอร์ด/สาย, โจเลือกFloor_B+Adapter+HeadHolderพิมพ์ก่อน; รูนำ4.0เลือกแล้ว18ธ.ค. มีชิ้นทดสอบอินเสิร์ต2STLแยก ไม่รวมPan-Tiltเก่าหรืออุปกรณ์ซื้อ
 
 | # | ชิ้น | จำนวน | ขนาดจัดวาง X×Y×Z mm [ไฟล์] | ปริมาตรทึบ cm³ [CAD] | สถานะ |
 |---|---|---|---|---|---|
 | 1 | Floor_A | 1 | 200 × 200 × 17 | 125.983 | รอผลก่อนพิมพ์เต็ม |
 | 2 | Floor_B | 1 | 200 × 70 × 30.01 | 154.283 | โจเลือกplate3ก่อน; ตรวจSlice/ยังไม่ยืนยันเริ่ม |
 | 3 | Deck_Front | 1 | 200 × 130 × 14 | 90.100 | ตรวจใน slicer ก่อนพิมพ์ |
-| 4 | Deck_Rear | 1 | 200 × 125 × 14 | 95.891 | พิมพ์แล้ว; รอfitบอร์ด/ไทร์/สาย |
+| 4 | Deck_Rear | 1 | 200 × 125 × 14 | 95.817 | ชิ้นเก่าv118พิมพ์แล้ว;ไฟล์ใหม่v120ตรวจSliceเมื่อจะใช้ |
 | 5 | Brush_Head_Holder | 1 | 17.7 × 37 × 13.5 | 3.110 | ตรวจใน slicer ก่อนพิมพ์ |
 | 6 | Brush_Motor_Holder_N20 | 1 | 28 × 34 × 16.2 | 4.887 | ใช้STLv119ใหม่ ตรวจSliceก่อนพิมพ์ทดลองสวม |
 | 7 | Brush_Adapter | 1 | 5 × 4.999 × 10.01 | 0.171 | พิมพ์ทดลองสวม |
@@ -28,7 +28,7 @@
 | 13 | Skirt_FR | 1 | 54 × 72 × 34.4 | 12.537 | ตรวจใน slicer ก่อนพิมพ์ |
 | 14 | Skirt_RL | 1 | 54 × 102 × 27.4 | 17.252 | ตรวจใน slicer ก่อนพิมพ์ |
 | 15 | Skirt_RR | 1 | 54 × 98 × 20.4 | 15.910 | ตรวจใน slicer ก่อนพิมพ์ |
-| 16 | Battery_Door | 1 | 181.398 × 38.8 × 4.8 | 27.637 | candidateเล็มplugผ่าน;รอapply/saveก่อนส่งพิมพ์ |
+| 16 | Battery_Door | 1 | 181.398 × 38.8 × 4.8 | 27.634 | v120เล็มplugแล้ว ตรวจSlice/ลองสวม |
 | 17 | Face_Plate | 1 | 170 × 51 × 5.6 | 19.747 | ตรวจใน slicer ก่อนพิมพ์ |
 | 18 | Eye_L | 1 | 8 × 28 × 3.6 | 0.597 | ตรวจใน slicer ก่อนพิมพ์ |
 | 19 | Eye_R | 1 | 8 × 28 × 3.6 | 0.597 | ตรวจใน slicer ก่อนพิมพ์ |
@@ -58,7 +58,7 @@ Floor_A/B และ Deck_Front/Rear กว้าง200mmในกรอบออ
 | 1 | Floor_A | BuildFloorV1 + แก้ภายหลัง | 124.63 [จริง] | 200x190 ยึด bracket มอเตอร์ทั้งสองข้าง | <!--hist-->
 | 2 | Floor_B | BuildFloorV1 | ~127 [จริง, 06 CG v4] | ช่องแบต + ล้อประคอง | <!--hist-->
 | 3 | Deck_Front | BuildUpperDeckV1 | ~90 [จริง, 06] | | <!--hist-->
-| 4 | Deck_Rear | BuildUpperDeckV1 | ~90 [จริง, 06] | | <!--hist-->
+| 4 | Deck_Rear | 1 | 200 × 125 × 14 | 95.817 | ชิ้นเก่าv118พิมพ์แล้ว;ไฟล์ใหม่v120ตรวจSliceเมื่อจะใช้ |
 | 5 | Brush_Head_Holder | ReviseBrushDriveV1 + FixHeadHolderFlangeV1 | 3.11 [จริง] | เบ้า 12.9 รับหัวแปรง 12.5x12.5x10 | <!--hist-->
 | 6 | Brush_Motor_Holder_N20 | ReviseBrushDriveV1 | — | | <!--hist-->
 | 7 | Brush_Adapter | ReviseBrushDriveV1 | — | Ø5x10 รู D (Ø3.2 แบน 2.7) | <!--hist-->
@@ -70,7 +70,7 @@ Floor_A/B และ Deck_Front/Rear กว้าง200mmในกรอบออ
 | 13 | Skirt_FR | AddSkirtV1 | 10.08 [จริง] | ฐาน ToF หน้าขวา + ข้างขวา, นูนครอบ N20 | <!--hist-->
 | 14 | Skirt_RL | AddSkirtV1 | 16.23 [จริง] | | <!--hist-->
 | 15 | Skirt_RR | AddSkirtV1 | 16.10 [จริง] | ฐาน ToF ข้างขวาหลัง | <!--hist-->
-| 16 | Battery_Door | AddSkirtV1 + AddStyleTrimV1 + job 168 | 13.81 [จริง] | candidateเล็มplugผ่าน;รอapply/saveก่อนส่งพิมพ์ | <!--hist-->
+| 16 | Battery_Door | AddSkirtV1 + AddStyleTrimV1 + job 168 | 27.634 | v120เล็มplugแล้ว ตรวจSlice/ลองสวม | <!--hist-->
 
 **อัปเดต 2026-11-20 (เปลือกแบบ A, 11):** ฝา v1 (ข้อ 10–11) แทนด้วย **Cover_Front v2 144.8 / Cover_Rear v2 126.0 cm³** [ReshapeCoverV2] และเพิ่มชิ้นพิมพ์: <!--hist-->
 

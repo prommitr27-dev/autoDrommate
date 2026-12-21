@@ -1,5 +1,6 @@
 # HELD: do not queue until Joo identifies the unsaved Fusion state seen in259.
 # Preserve that state; edit ONLY the two independently verified candidates.
+# Joo clarified on 2026-12-21: only hide/show parts or change the view.
 import hashlib
 import json
 from pathlib import Path
@@ -20,6 +21,8 @@ doc=docs[0]
 assert doc.dataFile.latestVersion.versionNumber==119
 assert doc.isModified==pre['source_modified'], 'State changed since preflight: inspect before editing'
 design=adsk.fusion.Design.cast(doc.products.itemByProductType('DesignProductType'))
+assert app.activeDocument and app.activeDocument.name==doc.name
+camera_before=app.activeViewport.camera
 TAG='deck_door_clearance_261'
 assert design.attributes.itemByName('autoDrommate','n20_floor_clearance_256')
 assert not design.attributes.itemByName('autoDrommate',TAG)
@@ -86,6 +89,7 @@ for name in changed:
 before=snap();assert len(before)==381
 report={'status':'preflight_passed','source_version':119,'planned_saved_version':120,
         'changed_parts':sorted(changed),'save_requested':False,'initial_modified_state':doc.isModified,
+        'joo_unsaved_state_clarification':'Only hide/show parts or change view; preserve existing display state',
         'spec':spec,'repairs':pre['repairs']}
 def write():Path(RESULT_PREFIX+'.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 try:
@@ -113,6 +117,8 @@ try:
     report.update(status='validated_before_save',unrelated_solids_unchanged=381,solid_count=383,
                   timeline_before=start,timeline_after=tl.count,head_access_native_D7_clear=True,
                   door_skirt_native_intersections_mm3=[0.,0.],base_plate_and_nut_seat_unchanged=True)
+    app.activeViewport.camera=camera_before
+    app.activeViewport.refresh()
     write()
     assert doc.save('Deck_Rear local screw access A/B and Battery_Door 0.05mm plug relief; preserve axes, Skirts, N20 and 381 other solids (261)')
     report['save_requested']=True;report['status']='validated_save_requested_wait_for_version_verification';write()
@@ -125,5 +131,6 @@ except Exception:
             if attr:attr.deleteMe()
             if tl.count>start:tl.markerPosition=start;tl.deleteAllAfterMarker()
             report['rollback']='Restored pre261 geometry; retained pre-existing unsaved state; no save requested'
+            app.activeViewport.camera=camera_before
         except Exception:report['rollback_error']=traceback.format_exc()
     report['status']='failed_requires_inspection_no_replay';write();raise

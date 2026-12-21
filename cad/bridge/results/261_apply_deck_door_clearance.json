@@ -1,0 +1,128 @@
+{
+  "status": "validated_save_requested_wait_for_version_verification",
+  "source_version": 119,
+  "planned_saved_version": 120,
+  "changed_parts": [
+    "Battery_Door",
+    "Deck_Rear"
+  ],
+  "save_requested": true,
+  "initial_modified_state": true,
+  "joo_unsaved_state_clarification": "Only hide/show parts or change view; preserve existing display state",
+  "spec": {
+    "head_access_design_diameter_mm": 7.0,
+    "A_vertical_cylinder_project_mm": [
+      210.0,
+      182.0,
+      54.0,
+      70.0,
+      7.0
+    ],
+    "B_rail_notch_box_project_mm": [
+      201.3,
+      145.6,
+      54.0,
+      203.5,
+      154.0,
+      58.0
+    ],
+    "B_notch_reason": "Remove full 2mm rail width; join its existing tie-slot interruption, avoiding 0.1/0.3mm leftover ribs.",
+    "battery_method": "Door minus original Skirt_RL and Skirt_RR only; restore clamping contact plane at y246; no added gap.",
+    "original_tie_slot_project_mm": [
+      201.15,
+      140.7,
+      50.0,
+      203.65,
+      145.7,
+      54.0
+    ],
+    "protected_cover_nut_bearing_region_project_mm": [
+      216.5,
+      181.8,
+      55.0,
+      220.0,
+      188.2,
+      64.0
+    ]
+  },
+  "repairs": {
+    "Deck_Rear": {
+      "before_mm3": 95891.51862257434,
+      "candidate_mm3": 95817.36061633151,
+      "removed_mm3": 74.15800624283659,
+      "removed_bounds_project_mm": [
+        [
+          201.4,
+          213.5
+        ],
+        [
+          145.7,
+          184.227106
+        ],
+        [
+          54.0,
+          64.0
+        ]
+      ],
+      "bounds_project_mm": [
+        [
+          25.0,
+          225.0
+        ],
+        [
+          120.0,
+          245.0
+        ],
+        [
+          50.0,
+          64.0
+        ]
+      ],
+      "lumps": 1
+    },
+    "Battery_Door": {
+      "before_mm3": 27636.8836275856,
+      "candidate_mm3": 27634.47088442763,
+      "removed_mm3": 2.4127431579583027,
+      "removed_bounds_project_mm": [
+        [
+          41.8,
+          215.2
+        ],
+        [
+          245.95,
+          246.0
+        ],
+        [
+          26.8,
+          33.2
+        ]
+      ],
+      "bounds_project_mm": [
+        [
+          41.2,
+          222.598039
+        ],
+        [
+          245.2,
+          250.0
+        ],
+        [
+          15.2,
+          54.0
+        ]
+      ],
+      "lumps": 1
+    }
+  },
+  "unrelated_solids_unchanged": 381,
+  "solid_count": 383,
+  "timeline_before": 978,
+  "timeline_after": 986,
+  "head_access_native_D7_clear": true,
+  "door_skirt_native_intersections_mm3": [
+    0.0,
+    0.0
+  ],
+  "base_plate_and_nut_seat_unchanged": true
+}
