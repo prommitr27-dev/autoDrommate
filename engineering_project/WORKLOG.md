@@ -1,5 +1,12 @@
 # WORKLOG
 
+## 2026-12-21 — ล้างไฟล์ชั่วคราวและสำเนาซ้ำตามคำสั่งโจ
+- ตรวจrobotทั้งโฟลเดอร์ก่อนลบ พบขนาดรวมประมาณ6.77GiB ส่วนใหญ่เป็นvenvYOLO/OCRที่ยังใช้ในโปรเจกต์ จึงเก็บdependenciesไว้
+- ลบcacheสร้างใหม่ได้3313โฟลเดอร์ และสำเนาที่ตรวจSHAตรงZIPต้นฉบับ: โฟลเดอร์แตกชุดพิมพ์v118วันที่15ธ.ค.(44ไฟล์) กับRaspberryPi5.stepที่gitignore เก็บZIPต้นฉบับและhashไว้ ตรวจพาธอยู่ในrepo/ไม่มีreparseก่อนลบ ไม่แตะ.git/pi/firmwareหรือไฟล์tracked
+- ลบ24082ไฟล์ ขนาดรวม510161022bytes (~486.53MiB); เป็นlogical file sizes ไม่ใช่ผลวัดพื้นที่ดิสก์จริงหลังcompression เก็บ[receipt](environment/cleanup_2026-12-21.json) ไม่ลบvenv/โมเดล/ภาพหลักฐาน/ไฟล์พิมพ์ต้นฉบับหรือชุดย้ายเครื่อง
+- ตรวจหลังลบไม่มีtracked deletion; Pythonหลักimportopenpyxl/numpy/matplotlib/trimeshผ่าน YOLOtorch2.11.0+cu128และOCRpaddle3.2.0importผ่าน โค้ดIR/Ganttที่แก้ค้างและExcellockที่กำลังเปิดคงไว้ ไม่เปลี่ยนสถานะฮาร์ดแวร์หรือM1
+
+
 ## 2026-12-21 — ส่งภาพตำแหน่งบอร์ด Deck_Rear ให้โจลองสวม
 - สร้างrenders/2026-12-21_Deck_Rear_board_fit_map.pngด้วยtools/render_deck_rear_fit_map.py จากSTLv118ตรวจSHAและตำแหน่งในหลักฐาน239/238/247 มีหมายเลขpower board/MINI560servo/HW-517และช่องไทร์ ไม่แก้geometryหรือเปิดคิวCAD
 - เพิ่มภาพ/ที่มาลงNotebookและลิงก์งานถัดไป เตรียมevidence/deck_rear_fitสำหรับรูปด้านบน/ด้านข้าง/ไทร์และสาย ยังไม่มีผลfitจริง ไม่ปิดM1 ไม่แก้โค้ดIRหรือไฟล์Ganttที่อีกแชตกำลังทำ

@@ -1,0 +1,62 @@
+{
+  "recorded_date": "2026-12-21",
+  "scope": "C:/Users/admin/Desktop/robot/autoDrommate",
+  "status": "completed",
+  "deleted_bytes": 510161022.0,
+  "groups": {
+    "regenerable_cache": {
+      "targets": 3313,
+      "files": 24037,
+      "bytes": 427636967
+    },
+    "byte_identical_extracted_print_package": {
+      "targets": 1,
+      "files": 44,
+      "bytes": 4896586
+    },
+    "byte_identical_extracted_vendor_step": {
+      "targets": 1,
+      "files": 1,
+      "bytes": 77627469
+    }
+  },
+  "archive_proofs": [
+    {
+      "deleted": "cad/print_packages/v118_2026-12-15/autoDrommate_v118_PRINT_PREP_2026-12-15",
+      "kept_archive": "cad/print_packages/v118_2026-12-15/autoDrommate_v118_PRINT_PREP_2026-12-15.zip",
+      "sha256": "d7eac908c10e41699affc51d81d77584f7597e5997b415c9025ad4865f632399",
+      "byte_identity_verified_before_deletion": true
+    },
+    {
+      "deleted": "cad/imports/vendor/RaspberryPi5.step",
+      "kept_archive": "cad/imports/vendor/RaspberryPi5-step.zip",
+      "sha256": "6841637b4cfa97637bf34b529bfe896f24d9634b2c40b57a156781f55d88f06f",
+      "byte_identity_verified_before_deletion": true
+    }
+  ],
+  "safety_checks": [
+    "resolved paths inside repository before recursive removal",
+    "no reparse targets/descendants",
+    "no tracked source files in deletion targets",
+    "pi/ firmware/ .git excluded",
+    "all deleted copies verified byte-identical to retained tracked ZIPs",
+    "no tracked deletions after cleanup"
+  ],
+  "preserved": [
+    "all tracked source/CAD/results/photos/backups",
+    "Python environments and dependency binaries",
+    "pi/ and firmware/",
+    "active Excel lock file",
+    "local IR/Gantt edits"
+  ],
+  "environment_checks": {
+    "main": "openpyxl/numpy/matplotlib/trimesh imports passed",
+    "yolo": "torch 2.11.0+cu128 import passed",
+    "ocr": "paddle 3.2.0 import passed (ccache absence warning only; no install performed)"
+  },
+  "limitations": [
+    "Python caches regenerate when used",
+    "YOLO/OCR dependency binaries remain installed; no package removal",
+    "byte totals are logical file sizes, not measured free-space deltas"
+  ]
+}
