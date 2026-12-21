@@ -25,6 +25,7 @@ def markdown_files():
 
 # (regex, what replaced it)
 RETIRED = [
+    (r"โจแจ้งว่าคาดว่าพิมพ์แล้ว|โจคาดว่าพิมพ์ `Deck_Rear` แล้ว", "Joo confirmed Deck_Rear has been printed on 2026-12-21. Actual print date/settings and physical fit are unverified; do not request part-name confirmation again. M1 stays open."),
     (r"รู Ø4\.0 เป็นแบบปัจจุบัน ไม่ใช่ขนาดรูนำที่ยืนยันกับอินเสิร์ตจริง", "Joo selected 4.0 mm for blind and through coupons on 2026-12-18; insertion/screw-start evidence only, no strength test requested, M1 remains open."),
     (r"ยังไม่ได้สั่ง[^\n|]*(?:ฟิวส์ใบมีด[^\n|]*กระบอกฟิวส์|ตัวเก็บประจุ)|ซื้อพร้อมกันได้[^\n]*(?:ตัวเก็บประจุ|กระบอกฟิวส์)|เหลือซื้อ:[^\n]*(?:ตัวเก็บประจุ|กระบอก)", "Joo confirmed receipt against the existing list on 2026-12-18: ATO 10 A fuse plus holder (one set), 1000 uF 16 V and 470 uF 16 V capacitors (one each). Connections are documented in guide22; physical dimensions and fit remain pending, with no new installation or test result."),
     (r"สเปก/จำนวนรับรอตรวจของจริง|จำนวนรับรอยืนยัน|ค่า/แรงดัน/จำนวนของจริงยังไม่ยืนยัน|พิกัด/รุ่น/ขนาดและจำนวนรับยังไม่ยืนยัน", "Joo clarified 2026-12-18 that existing fuse/capacitor specifications, counts and connection points are already known; only physical dimensions remain to be measured for fit."),
