@@ -25,6 +25,7 @@ def markdown_files():
 
 # (regex, what replaced it)
 RETIRED = [
+    (r"รู Ø5 ของปลายแปรง", "Joo measured the BRUSH round socket at4mm and printed Adapter outside at5mm on2026-12-21. This is not the N20 D-bore. Adapter/HeadHolder failed physical fit; source geometry remains unchanged pending measurements. Historical design lines must be labelled hist."),
     (r"\| สถานะ Fusion ที่เปิดอยู่ \| 259/260: v119/latest119|nativeล่าสุดFusionv119|Nativeล่าสุดคือv119", "Native v120 is saved/latest and verified by262; display-only unsaved state was clarified by Joo and preserved. Deck_Rear/Battery_Door v120, N20 v119, other30 v118; physical fit and M1 remain open."),
     (r"\| ตรวจประกอบ native ล่าสุด \| ตรวจv118ก่อนแก้ผ่านงาน253:", "Current inspection260 has verified Deck_Rear/Battery_Door candidates; source remains v119 with pre-existing unsaved state. Hold apply261 until Joo identifies those changes; no physical fit or M1 closure."),
     (r"^- autoDrommate อยู่ในขั้น Conceptual Design$", "Current M1 print/fit work with saved Fusion v119; use PROJECT_STATE/NEXT_STEPS, not the old conceptual-design status."),

@@ -1,5 +1,9 @@
 # Engineering Drawing — Draft
 
+**ผลfitชุดแปรง21ธ.ค.:** Adapter/HeadHolderมีผลสวมจริงไม่ผ่านและรอแก้ขนาดหลังวัดครบ อย่าออกDrawingผลิตสองชิ้นนี้จากgeometryเดิม ดู[ผลลองสวม](../../engineering_project/tests/brush_fit/2026-12-21_fit_report.md) Nativeที่เซฟยังv120
+
+
+
 **อัปเดต21ธ.ค.:** Nativeล่าสุดFusionv120ตรวจหลังเซฟแล้ว Deck_Rear/Battery_Doorใช้[รุ่นแก้120](../../cad/print_packages/v120_Deck_Door_clearance_2026-12-21/README.md) N20คงgeometryv119 อีก30ชิ้นฐานv118 รอtemplateSolidWorksและการออกDrawingจริงตามแผนเดิม ไม่ใช้ผลCADนี้ปิดM1
 
 ## ภาพรวมประกอบ

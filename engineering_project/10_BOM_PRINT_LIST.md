@@ -1,5 +1,9 @@
 # 10 — รายการชิ้นพิมพ์และของที่ต้องซื้อ (Deck_Rear/ฝาแบตv120 + N20v119 + ฐานv118, 2026-12-21)
 
+**ผลลองสวมล่าสุด21ธ.ค.:** Brush_Adapter/Brush_Head_Holderไม่ผ่านตาม[รายงานโจ](tests/brush_fit/2026-12-21_fit_report.md) พักพิมพ์ซ้ำสองSTLเดิม รอขนาดเพื่อแก้fit CADสองชิ้นนี้ยังไม่เปลี่ยน
+
+
+
 **21ธ.ค.ล่าสุด:** Deck_Rear/ฝาแบตแก้และเซฟv120 ตรวจหลังexportผ่านแล้ว [STLรุ่นใหม่2ชิ้น](../cad/print_packages/v120_Deck_Door_clearance_2026-12-21/README.md) N20คงรุ่นแก้v119 อีก30ชิ้นฐานv118เดิม รวม33เท่าเดิม ไม่แก้Skirt คงplate3ของโจ ยังไม่มีผลลองสวมรุ่นใหม่
 
 ที่มา: Nativeล่าสุดFusionv120งาน261/262;Deck_Rear/ฝาแบตใช้[manifest120](../cad/print_packages/v120_Deck_Door_clearance_2026-12-21/print_manifest.json),N20ใช้manifestv119,อีก30ชิ้นใช้ฐานv118เดิม ตารางv1ด้านล่างเป็นประวัติ ของซื้อดูFACTS/SHOPPING_LISTล่าสุด
@@ -17,9 +21,9 @@
 | 2 | Floor_B | 1 | 200 × 70 × 30.01 | 154.283 | โจเลือกplate3ก่อน; ตรวจSlice/ยังไม่ยืนยันเริ่ม |
 | 3 | Deck_Front | 1 | 200 × 130 × 14 | 90.100 | ตรวจใน slicer ก่อนพิมพ์ |
 | 4 | Deck_Rear | 1 | 200 × 125 × 14 | 95.817 | ชิ้นเก่าv118พิมพ์แล้ว;ไฟล์ใหม่v120ตรวจSliceเมื่อจะใช้ |
-| 5 | Brush_Head_Holder | 1 | 17.7 × 37 × 13.5 | 3.110 | ตรวจใน slicer ก่อนพิมพ์ |
+| 5 | Brush_Head_Holder | 1 | 17.7 × 37 × 13.5 | 3.110 | ลองสวมแล้วหลวม รอวัด/แก้fit |
 | 6 | Brush_Motor_Holder_N20 | 1 | 28 × 34 × 16.2 | 4.887 | ใช้STLv119ใหม่ ตรวจSliceก่อนพิมพ์ทดลองสวม |
-| 7 | Brush_Adapter | 1 | 5 × 4.999 × 10.01 | 0.171 | พิมพ์ทดลองสวม |
+| 7 | Brush_Adapter | 1 | 5 × 4.999 × 10.01 | 0.171 | สวมแปรงไม่เข้า/รูDแน่น พักพิมพ์ซ้ำรอแก้fit |
 | 8 | Debris_Tray | 1 | 22.5 × 53.706 × 174 | 27.230 | ตรวจใน slicer ก่อนพิมพ์ |
 | 9 | Brush_Guard | 1 | 170 × 49.353 × 28.992 | 22.644 | ตรวจใน slicer ก่อนพิมพ์ |
 | 10 | Cover_Front | 1 | 198 × 120.4 × 65 | 131.556 | ตรวจใน slicer ก่อนพิมพ์ |
@@ -59,9 +63,9 @@ Floor_A/B และ Deck_Front/Rear กว้าง200mmในกรอบออ
 | 2 | Floor_B | BuildFloorV1 | ~127 [จริง, 06 CG v4] | ช่องแบต + ล้อประคอง | <!--hist-->
 | 3 | Deck_Front | BuildUpperDeckV1 | ~90 [จริง, 06] | | <!--hist-->
 | 4 | Deck_Rear | 1 | 200 × 125 × 14 | 95.817 | ชิ้นเก่าv118พิมพ์แล้ว;ไฟล์ใหม่v120ตรวจSliceเมื่อจะใช้ |
-| 5 | Brush_Head_Holder | ReviseBrushDriveV1 + FixHeadHolderFlangeV1 | 3.11 [จริง] | เบ้า 12.9 รับหัวแปรง 12.5x12.5x10 | <!--hist-->
+| 5 | Brush_Head_Holder | ReviseBrushDriveV1 + FixHeadHolderFlangeV1 | 3.11 [จริง] | ลองสวมแล้วหลวม รอวัด/แก้fit | <!--hist-->
 | 6 | Brush_Motor_Holder_N20 | ReviseBrushDriveV1 | — | | <!--hist-->
-| 7 | Brush_Adapter | ReviseBrushDriveV1 | — | Ø5x10 รู D (Ø3.2 แบน 2.7) | <!--hist-->
+| 7 | Brush_Adapter | ReviseBrushDriveV1 | — | สวมแปรงไม่เข้า/รูDแน่น พักพิมพ์ซ้ำรอแก้fit | <!--hist-->
 | 8 | Debris_Tray | AddDebrisTrayV1 | ~57 | พิมพ์ตะแคง ถอดทางล่าง | <!--hist-->
 | 9 | Brush_Guard | AddBrushGuardV1 | — | | <!--hist-->
 | 10 | Cover_Front | AddUpperCoverV1 | 136.23 [จริง] | 198 กว้าง พอดีฐาน 200 | <!--hist-->

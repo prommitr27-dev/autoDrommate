@@ -1,5 +1,12 @@
 # WORKLOG
 
+## 2026-12-21 — รับผลลองสวมชุดแปรงและค่ารูจริง4mm/Adapterพิมพ์5mm
+- โจรายงานBrush_Adapterใหญ่จนสวมแปรงไม่เข้า,ฝั่งN20เล็ก,HeadHolderหลวม แล้วชี้แจงว่าN20หมายถึงรูDในAdapterแน่นจนเพลาไม่เข้า ไม่ใช่ตัวนอกหลวม
+- ค่า4mmที่โจส่งเป็น**รูที่ปลายแปรง** และยืนยันว่าเป็นรูกลม (Dหมายถึงdiameterในข้อความนี้);ตัวนอกAdapterพิมพ์จริงวัด5mmตรงCADเดิม และโคนติดเตียงบาน บันทึกตามคำรายงาน ไม่เอา4ไปขยายรูN20 ไม่เดาสาเหตุอุณหภูมิ/flowหรือปรับprofile
+- ตรวจsourceReviseBrushDrive/job232เทียบmanifestเดิม:AdapterOD5/รูD2.2ฝั่งแบน1.7ลึก8,Holderช่อง12.9×12.9ลึก10.5ยังคงในnativev120 จึงต้องแก้interfaceรูแปรงที่เดิมตีความ5และdummyที่ใช้ตรวจ พร้อมปรับfitเฉพาะจุด ไม่Scaleรวม/ย้ายแกน/ย้อนงานMotorHolderN20ที่ผ่านแล้ว
+- โจมีเวอร์เนียร์และกำลังส่งค่าเพิ่ม ขอทวนเพลาโลหะN20โตสุด/แบนถึงโค้ง (เดิม2/1.5)เพราะรูพิมพ์ยังไม่เข้า และรอหัวลูกปืน/ช่องHolderกว้าง×สูงก่อนกำหนดCAD ไม่มีการแก้หรือคิวใหม่ในรอบรับข้อมูล Nativeที่เซฟยังv120
+- สร้าง[fit report](tests/brush_fit/2026-12-21_fit_report.md)และ[evidenceปลายแปรง](evidence/brush_fit/README.md) อัปเดตFACTS/STATE/NEXT/Notebook/BOM/owner07และคำเตือนไฟล์พิมพ์ พักพิมพ์ซ้ำสองSTLเดิม ไม่สรุปFloor_Bหรือplate3เสร็จ ไม่แตะGantt/IR/วงจร **M1เปิด**
+
 ## 2026-12-21 — โจชี้แจงสถานะแก้ค้าง; ใช้ candidate และเซฟ Deck_Rear/ฝาแบต v120 สำเร็จ
 - หลังพักapply โจตอบว่าเปลี่ยนเพียงซ่อน/แสดงชิ้นส่วนหรือมุมมอง จึงบันทึกคำชี้แจงใน261 ตรวจsource119/latest119/สถานะตรงpreflightและSHAcandidateสด รักษาทั้งbody/occurrencevisibility,appearance/materialและcameraไว้ก่อนsave ไม่discardหรือรีเซ็ต
 - 261แก้เฉพาะDeck_RearและBattery_DoorตรงcandidateBRep(<0.001mm³),ขนาดและหนึ่งlumpเดิม อีก381solidsคงbounds/volume/faces/visibility สี่localcutเพิ่มtimeline978→986 ตรวจD7A/B/ฝาSkirt0และฐาน/บ่าน็อตคงเดิม แล้วsave [ผล261](../cad/bridge/results/261_apply_deck_door_clearance.json)
