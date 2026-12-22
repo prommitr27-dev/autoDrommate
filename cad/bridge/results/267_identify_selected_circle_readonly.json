@@ -1,0 +1,40 @@
+{
+  "saved_version": 121,
+  "unchanged_state": [
+    true,
+    990,
+    990
+  ],
+  "selections": [
+    {
+      "type": "adsk::fusion::BRepEdge",
+      "body": "Floor_A",
+      "component": "Floor_A (200x190) v1",
+      "occurrence": "Floor_A (200x190) v1:1",
+      "center_robot_mm": [
+        178.0,
+        190.0,
+        0.0
+      ],
+      "diameter_mm": 3.1000000000000227,
+      "adjacent_faces": [
+        {
+          "type": "adsk::core::Plane",
+          "diameter_mm": null,
+          "z_mm": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "type": "adsk::core::Cylinder",
+          "diameter_mm": 3.1000000000000227,
+          "z_mm": [
+            0.0,
+            2.5
+          ]
+        }
+      ]
+    }
+  ]
+}

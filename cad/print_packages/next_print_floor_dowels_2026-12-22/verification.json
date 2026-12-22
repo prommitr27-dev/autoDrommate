@@ -1,0 +1,147 @@
+{
+  "status": "passed",
+  "units": "mm",
+  "native_receipt": "cad/bridge/results/268_check_floor_dowel_fit_readonly.json",
+  "native_receipt_sha256": "ee879445cdad0e833b1a905beca41c3708e594e3dc8c1aebfa2024949b0db015",
+  "source_version": 121,
+  "pin": {
+    "file": "01_PRINT_FIRST/Floor_AB_Dowel_D2p9_L4p8_PAIR_2pcs.stl",
+    "quantity_in_file": 2,
+    "slicer_copies": 1,
+    "diameter_mm": 2.9,
+    "length_mm": 4.8,
+    "end_chamfer_mm": 0.3,
+    "hole_diameter_mm": 3.1,
+    "lap_thickness_each_mm": 2.5,
+    "assembly_thickness_mm": 5.0,
+    "recess_each_end_mm_if_centered": 0.1,
+    "nominal_diametral_clearance_mm": 0.2,
+    "mesh_solids": 2,
+    "watertight": true,
+    "sha256": "da1d03168b4ce3e2644ad0aab722fcbcf6fbe03ffdb2b9a8c8a8b83c612fec3e",
+    "analytic_volume_per_pin_mm3": 30.941546045205875,
+    "mesh_volume_per_pin_mm3": 30.919460149808597
+  },
+  "copied_parts": [
+    {
+      "part": "Brush_Head_Holder",
+      "quantity": 1,
+      "file": "01_PRINT_FIRST/05_Brush_Head_Holder_v121.stl",
+      "source": "cad/print_packages/v121_HeadHolder_12x11_2026-12-22/STL/05_Brush_Head_Holder_v121.stl",
+      "source_version": 121,
+      "sha256": "6e1574b907668c35d77dfc2b0c2343de20c6a7b65772b26ce349528fdeefa736",
+      "size_mm": [
+        17.700000762939453,
+        37.0,
+        13.5
+      ],
+      "status": "trial print first",
+      "watertight": true,
+      "mesh_solids": 1
+    },
+    {
+      "part": "Brush_Motor_Holder_N20",
+      "quantity": 1,
+      "file": "01_PRINT_FIRST/06_Brush_Motor_Holder_N20_v119.stl",
+      "source": "cad/print_packages/v119_N20_clearance_2026-12-21/STL/06_Brush_Motor_Holder_N20_v119.stl",
+      "source_version": 119,
+      "sha256": "6009e50377e46467f376a5d9f10720e8340fd9316a228008c128ede93a7fff55",
+      "size_mm": [
+        28.0,
+        34.0,
+        16.200000762939453
+      ],
+      "status": "print with holder; use v119 repair",
+      "watertight": true,
+      "mesh_solids": 1
+    },
+    {
+      "part": "Brush_Guard",
+      "quantity": 1,
+      "file": "01_PRINT_FIRST/09_Brush_Guard.stl",
+      "source": "cad/print_packages/v118_2026-12-15/STL/09_Brush_Guard.stl",
+      "source_version": 118,
+      "sha256": "1d11326e53273f62d65277426111355d986271e9c6fd0f428cc6e78139cb7517",
+      "size_mm": [
+        170.0,
+        49.352622985839844,
+        28.991683959960938
+      ],
+      "status": "Joo requested companion part for both holders",
+      "watertight": true,
+      "mesh_solids": 1
+    }
+  ],
+  "exported_pin_floor_screens": [
+    {
+      "part": "Floor_A",
+      "center_xy_mm": [
+        72.0,
+        190.0
+      ],
+      "intersection_mm3": 0.0
+    },
+    {
+      "part": "Floor_A",
+      "center_xy_mm": [
+        178.0,
+        190.0
+      ],
+      "intersection_mm3": 0.0
+    },
+    {
+      "part": "Floor_B",
+      "center_xy_mm": [
+        72.0,
+        190.0
+      ],
+      "intersection_mm3": 0.0
+    },
+    {
+      "part": "Floor_B",
+      "center_xy_mm": [
+        178.0,
+        190.0
+      ],
+      "intersection_mm3": 0.0
+    }
+  ],
+  "excluded": [
+    "Floor_B: Joo confirmed already printed22Dec",
+    "Floor_A: J4 IR mount pending",
+    "Deck_Rear: existing printed part for board/tie/wire trial",
+    "Brush_Adapter: reuse old physical part",
+    "insert coupons: result already provided"
+  ],
+  "limitations": "Trial print clearance, no physical fit result. No original CAD edits, slicer settings, G-code or printing. M1 open.",
+  "suggested_bounding_rectangles_only_not_sliced": [
+    {
+      "part": "Brush_Guard",
+      "x": 10,
+      "y": 10,
+      "width": 170.0,
+      "height": 49.352622985839844
+    },
+    {
+      "part": "Brush_Head_Holder",
+      "x": 10,
+      "y": 70,
+      "width": 17.700000762939453,
+      "height": 37.0
+    },
+    {
+      "part": "Brush_Motor_Holder_N20",
+      "x": 40,
+      "y": 70,
+      "width": 28.0,
+      "height": 34.0
+    },
+    {
+      "part": "Pins",
+      "x": 80,
+      "y": 70,
+      "width": 8.9,
+      "height": 2.9
+    }
+  ]
+}

@@ -1,6 +1,8 @@
 # 10 — รายการชิ้นส่วน CAD / แผนพิมพ์ (HeadHolderv121, 2026-12-22)
 
-**แผนล่าสุด22ธ.ค.:** โจใช้Adapterตัวเก่า พิมพ์ใหม่Adapter0 และพิมพ์ทดลองเฉพาะ[HeadHolderv121](../cad/print_packages/v121_HeadHolder_12x11_2026-12-22/README.md)1ชิ้น ช่อง12.2×11.2สำหรับหัวจริง12×11 [fit report](tests/brush_fit/2026-12-22_fit_report.md) ไม่รอค่าAdapter/N20 ไม่ใช่ผลสวมรุ่นใหม่ผ่าน
+**อัปเดตหลังรับรายงานโจ22ธ.ค.:** Floor_Bพิมพ์แล้ว ไม่พิมพ์ซ้ำ รอบล่าสุดโจรายงานพิมพ์HeadHolderv121+N20holderv119+Brush_Guardv118+หมุด2ตัวแล้ว [ชุด4STL/5ชิ้นและผลตรวจ](../cad/print_packages/next_print_floor_dowels_2026-12-22/README.md) หมุดพิมพ์Ø2.9×4.8ลบคม0.3สำหรับรูØ3.1/พื้นซ้อนหนา5 เป็นค่าเผื่อทดลอง ยังไม่มีfitจริง หมุดเป็นอุปกรณ์เพิ่มนอกทะเบียนCAD33ตำแหน่ง ใช้Adapterเก่า/Deck_Rearเก่าต่อ Floor_AยังพักJ4 ไม่สั่งพิมพ์ต่ออัตโนมัติ M1เปิด
+
+**แผนก่อนโจเพิ่มN20/Guard/หมุด22ธ.ค. (ประวัติ):** โจใช้Adapterตัวเก่า พิมพ์ใหม่Adapter0 และพิมพ์ทดลองเฉพาะ[HeadHolderv121](../cad/print_packages/v121_HeadHolder_12x11_2026-12-22/README.md)1ชิ้น ช่อง12.2×11.2สำหรับหัวจริง12×11 [fit report](tests/brush_fit/2026-12-22_fit_report.md) ไม่รอค่าAdapter/N20 ไม่ใช่ผลสวมรุ่นใหม่ผ่าน
 
 
 

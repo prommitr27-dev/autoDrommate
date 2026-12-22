@@ -25,6 +25,8 @@ def markdown_files():
 
 # (regex, what replaced it)
 RETIRED = [
+    (r"^\| ชิ้นหุ่นที่พิมพ์แล้ว \|.*ชิ้นหุ่นอื่นยังไม่มีรายงานพิมพ์ยืนยัน", "Joo confirmed Floor_B printed22Dec and reported the Holder/N20/Guard/dowel plate printed; distinguish report from physical fit or completion proof."),
+    (r"^\| ผลลองสวมชุดแปรง \|.*ยังไม่ยืนยันFloor_B/plateครบหรือfitรุ่นใหม่ผ่าน", "Floor_B printed confirmed22Dec; new plate reported printed, physical fit still pending."),
     (r"^## ทำก่อนพิมพ์ซ้ำ — แก้ fit Adapter / HeadHolder", "Joo narrowed scope to Holder1 for measured12x11 head, socket12.2x11.2 trial; reuse old Adapter, no N20/Adapter measurements or new printing required. Native121 verified22Dec."),
     (r"รู Ø5 ของปลายแปรง", "Joo measured the BRUSH round socket at4mm and printed Adapter outside at5mm on2026-12-21. This is not the N20 D-bore. Adapter/HeadHolder failed physical fit; source geometry remains unchanged pending measurements. Historical design lines must be labelled hist."),
     (r"\| สถานะ Fusion ที่เปิดอยู่ \| 259/260: v119/latest119|nativeล่าสุดFusionv119|Nativeล่าสุดคือv119", "Native v120 is saved/latest and verified by262; display-only unsaved state was clarified by Joo and preserved. Deck_Rear/Battery_Door v120, N20 v119, other30 v118; physical fit and M1 remain open."),
