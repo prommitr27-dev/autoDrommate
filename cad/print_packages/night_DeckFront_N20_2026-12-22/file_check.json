@@ -1,0 +1,62 @@
+{
+  "status": "both_files_verified_ready_for_slicer_review",
+  "units": "mm",
+  "parts": [
+    {
+      "part": "Deck_Front",
+      "quantity": 1,
+      "file": "STL/03_Deck_Front.stl",
+      "source": "cad/print_packages/v118_2026-12-15/STL/03_Deck_Front.stl",
+      "sha256": "1fd846776a8901d57ddf4c223be3d3207840b93efe90e2f6c49436f4731de8a7",
+      "size_mm": [
+        200.0,
+        130.0,
+        14.0
+      ]
+    },
+    {
+      "part": "Brush_Motor_Holder_N20",
+      "quantity": 1,
+      "file": "STL/06_Brush_Motor_Holder_N20_v122.stl",
+      "source": "cad/print_packages/v122_N20_width11p8_2026-12-22/STL/06_Brush_Motor_Holder_N20_v122.stl",
+      "sha256": "17bde557e521a5c731ade8856f0651c958d99837f9dc6f95bf168b852b497fd1",
+      "size_mm": [
+        28.0,
+        34.0,
+        16.2
+      ]
+    }
+  ],
+  "n20_source_saved_version": 122,
+  "n20_trial_width_height_mm": [
+    11.8,
+    9.9
+  ],
+  "width_increase_total_mm": 0.4,
+  "bed_layout_reference_only": {
+    "bed_mm": [
+      220,
+      220
+    ],
+    "deck_front_xy_mm": [
+      10,
+      10
+    ],
+    "n20_xy_mm": [
+      10,
+      155
+    ],
+    "bounding_rectangles_nonoverlap": true,
+    "slicer_plate_edited": false
+  },
+  "physical_status": "Joo reports Deck_Front118 + revised N20holder122 printing in progress; no completion/fit result",
+  "time_and_material": "not sliced yet; use new preview, not previous3h22m/42.26g",
+  "excluded_already_printed": [
+    "Floor_B",
+    "Deck_Rear",
+    "Brush_Guard",
+    "HeadHolder",
+    "floor dowels"
+  ],
+  "milestone": "M1 open"
+}

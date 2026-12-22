@@ -1,0 +1,86 @@
+{
+  "status": "passed",
+  "raw_file": "C:\\Users\\admin\\Desktop\\robot\\autoDrommate\\cad\\print_candidates\\N20_width11p8_2026-12-22\\_native_preflight_270\\Brush_Motor_Holder_N20_candidate_raw.stl",
+  "raw_sha256": "0bd264aa1ec41f600b44d861da8e5d75074f55fd93378910bea2adacf34ef6b8",
+  "print_file": "C:\\Users\\admin\\Desktop\\robot\\autoDrommate\\cad\\print_candidates\\N20_width11p8_2026-12-22\\STL\\06_Brush_Motor_Holder_N20_candidate.stl",
+  "print_sha256": "17bde557e521a5c731ade8856f0651c958d99837f9dc6f95bf168b852b497fd1",
+  "size_mm": [
+    28.0,
+    34.0,
+    16.200000762939453
+  ],
+  "solid_volume_mm3": 4792.075279250011,
+  "removed_mesh_mm3": 95.03990570068694,
+  "added_mesh_mm3": 0.0,
+  "independent_cut_symmetric_difference_mm3": 0.0,
+  "sampled_surface_difference_mm": 9.5367431640625e-07,
+  "other_print_parts_checked": 32,
+  "nearby_mesh_intersections": [
+    {
+      "part": "Floor_A",
+      "intersection_mm3": 0.0
+    },
+    {
+      "part": "Debris_Tray",
+      "intersection_mm3": 0.0
+    },
+    {
+      "part": "Brush_Guard",
+      "intersection_mm3": 0.0
+    },
+    {
+      "part": "Skirt_FR",
+      "intersection_mm3": 0.0
+    }
+  ],
+  "watertight": true,
+  "solids": 1,
+  "old_v119_stl_unchanged": true,
+  "spec": {
+    "old_tunnel_width_height_mm": [
+      11.4,
+      9.9
+    ],
+    "new_tunnel_width_height_mm": [
+      11.8,
+      9.9
+    ],
+    "width_increase_total_mm": 0.4,
+    "width_increase_each_side_mm": 0.2,
+    "axis_yz_mm": [
+      30.0,
+      10.0
+    ],
+    "cut_box_robot_mm": [
+      204.49,
+      24.1,
+      5.05,
+      228.51,
+      35.9,
+      14.95
+    ],
+    "mount_xy_mm": [
+      [
+        216.0,
+        17.5
+      ],
+      [
+        216.0,
+        42.5
+      ]
+    ],
+    "evidence": "Joo photo22Dec confirms body fits with excessive force; Joo requests increase0.4 total. Trial clearance, not calibrated printed measurement.",
+    "mount_hole_z_mm": [
+      [
+        5.0,
+        8.0
+      ],
+      [
+        5.0,
+        8.0
+      ]
+    ],
+    "previous_probe269": "Stopped before source edits/export: its test cylinder extended below the existing flange hole. This new job reads real cylindrical spans."
+  },
+  "limitations": "Trial widening0.4 total; printed dimensions not measured; no physical fit pass, Slice/G-code or M1 closure."
+}
