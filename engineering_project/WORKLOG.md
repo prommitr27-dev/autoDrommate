@@ -1,11 +1,20 @@
 # WORKLOG
 
-## 2026-12-21 — รับผลลองสวมชุดแปรงและค่ารูจริง4mm/Adapterพิมพ์5mm
+## 2026-12-22 — โจใช้ Adapter เก่า; HeadHolder สำหรับหัว12×11 เซฟ v121 และส่ง STL1ชิ้น
+- โจเปลี่ยนscopeเป็นพิมพ์เฉพาะHeadHolder/Adapterใช้ตัวเก่า จึงถอนการรอวัด/แก้N20/Adapterและพิมพ์Adapterใหม่0 โจส่ง12×11และชี้แจงว่าเป็นหัวจริงกว้าง×สูง ไม่ใช่ช่องพิมพ์ เลือกช่อง12.2×11.2เผื่อเริ่ม0.1/ด้าน [สมมติรอลอง] โดยยังไม่ได้รับขนาดช่องพิมพ์เก่า
+- พบFusionปิด เปิดแอปเดิมผ่านComputerUseและ264เปิดcloudfileเดิมprojectdโดยไม่สร้างproject/geometry/saveใหม่ ยืนยันv120/latest120ไม่มีแก้ค้าง383solids/timeline986 ก่อน263ตรวจcandidate ช่อง12.9เดิมชัดเจน เพิ่มเนื้อในช่อง312.585mm³ คงแกน/รูยึด/ลึก10.5/ขนาดนอก ไม่ชนFloor_A/ตัวแทนหัวใหม่12×11×10หรือชิ้นอื่น
+- `verify_head_holder_fit.py`ตรวจcandidateผ่านก่อนแก้:หนึ่งsolid/watertight,เพิ่มmesh312.585382/ไม่มีเนื้อลบ,เทียบjoinอิสระsymmetricdifference0,maxsurface0.000001892mm,หัว12×11และ32คู่ไม่ชน
+- 265joinHolderและลดตัวแทนหัวจาก12.5squareเป็น12×11 (คงlength10/ศูนย์เดิม),อีก381solidsคงbounds/volume/faces/visibility,รักษาappearance/material/camera ไม่เปลี่ยนAdapter/N20/จุดที่แก้แล้ว 266ยืนยันv121/latest121ไม่มีแก้ค้าง383solids/timeline990 คิวว่าง/entriesเก่าคงเดิม exportเฉพาะHolder
+- [STLv121](../cad/print_packages/v121_HeadHolder_12x11_2026-12-22/README.md)หลังsaveตรวจผ่านและSHAตรงcandidate6e1574b907668c35d77dfc2b0c2343de20c6a7b65772b26ce349528fdeefa736 ทะเบียน33ตำแหน่งเป็นreferenceไม่ใช่คำสั่งพิมพ์ทั้งหมด Adapterใหม่0ใช้เก่า1 แต่ยังไม่อ้างตัวเก่าสวมผ่าน ไม่มีSlice/G-code/สั่งพิมพ์หรือfitจริงรุ่นใหม่ M1เปิด
+- ตอบโจตามFACTSว่าอินเสิร์ตM3OD4L5มี4จุด:ถาดฝุ่นFloor_A2/ล้อประคองFloor_B2 น็อตล้อประคองM3×6หัวกลม2ตัว Holderไม่ใช้อินเสิร์ต คงรูสกรูทะลุเดิม
+- แก้วันที่รับผลfitที่ลง21ตามcontextเก่าเป็น22ตามเวลาเครื่องและcommit8d0bdfb22ธ.ค.12:27+07 ย้ายfit report/แก้ลิงก์โดยไม่ทิ้งข้อมูล วันพิมพ์จริงยังไม่ระบุ วันที่CADv120และชุดเก่า21คงเดิม อัปเดตFACTS/STATE/NEXT/Notebook/BOM/07/คู่มือ/Drawingsource ไม่แตะGantt/IRที่ค้าง
+
+## 2026-12-22 — รับผลลองสวมชุดแปรงและค่ารูจริง4mm/Adapterพิมพ์5mm (ก่อนเลือก Adapter เก่า)
 - โจรายงานBrush_Adapterใหญ่จนสวมแปรงไม่เข้า,ฝั่งN20เล็ก,HeadHolderหลวม แล้วชี้แจงว่าN20หมายถึงรูDในAdapterแน่นจนเพลาไม่เข้า ไม่ใช่ตัวนอกหลวม
 - ค่า4mmที่โจส่งเป็น**รูที่ปลายแปรง** และยืนยันว่าเป็นรูกลม (Dหมายถึงdiameterในข้อความนี้);ตัวนอกAdapterพิมพ์จริงวัด5mmตรงCADเดิม และโคนติดเตียงบาน บันทึกตามคำรายงาน ไม่เอา4ไปขยายรูN20 ไม่เดาสาเหตุอุณหภูมิ/flowหรือปรับprofile
 - ตรวจsourceReviseBrushDrive/job232เทียบmanifestเดิม:AdapterOD5/รูD2.2ฝั่งแบน1.7ลึก8,Holderช่อง12.9×12.9ลึก10.5ยังคงในnativev120 จึงต้องแก้interfaceรูแปรงที่เดิมตีความ5และdummyที่ใช้ตรวจ พร้อมปรับfitเฉพาะจุด ไม่Scaleรวม/ย้ายแกน/ย้อนงานMotorHolderN20ที่ผ่านแล้ว
 - โจมีเวอร์เนียร์และกำลังส่งค่าเพิ่ม ขอทวนเพลาโลหะN20โตสุด/แบนถึงโค้ง (เดิม2/1.5)เพราะรูพิมพ์ยังไม่เข้า และรอหัวลูกปืน/ช่องHolderกว้าง×สูงก่อนกำหนดCAD ไม่มีการแก้หรือคิวใหม่ในรอบรับข้อมูล Nativeที่เซฟยังv120
-- สร้าง[fit report](tests/brush_fit/2026-12-21_fit_report.md)และ[evidenceปลายแปรง](evidence/brush_fit/README.md) อัปเดตFACTS/STATE/NEXT/Notebook/BOM/owner07และคำเตือนไฟล์พิมพ์ พักพิมพ์ซ้ำสองSTLเดิม ไม่สรุปFloor_Bหรือplate3เสร็จ ไม่แตะGantt/IR/วงจร **M1เปิด**
+- สร้าง[fit report](tests/brush_fit/2026-12-22_fit_report.md)และ[evidenceปลายแปรง](evidence/brush_fit/README.md) อัปเดตFACTS/STATE/NEXT/Notebook/BOM/owner07และคำเตือนไฟล์พิมพ์ พักพิมพ์ซ้ำสองSTLเดิม ไม่สรุปFloor_Bหรือplate3เสร็จ ไม่แตะGantt/IR/วงจร **M1เปิด**
 
 ## 2026-12-21 — โจชี้แจงสถานะแก้ค้าง; ใช้ candidate และเซฟ Deck_Rear/ฝาแบต v120 สำเร็จ
 - หลังพักapply โจตอบว่าเปลี่ยนเพียงซ่อน/แสดงชิ้นส่วนหรือมุมมอง จึงบันทึกคำชี้แจงใน261 ตรวจsource119/latest119/สถานะตรงpreflightและSHAcandidateสด รักษาทั้งbody/occurrencevisibility,appearance/materialและcameraไว้ก่อนsave ไม่discardหรือรีเซ็ต

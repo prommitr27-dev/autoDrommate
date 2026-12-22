@@ -1,0 +1,302 @@
+{
+  "package": "v121 holder trial for measured12x11 head; one changed print part",
+  "source_version": 121,
+  "units": "mm",
+  "status": "prepared_for_slicer_review_not_physical_fit_pass",
+  "robot_stl_count_in_this_delta": 1,
+  "cad_catalog_part_count": 33,
+  "parts": [
+    {
+      "index": 5,
+      "part": "Brush_Head_Holder",
+      "quantity": 1,
+      "file": "STL/05_Brush_Head_Holder_v121.stl",
+      "source_version": 121,
+      "status": "พิมพ์ทดลองสวมเฉพาะholder1ชิ้น",
+      "gate": "ต้องตรวจผิวชั้นแรก/รู/การพาดสะพาน/support ใน slicer",
+      "size_mm": [
+        17.7,
+        37.0,
+        13.5
+      ],
+      "solid_volume_cm3": 3.4221151824544735,
+      "group": "โครงสร้าง",
+      "material": "PETG",
+      "nozzle_mm_assumption": 0.4,
+      "layer_mm_assumption": 0.2,
+      "walls_assumption": 4,
+      "infill_percent_assumption": 40,
+      "orientation": "จัดจากผิวระนาบที่สัมผัสเตียงมากสุด; ต้องตรวจทิศรูและ support ใน slicer",
+      "automatic_orientation_requires_review": true,
+      "transform_from_fusion": [
+        [
+          0.0,
+          0.0,
+          -1.0,
+          18.850000381469727
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          48.5
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          -34.5
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "bed_contact_area_mm2": 390.49,
+      "potential_downward_surface_mm2": 19.77,
+      "supports": "ตรวจใน slicer (ไม่ได้สร้าง support/G-code)",
+      "brim": "ตรวจการยึดเตียงใน slicer; ชิ้นสูง/หน้าสัมผัสน้อยอาจต้อง brim",
+      "print_stage": 3,
+      "optional": false,
+      "watertight": true,
+      "mesh_solids": 1,
+      "sha256": "6e1574b907668c35d77dfc2b0c2343de20c6a7b65772b26ce349528fdeefa736",
+      "bytes": 41684
+    }
+  ],
+  "new_print_order": {
+    "Brush_Head_Holder": 1,
+    "Brush_Adapter": 0
+  },
+  "adapter_plan": "reuse Joo old Adapter; CAD reference does not represent that physical part",
+  "unchanged_32_cad_file_references": [
+    {
+      "part": "Floor_A",
+      "source_version": 118,
+      "file": "../v118_2026-12-15/STL/01_Floor_A.stl",
+      "sha256": "00a58d089b4756015dca8d3f22be8bd84e5350943c93b9cc0734afb34fdb402d",
+      "physical_plan": "reference only; not a new print order"
+    },
+    {
+      "part": "Floor_B",
+      "source_version": 118,
+      "file": "../v118_2026-12-15/STL/02_Floor_B.stl",
+      "sha256": "5a5b39d1d31471d8f9076a066e652f8716409bb95701d8cba198d67f1a9c6a9f",
+      "physical_plan": "reference only; not a new print order"
+    },
+    {
+      "part": "Deck_Front",
+      "source_version": 118,
+      "file": "../v118_2026-12-15/STL/03_Deck_Front.stl",
+      "sha256": "1fd846776a8901d57ddf4c223be3d3207840b93efe90e2f6c49436f4731de8a7",
+      "physical_plan": "reference only; not a new print order"
+    },
+    {
+      "part": "Deck_Rear",
+      "source_version": 120,
+      "file": "../v120_Deck_Door_clearance_2026-12-21/STL/04_Deck_Rear_v120.stl",
+      "sha256": "8f2145db554dbc345e32d218e1520996dd5f55ac50e4e63ad12682194ddd09d0",
+      "physical_plan": "reference only; not a new print order"
+    },
+    {
+      "part": "Brush_Motor_Holder_N20",
+      "source_version": 119,
+      "file": "../v119_N20_clearance_2026-12-21/STL/06_Brush_Motor_Holder_N20_v119.stl",
+      "sha256": "6009e50377e46467f376a5d9f10720e8340fd9316a228008c128ede93a7fff55",
+      "physical_plan": "reference only; not a new print order"
+    },
+    {
+      "part": "Brush_Adapter",
+      "source_version": 118,
+      "file": "../v118_2026-12-15/STL/07_Brush_Adapter.stl",
+      "sha256": "39ee4b29515c4acec48cc31e14e7f72a73fc7cc2b9c5d8bc661045e8b5ff1ad1",
+      "physical_plan": "reuse Joo old part; do not print this Adapter STL"
+    },
+    {
+      "part": "Debris_Tray",
+      "source_version": 118,
+      "file": "../v118_2026-12-15/STL/08_Debris_Tray.stl",
+      "sha256": "eb01c75efe5bb401a21bbd69087d47193011186b4387f7a86d90373313b5cb37",
+      "physical_plan": "reference only; not a new print order"
+    },
+    {
+      "part": "Brush_Guard",
+      "source_version": 118,
+      "file": "../v118_2026-12-15/STL/09_Brush_Guard.stl",
+      "sha256": "1d11326e53273f62d65277426111355d986271e9c6fd0f428cc6e78139cb7517",
+      "physical_plan": "reference only; not a new print order"
+    },
+    {
+      "part": "Cover_Front",
+      "source_version": 118,
+      "file": "../v118_2026-12-15/STL/10_Cover_Front.stl",
+      "sha256": "cfc79b3cbae61f60a52818039f8d0bc17c38d80fd3c3f9a8b99fd0c16051b338",
+      "physical_plan": "reference only; not a new print order"
+    },
+    {
+      "part": "Cover_Rear",
+      "source_version": 118,
+      "file": "../v118_2026-12-15/STL/11_Cover_Rear.stl",
+      "sha256": "7b020a5a31ac3510ab513706fba0fce980aed2153f59f7cc467380a4607bfab5",
+      "physical_plan": "reference only; not a new print order"
+    },
+    {
+      "part": "Skirt_FL",
+      "source_version": 118,
+      "file": "../v118_2026-12-15/STL/12_Skirt_FL.stl",
+      "sha256": "de2324e088b0bcaaa3267f6da05e741f1b75d7d02b21340c744a86cf4ea1df9f",
+      "physical_plan": "reference only; not a new print order"
+    },
+    {
+      "part": "Skirt_FR",
+      "source_version": 118,
+      "file": "../v118_2026-12-15/STL/13_Skirt_FR.stl",
+      "sha256": "39bd4e1a88771764eb75f920045d92af18766300e7b23b980a4ca2e0c0346c8f",
+      "physical_plan": "reference only; not a new print order"
+    },
+    {
+      "part": "Skirt_RL",
+      "source_version": 118,
+      "file": "../v118_2026-12-15/STL/14_Skirt_RL.stl",
+      "sha256": "b45a5beaa7afdaf570065f8eff1d2cd72f1b3e30b2680bec1e9bc3e35252ebee",
+      "physical_plan": "reference only; not a new print order"
+    },
+    {
+      "part": "Skirt_RR",
+      "source_version": 118,
+      "file": "../v118_2026-12-15/STL/15_Skirt_RR.stl",
+      "sha256": "04c62cac83c22a824f125e40462862c15c4aa5ed973528223faa8d0c12d219f7",
+      "physical_plan": "reference only; not a new print order"
+    },
+    {
+      "part": "Battery_Door",
+      "source_version": 120,
+      "file": "../v120_Deck_Door_clearance_2026-12-21/STL/16_Battery_Door_v120.stl",
+      "sha256": "85dbac5de1271fbf48d9febd9584a0ee71f901c13e7032c8e159362106086c36",
+      "physical_plan": "reference only; not a new print order"
+    },
+    {
+      "part": "Face_Plate",
+      "source_version": 118,
+      "file": "../v118_2026-12-15/STL/17_Face_Plate.stl",
+      "sha256": "8eeae8f83daaeee29c8a93061075691545927a18899bcebaeea4bb29944897e3",
+      "physical_plan": "reference only; not a new print order"
+    },
+    {
+      "part": "Eye_L",
+      "source_version": 118,
+      "file": "../v118_2026-12-15/STL/18_Eye_L.stl",
+      "sha256": "3da093918a2ce98236353370953c25f5d84b68a6e798042fd9d28807803a31cc",
+      "physical_plan": "reference only; not a new print order"
+    },
+    {
+      "part": "Eye_R",
+      "source_version": 118,
+      "file": "../v118_2026-12-15/STL/19_Eye_R.stl",
+      "sha256": "88389cab292c6115ca5b985fc6e7046c047c43189b2fb775ac7e55324d2c2c99",
+      "physical_plan": "reference only; not a new print order"
+    },
+    {
+      "part": "Front_Grille",
+      "source_version": 118,
+      "file": "../v118_2026-12-15/STL/20_Front_Grille.stl",
+      "sha256": "305720abfbdccd2b6b80cdd8cf5daee2cb0a2ecf38a5935887ae0f7e27896129",
+      "physical_plan": "reference only; not a new print order"
+    },
+    {
+      "part": "Fender_L",
+      "source_version": 118,
+      "file": "../v118_2026-12-15/STL/21_Fender_L.stl",
+      "sha256": "58f30287a77eb66f60c32ac9d32a8c018a346181e4a7410c5df5f2437e325eb2",
+      "physical_plan": "reference only; not a new print order"
+    },
+    {
+      "part": "Fender_R",
+      "source_version": 118,
+      "file": "../v118_2026-12-15/STL/22_Fender_R.stl",
+      "sha256": "4517d80e823d05c3f7f8ae653f2faff2516b7836461ba9d8244a9b9b1fe66d76",
+      "physical_plan": "reference only; not a new print order"
+    },
+    {
+      "part": "Camera_Window_Cap",
+      "source_version": 118,
+      "file": "../v118_2026-12-15/STL/23_Camera_Window_Cap.stl",
+      "sha256": "1dacc0135f52f85552940034d37b93fdff6fe00c3acef3d0056de47d777058ac",
+      "physical_plan": "reference only; not a new print order"
+    },
+    {
+      "part": "Front_Bumper",
+      "source_version": 118,
+      "file": "../v118_2026-12-15/STL/24_Front_Bumper.stl",
+      "sha256": "6f2aee5f23e741126dea0760113fbe7c5cf226ecf874e47005bd0ceab301fece",
+      "physical_plan": "reference only; not a new print order"
+    },
+    {
+      "part": "PanTilt_Shroud",
+      "source_version": 118,
+      "file": "../v118_2026-12-15/STL/25_PanTilt_Shroud.stl",
+      "sha256": "5dd3cce692639241dfeafae65ba044f79e20097eca02e071b1982b46e976cd58",
+      "physical_plan": "reference only; not a new print order"
+    },
+    {
+      "part": "Top_Handle",
+      "source_version": 118,
+      "file": "../v118_2026-12-15/STL/26_Top_Handle.stl",
+      "sha256": "eca55ad5bb57f2b1d5f7dfa5540d2ca107cd97103bab7c5772f48c472ab8e84e",
+      "physical_plan": "reference only; not a new print order"
+    },
+    {
+      "part": "Wheel_Liner_L",
+      "source_version": 118,
+      "file": "../v118_2026-12-15/STL/27_Wheel_Liner_L.stl",
+      "sha256": "055087093941c68d61f7033f3e73bc2081cf345e1471b99bd666f14f4793c25c",
+      "physical_plan": "reference only; not a new print order"
+    },
+    {
+      "part": "Wheel_Liner_R",
+      "source_version": 118,
+      "file": "../v118_2026-12-15/STL/28_Wheel_Liner_R.stl",
+      "sha256": "aaf570e7334566d5a70c921b3b136aceefa7000c87d68c77177c203c10d6747c",
+      "physical_plan": "reference only; not a new print order"
+    },
+    {
+      "part": "Fan_Cover",
+      "source_version": 118,
+      "file": "../v118_2026-12-15/STL/29_Fan_Cover.stl",
+      "sha256": "b57c74a957a98ec277d2e88bdd8e1a615f3340d20a456d2d26c7ae0075d52aa1",
+      "physical_plan": "reference only; not a new print order"
+    },
+    {
+      "part": "Stripe_L",
+      "source_version": 118,
+      "file": "../v118_2026-12-15/STL/30_Stripe_L.stl",
+      "sha256": "4b0296f924a850f47f32a276b2b3aad70d2e1d4cccc5c6de3755082a884f8d68",
+      "physical_plan": "reference only; not a new print order"
+    },
+    {
+      "part": "Stripe_R",
+      "source_version": 118,
+      "file": "../v118_2026-12-15/STL/31_Stripe_R.stl",
+      "sha256": "bf8ee5188adef594172ab79e40e0ee7a3efdf889cd96ef1647c3977f87bf1a38",
+      "physical_plan": "reference only; not a new print order"
+    },
+    {
+      "part": "Cover_Post_L",
+      "source_version": 118,
+      "file": "../v118_2026-12-15/STL/32_Cover_Post_L.stl",
+      "sha256": "b4823881224924e94ef0fa88f565fc24113331fd024dafb3914543c00b93eaac",
+      "physical_plan": "reference only; not a new print order"
+    },
+    {
+      "part": "Cover_Post_R",
+      "source_version": 118,
+      "file": "../v118_2026-12-15/STL/33_Cover_Post_R.stl",
+      "sha256": "289236958143154e5dd912a1a60352eb4b3f2763e2ac7231c01901b683c06be2",
+      "physical_plan": "reference only; not a new print order"
+    }
+  ],
+  "no_gcode_or_print_started": true,
+  "test_coupons_reuse": "../v118_2026-12-15/TEST_COUPONS"
+}

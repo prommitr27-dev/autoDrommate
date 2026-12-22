@@ -1,0 +1,11 @@
+{
+  "status": "existing_chassis_opened_read_only",
+  "opened_existing_file": true,
+  "file": "autoDrommate chassis v1",
+  "version": 120,
+  "latest": 120,
+  "modified": false,
+  "timeline_count": 986,
+  "solid_count": 383,
+  "scope": "Opened existing cloud file; no geometry/visibility edit, save, new project or old job replay."
+}

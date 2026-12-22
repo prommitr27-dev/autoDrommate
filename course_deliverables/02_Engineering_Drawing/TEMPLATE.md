@@ -1,14 +1,14 @@
 # Engineering Drawing — Draft
 
-**ผลfitชุดแปรง21ธ.ค.:** Adapter/HeadHolderมีผลสวมจริงไม่ผ่านและรอแก้ขนาดหลังวัดครบ อย่าออกDrawingผลิตสองชิ้นนี้จากgeometryเดิม ดู[ผลลองสวม](../../engineering_project/tests/brush_fit/2026-12-21_fit_report.md) Nativeที่เซฟยังv120
+**แผนล่าสุด22ธ.ค.:** HeadHolderv121ช่อง12.2×11.2สำหรับหัวจริง12×11เซฟ/ตรวจแล้ว [แหล่งnative266](../../cad/bridge/results/266_verify_v121_export_head_holder.json) Adapterโจใช้ตัวเก่าไม่ออกแบบพิมพ์ใหม่ CADAdapterØ5ยังเป็นreferenceไม่แทนตัวเก่าจริง ยังรอtemplateSolidWorks/fitจริง M1เปิด
 
 
 
-**อัปเดต21ธ.ค.:** Nativeล่าสุดFusionv120ตรวจหลังเซฟแล้ว Deck_Rear/Battery_Doorใช้[รุ่นแก้120](../../cad/print_packages/v120_Deck_Door_clearance_2026-12-21/README.md) N20คงgeometryv119 อีก30ชิ้นฐานv118 รอtemplateSolidWorksและการออกDrawingจริงตามแผนเดิม ไม่ใช้ผลCADนี้ปิดM1
+**อัปเดต21ธ.ค.:** ชิ้นDeck_Rear/ฝาแบตในFusionv120 (คงใน121)ตรวจหลังเซฟแล้ว Deck_Rear/Battery_Doorใช้[รุ่นแก้120](../../cad/print_packages/v120_Deck_Door_clearance_2026-12-21/README.md) N20คงgeometryv119 อีก30ชิ้นฐานv118 รอtemplateSolidWorksและการออกDrawingจริงตามแผนเดิม ไม่ใช้ผลCADนี้ปิดM1
 
 ## ภาพรวมประกอบ
 
-**WARDEN / autoDrommate — แผนจัดทำ Drawing วันที่ 2026-12-17; อัปเดตแหล่งnative21ธ.ค.2026**
+**WARDEN / autoDrommate — แผนจัดทำ Drawing วันที่ 2026-12-17; อัปเดตแหล่งnative22ธ.ค.2026**
 
 เอกสารนี้ต่อยอดแม่แบบเดิมเป็นรายการแผ่นแบบ มุมมอง และมิติที่ต้องใส่ ยังไม่มีภาพฉายหรือ PDF ฉบับส่ง สถานะทั้งชุดเป็น **DRAFT / รอตรวจ** ไม่ใช่แบบอนุมัติผลิต และไม่ใช้ปิด M1
 
@@ -22,7 +22,7 @@
 |---|---|---|
 | S1 | [FACTS](../../engineering_project/FACTS.md) | ค่าปัจจุบันและคำยืนยันของโจ; ใช้ก่อนเอกสารเก่าที่ขัดกัน |
 | S2 | [PROJECT_STATE](../../engineering_project/PROJECT_STATE.md), [NEXT_STEPS](../../engineering_project/NEXT_STEPS.md) | สถานะ M1 และผลจริงที่ยังขาด |
-| S3 | [manifest120](../../cad/print_packages/v120_Deck_Door_clearance_2026-12-21/print_manifest.json), [native262](../../cad/bridge/results/262_verify_v120_export_deck_door.json) | ชื่อ/จำนวนชิ้น33:Deck_Rear/ฝาแบต2v120,N20v119หนึ่ง,อีก30v118 พร้อมSHAและreference |
+| S3 | [manifest121](../../cad/print_packages/v121_HeadHolder_12x11_2026-12-22/print_manifest.json), [native266](../../cad/bridge/results/266_verify_v121_export_head_holder.json) | ทะเบียน33ตำแหน่ง(1v121+2v120+1v119+29v118);งานพิมพ์ใหม่รอบนี้Holder1,Adapterใช้เก่า/ใหม่0 |
 | S4 | [ตรวจชุดพิมพ์ v118](../../cad/review/250_print_preparation_2026-12-15.md), [ผล job251](../../cad/bridge/results/251_verify_v118_print_package.json) | ยืนยัน revision/33 ชิ้นจากหลักฐานที่บันทึกแล้ว |
 | S5 | [audit รูอินเสิร์ต](../../cad/review/241_heatset_audit_2026-12-15.md), [อินเสิร์ตยืนยันแล้ว](../../cad/review/242_confirmed_inserts_2026-12-15.md) | พิกัดรู ความลึก และ OD4 L5; สถานะเก่าใน audit ใช้เฉพาะส่วนที่ไม่ถูกแทน |
 | S6 | [ถาด power board](../../cad/review/239_power_board_tray_2026-12-15.md), [HW-517](../../cad/review/246_hw517_2026-12-15.md) | รูปแบบยึดเชิงกล ระยะรองรับ และข้อค้าง fit |
@@ -32,7 +32,7 @@
 | S10 | [ผลตรวจชิ้นที่ใช้แบบร่วมกัน](PART_REUSE_AUDIT.json) | ตรวจSHA256ฐานv118ของSTL33ไฟล์;คู่ที่ใช้แบบร่วมยังคงเดิม แต่3ชิ้นที่แก้N20/Deck_Rear/ฝาแบตต้องอ้างmanifest119/120 และเทียบคู่ชิ้นเพื่อวางแผนใช้แบบรายชิ้นร่วมกัน; ไม่ใช่ผลประกอบหรือ tolerance ผลิต |
 | S11 | [PDF Drawing เก่า15หน้า](<C:/Users/admin/Desktop/robot_archive_2026-12-15/pdf/ROBOT DRAWING SET 670610769.pdf>), [SolidWorks Drawing](<C:/Users/admin/Desktop/robot_archive_2026-12-15/drawings/ROBOT DRAWINGS.SLDDRW>), [SolidWorks BOM](<C:/Users/admin/Desktop/robot_archive_2026-12-15/drawings/ROBOT BOM.SLDDRW>) | ใช้รูปแบบจัดหน้า/ตาราง/มุมมองจากPDFเป็นต้นแบบ พบต้นฉบับSLDDRWแล้วแต่ไม่ได้เปิด CAD; ไฟล์อยู่archiveนอกrepo |
 
-Gitตั้งต้นแผน83f05d9เป็นประวัติ17ธ.ค.; **แหล่งnativeล่าสุดFusionv120 / งาน262 (21ธ.ค.)** เซฟและตรวจสดแล้ว Deck_Rearหลบทางหัวน็อตA/B ฝาแบตเล็มplugล้ำ0.05mm N20คงรุ่นแก้v119 รู/แกน/Skirtและชิ้นอื่นคงเดิม ใช้nativev120สำหรับDrawing ไม่ใช้STLสามชิ้นเก่า ยังไม่มีSTEP/SolidWorksDrawing/PDFใหม่และยังรอtemplateโจ M1เปิด ดู[รายงาน](../../cad/review/deck_door_candidate_2026-12-21.md)
+Gitตั้งต้นแผน83f05d9เป็นประวัติ17ธ.ค.; **แหล่งnativeล่าสุดFusionv121 / งาน266 (22ธ.ค.)** HeadHolder12.2×11.2สำหรับหัวจริง12×11 คงแกน/รูยึดและแก้ตัวแทนหัวให้ตรงขนาด ไม่แตะAdapter/N20/Deck_Rear/ฝาแบต ที่เหลือใช้ชิ้นรุ่นเดิมตามmanifest121 ยังไม่มีSTEP/SolidWorksDrawing/PDFใหม่และรอtemplateโจ M1เปิด
 
 ภาพรวมที่ต้องจัดทำภายหลัง: ภาพประกอบปิดฝาครบพร้อมกล้อง Brio 1 ตัวบน Pan-Tilt, ภาพเปิดฝาแสดงการวางชิ้นส่วน และภาพระเบิดพร้อม balloon/BOM ชิ้นซื้อกับ Pan-Tilt เดิมให้แสดงเป็นชิ้นซื้อ/ของเดิม ภาพ job125 เป็นประวัติ ไม่ใช้แทนภาพ v118
 
