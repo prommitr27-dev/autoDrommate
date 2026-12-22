@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from "react";
+import { type CSSProperties, useCallback, useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
 
 import { ApiError, robotApi } from "../api/client";
@@ -79,8 +79,13 @@ function FieldMap({ meters, state, current }: { meters: MissionMeter[]; state: M
   </figure>;
 }
 
+const REEL = "01234567890123456789".split("");
+
+/** Meter-style digits. Each wheel rolls to its digit once, when the reading first appears. */
 function Drums({ value }: { value: string }) {
-  return <span className="drums" aria-hidden="true">{value.split("").map((char, index) => <span key={index} className={char === "." ? "drum dot" : "drum"}>{char}</span>)}</span>;
+  return <span className="drums" aria-hidden="true">{value.split("").map((char, index) => /\d/.test(char)
+    ? <span key={index} className="drum"><span className="reel" style={{ "--n": 10 + Number(char), "--i": index } as CSSProperties}>{REEL.map((digit, slot) => <span key={slot}>{digit}</span>)}</span></span>
+    : <span key={index} className="drum dot">{char}</span>)}</span>;
 }
 
 function secondsSince(iso: string | null, now: number): number | null {
@@ -156,7 +161,7 @@ export function RobotPage() {
     <section className="mission-top">
       <div className="mission-status">
         <header aria-live="polite">
-          <h1>{headline}</h1>
+          <h1 key={headline} className="swap">{headline}</h1>
           <p>{subline}</p>
         </header>
         <div className="mission-action">
