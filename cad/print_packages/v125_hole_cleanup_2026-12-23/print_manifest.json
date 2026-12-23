@@ -1,0 +1,84 @@
+{
+  "fusion_version": 125,
+  "units": "mm",
+  "print_files": [
+    {
+      "part": "Floor_B",
+      "file": "STL/02_Floor_B_v125.stl",
+      "size_mm": [
+        200.0,
+        70.0,
+        30.0
+      ],
+      "native_volume_mm3": 154280.933351,
+      "mesh_volume_mm3": 154308.243023,
+      "triangles": 3082,
+      "closed": true,
+      "connected_solids": 1,
+      "sha256": "1e16f307ed4fd6087079e00078aa70632c91a2b4e063e983f0b4f13cb9f11bb2"
+    },
+    {
+      "part": "Deck_Front",
+      "file": "STL/03_Deck_Front_v125.stl",
+      "size_mm": [
+        200.0,
+        130.0,
+        14.0
+      ],
+      "native_volume_mm3": 90409.546296,
+      "mesh_volume_mm3": 90412.572872,
+      "triangles": 9840,
+      "closed": true,
+      "connected_solids": 1,
+      "sha256": "dbe8b25d46884866afc49bce3c634c1bfbb2a4ea79fd2d14aec6567c47879b5f"
+    },
+    {
+      "part": "Deck_Rear",
+      "file": "STL/04_Deck_Rear_v125.stl",
+      "size_mm": [
+        200.0,
+        125.0,
+        14.0
+      ],
+      "native_volume_mm3": 96197.039125,
+      "mesh_volume_mm3": 96199.229863,
+      "triangles": 5496,
+      "closed": true,
+      "connected_solids": 1,
+      "sha256": "652f2aa00844899c41b35f383b2f1ca7635643c9ed9698bfe1ad04f67558638f"
+    },
+    {
+      "part": "Cover_Front",
+      "file": "STL/10_Cover_Front_v125.stl",
+      "size_mm": [
+        198.0,
+        120.4,
+        65.0
+      ],
+      "native_volume_mm3": 131699.439809,
+      "mesh_volume_mm3": 131631.846344,
+      "triangles": 5376,
+      "closed": true,
+      "connected_solids": 1,
+      "sha256": "275df38bfc6c6d51f4f02102a839fd4fa2ba37f7a092ed32ed3be5ee755f604c"
+    },
+    {
+      "part": "Cover_Rear",
+      "file": "STL/11_Cover_Rear_v125.stl",
+      "size_mm": [
+        198.0,
+        125.0,
+        61.0
+      ],
+      "native_volume_mm3": 124807.564262,
+      "mesh_volume_mm3": 124761.693321,
+      "triangles": 3532,
+      "closed": true,
+      "connected_solids": 1,
+      "sha256": "db6ff89cef230792f85a55c31dc603bc2e1be6fe3332c20e248b2d083833de37"
+    }
+  ],
+  "retired_parts": [
+    "Top_Handle"
+  ]
+}
