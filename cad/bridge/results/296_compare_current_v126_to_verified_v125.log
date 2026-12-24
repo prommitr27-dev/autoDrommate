@@ -1,0 +1,2 @@
+ok=True time=2.3s at=2026-12-24 16:15:32
+{"status": "current_v126_compared_read_only", "version": 126, "latest": 126, "modified": false, "timeline_count": 1025, "timeline_marker": 1025, "solid_count": 378, "geometry_differences_from_v125": [], "visibility_differences_from_v125": [], "source_unchanged_during_check": true, "limits": "Comparison uses all body names, bounds, volume, face counts and visibility. No attribution of the126 save; no instruction to re-export unchanged print files.", "scope": "Read only; no edit, save, activation, export, old-job replay or print"}

@@ -11,7 +11,8 @@
     "jst_front_projection": {"same_level_as_sensor_face": true, "source": "Joo explicit follow-up: ตัวjstสูงเท่าหัวอ่าน", "pcb_sensor_side_surface_to_front_mm": 5}
   },
   "unresolved": [
-    "Transverse hole/head position and plugged JST projection beyond PCB edge have not been independently established. Do not assume centered or zero projection."
+    "Actual board/solder/washer contact, connector removal/wire bend and installed6mm clearance require a physical fit. No additional face-on image is available; do not ask again.",
+    "Trial slot covers possible M3 transverse centers without assuming a centered hole. Actual transverse optical location is not established by the side image."
   ],
   "nominal_sensor_face_to_ground": 6,
   "nominal_jst_front_to_ground_mm": 6,
@@ -19,8 +20,10 @@
   "derived_height_mm": {"pcb_sensor_side_surface_above_ground": 11, "solder_tip_above_ground": 13, "pcb_thickness_plus_rear_solder_projection": 2},
   "derived_height_limits": "11=6+5;13=6+7;2=7-5 includes PCB thickness and rear solder, not rear solder alone. Design heights, not assembled measurements.",
   "cad_geometry_modified": false,
-  "cad_base_last_verified": "v125, job292: saved/latest125, pre-existing modified true preserved, 378 solids, timeline1025, no geometry/visibility differences from291",
-  "inspection_job": "292 passed; 290 remains held, never executed",
+  "face_on_image_unavailable": true,
+  "alternative_trial": {"job": 293, "method": "8.9x3.2 transverse M3 slot, center travel5.7mm; board8.5mm; independent small fit stand and optional shims", "physical_fit_passed": false, "full_floor_layout_accepted": false, "source_applied": false},
+  "cad_base_last_verified": "job296: saved/latestv126, unmodified, 378 solids/timeline1025; bounds/volume/face counts/visibility all matchv125/291. No source save or Ruby apply in inspection jobs. Retain production exports125.",
+  "inspection_job": "293 trial exported;294 actual F3D import and six existing-pair checks passed;295/296 reconciled126. 290 remains held, never executed",
   "datum_confirmation": "Joo confirmed 9.5 to short sensor-end edge, 7 solder-tip to sensor-face total, and finally5 PCB sensor-side surface to sensor face on2026-12-24. The final explicit5 supersedes the ambiguous7/no intermediate replies for PCB-front height.",
-  "status": "height confirmed and native checked; transverse hole/head layout and plugged JST routing remain before production mount"
+  "status": "No photo prerequisite. Small adjustable fit stand native/STL checks passed; physical fit pending. Six longitudinal floor layouts rejected for protecting original screw-interface material; no full Floor_A export/apply."
 }

@@ -25,6 +25,8 @@ def markdown_files():
 
 # (regex, what replaced it)
 RETIRED = [
+    (r"^\| ตรวจประกอบ native ล่าสุด \| \*\*v125|^# NEXT STEPS .*— ใช้v125;", "Current saved/latest native126 verified296 matches all378 body fingerprints/visibility of125, timeline1025; keep accepted exports125, no source Ruby apply or duplicate print release."),
+    (r"^\| สถานะ Fusion ที่เปิดอยู่ \|.*ตรวจnative292ผ่าน", "Latest new293 generated local Ruby fit trials from recovered document associated with savedv125, preserving original378 solids/timeline1025 and dirty state; no source apply/save."),
     (r"รอระยะผิวPCBด้านหัวอ่านถึงหน้าเซนเซอร์เพื่อกำหนดบ่ารอง", "Joo explicitly confirmed PCB sensor-side surface to sensor face5mm; total solder-tip-to-sensor-face7mm remains separate. Record earlier pending-height notes as history."),
     (r"Fusionไม่ได้เปิด ณ ตรวจ24ธ\.ค\.รอบเตรียมแท่นRuby", "Fusion reopened; new read-only job291 verified saved/latestv125, 378 solids/timeline1025 unchanged. Mark earlier closed-app observations as history."),
     (r"N20v122ยังไม่มีรายงานผลใหม่หลัง22ธ\.ค\.|N20v122ยังไม่มีผลเสร็จ/ลองสวมรุ่นใหม่", "Joo confirmed N20 holder v122 accepts the motor on 2026-12-24; this is insertion fit only, not powered/load/full brush testing"),

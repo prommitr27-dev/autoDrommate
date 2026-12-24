@@ -1,0 +1,642 @@
+{
+  "status": "ruby_adjustable_trials_exported_source_v125_preserved",
+  "source_document_name": "autoDrommate chassis v1 (~recovered)",
+  "source_saved_version": 125,
+  "source_state_before_after": [
+    true,
+    1025,
+    1025
+  ],
+  "source_geometry_visibility_unchanged": true,
+  "source_solid_count": 378,
+  "analysis": {
+    "selected_nominal_head_y_mm": null,
+    "layout_attempts": [
+      {
+        "nominal_head_y_mm": 8.0,
+        "protected_material_losses": [
+          {
+            "type": "adsk::core::Cone",
+            "origin_robot_mm": [
+              38.0,
+              16.5,
+              0.0
+            ],
+            "face_area_mm2": 31.988757154740295,
+            "removed_material_mm3": 77.14481280942903
+          },
+          {
+            "type": "adsk::core::Cone",
+            "origin_robot_mm": [
+              38.0,
+              43.5,
+              0.0
+            ],
+            "face_area_mm2": 31.988757154740295,
+            "removed_material_mm3": 52.94920974708421
+          },
+          {
+            "type": "adsk::core::Cylinder",
+            "origin_robot_mm": [
+              38.0,
+              16.5,
+              0.0
+            ],
+            "face_area_mm2": 35.18583772020571,
+            "removed_material_mm3": 30.70136547529826
+          },
+          {
+            "type": "adsk::core::Cylinder",
+            "origin_robot_mm": [
+              38.0,
+              43.5,
+              0.0
+            ],
+            "face_area_mm2": 35.18583772020571,
+            "removed_material_mm3": 15.670444253774406
+          },
+          {
+            "type": "adsk::core::Cone",
+            "origin_robot_mm": [
+              216.0,
+              17.5,
+              0.0
+            ],
+            "face_area_mm2": 31.988757154740476,
+            "removed_material_mm3": 134.08058934597204
+          },
+          {
+            "type": "adsk::core::Cone",
+            "origin_robot_mm": [
+              216.0,
+              42.5,
+              0.0
+            ],
+            "face_area_mm2": 31.988757154740462,
+            "removed_material_mm3": 59.82809562381193
+          },
+          {
+            "type": "adsk::core::Cylinder",
+            "origin_robot_mm": [
+              216.0,
+              17.5,
+              0.0
+            ],
+            "face_area_mm2": 35.18583772020571,
+            "removed_material_mm3": 46.454462139508664
+          },
+          {
+            "type": "adsk::core::Cylinder",
+            "origin_robot_mm": [
+              216.0,
+              42.5,
+              0.0
+            ],
+            "face_area_mm2": 35.18583772020571,
+            "removed_material_mm3": 36.18108749365249
+          }
+        ],
+        "conservative_envelope_clashes": []
+      },
+      {
+        "nominal_head_y_mm": 24.0,
+        "protected_material_losses": [
+          {
+            "type": "adsk::core::Cone",
+            "origin_robot_mm": [
+              38.0,
+              16.5,
+              0.0
+            ],
+            "face_area_mm2": 31.988757154740295,
+            "removed_material_mm3": 16.78659229394441
+          },
+          {
+            "type": "adsk::core::Cone",
+            "origin_robot_mm": [
+              38.0,
+              43.5,
+              0.0
+            ],
+            "face_area_mm2": 31.988757154740295,
+            "removed_material_mm3": 77.14481280942891
+          },
+          {
+            "type": "adsk::core::Cylinder",
+            "origin_robot_mm": [
+              38.0,
+              43.5,
+              0.0
+            ],
+            "face_area_mm2": 35.18583772020571,
+            "removed_material_mm3": 27.393768907293406
+          },
+          {
+            "type": "adsk::core::Cone",
+            "origin_robot_mm": [
+              216.0,
+              17.5,
+              0.0
+            ],
+            "face_area_mm2": 31.988757154740476,
+            "removed_material_mm3": 45.665318435398675
+          },
+          {
+            "type": "adsk::core::Cone",
+            "origin_robot_mm": [
+              216.0,
+              42.5,
+              0.0
+            ],
+            "face_area_mm2": 31.988757154740462,
+            "removed_material_mm3": 134.08058934597196
+          },
+          {
+            "type": "adsk::core::Cylinder",
+            "origin_robot_mm": [
+              216.0,
+              17.5,
+              0.0
+            ],
+            "face_area_mm2": 35.18583772020571,
+            "removed_material_mm3": 10.899697492466558
+          },
+          {
+            "type": "adsk::core::Cylinder",
+            "origin_robot_mm": [
+              216.0,
+              42.5,
+              0.0
+            ],
+            "face_area_mm2": 35.18583772020571,
+            "removed_material_mm3": 46.45446213950872
+          },
+          {
+            "type": "adsk::core::Cone",
+            "origin_robot_mm": [
+              218.0,
+              60.0,
+              0.0
+            ],
+            "face_area_mm2": 31.988757154740455,
+            "removed_material_mm3": 62.02386265558968
+          },
+          {
+            "type": "adsk::core::Cone",
+            "origin_robot_mm": [
+              32.0,
+              60.0,
+              0.0
+            ],
+            "face_area_mm2": 31.988757154740245,
+            "removed_material_mm3": 62.02386265558911
+          },
+          {
+            "type": "adsk::core::Cylinder",
+            "origin_robot_mm": [
+              218.0,
+              60.0,
+              0.0
+            ],
+            "face_area_mm2": 35.18583772020571,
+            "removed_material_mm3": 22.550076213756817
+          },
+          {
+            "type": "adsk::core::Cylinder",
+            "origin_robot_mm": [
+              32.0,
+              60.0,
+              0.0
+            ],
+            "face_area_mm2": 35.18583772020571,
+            "removed_material_mm3": 22.55007621375674
+          }
+        ],
+        "conservative_envelope_clashes": []
+      },
+      {
+        "nominal_head_y_mm": 26.0,
+        "protected_material_losses": [
+          {
+            "type": "adsk::core::Cone",
+            "origin_robot_mm": [
+              38.0,
+              43.5,
+              0.0
+            ],
+            "face_area_mm2": 31.988757154740295,
+            "removed_material_mm3": 77.14481280942891
+          },
+          {
+            "type": "adsk::core::Cylinder",
+            "origin_robot_mm": [
+              38.0,
+              43.5,
+              0.0
+            ],
+            "face_area_mm2": 35.18583772020571,
+            "removed_material_mm3": 27.393768907293406
+          },
+          {
+            "type": "adsk::core::Cone",
+            "origin_robot_mm": [
+              216.0,
+              17.5,
+              0.0
+            ],
+            "face_area_mm2": 31.988757154740476,
+            "removed_material_mm3": 7.175000000000296
+          },
+          {
+            "type": "adsk::core::Cone",
+            "origin_robot_mm": [
+              216.0,
+              42.5,
+              0.0
+            ],
+            "face_area_mm2": 31.988757154740462,
+            "removed_material_mm3": 134.08058934597196
+          },
+          {
+            "type": "adsk::core::Cylinder",
+            "origin_robot_mm": [
+              216.0,
+              42.5,
+              0.0
+            ],
+            "face_area_mm2": 35.18583772020571,
+            "removed_material_mm3": 46.45446213950872
+          },
+          {
+            "type": "adsk::core::Cone",
+            "origin_robot_mm": [
+              218.0,
+              60.0,
+              0.0
+            ],
+            "face_area_mm2": 31.988757154740455,
+            "removed_material_mm3": 66.5238626555898
+          },
+          {
+            "type": "adsk::core::Cone",
+            "origin_robot_mm": [
+              32.0,
+              60.0,
+              0.0
+            ],
+            "face_area_mm2": 31.988757154740245,
+            "removed_material_mm3": 66.52386265558903
+          },
+          {
+            "type": "adsk::core::Cylinder",
+            "origin_robot_mm": [
+              218.0,
+              60.0,
+              0.0
+            ],
+            "face_area_mm2": 35.18583772020571,
+            "removed_material_mm3": 22.550076213756817
+          },
+          {
+            "type": "adsk::core::Cylinder",
+            "origin_robot_mm": [
+              32.0,
+              60.0,
+              0.0
+            ],
+            "face_area_mm2": 35.18583772020571,
+            "removed_material_mm3": 22.55007621375674
+          }
+        ],
+        "conservative_envelope_clashes": []
+      },
+      {
+        "nominal_head_y_mm": 28.0,
+        "protected_material_losses": [
+          {
+            "type": "adsk::core::Cone",
+            "origin_robot_mm": [
+              38.0,
+              43.5,
+              0.0
+            ],
+            "face_area_mm2": 31.988757154740295,
+            "removed_material_mm3": 77.14481280942891
+          },
+          {
+            "type": "adsk::core::Cylinder",
+            "origin_robot_mm": [
+              38.0,
+              43.5,
+              0.0
+            ],
+            "face_area_mm2": 35.18583772020571,
+            "removed_material_mm3": 27.393768907293406
+          },
+          {
+            "type": "adsk::core::Cone",
+            "origin_robot_mm": [
+              216.0,
+              42.5,
+              0.0
+            ],
+            "face_area_mm2": 31.988757154740462,
+            "removed_material_mm3": 134.08058934597196
+          },
+          {
+            "type": "adsk::core::Cylinder",
+            "origin_robot_mm": [
+              216.0,
+              42.5,
+              0.0
+            ],
+            "face_area_mm2": 35.18583772020571,
+            "removed_material_mm3": 46.45446213950872
+          },
+          {
+            "type": "adsk::core::Cone",
+            "origin_robot_mm": [
+              218.0,
+              60.0,
+              0.0
+            ],
+            "face_area_mm2": 31.988757154740455,
+            "removed_material_mm3": 66.5238626555898
+          },
+          {
+            "type": "adsk::core::Cone",
+            "origin_robot_mm": [
+              32.0,
+              60.0,
+              0.0
+            ],
+            "face_area_mm2": 31.988757154740245,
+            "removed_material_mm3": 66.52386265558903
+          },
+          {
+            "type": "adsk::core::Cylinder",
+            "origin_robot_mm": [
+              218.0,
+              60.0,
+              0.0
+            ],
+            "face_area_mm2": 35.18583772020571,
+            "removed_material_mm3": 22.550076213756817
+          },
+          {
+            "type": "adsk::core::Cylinder",
+            "origin_robot_mm": [
+              32.0,
+              60.0,
+              0.0
+            ],
+            "face_area_mm2": 35.18583772020571,
+            "removed_material_mm3": 22.55007621375674
+          }
+        ],
+        "conservative_envelope_clashes": []
+      },
+      {
+        "nominal_head_y_mm": 30.0,
+        "protected_material_losses": [
+          {
+            "type": "adsk::core::Cone",
+            "origin_robot_mm": [
+              38.0,
+              43.5,
+              0.0
+            ],
+            "face_area_mm2": 31.988757154740295,
+            "removed_material_mm3": 77.14481280942891
+          },
+          {
+            "type": "adsk::core::Cylinder",
+            "origin_robot_mm": [
+              38.0,
+              43.5,
+              0.0
+            ],
+            "face_area_mm2": 35.18583772020571,
+            "removed_material_mm3": 27.393768907293406
+          },
+          {
+            "type": "adsk::core::Cone",
+            "origin_robot_mm": [
+              216.0,
+              42.5,
+              0.0
+            ],
+            "face_area_mm2": 31.988757154740462,
+            "removed_material_mm3": 134.08058934597196
+          },
+          {
+            "type": "adsk::core::Cylinder",
+            "origin_robot_mm": [
+              216.0,
+              42.5,
+              0.0
+            ],
+            "face_area_mm2": 35.18583772020571,
+            "removed_material_mm3": 46.45446213950872
+          },
+          {
+            "type": "adsk::core::Cone",
+            "origin_robot_mm": [
+              218.0,
+              60.0,
+              0.0
+            ],
+            "face_area_mm2": 31.988757154740455,
+            "removed_material_mm3": 76.23044079722226
+          },
+          {
+            "type": "adsk::core::Cone",
+            "origin_robot_mm": [
+              32.0,
+              60.0,
+              0.0
+            ],
+            "face_area_mm2": 31.988757154740245,
+            "removed_material_mm3": 76.2304407972215
+          },
+          {
+            "type": "adsk::core::Cylinder",
+            "origin_robot_mm": [
+              218.0,
+              60.0,
+              0.0
+            ],
+            "face_area_mm2": 35.18583772020571,
+            "removed_material_mm3": 24.346492791561424
+          },
+          {
+            "type": "adsk::core::Cylinder",
+            "origin_robot_mm": [
+              32.0,
+              60.0,
+              0.0
+            ],
+            "face_area_mm2": 35.18583772020571,
+            "removed_material_mm3": 24.346492791561317
+          }
+        ],
+        "conservative_envelope_clashes": []
+      },
+      {
+        "nominal_head_y_mm": 32.0,
+        "protected_material_losses": [
+          {
+            "type": "adsk::core::Cone",
+            "origin_robot_mm": [
+              38.0,
+              43.5,
+              0.0
+            ],
+            "face_area_mm2": 31.988757154740295,
+            "removed_material_mm3": 77.14481280942891
+          },
+          {
+            "type": "adsk::core::Cylinder",
+            "origin_robot_mm": [
+              38.0,
+              43.5,
+              0.0
+            ],
+            "face_area_mm2": 35.18583772020571,
+            "removed_material_mm3": 27.393768907293406
+          },
+          {
+            "type": "adsk::core::Cone",
+            "origin_robot_mm": [
+              216.0,
+              42.5,
+              0.0
+            ],
+            "face_area_mm2": 31.988757154740462,
+            "removed_material_mm3": 134.08058934597196
+          },
+          {
+            "type": "adsk::core::Cylinder",
+            "origin_robot_mm": [
+              216.0,
+              42.5,
+              0.0
+            ],
+            "face_area_mm2": 35.18583772020571,
+            "removed_material_mm3": 46.45446213950872
+          },
+          {
+            "type": "adsk::core::Cone",
+            "origin_robot_mm": [
+              218.0,
+              60.0,
+              0.0
+            ],
+            "face_area_mm2": 31.988757154740455,
+            "removed_material_mm3": 80.16055895187708
+          },
+          {
+            "type": "adsk::core::Cone",
+            "origin_robot_mm": [
+              32.0,
+              60.0,
+              0.0
+            ],
+            "face_area_mm2": 31.988757154740245,
+            "removed_material_mm3": 80.16055895187642
+          },
+          {
+            "type": "adsk::core::Cylinder",
+            "origin_robot_mm": [
+              218.0,
+              60.0,
+              0.0
+            ],
+            "face_area_mm2": 35.18583772020571,
+            "removed_material_mm3": 30.386012499927254
+          },
+          {
+            "type": "adsk::core::Cylinder",
+            "origin_robot_mm": [
+              32.0,
+              60.0,
+              0.0
+            ],
+            "face_area_mm2": 35.18583772020571,
+            "removed_material_mm3": 30.38601249992732
+          }
+        ],
+        "conservative_envelope_clashes": []
+      }
+    ],
+    "protected_original_curved_faces_checked": 88,
+    "floor_original_volume_mm3": 125983.0993114239,
+    "floor_candidate_volume_mm3": null,
+    "fit_stand_size_mm": [
+      14.9,
+      38.4,
+      15
+    ],
+    "slot_overall_length_width_mm": [
+      8.9,
+      3.2
+    ],
+    "slot_center_travel_mm": 5.7,
+    "board_width_mm": 8.5,
+    "slot_coverage_reason": "M3 circular hole wholly within an8.5mm PCB has possible centers1.5..7.0mm from its edge; slot center travel1.4..7.1mm covers this range without assuming a centered hole.",
+    "roof_thickness_mm": 1.7,
+    "pocket_width_length_depth_mm": [
+      8.9,
+      32.4,
+      3.3
+    ],
+    "wire_channel_width_extra_length_mm": [
+      4.5,
+      12
+    ],
+    "pcb_to_head_mm": 5,
+    "nominal_head_and_jst_to_ground_mm": 6,
+    "ground_in_source_mm": -10,
+    "ground_limit": "Assumed CAD datum, not measured assembled clearance",
+    "physical_checks_required": [
+      "Actual PCB/JST/solder insertion and screw/washer contact",
+      "Choose shim/washer stack to set actual face clearance6mm",
+      "Plug removal and wire bend/retention",
+      "Confirm optical locations and floor/black at6mm; no driving release"
+    ],
+    "release_status": "TRIAL ONLY; no source apply, no full Floor_A print, no new production version or M1 closure",
+    "orientation": "Fit stand STL is upside down for support-free printing on its flat roof. Flip after printing; four feet then define the nominal ground."
+  },
+  "files": [
+    {
+      "name": "Ruby_Pocket_Fit_Stand_TEST",
+      "stl": "C:\\Users\\admin\\Desktop\\robot\\autoDrommate\\cad\\print_candidates\\Ruby_Adjustable_2026-12-24\\_native_preflight_293\\Ruby_Pocket_Fit_Stand_TEST.stl",
+      "sha256": "13edc69ab87a7f15323803c4f3b74a2fa571dae15bb72129b30ba45b837b239e",
+      "native_volume_mm3": 2179.9817887715767,
+      "f3d": "C:\\Users\\admin\\Desktop\\robot\\autoDrommate\\cad\\print_candidates\\Ruby_Adjustable_2026-12-24\\_native_preflight_293\\Ruby_Pocket_Fit_Stand_TEST.f3d"
+    },
+    {
+      "name": "Ruby_Shim_0p4mm_TEST",
+      "stl": "C:\\Users\\admin\\Desktop\\robot\\autoDrommate\\cad\\print_candidates\\Ruby_Adjustable_2026-12-24\\_native_preflight_293\\Ruby_Shim_0p4mm_TEST.stl",
+      "sha256": "7119994a669a4505073305a2e8f3491ca45721fa6a8c19b819d8c8fe72ca6ce0",
+      "native_volume_mm3": 8.092742675647656,
+      "f3d": null
+    },
+    {
+      "name": "Ruby_Shim_0p8mm_TEST",
+      "stl": "C:\\Users\\admin\\Desktop\\robot\\autoDrommate\\cad\\print_candidates\\Ruby_Adjustable_2026-12-24\\_native_preflight_293\\Ruby_Shim_0p8mm_TEST.stl",
+      "sha256": "6bd7780e48d1e5cf7f0eae6e709543e2f03ac2b359370c5ece93e5883cfb039f",
+      "native_volume_mm3": 16.185485351295313,
+      "f3d": null
+    },
+    {
+      "name": "Ruby_Shim_1p2mm_TEST",
+      "stl": "C:\\Users\\admin\\Desktop\\robot\\autoDrommate\\cad\\print_candidates\\Ruby_Adjustable_2026-12-24\\_native_preflight_293\\Ruby_Shim_1p2mm_TEST.stl",
+      "sha256": "bf3742045f287e5ebb83c8b919e6a1461b8be39e135e1c0cbcf7bfb262e4b199",
+      "native_volume_mm3": 24.278228026942962,
+      "f3d": null
+    }
+  ],
+  "helper_sha256": "a92d723613443ed06a179da2ab385db25632fbff9cd22b608989f87008f8c324",
+  "next": "Independent mesh checks; small fit stand only. Do not print full Floor_A candidate or apply source from this trial."
+}

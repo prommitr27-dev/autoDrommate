@@ -17,6 +17,7 @@
   "firmware_modified": false,
   "permanent_threshold_validated": false,
   "cad_mount_geometry_modified": false,
-  "cad_next": "Native v125 checked291/292. Received longitudinal M3/head/end offsets, PCB-front-to-head5mm, solder-tip-to-head total7mm, board8.5x23 and plugged-JST7x9x6. Confirm transverse hole/head layout and plugged JST projection/orientation from real top/side views or an adjustable interface before production mount. Preserve functional bolt/insert holes and existing modified state.",
+  "trial_geometry_created": true,
+  "cad_next": "Joo has no face-on image; stop requesting it. Job293 produced an8.9x3.2mm transverse-slot fit stand and shims, independently checked and imported inFusion294. Six longitudinal Floor_A layouts failed original-interface material guards; no full floor export/apply. Existing relevant six BRep pairs are clear. Current native126 was reconciled to125 by296: all378 body bounds/volume/face counts/visibility unchanged, timeline1025, unmodified; retain production exports125. Fit the small stand physically, and design a rotated/separate mount preserving existing screw and brush-holder interfaces before a production release.",
   "verification_next": "Check floor/black at the selected fixed6mm once mounted. No need to repeat5/8mm comparison merely to make the selection. M1open."
 }

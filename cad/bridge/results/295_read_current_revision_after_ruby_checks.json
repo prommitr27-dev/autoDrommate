@@ -1,0 +1,11 @@
+{
+  "status": "current_revision_metadata_read_only",
+  "name": "autoDrommate chassis v1",
+  "data_file_name": "autoDrommate chassis v1",
+  "version": 126,
+  "latest": 126,
+  "modified": false,
+  "timeline_count": 1025,
+  "timeline_marker": 1025,
+  "scope": "Metadata only; no edit, save, open, activation, old-job replay or print"
+}

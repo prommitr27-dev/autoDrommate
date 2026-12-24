@@ -1,0 +1,97 @@
+{
+  "status": "trial_stl_checks_passed",
+  "release": "small fit stand only; no full Floor_A print/apply approval",
+  "current_native_revision": 126,
+  "unchanged_body_fingerprints_from125": 378,
+  "existing_relevant_brep_pairs_clear": 6,
+  "f3d_native_import_verified": true,
+  "f3d_generic_zip_crc_check": "unsupported codec in Python3.12; actual Fusion import used instead",
+  "checks": [
+    {
+      "name": "Ruby_Pocket_Fit_Stand_TEST",
+      "sha256": "13edc69ab87a7f15323803c4f3b74a2fa571dae15bb72129b30ba45b837b239e",
+      "watertight": true,
+      "single_connected_solid": true,
+      "bounds_mm": [
+        [
+          0.0,
+          -6.123233998228043e-16,
+          -4.440892098500626e-15
+        ],
+        [
+          14.899999618530273,
+          38.400001525878906,
+          15.0
+        ]
+      ],
+      "volume_mm3": 2180.006814689704,
+      "native_volume_error_mm3": 0.02502591812708488
+    },
+    {
+      "name": "Ruby_Shim_0p4mm_TEST",
+      "sha256": "7119994a669a4505073305a2e8f3491ca45721fa6a8c19b819d8c8fe72ca6ce0",
+      "watertight": true,
+      "single_connected_solid": true,
+      "bounds_mm": [
+        [
+          0.00042334807221777737,
+          -5.999894142150879,
+          0.0
+        ],
+        [
+          6.0,
+          -0.00010583888069959357,
+          0.4000000059604645
+        ]
+      ],
+      "volume_mm3": 8.091742595411336,
+      "native_volume_error_mm3": 0.0010000802363201444
+    },
+    {
+      "name": "Ruby_Shim_0p8mm_TEST",
+      "sha256": "6bd7780e48d1e5cf7f0eae6e709543e2f03ac2b359370c5ece93e5883cfb039f",
+      "watertight": true,
+      "single_connected_solid": true,
+      "bounds_mm": [
+        [
+          0.00042334807221777737,
+          -5.999894142150879,
+          0.0
+        ],
+        [
+          6.0,
+          -0.00010583888069959357,
+          0.800000011920929
+        ]
+      ],
+      "volume_mm3": 16.18351873960013,
+      "native_volume_error_mm3": 0.0019666116951810864
+    },
+    {
+      "name": "Ruby_Shim_1p2mm_TEST",
+      "sha256": "bf3742045f287e5ebb83c8b919e6a1461b8be39e135e1c0cbcf7bfb262e4b199",
+      "watertight": true,
+      "single_connected_solid": true,
+      "bounds_mm": [
+        [
+          0.0,
+          -5.999572277069092,
+          0.0
+        ],
+        [
+          6.0,
+          -0.0004279123095329851,
+          1.2000000476837158
+        ]
+      ],
+      "volume_mm3": 24.27521032678514,
+      "native_volume_error_mm3": 0.0030177001578231
+    }
+  ],
+  "coupon_material_probes": 5,
+  "coupon_clearance_probes": 52,
+  "floor_checks": null,
+  "negative_control_solid_coupon_rejected": true,
+  "physical_fit_passed": false,
+  "m1_closed": false
+}
