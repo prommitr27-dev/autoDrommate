@@ -500,6 +500,17 @@
         "layer_mm_assumption": 0.2,
         "walls_assumption": 4,
         "infill_percent_assumption": 40
+      },
+      "next_print_settings_request": {
+        "sparse_infill_percent": 30,
+        "pattern": "gyroid",
+        "wall_loops": 4,
+        "top_shell_layers": 5,
+        "bottom_shell_layers": 5,
+        "layer_height_mm": 0.2,
+        "source": "Joo chose30% for these two parts on2026-12-24",
+        "applied_to_slicer": false,
+        "physical_strength_validated": false
       }
     },
     {
@@ -987,6 +998,17 @@
         "layer_mm_assumption": 0.2,
         "walls_assumption": 3,
         "infill_percent_assumption": 20
+      },
+      "next_print_settings_request": {
+        "sparse_infill_percent": 30,
+        "pattern": "gyroid",
+        "wall_loops": 4,
+        "top_shell_layers": 5,
+        "bottom_shell_layers": 5,
+        "layer_height_mm": 0.2,
+        "source": "Joo chose30% for these two parts on2026-12-24",
+        "applied_to_slicer": false,
+        "physical_strength_validated": false
       }
     },
     {
