@@ -25,6 +25,7 @@ def markdown_files():
 
 # (regex, what replaced it)
 RETIRED = [
+    (r"รอระยะผิวPCBด้านหัวอ่านถึงหน้าเซนเซอร์เพื่อกำหนดบ่ารอง", "Joo explicitly confirmed PCB sensor-side surface to sensor face5mm; total solder-tip-to-sensor-face7mm remains separate. Record earlier pending-height notes as history."),
     (r"Fusionไม่ได้เปิด ณ ตรวจ24ธ\.ค\.รอบเตรียมแท่นRuby", "Fusion reopened; new read-only job291 verified saved/latestv125, 378 solids/timeline1025 unchanged. Mark earlier closed-app observations as history."),
     (r"N20v122ยังไม่มีรายงานผลใหม่หลัง22ธ\.ค\.|N20v122ยังไม่มีผลเสร็จ/ลองสวมรุ่นใหม่", "Joo confirmed N20 holder v122 accepts the motor on 2026-12-24; this is insertion fit only, not powered/load/full brush testing"),
     (r"\*\*v122เซฟ/ตรวจแล้ว\*\*|v122/latest122 ไม่มีแก้ค้าง|ทะเบียนCADล่าสุดv121", "Current CAD baseline is saved/verified v125, 378 solids/timeline1025; 32 active catalog positions, Top_Handle retired; old version entries must be marked historical (2026-12-24)"),

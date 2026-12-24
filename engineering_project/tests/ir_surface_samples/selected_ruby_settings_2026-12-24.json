@@ -17,6 +17,6 @@
   "firmware_modified": false,
   "permanent_threshold_validated": false,
   "cad_mount_geometry_modified": false,
-  "cad_next": "Read current native Floor_A; obtain actual M3-to-head offsets, PCB/head/solder heights and plugged JST envelope before candidate geometry. Preserve functional bolt/insert holes.",
+  "cad_next": "Native v125 checked291/292. Received longitudinal M3/head/end offsets, PCB-front-to-head5mm, solder-tip-to-head total7mm, board8.5x23 and plugged-JST7x9x6. Confirm transverse hole/head layout and plugged JST projection/orientation from real top/side views or an adjustable interface before production mount. Preserve functional bolt/insert holes and existing modified state.",
   "verification_next": "Check floor/black at the selected fixed6mm once mounted. No need to repeat5/8mm comparison merely to make the selection. M1open."
 }
