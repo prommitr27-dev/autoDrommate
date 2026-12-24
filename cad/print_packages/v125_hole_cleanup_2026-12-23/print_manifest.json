@@ -11,11 +11,41 @@
         30.0
       ],
       "native_volume_mm3": 154280.933351,
-      "mesh_volume_mm3": 154308.243023,
-      "triangles": 3082,
+      "mesh_volume_mm3": 154293.46311560192,
+      "triangles": 3350,
       "closed": true,
       "connected_solids": 1,
-      "sha256": "1e16f307ed4fd6087079e00078aa70632c91a2b4e063e983f0b4f13cb9f11bb2"
+      "sha256": "0e250b81a87b545e3cc2329600d6d0545724f128035d00e43faddc9015f36a6d",
+      "bytes": 167584,
+      "bed_min_z_mm": 0.0,
+      "transform_from_fusion": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -25.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          250.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "raw_native_sha256": "df9bb22c3fef33d8a84b0712ec4376a010f89e43fcc0ed273912e71e408698c7",
+      "superseded_pr_b225_sha256": "1e16f307ed4fd6087079e00078aa70632c91a2b4e063e983f0b4f13cb9f11bb2"
     },
     {
       "part": "Deck_Front",
@@ -26,11 +56,41 @@
         14.0
       ],
       "native_volume_mm3": 90409.546296,
-      "mesh_volume_mm3": 90412.572872,
-      "triangles": 9840,
+      "mesh_volume_mm3": 90413.08389932102,
+      "triangles": 9904,
       "closed": true,
       "connected_solids": 1,
-      "sha256": "dbe8b25d46884866afc49bce3c634c1bfbb2a4ea79fd2d14aec6567c47879b5f"
+      "sha256": "645fc78fec72b676a68f3572e791ee6c6219ba84a33fa0ecc057248579051926",
+      "bytes": 495284,
+      "bed_min_z_mm": 0.0,
+      "transform_from_fusion": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -25.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          140.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -50.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "raw_native_sha256": "435288e2fa1d5195dba141aa4facda03cb00a9643cc0b5be009c079f7e82d735",
+      "superseded_pr_b225_sha256": "dbe8b25d46884866afc49bce3c634c1bfbb2a4ea79fd2d14aec6567c47879b5f"
     },
     {
       "part": "Deck_Rear",
@@ -41,26 +101,86 @@
         14.0
       ],
       "native_volume_mm3": 96197.039125,
-      "mesh_volume_mm3": 96199.229863,
-      "triangles": 5496,
+      "mesh_volume_mm3": 96200.77198958489,
+      "triangles": 5526,
       "closed": true,
       "connected_solids": 1,
-      "sha256": "652f2aa00844899c41b35f383b2f1ca7635643c9ed9698bfe1ad04f67558638f"
+      "sha256": "a2a852b12c90eda5284700caf1b34eb410cf58524b840fe6a9dfcffe533a9bb1",
+      "bytes": 276384,
+      "bed_min_z_mm": 0.0,
+      "transform_from_fusion": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -25.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          245.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -50.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "raw_native_sha256": "af409b1d08c5664951da890baa917f50b2d4bd3b7a2487d14f8f5b5226c0548e",
+      "superseded_pr_b225_sha256": "652f2aa00844899c41b35f383b2f1ca7635643c9ed9698bfe1ad04f67558638f"
     },
     {
       "part": "Cover_Front",
       "file": "STL/10_Cover_Front_v125.stl",
       "size_mm": [
         198.0,
-        120.4,
+        120.400002,
         65.0
       ],
       "native_volume_mm3": 131699.439809,
-      "mesh_volume_mm3": 131631.846344,
-      "triangles": 5376,
+      "mesh_volume_mm3": 131660.60792984167,
+      "triangles": 6312,
       "closed": true,
       "connected_solids": 1,
-      "sha256": "275df38bfc6c6d51f4f02102a839fd4fa2ba37f7a092ed32ed3be5ee755f604c"
+      "sha256": "b30cc22b98eeac1ae35c4a343e5df3a2a7f86458ba698edb4d2ff25bc3f79608",
+      "bytes": 315684,
+      "bed_min_z_mm": 0.0,
+      "transform_from_fusion": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -26.0
+        ],
+        [
+          0.0,
+          -1.0,
+          -1.2246467991473532e-16,
+          -7.599999904632555
+        ],
+        [
+          0.0,
+          1.2246467991473532e-16,
+          -1.0,
+          115.00000000000001
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "raw_native_sha256": "b06d5dae85795d63b77e27f68e204c1547afdc15e025c2e22b73340e883004c8",
+      "superseded_pr_b225_sha256": "275df38bfc6c6d51f4f02102a839fd4fa2ba37f7a092ed32ed3be5ee755f604c"
     },
     {
       "part": "Cover_Rear",
@@ -71,14 +191,58 @@
         61.0
       ],
       "native_volume_mm3": 124807.564262,
-      "mesh_volume_mm3": 124761.693321,
-      "triangles": 3532,
+      "mesh_volume_mm3": 124779.29491357587,
+      "triangles": 4394,
       "closed": true,
       "connected_solids": 1,
-      "sha256": "db6ff89cef230792f85a55c31dc603bc2e1be6fe3332c20e248b2d083833de37"
+      "sha256": "b0aed63de711ff39f26464a932f997031b8eb88e1ae88ac9a083df76ae2754a4",
+      "bytes": 219784,
+      "bed_min_z_mm": 0.0,
+      "transform_from_fusion": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -26.0
+        ],
+        [
+          0.0,
+          -1.0,
+          -1.2246467991473532e-16,
+          -119.99999999999999
+        ],
+        [
+          0.0,
+          1.2246467991473532e-16,
+          -1.0,
+          115.00000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "raw_native_sha256": "dd8fd1ef644a9719e8bbef6a46295797eb7e756fa49ce668d6ac951fde875acb",
+      "superseded_pr_b225_sha256": "db6ff89cef230792f85a55c31dc603bc2e1be6fe3332c20e248b2d083833de37"
     }
   ],
   "retired_parts": [
     "Top_Handle"
-  ]
+  ],
+  "documentation_revision": "2026-12-24: independently verified fresh high-refinement exports replace original coarse PR meshes; native v125 unchanged",
+  "original_pr_commit": "b225f5f6addf988e30837ac74f5a7abd80f53ea8",
+  "geometry_edited_for_export": false,
+  "validation_status": "accepted_fresh_native_meshes_passed",
+  "validation_report": "mesh_verification.json",
+  "limits": {
+    "sampled_surface_mm": 0.03,
+    "outside_minkowski_envelope_mm3": 0.001,
+    "old_core_and_intersection_increase_mm3": 0.001
+  },
+  "protected_native_surface_segments": 176,
+  "preserved_native_wire_passes": 3,
+  "assembly_pairs_checked": 145,
+  "physical_fit_status": "pending; M1 open; no automatic reprint of existing parts"
 }
