@@ -1,0 +1,22 @@
+{
+  "selected_by": "Joo asked Codex to choose on2026-12-24",
+  "sensor": "Ruby1Pro red",
+  "supply_v": 3.3,
+  "nominal_sensor_face_to_ground_mm": 6,
+  "measured_raw_sample_distance_mm": "approximately5–7, not a fixed6mm test",
+  "initial_raw_thresholds": {
+    "gpio32": 1270,
+    "gpio33": 1220
+  },
+  "black_condition": "raw ADC below corresponding pin threshold",
+  "selection_method": "Round to nearest10 the midpoint between observed floor minimum and black maximum: GPIO32(2032+505)/2=1268.5, GPIO33(2064+384)/2=1224",
+  "observed_minimum_margins_raw": {
+    "gpio32": 762,
+    "gpio33": 836
+  },
+  "firmware_modified": false,
+  "permanent_threshold_validated": false,
+  "cad_mount_geometry_modified": false,
+  "cad_next": "Read current native Floor_A; obtain actual M3-to-head offsets, PCB/head/solder heights and plugged JST envelope before candidate geometry. Preserve functional bolt/insert holes.",
+  "verification_next": "Check floor/black at the selected fixed6mm once mounted. No need to repeat5/8mm comparison merely to make the selection. M1open."
+}

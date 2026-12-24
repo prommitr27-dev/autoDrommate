@@ -1,0 +1,63 @@
+{
+  "source": "Joo chat,2026-12-24; floor and black labels exactly as supplied; samples paired in supplied order",
+  "conditions": {
+    "sensor_model": "Ruby 1 Pro red, Joo confirmed",
+    "supply_v": 3.3,
+    "sensor_face_to_floor_mm": {
+      "approx_range": [
+        5,
+        7
+      ],
+      "fixed_distance": false,
+      "source": "Joo: sensor to floor approximately5–7mm"
+    },
+    "adc_resolution_bits": null,
+    "adc_attenuation": null,
+    "lighting": null,
+    "stationary_samples": null
+  },
+  "status": "observed_surface_intervals_separated_at_approx_5_to_7_mm",
+  "raw_csv": "2026-12-24_Joo_floor_black_01.csv",
+  "pins": {
+    "33": {
+      "floor": {
+        "n": 18,
+        "min": 2064,
+        "max": 2290,
+        "mean": 2189.333,
+        "sample_stddev": 54.642
+      },
+      "black": {
+        "n": 13,
+        "min": 126,
+        "max": 384,
+        "mean": 266.385,
+        "sample_stddev": 80.466
+      },
+      "gap_floor_min_minus_black_max": 1680,
+      "observed_order": "black lower than floor",
+      "observed_intervals_overlap": false
+    },
+    "32": {
+      "floor": {
+        "n": 18,
+        "min": 2032,
+        "max": 2487,
+        "mean": 2303.167,
+        "sample_stddev": 173.845
+      },
+      "black": {
+        "n": 13,
+        "min": 336,
+        "max": 505,
+        "mean": 423.769,
+        "sample_stddev": 58.603
+      },
+      "gap_floor_min_minus_black_max": 1527,
+      "observed_order": "black lower than floor",
+      "observed_intervals_overlap": false
+    }
+  },
+  "limitations": "Approximate5–7mm raw sample is not a fixed6mm measurement. Joo subsequently asked Codex to choose nominal6mm and starting raw thresholds32:1270/33:1220; mounted verification pending. No firmware/CAD implementation or M1closure.",
+  "design_selection_record": "selected_ruby_settings_2026-12-24.json"
+}
