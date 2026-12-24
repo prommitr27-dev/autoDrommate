@@ -1,0 +1,3990 @@
+{
+  "status": "pr_rejected_fresh_native_meshes_passed",
+  "pr_commit": "b225f5f6addf988e30837ac74f5a7abd80f53ea8",
+  "parts": {
+    "Floor_B": {
+      "pr_file": "cad\\print_packages\\v125_hole_cleanup_2026-12-23\\STL\\02_Floor_B_v125.stl",
+      "pr_sha256": "1e16f307ed4fd6087079e00078aa70632c91a2b4e063e983f0b4f13cb9f11bb2",
+      "fresh_raw_file": "C:\\Users\\admin\\Desktop\\robot\\autoDrommate\\cad\\review\\v125_native_verification_2026-12-24\\_raw_fusion\\Floor_B.stl",
+      "fresh_raw_sha256": "df9bb22c3fef33d8a84b0712ec4376a010f89e43fcc0ed273912e71e408698c7",
+      "v124_candidate_sha256": "346fe320d4510a64c1d8e72f4c7b00bce73b70748eae6b0da72ae2746652da32",
+      "size_mm": [
+        200.0,
+        70.0,
+        30.0
+      ],
+      "triangles": 3082,
+      "closed_solids": 1,
+      "transform_from_fusion": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -25.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          250.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "pr_to_fresh_native": {
+        "candidate_outside_reference_envelope_mm3": 1.336694583869478,
+        "reference_outside_candidate_envelope_mm3": 0.044333782071969474,
+        "whole_mesh_bound_proof": "bidirectional Minkowski envelope",
+        "symmetric_difference_mm3": 21.488793257343666,
+        "strict_0p05_volume_passed": false,
+        "tested_to_reference": {
+          "max_mm": 0.03287627883825414,
+          "sample_robot_mm": [
+            113.18155288696289,
+            221.65763092041016,
+            10.0
+          ]
+        },
+        "reference_to_tested": {
+          "max_mm": 0.03378399488740035,
+          "sample_robot_mm": [
+            113.14002227783203,
+            238.3421173095703,
+            5.0
+          ]
+        }
+      },
+      "protected_cores": [
+        {
+          "index": 0,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 1,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 2,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 3,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 4,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 5,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 6,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 7,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 8,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 9,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 10,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.5622644330208053,
+          "pr_over_v124_mm3": 0.5622644330206845,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 11,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 12,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 13,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 14,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 15,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 16,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 17,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 18,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 19,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 20,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        }
+      ],
+      "fresh_to_v124_candidate": {
+        "candidate_outside_reference_envelope_mm3": 0.0,
+        "reference_outside_candidate_envelope_mm3": 0.0,
+        "whole_mesh_bound_proof": "zero Boolean difference",
+        "symmetric_difference_mm3": 0.0,
+        "strict_0p05_volume_passed": true,
+        "tested_to_reference": {
+          "max_mm": 3.8134852458625137e-10,
+          "sample_robot_mm": [
+            91.66666666666667,
+            180.26666259765625,
+            5.0
+          ]
+        },
+        "reference_to_tested": {
+          "max_mm": 3.8134852458625137e-10,
+          "sample_robot_mm": [
+            91.66666666666667,
+            180.26666259765625,
+            5.0
+          ]
+        }
+      },
+      "fresh_verified_print": {
+        "file": "C:\\Users\\admin\\Desktop\\robot\\autoDrommate\\cad\\print_candidates\\v125_verified_2026-12-24\\STL\\02_Floor_B_v125.stl",
+        "sha256": "0e250b81a87b545e3cc2329600d6d0545724f128035d00e43faddc9015f36a6d",
+        "triangles": 3350,
+        "bytes": 167584,
+        "size_mm": [
+          200.0,
+          70.0,
+          30.0
+        ],
+        "mesh_volume_mm3": 154293.46311560192,
+        "bed_min_z_mm": 0.0,
+        "roundtrip_vertex_max_mm": 0.0,
+        "same_sha_as_v124_candidate": true
+      }
+    },
+    "Deck_Front": {
+      "pr_file": "cad\\print_packages\\v125_hole_cleanup_2026-12-23\\STL\\03_Deck_Front_v125.stl",
+      "pr_sha256": "dbe8b25d46884866afc49bce3c634c1bfbb2a4ea79fd2d14aec6567c47879b5f",
+      "fresh_raw_file": "C:\\Users\\admin\\Desktop\\robot\\autoDrommate\\cad\\review\\v125_native_verification_2026-12-24\\_raw_fusion\\Deck_Front.stl",
+      "fresh_raw_sha256": "435288e2fa1d5195dba141aa4facda03cb00a9643cc0b5be009c079f7e82d735",
+      "v124_candidate_sha256": "9bd37af00d7dd780c04a324aa573159cdfe322d7566241142c00f90ca302b2b8",
+      "size_mm": [
+        200.0,
+        130.0,
+        14.0
+      ],
+      "triangles": 9840,
+      "closed_solids": 1,
+      "transform_from_fusion": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -25.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          140.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -50.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "pr_to_fresh_native": {
+        "candidate_outside_reference_envelope_mm3": 0.0,
+        "reference_outside_candidate_envelope_mm3": 0.013740224601001074,
+        "whole_mesh_bound_proof": "bidirectional Minkowski envelope",
+        "symmetric_difference_mm3": 2.374935896819628,
+        "strict_0p05_volume_passed": false,
+        "tested_to_reference": {
+          "max_mm": 0.023291393873353244,
+          "sample_robot_mm": [
+            25.748945996165276,
+            10.807228088378906,
+            52.0
+          ]
+        },
+        "reference_to_tested": {
+          "max_mm": 0.027963514068820174,
+          "sample_robot_mm": [
+            25.665424346923828,
+            10.959465026855469,
+            54.0
+          ]
+        }
+      },
+      "protected_cores": [
+        {
+          "index": 0,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 1,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 2,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 3,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 4,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 5,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 6,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 7,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 8,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 9,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 10,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 11,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 12,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 13,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 14,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 15,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 16,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 17,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 18,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 19,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 20,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 21,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 22,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 3.137015099455454e-05,
+          "pr_over_v124_mm3": 3.263565404028076e-05,
+          "fresh_over_v123_mm3": 5.1416338889718835e-05,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 23,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 6.494703758980915e-05,
+          "pr_over_v124_mm3": 8.567161088751372e-05,
+          "fresh_over_v123_mm3": 2.1997570400807062e-05,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 24,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 2.9248187058704757e-05,
+          "pr_over_v124_mm3": 7.487281005181631e-05,
+          "fresh_over_v123_mm3": 3.143517023756793e-05,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 25,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 9.500366968341969e-06,
+          "pr_over_v124_mm3": 3.822113466798077e-05,
+          "fresh_over_v123_mm3": 3.40644743538584e-05,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 26,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 27,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 28,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 29,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 30,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 31,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 32,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 33,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 34,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 5.723668183455947e-05,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 5.723668183455947e-05,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 35,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 36,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 37,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 38,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 39,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 40,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 41,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 42,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 43,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 44,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 5.728637243244527e-05,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 5.728637243244462e-05,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 45,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 46,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 47,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 48,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 49,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 50,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 51,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 52,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 53,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 54,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 55,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 56,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 57,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 58,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 59,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 60,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 61,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 62,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 63,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 68,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 69,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 70,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 71,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 72,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 73,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 74,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 75,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 76,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 77,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 78,
+          "kind": "wire_pass",
+          "pr_over_v123_mm3": 0.0001968692896153609,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.00019686928961536003,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 79,
+          "kind": "wire_pass",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        }
+      ],
+      "legacy_change_containment": {
+        "pr": {
+          "outside_permitted_addition_envelope_mm3": 0.0,
+          "baseline_missing_outside_envelope_mm3": 0.013740224601001074,
+          "legacy_gauge_changes": [
+            {
+              "index": 64,
+              "xy_robot_mm": [
+                165.5,
+                78.2
+              ],
+              "v124_material_mm3": 28.62462808913098,
+              "added_net_mm3": 3.5420509604206956
+            },
+            {
+              "index": 65,
+              "xy_robot_mm": [
+                208.9,
+                27.39
+              ],
+              "v124_material_mm3": 30.274000323957488,
+              "added_net_mm3": 1.8926787255941449
+            },
+            {
+              "index": 66,
+              "xy_robot_mm": [
+                160.5,
+                25.68
+              ],
+              "v124_material_mm3": 27.939956719414674,
+              "added_net_mm3": 1.056676392730413
+            },
+            {
+              "index": 67,
+              "xy_robot_mm": [
+                193.46,
+                78.2
+              ],
+              "v124_material_mm3": 29.088280984102784,
+              "added_net_mm3": 3.07839806544899
+            }
+          ]
+        },
+        "fresh": {
+          "outside_permitted_addition_envelope_mm3": 0.0,
+          "baseline_missing_outside_envelope_mm3": 0.0,
+          "legacy_gauge_changes": [
+            {
+              "index": 64,
+              "xy_robot_mm": [
+                165.5,
+                78.2
+              ],
+              "v124_material_mm3": 28.62462808913098,
+              "added_net_mm3": 3.5420509604206956
+            },
+            {
+              "index": 65,
+              "xy_robot_mm": [
+                208.9,
+                27.39
+              ],
+              "v124_material_mm3": 30.274000323957488,
+              "added_net_mm3": 1.8926787255941449
+            },
+            {
+              "index": 66,
+              "xy_robot_mm": [
+                160.5,
+                25.68
+              ],
+              "v124_material_mm3": 27.939956719414674,
+              "added_net_mm3": 1.0566805825342271
+            },
+            {
+              "index": 67,
+              "xy_robot_mm": [
+                193.46,
+                78.2
+              ],
+              "v124_material_mm3": 29.088280984102784,
+              "added_net_mm3": 3.07839806544899
+            }
+          ]
+        }
+      },
+      "wrong_v124_negative_control": {
+        "candidate_outside_reference_envelope_mm3": 0.0,
+        "reference_outside_candidate_envelope_mm3": 7.450569965992124,
+        "whole_mesh_bound_proof": "bidirectional Minkowski envelope",
+        "symmetric_difference_mm3": 9.569827028448366,
+        "strict_0p05_volume_passed": false,
+        "tested_to_reference": {
+          "max_mm": 2.0,
+          "sample_robot_mm": [
+            164.58499145507812,
+            76.88746643066406,
+            52.0
+          ]
+        },
+        "reference_to_tested": {
+          "max_mm": 0.19714002300458838,
+          "sample_robot_mm": [
+            161.68138885498047,
+            24.933494567871094,
+            51.0
+          ]
+        },
+        "rejection_reasons": [
+          "unmodified v124 Deck_Front: tested_to_reference surface distance 2 mm exceeds 0.03 mm",
+          "unmodified v124 Deck_Front: reference_to_tested surface distance 0.19714 mm exceeds 0.03 mm",
+          "unmodified v124 Deck_Front: reference_outside_candidate_envelope_mm3: 7.45057 mm³ exceeds 0.001 mm³"
+        ]
+      },
+      "blocked_bolt_negative_control": {
+        "index": 3,
+        "xy_robot_mm": [
+          161.5,
+          68.3
+        ],
+        "rejected": true,
+        "added_core_obstruction_mm3": 30.50716112554735
+      },
+      "fresh_verified_print": {
+        "file": "C:\\Users\\admin\\Desktop\\robot\\autoDrommate\\cad\\print_candidates\\v125_verified_2026-12-24\\STL\\03_Deck_Front_v125.stl",
+        "sha256": "645fc78fec72b676a68f3572e791ee6c6219ba84a33fa0ecc057248579051926",
+        "triangles": 9904,
+        "bytes": 495284,
+        "size_mm": [
+          200.0,
+          130.0,
+          14.0
+        ],
+        "mesh_volume_mm3": 90413.08389932102,
+        "bed_min_z_mm": 0.0,
+        "roundtrip_vertex_max_mm": 7.62939453125e-06,
+        "same_sha_as_v124_candidate": false
+      }
+    },
+    "Deck_Rear": {
+      "pr_file": "cad\\print_packages\\v125_hole_cleanup_2026-12-23\\STL\\04_Deck_Rear_v125.stl",
+      "pr_sha256": "652f2aa00844899c41b35f383b2f1ca7635643c9ed9698bfe1ad04f67558638f",
+      "fresh_raw_file": "C:\\Users\\admin\\Desktop\\robot\\autoDrommate\\cad\\review\\v125_native_verification_2026-12-24\\_raw_fusion\\Deck_Rear.stl",
+      "fresh_raw_sha256": "af409b1d08c5664951da890baa917f50b2d4bd3b7a2487d14f8f5b5226c0548e",
+      "v124_candidate_sha256": "72f0e85d101707627f5778b8a23ef44f1c90b16e4ee70c5ba5d953f128360162",
+      "size_mm": [
+        200.0,
+        125.0,
+        14.0
+      ],
+      "triangles": 5496,
+      "closed_solids": 1,
+      "transform_from_fusion": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -25.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          245.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -50.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "pr_to_fresh_native": {
+        "candidate_outside_reference_envelope_mm3": 0.0,
+        "reference_outside_candidate_envelope_mm3": 0.2060086824640951,
+        "whole_mesh_bound_proof": "bidirectional Minkowski envelope",
+        "symmetric_difference_mm3": 2.0099976577182495,
+        "strict_0p05_volume_passed": false,
+        "tested_to_reference": {
+          "max_mm": 0.03339543233193229,
+          "sample_robot_mm": [
+            224.92659759521484,
+            235.9588851928711,
+            52.0
+          ]
+        },
+        "reference_to_tested": {
+          "max_mm": 0.036456183281631485,
+          "sample_robot_mm": [
+            220.8713836669922,
+            244.3271484375,
+            54.0
+          ]
+        }
+      },
+      "protected_cores": [
+        {
+          "index": 0,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 1,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 2,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 3,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 4,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 5,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 6,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 7,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 8,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 9,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 10,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 11,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 12,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 13,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 14,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 15,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 16,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 17,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 18,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 19,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 20,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 21,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 22,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 23,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 24,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 25,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 26,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 27,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 28,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 29,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 30,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 31,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 32,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 33,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 34,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 35,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 36,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 37,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 38,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 39,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 40,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 41,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 42,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 43,
+          "kind": "wire_pass",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        }
+      ],
+      "fresh_to_v124_candidate": {
+        "candidate_outside_reference_envelope_mm3": 0.0,
+        "reference_outside_candidate_envelope_mm3": 0.0,
+        "whole_mesh_bound_proof": "zero Boolean difference",
+        "symmetric_difference_mm3": 0.0,
+        "strict_0p05_volume_passed": true,
+        "tested_to_reference": {
+          "max_mm": 5.458744820432952e-10,
+          "sample_robot_mm": [
+            116.63205210367839,
+            149.05064392089844,
+            50.0
+          ]
+        },
+        "reference_to_tested": {
+          "max_mm": 5.458744820432952e-10,
+          "sample_robot_mm": [
+            116.63205210367839,
+            149.05064392089844,
+            50.0
+          ]
+        }
+      },
+      "fresh_verified_print": {
+        "file": "C:\\Users\\admin\\Desktop\\robot\\autoDrommate\\cad\\print_candidates\\v125_verified_2026-12-24\\STL\\04_Deck_Rear_v125.stl",
+        "sha256": "a2a852b12c90eda5284700caf1b34eb410cf58524b840fe6a9dfcffe533a9bb1",
+        "triangles": 5526,
+        "bytes": 276384,
+        "size_mm": [
+          200.0,
+          125.0,
+          14.0
+        ],
+        "mesh_volume_mm3": 96200.77198958489,
+        "bed_min_z_mm": 0.0,
+        "roundtrip_vertex_max_mm": 0.0,
+        "same_sha_as_v124_candidate": true
+      }
+    },
+    "Cover_Front": {
+      "pr_file": "cad\\print_packages\\v125_hole_cleanup_2026-12-23\\STL\\10_Cover_Front_v125.stl",
+      "pr_sha256": "275df38bfc6c6d51f4f02102a839fd4fa2ba37f7a092ed32ed3be5ee755f604c",
+      "fresh_raw_file": "C:\\Users\\admin\\Desktop\\robot\\autoDrommate\\cad\\review\\v125_native_verification_2026-12-24\\_raw_fusion\\Cover_Front.stl",
+      "fresh_raw_sha256": "b06d5dae85795d63b77e27f68e204c1547afdc15e025c2e22b73340e883004c8",
+      "v124_candidate_sha256": "d84315ce479d781b8a525a144d54dff226b8a8afa3c47cf51b59aef0c370dc21",
+      "size_mm": [
+        198.0,
+        120.4,
+        65.0
+      ],
+      "triangles": 5376,
+      "closed_solids": 1,
+      "transform_from_fusion": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -26.0
+        ],
+        [
+          0.0,
+          -1.0,
+          -1.2246467991473532e-16,
+          -7.599999904632555
+        ],
+        [
+          0.0,
+          1.2246467991473532e-16,
+          -1.0,
+          115.00000000000001
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "pr_to_fresh_native": {
+        "candidate_outside_reference_envelope_mm3": 0.0056949899855060875,
+        "reference_outside_candidate_envelope_mm3": 0.6492812714367725,
+        "whole_mesh_bound_proof": "bidirectional Minkowski envelope",
+        "symmetric_difference_mm3": 55.584116010876045,
+        "strict_0p05_volume_passed": false,
+        "tested_to_reference": {
+          "max_mm": 0.03798409509467786,
+          "sample_robot_mm": [
+            31.621421575546265,
+            26.960723400115967,
+            102.22731018066408
+          ]
+        },
+        "reference_to_tested": {
+          "max_mm": 0.031655765390524046,
+          "sample_robot_mm": [
+            77.28310775756836,
+            119.2873764038086,
+            106.5999984741211
+          ]
+        }
+      },
+      "protected_cores": [
+        {
+          "index": 0,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 1,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 2,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 3,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 4,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 5,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 6,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 7,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 8,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 9,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 10,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 11,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 12,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 13,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 14,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 15,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 16,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 17,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 18,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        }
+      ],
+      "fresh_to_v124_candidate": {
+        "candidate_outside_reference_envelope_mm3": 0.0,
+        "reference_outside_candidate_envelope_mm3": 0.0,
+        "whole_mesh_bound_proof": "zero Boolean difference",
+        "symmetric_difference_mm3": 0.0,
+        "strict_0p05_volume_passed": true,
+        "tested_to_reference": {
+          "max_mm": 2.438288756790316e-09,
+          "sample_robot_mm": [
+            155.5592778523763,
+            10.0,
+            56.27477010091146
+          ]
+        },
+        "reference_to_tested": {
+          "max_mm": 2.438288756790316e-09,
+          "sample_robot_mm": [
+            155.5592778523763,
+            10.0,
+            56.27477010091146
+          ]
+        }
+      },
+      "fresh_verified_print": {
+        "file": "C:\\Users\\admin\\Desktop\\robot\\autoDrommate\\cad\\print_candidates\\v125_verified_2026-12-24\\STL\\10_Cover_Front_v125.stl",
+        "sha256": "b30cc22b98eeac1ae35c4a343e5df3a2a7f86458ba698edb4d2ff25bc3f79608",
+        "triangles": 6312,
+        "bytes": 315684,
+        "size_mm": [
+          198.0,
+          120.4000015258789,
+          65.0
+        ],
+        "mesh_volume_mm3": 131660.60792984167,
+        "bed_min_z_mm": 0.0,
+        "roundtrip_vertex_max_mm": 1.430511474609375e-06,
+        "same_sha_as_v124_candidate": true
+      }
+    },
+    "Cover_Rear": {
+      "pr_file": "cad\\print_packages\\v125_hole_cleanup_2026-12-23\\STL\\11_Cover_Rear_v125.stl",
+      "pr_sha256": "db6ff89cef230792f85a55c31dc603bc2e1be6fe3332c20e248b2d083833de37",
+      "fresh_raw_file": "C:\\Users\\admin\\Desktop\\robot\\autoDrommate\\cad\\review\\v125_native_verification_2026-12-24\\_raw_fusion\\Cover_Rear.stl",
+      "fresh_raw_sha256": "dd8fd1ef644a9719e8bbef6a46295797eb7e756fa49ce668d6ac951fde875acb",
+      "v124_candidate_sha256": "5bf2e6500b38a6906c3be7b1e4474fe35b211fb5f06b292121bd6a9f06f0f20b",
+      "size_mm": [
+        198.0,
+        125.0,
+        61.0
+      ],
+      "triangles": 3532,
+      "closed_solids": 1,
+      "transform_from_fusion": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -26.0
+        ],
+        [
+          0.0,
+          -1.0,
+          -1.2246467991473532e-16,
+          -119.99999999999999
+        ],
+        [
+          0.0,
+          1.2246467991473532e-16,
+          -1.0,
+          115.00000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "pr_to_fresh_native": {
+        "candidate_outside_reference_envelope_mm3": 1.2020914691508227,
+        "reference_outside_candidate_envelope_mm3": 0.0186540462207189,
+        "whole_mesh_bound_proof": "bidirectional Minkowski envelope",
+        "symmetric_difference_mm3": 42.059925754806855,
+        "strict_0p05_volume_passed": false,
+        "tested_to_reference": {
+          "max_mm": 0.038212969443142904,
+          "sample_robot_mm": [
+            185.0,
+            221.1617431640625,
+            112.59999799728394
+          ]
+        },
+        "reference_to_tested": {
+          "max_mm": 0.03825378417996438,
+          "sample_robot_mm": [
+            185.0,
+            221.1999969482422,
+            113.79999923706055
+          ]
+        }
+      },
+      "protected_cores": [
+        {
+          "index": 0,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 1,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 2,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 3,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 4,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 5,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 6,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 7,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 8,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 9,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 10,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 11,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 12,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 13,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 14,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 15,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 16,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.0,
+          "pr_over_v124_mm3": 0.0,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 17,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.3780708571109996,
+          "pr_over_v124_mm3": 0.3780708571109996,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        },
+        {
+          "index": 18,
+          "kind": "cylinder_or_cone",
+          "pr_over_v123_mm3": 0.5545353199352714,
+          "pr_over_v124_mm3": 0.5545353199352714,
+          "fresh_over_v123_mm3": 0.0,
+          "fresh_over_v124_mm3": 0.0
+        }
+      ],
+      "fresh_to_v124_candidate": {
+        "candidate_outside_reference_envelope_mm3": 0.0,
+        "reference_outside_candidate_envelope_mm3": 0.0,
+        "whole_mesh_bound_proof": "zero Boolean difference",
+        "symmetric_difference_mm3": 0.0,
+        "strict_0p05_volume_passed": true,
+        "tested_to_reference": {
+          "max_mm": 8.291582158331843e-10,
+          "sample_robot_mm": [
+            70.90542475382487,
+            242.60000610351562,
+            56.27477010091146
+          ]
+        },
+        "reference_to_tested": {
+          "max_mm": 8.291582158331843e-10,
+          "sample_robot_mm": [
+            70.90542475382487,
+            242.60000610351562,
+            56.27477010091146
+          ]
+        }
+      },
+      "fresh_verified_print": {
+        "file": "C:\\Users\\admin\\Desktop\\robot\\autoDrommate\\cad\\print_candidates\\v125_verified_2026-12-24\\STL\\11_Cover_Rear_v125.stl",
+        "sha256": "b0aed63de711ff39f26464a932f997031b8eb88e1ae88ac9a083df76ae2754a4",
+        "triangles": 4394,
+        "bytes": 219784,
+        "size_mm": [
+          198.0,
+          125.0,
+          61.0
+        ],
+        "mesh_volume_mm3": 124779.29491357587,
+        "bed_min_z_mm": 0.0,
+        "roundtrip_vertex_max_mm": 1.4210854715202004e-14,
+        "same_sha_as_v124_candidate": true
+      }
+    }
+  },
+  "old_source_hashes": {
+    "Floor_A": "00a58d089b4756015dca8d3f22be8bd84e5350943c93b9cc0734afb34fdb402d",
+    "Floor_B": "5a5b39d1d31471d8f9076a066e652f8716409bb95701d8cba198d67f1a9c6a9f",
+    "Deck_Front": "1fd846776a8901d57ddf4c223be3d3207840b93efe90e2f6c49436f4731de8a7",
+    "Deck_Rear": "8f2145db554dbc345e32d218e1520996dd5f55ac50e4e63ad12682194ddd09d0",
+    "Brush_Head_Holder": "6e1574b907668c35d77dfc2b0c2343de20c6a7b65772b26ce349528fdeefa736",
+    "Brush_Motor_Holder_N20": "17bde557e521a5c731ade8856f0651c958d99837f9dc6f95bf168b852b497fd1",
+    "Brush_Adapter": "39ee4b29515c4acec48cc31e14e7f72a73fc7cc2b9c5d8bc661045e8b5ff1ad1",
+    "Debris_Tray": "eb01c75efe5bb401a21bbd69087d47193011186b4387f7a86d90373313b5cb37",
+    "Brush_Guard": "1d11326e53273f62d65277426111355d986271e9c6fd0f428cc6e78139cb7517",
+    "Cover_Front": "cfc79b3cbae61f60a52818039f8d0bc17c38d80fd3c3f9a8b99fd0c16051b338",
+    "Cover_Rear": "aeba65c6959a22403e5208f733091a43539654d6787b28e727032e2708e44cbb",
+    "Skirt_FL": "de2324e088b0bcaaa3267f6da05e741f1b75d7d02b21340c744a86cf4ea1df9f",
+    "Skirt_FR": "39bd4e1a88771764eb75f920045d92af18766300e7b23b980a4ca2e0c0346c8f",
+    "Skirt_RL": "b45a5beaa7afdaf570065f8eff1d2cd72f1b3e30b2680bec1e9bc3e35252ebee",
+    "Skirt_RR": "04c62cac83c22a824f125e40462862c15c4aa5ed973528223faa8d0c12d219f7",
+    "Battery_Door": "85dbac5de1271fbf48d9febd9584a0ee71f901c13e7032c8e159362106086c36",
+    "Face_Plate": "8eeae8f83daaeee29c8a93061075691545927a18899bcebaeea4bb29944897e3",
+    "Eye_L": "3da093918a2ce98236353370953c25f5d84b68a6e798042fd9d28807803a31cc",
+    "Eye_R": "88389cab292c6115ca5b985fc6e7046c047c43189b2fb775ac7e55324d2c2c99",
+    "Front_Grille": "305720abfbdccd2b6b80cdd8cf5daee2cb0a2ecf38a5935887ae0f7e27896129",
+    "Fender_L": "58f30287a77eb66f60c32ac9d32a8c018a346181e4a7410c5df5f2437e325eb2",
+    "Fender_R": "4517d80e823d05c3f7f8ae653f2faff2516b7836461ba9d8244a9b9b1fe66d76",
+    "Camera_Window_Cap": "1dacc0135f52f85552940034d37b93fdff6fe00c3acef3d0056de47d777058ac",
+    "Front_Bumper": "6f2aee5f23e741126dea0760113fbe7c5cf226ecf874e47005bd0ceab301fece",
+    "PanTilt_Shroud": "5dd3cce692639241dfeafae65ba044f79e20097eca02e071b1982b46e976cd58",
+    "Wheel_Liner_L": "055087093941c68d61f7033f3e73bc2081cf345e1471b99bd666f14f4793c25c",
+    "Wheel_Liner_R": "aaf570e7334566d5a70c921b3b136aceefa7000c87d68c77177c203c10d6747c",
+    "Fan_Cover": "b57c74a957a98ec277d2e88bdd8e1a615f3340d20a456d2d26c7ae0075d52aa1",
+    "Stripe_L": "4b0296f924a850f47f32a276b2b3aad70d2e1d4cccc5c6de3755082a884f8d68",
+    "Stripe_R": "bf8ee5188adef594172ab79e40e0ee7a3efdf889cd96ef1647c3977f87bf1a38",
+    "Cover_Post_L": "b4823881224924e94ef0fa88f565fc24113331fd024dafb3914543c00b93eaac",
+    "Cover_Post_R": "289236958143154e5dd912a1a60352eb4b3f2763e2ac7231c01901b683c06be2"
+  },
+  "failures": [
+    "Floor_B PR vs fresh: tested_to_reference surface distance 0.0328763 mm exceeds 0.03 mm",
+    "Floor_B PR vs fresh: reference_to_tested surface distance 0.033784 mm exceeds 0.03 mm",
+    "Floor_B PR vs fresh: candidate_outside_reference_envelope_mm3: 1.33669 mm³ exceeds 0.001 mm³",
+    "Floor_B PR vs fresh: reference_outside_candidate_envelope_mm3: 0.0443338 mm³ exceeds 0.001 mm³",
+    "Floor_B: pr_over_v123_mm3 protected cylinder_or_cone 10: 0.562264 mm³ exceeds 0.001 mm³",
+    "Floor_B: pr_over_v124_mm3 protected cylinder_or_cone 10: 0.562264 mm³ exceeds 0.001 mm³",
+    "Deck_Front PR vs fresh: reference_outside_candidate_envelope_mm3: 0.0137402 mm³ exceeds 0.001 mm³",
+    "Deck_Front pr material missing from v124 baseline: 0.0137402 mm³ exceeds 0.001 mm³",
+    "Deck_Rear PR vs fresh: tested_to_reference surface distance 0.0333954 mm exceeds 0.03 mm",
+    "Deck_Rear PR vs fresh: reference_to_tested surface distance 0.0364562 mm exceeds 0.03 mm",
+    "Deck_Rear PR vs fresh: reference_outside_candidate_envelope_mm3: 0.206009 mm³ exceeds 0.001 mm³",
+    "Cover_Front PR vs fresh: tested_to_reference surface distance 0.0379841 mm exceeds 0.03 mm",
+    "Cover_Front PR vs fresh: reference_to_tested surface distance 0.0316558 mm exceeds 0.03 mm",
+    "Cover_Front PR vs fresh: candidate_outside_reference_envelope_mm3: 0.00569499 mm³ exceeds 0.001 mm³",
+    "Cover_Front PR vs fresh: reference_outside_candidate_envelope_mm3: 0.649281 mm³ exceeds 0.001 mm³",
+    "Cover_Rear PR vs fresh: tested_to_reference surface distance 0.038213 mm exceeds 0.03 mm",
+    "Cover_Rear PR vs fresh: reference_to_tested surface distance 0.0382538 mm exceeds 0.03 mm",
+    "Cover_Rear PR vs fresh: candidate_outside_reference_envelope_mm3: 1.20209 mm³ exceeds 0.001 mm³",
+    "Cover_Rear PR vs fresh: reference_outside_candidate_envelope_mm3: 0.018654 mm³ exceeds 0.001 mm³",
+    "Cover_Rear: pr_over_v123_mm3 protected cylinder_or_cone 17: 0.378071 mm³ exceeds 0.001 mm³",
+    "Cover_Rear: pr_over_v124_mm3 protected cylinder_or_cone 17: 0.378071 mm³ exceeds 0.001 mm³",
+    "Cover_Rear: pr_over_v123_mm3 protected cylinder_or_cone 18: 0.554535 mm³ exceeds 0.001 mm³",
+    "Cover_Rear: pr_over_v124_mm3 protected cylinder_or_cone 18: 0.554535 mm³ exceeds 0.001 mm³",
+    "Cover_Front / Cover_Rear intersection increase in pr_v125: 0.00108141 mm³ exceeds 0.001 mm³"
+  ],
+  "fresh_mesh_failures": [],
+  "limits": {
+    "sampled_surface_mm": 0.03,
+    "outside_minkowski_envelope_mm3": 0.001,
+    "old_core_and_intersection_increase_mm3": 0.001
+  },
+  "envelope": "Whole-mesh bidirectional Minkowski dilation with a cube contained within 0.03 mm. Floating-point Boolean results use the listed volume tolerance.",
+  "scope": "Digital meshes and native audit evidence. Physical fit is pending.",
+  "native_evidence": {
+    "unrelated_native_bodies_verified": 373,
+    "cylinder_cone_gauges_checked": 180,
+    "unchanged_functional_cylinder_cone_gauges": 176,
+    "native_delta_mm3": {
+      "Deck_Front": 9.560169266915182,
+      "Deck_Rear": 0.0,
+      "Cover_Front": 0.0,
+      "Cover_Rear": 0.0,
+      "Floor_B": 0.0
+    },
+    "retired_esp32_delta_mm3": 9.560169266987788,
+    "retirement_source": "cad/bridge/jobs/204_esp32_turn_180.py",
+    "retired_esp32_gauges": [
+      {
+        "part": "Deck_Front",
+        "index": 64,
+        "void": {
+          "kind": "cylinder",
+          "axis": "z",
+          "axis_point_fusion_mm": [
+            165.5,
+            -78.2,
+            50.0
+          ],
+          "extent_fusion_mm": [
+            49.99999999999999,
+            54.0
+          ],
+          "radii_mm": [
+            1.6000000000000014,
+            1.6000000000000014
+          ]
+        },
+        "v124_material_mm3": 28.63210888799186,
+        "v125_material_mm3": 32.16990877275819,
+        "increase_mm3": 3.537799884766333
+      },
+      {
+        "part": "Deck_Front",
+        "index": 65,
+        "void": {
+          "kind": "cylinder",
+          "axis": "z",
+          "axis_point_fusion_mm": [
+            208.9,
+            -27.39,
+            50.0
+          ],
+          "extent_fusion_mm": [
+            50.0,
+            54.0
+          ],
+          "radii_mm": [
+            1.6000000000000014,
+            1.6000000000000014
+          ]
+        },
+        "v124_material_mm3": 30.284644561805333,
+        "v125_material_mm3": 32.1699087727582,
+        "increase_mm3": 1.8852642109528652
+      },
+      {
+        "part": "Deck_Front",
+        "index": 66,
+        "void": {
+          "kind": "cylinder",
+          "axis": "z",
+          "axis_point_fusion_mm": [
+            160.5,
+            -25.68,
+            50.0
+          ],
+          "extent_fusion_mm": [
+            50.0,
+            54.0
+          ],
+          "radii_mm": [
+            1.6000000000000014,
+            1.6000000000000014
+          ]
+        },
+        "v124_material_mm3": 27.94078967267938,
+        "v125_material_mm3": 28.998069447698686,
+        "increase_mm3": 1.0572797750193068
+      },
+      {
+        "part": "Deck_Front",
+        "index": 67,
+        "void": {
+          "kind": "cylinder",
+          "axis": "z",
+          "axis_point_fusion_mm": [
+            193.46,
+            -78.2,
+            50.0
+          ],
+          "extent_fusion_mm": [
+            50.0,
+            54.000000000000014
+          ],
+          "radii_mm": [
+            1.6000000000000014,
+            1.6000000000000014
+          ]
+        },
+        "v124_material_mm3": 29.090083376508915,
+        "v125_material_mm3": 32.1699087727582,
+        "increase_mm3": 3.0798253962492836
+      }
+    ]
+  },
+  "source_manifests": {
+    "pr_sha256": "f7caf86f4696cddc2610a5a74251fdb65d7d9f642445ea4713a1643dae84e38b",
+    "pr_readme_sha256": "6cbc43dd8ca6b722b0037be6f46fbfd423ff72f6f33cb446c58a3afe291ae11e",
+    "fresh_native_path": "C:\\Users\\admin\\Desktop\\robot\\autoDrommate\\cad\\review\\v125_native_verification_2026-12-24\\native_manifest.json",
+    "fresh_native_sha256": "80b5bdcbb6666a72bb7359d72c06c878b60d90668f30c0542d9b548f1fcca0c1"
+  },
+  "assembly_pairs": [
+    {
+      "parts": [
+        "Floor_A",
+        "Floor_B"
+      ],
+      "intersection_mm3": {
+        "v123": 3.636781053854151e-05,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Floor_A",
+        "Deck_Front"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Floor_A",
+        "Deck_Rear"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Floor_A",
+        "Cover_Front"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Floor_A",
+        "Cover_Rear"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Floor_B",
+        "Deck_Front"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Floor_B",
+        "Deck_Rear"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Floor_B",
+        "Brush_Head_Holder"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Floor_B",
+        "Brush_Motor_Holder_N20"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Floor_B",
+        "Brush_Adapter"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Floor_B",
+        "Debris_Tray"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Floor_B",
+        "Brush_Guard"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Floor_B",
+        "Cover_Front"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Floor_B",
+        "Cover_Rear"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Floor_B",
+        "Skirt_FL"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Floor_B",
+        "Skirt_FR"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Floor_B",
+        "Skirt_RL"
+      ],
+      "intersection_mm3": {
+        "v123": 1.9977363081811285e-05,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Floor_B",
+        "Skirt_RR"
+      ],
+      "intersection_mm3": {
+        "v123": 1.542728004516335e-05,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Floor_B",
+        "Battery_Door"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Floor_B",
+        "Face_Plate"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Floor_B",
+        "Eye_L"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Floor_B",
+        "Eye_R"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Floor_B",
+        "Front_Grille"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Floor_B",
+        "Fender_L"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Floor_B",
+        "Fender_R"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Floor_B",
+        "Camera_Window_Cap"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Floor_B",
+        "Front_Bumper"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Floor_B",
+        "PanTilt_Shroud"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Floor_B",
+        "Wheel_Liner_L"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Floor_B",
+        "Wheel_Liner_R"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Floor_B",
+        "Fan_Cover"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Floor_B",
+        "Stripe_L"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Floor_B",
+        "Stripe_R"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Floor_B",
+        "Cover_Post_L"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Floor_B",
+        "Cover_Post_R"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Deck_Front",
+        "Deck_Rear"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Deck_Front",
+        "Brush_Head_Holder"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Deck_Front",
+        "Brush_Motor_Holder_N20"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Deck_Front",
+        "Brush_Adapter"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Deck_Front",
+        "Debris_Tray"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Deck_Front",
+        "Brush_Guard"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Deck_Front",
+        "Cover_Front"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Deck_Front",
+        "Cover_Rear"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Deck_Front",
+        "Skirt_FL"
+      ],
+      "intersection_mm3": {
+        "v123": 0.004929251602309842,
+        "v124_candidate": 0.0049314330178767156,
+        "pr_v125": 0.001694397997072335,
+        "fresh_v125": 0.0049314330178767156
+      }
+    },
+    {
+      "parts": [
+        "Deck_Front",
+        "Skirt_FR"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0027940989373012475,
+        "v124_candidate": 0.002794267313188277,
+        "pr_v125": 0.0027940989373010255,
+        "fresh_v125": 0.002794267313188277
+      }
+    },
+    {
+      "parts": [
+        "Deck_Front",
+        "Skirt_RL"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Deck_Front",
+        "Skirt_RR"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Deck_Front",
+        "Battery_Door"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Deck_Front",
+        "Face_Plate"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Deck_Front",
+        "Eye_L"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Deck_Front",
+        "Eye_R"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Deck_Front",
+        "Front_Grille"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Deck_Front",
+        "Fender_L"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Deck_Front",
+        "Fender_R"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Deck_Front",
+        "Camera_Window_Cap"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Deck_Front",
+        "Front_Bumper"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Deck_Front",
+        "PanTilt_Shroud"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Deck_Front",
+        "Wheel_Liner_L"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Deck_Front",
+        "Wheel_Liner_R"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Deck_Front",
+        "Fan_Cover"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Deck_Front",
+        "Stripe_L"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Deck_Front",
+        "Stripe_R"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Deck_Front",
+        "Cover_Post_L"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Deck_Front",
+        "Cover_Post_R"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Deck_Rear",
+        "Brush_Head_Holder"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Deck_Rear",
+        "Brush_Motor_Holder_N20"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Deck_Rear",
+        "Brush_Adapter"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Deck_Rear",
+        "Debris_Tray"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Deck_Rear",
+        "Brush_Guard"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Deck_Rear",
+        "Cover_Front"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Deck_Rear",
+        "Cover_Rear"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Deck_Rear",
+        "Skirt_FL"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Deck_Rear",
+        "Skirt_FR"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Deck_Rear",
+        "Skirt_RL"
+      ],
+      "intersection_mm3": {
+        "v123": 0.01571735959576787,
+        "v124_candidate": 0.01571735959576343,
+        "pr_v125": 0.00440298553022092,
+        "fresh_v125": 0.01571735959576343
+      }
+    },
+    {
+      "parts": [
+        "Deck_Rear",
+        "Skirt_RR"
+      ],
+      "intersection_mm3": {
+        "v123": 0.013095942142841951,
+        "v124_candidate": 0.013095942142841951,
+        "pr_v125": 0.0036764810149673647,
+        "fresh_v125": 0.013095942142841951
+      }
+    },
+    {
+      "parts": [
+        "Deck_Rear",
+        "Battery_Door"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Deck_Rear",
+        "Face_Plate"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Deck_Rear",
+        "Eye_L"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Deck_Rear",
+        "Eye_R"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Deck_Rear",
+        "Front_Grille"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Deck_Rear",
+        "Fender_L"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Deck_Rear",
+        "Fender_R"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Deck_Rear",
+        "Camera_Window_Cap"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Deck_Rear",
+        "Front_Bumper"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Deck_Rear",
+        "PanTilt_Shroud"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Deck_Rear",
+        "Wheel_Liner_L"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Deck_Rear",
+        "Wheel_Liner_R"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Deck_Rear",
+        "Fan_Cover"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Deck_Rear",
+        "Stripe_L"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Deck_Rear",
+        "Stripe_R"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Deck_Rear",
+        "Cover_Post_L"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Deck_Rear",
+        "Cover_Post_R"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Brush_Head_Holder",
+        "Cover_Front"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Brush_Head_Holder",
+        "Cover_Rear"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Brush_Motor_Holder_N20",
+        "Cover_Front"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Brush_Motor_Holder_N20",
+        "Cover_Rear"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Brush_Adapter",
+        "Cover_Front"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Brush_Adapter",
+        "Cover_Rear"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Debris_Tray",
+        "Cover_Front"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Debris_Tray",
+        "Cover_Rear"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Brush_Guard",
+        "Cover_Front"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Brush_Guard",
+        "Cover_Rear"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Cover_Front",
+        "Cover_Rear"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0010814092507871458,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0010814093978126493,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Cover_Front",
+        "Skirt_FL"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Cover_Front",
+        "Skirt_FR"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Cover_Front",
+        "Skirt_RL"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Cover_Front",
+        "Skirt_RR"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Cover_Front",
+        "Battery_Door"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Cover_Front",
+        "Face_Plate"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Cover_Front",
+        "Eye_L"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Cover_Front",
+        "Eye_R"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Cover_Front",
+        "Front_Grille"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Cover_Front",
+        "Fender_L"
+      ],
+      "intersection_mm3": {
+        "v123": 0.00026304209680501475,
+        "v124_candidate": 0.0002630420785270494,
+        "pr_v125": 0.0002630420968050148,
+        "fresh_v125": 0.0002630420785270494
+      }
+    },
+    {
+      "parts": [
+        "Cover_Front",
+        "Fender_R"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Cover_Front",
+        "Camera_Window_Cap"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Cover_Front",
+        "Front_Bumper"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Cover_Front",
+        "PanTilt_Shroud"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Cover_Front",
+        "Wheel_Liner_L"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Cover_Front",
+        "Wheel_Liner_R"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Cover_Front",
+        "Fan_Cover"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Cover_Front",
+        "Stripe_L"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Cover_Front",
+        "Stripe_R"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Cover_Front",
+        "Cover_Post_L"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 5.389281498982224e-05,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Cover_Front",
+        "Cover_Post_R"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 5.3892813775210275e-05,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Cover_Rear",
+        "Skirt_FL"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Cover_Rear",
+        "Skirt_FR"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Cover_Rear",
+        "Skirt_RL"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Cover_Rear",
+        "Skirt_RR"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Cover_Rear",
+        "Battery_Door"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Cover_Rear",
+        "Face_Plate"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Cover_Rear",
+        "Eye_L"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Cover_Rear",
+        "Eye_R"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Cover_Rear",
+        "Front_Grille"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Cover_Rear",
+        "Fender_L"
+      ],
+      "intersection_mm3": {
+        "v123": 0.00010644787645438931,
+        "v124_candidate": 0.00010644787661602549,
+        "pr_v125": 0.00010644787642687342,
+        "fresh_v125": 0.00010644787661602549
+      }
+    },
+    {
+      "parts": [
+        "Cover_Rear",
+        "Fender_R"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Cover_Rear",
+        "Camera_Window_Cap"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Cover_Rear",
+        "Front_Bumper"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Cover_Rear",
+        "PanTilt_Shroud"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Cover_Rear",
+        "Wheel_Liner_L"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Cover_Rear",
+        "Wheel_Liner_R"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Cover_Rear",
+        "Fan_Cover"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Cover_Rear",
+        "Stripe_L"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Cover_Rear",
+        "Stripe_R"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Cover_Rear",
+        "Cover_Post_L"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    },
+    {
+      "parts": [
+        "Cover_Rear",
+        "Cover_Post_R"
+      ],
+      "intersection_mm3": {
+        "v123": 0.0,
+        "v124_candidate": 0.0,
+        "pr_v125": 0.0,
+        "fresh_v125": 0.0
+      }
+    }
+  ],
+  "functional_core_count": 179,
+  "strict_0p05_volume_failures": [
+    "Floor_B: pr_to_fresh_native",
+    "Deck_Front: pr_to_fresh_native",
+    "Deck_Rear: pr_to_fresh_native",
+    "Cover_Front: pr_to_fresh_native",
+    "Cover_Rear: pr_to_fresh_native"
+  ],
+  "fresh_native_mesh_status": "passed"
+}
