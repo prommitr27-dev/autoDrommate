@@ -1,0 +1,43 @@
+{
+  "status": "rejected_as_expected",
+  "part": "Cover_Rear",
+  "control_input": "Unmodified v123 raw Fusion export",
+  "preflight_receipt": "C:\\Users\\admin\\Desktop\\robot\\autoDrommate\\cad\\bridge\\results\\282_preflight_cleanup_catalog_aliases.json",
+  "control_file": "C:\\Users\\admin\\Desktop\\robot\\autoDrommate\\cad\\print_packages\\v123_NoHandle_2026-12-23\\_raw_fusion\\Cover_Rear.stl",
+  "control_sha256": "cc69293b9ee820e1c9e5d56124022c92cb96a87177dce7cd121bb79b70f00299",
+  "source_stl": "C:\\Users\\admin\\Desktop\\robot\\autoDrommate\\cad\\print_packages\\v123_NoHandle_2026-12-23\\STL\\11_Cover_Rear_v123.stl",
+  "source_sha256": "aeba65c6959a22403e5208f733091a43539654d6787b28e727032e2708e44cbb",
+  "surface_limit_mm": 0.03,
+  "outside_envelope_limit_mm3": 0.001,
+  "strict_symmetric_difference_limit_mm3": 0.05,
+  "measured": {
+    "sampled_surface_difference_mm": 4.188261137296589,
+    "independent_symmetric_difference_mm3": 543.6647038861845,
+    "candidate_outside_reference_envelope_mm3": 214.78711587830594,
+    "reference_outside_candidate_envelope_mm3": 321.13872514873526,
+    "candidate_to_reference_maximum": {
+      "mm": 4.188261137296589,
+      "sample_robot_mm": [
+        222.18348693847656,
+        242.73960876464844,
+        57.20000076293945
+      ]
+    },
+    "reference_to_candidate_maximum": {
+      "mm": 3.0999984741210938,
+      "sample_robot_mm": [
+        31.29737154642741,
+        231.52252705891928,
+        54.0
+      ]
+    }
+  },
+  "failures": [
+    "Cover_Rear: sampled surface difference 4.18826 mm",
+    "Cover_Rear: candidate_outside_reference_envelope_mm3 is 214.787 mm³",
+    "Cover_Rear: reference_outside_candidate_envelope_mm3 is 321.139 mm³"
+  ],
+  "strict_comparison_failures": [
+    "Cover_Rear: symmetric difference 543.665 mm³"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "status": "validated_save_requested_wait_for_version_verification",
+  "source_version": 122,
+  "planned_saved_version": 123,
+  "save_requested": true,
+  "spec": {
+    "removed_part": "Top_Handle",
+    "removed_dummy_names": [
+      "M3x10 bolt from under roof [ISO 4762] handle x86",
+      "M3x10 bolt from under roof [ISO 4762] handle x164",
+      "M3 hex nut [ISO 4032, round approx] in handle foot x86",
+      "M3 hex nut [ISO 4032, round approx] in handle foot x164"
+    ],
+    "hole_xy_mm": [
+      [
+        86.0,
+        192.0
+      ],
+      [
+        164.0,
+        192.0
+      ]
+    ],
+    "hole_diameter_mm": 3.2,
+    "roof_z_mm": [
+      112.6,
+      115.0
+    ],
+    "plug_diameter_mm": 3.22,
+    "reason": "Joo removes handle, will carry chassis by supporting the robot; no handle required",
+    "expected_catalog_print_parts": 32,
+    "expected_solids": 378,
+    "unchanged_other_solids": 377
+  },
+  "timeline_before": 992,
+  "timeline_after": 999,
+  "solids": 378,
+  "unchanged_other_solids": 377,
+  "removed_body_count": 5,
+  "all_remaining_parts_shown": true,
+  "added_cover_mm3": 38.60389052731334
+}

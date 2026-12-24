@@ -1,0 +1,2 @@
+ok=True time=5.6s at=2026-12-23 09:56:02
+{"status": "all_existing_parts_shown_geometry_unchanged", "version": 122, "solid_count": 383, "timeline_count": 992, "source_state": [true, 992, 992], "shown_occurrences": 21, "shown_bodies": 0, "all_existing_solids_lightbulbs_on": true, "camera_preserved": true, "saved": false}

@@ -1,0 +1,17 @@
+ok=False time=0.0s at=2026-12-24 09:36:09
+
+Traceback (most recent call last):
+  File "C:/Users/admin/Desktop/robot/autoDrommate/cad/fusion_addins/ClaudeBridge/ClaudeBridge.py", line 44, in _run_job
+    exec(compile(src, path, 'exec'), g)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\robot\autoDrommate\cad\bridge\jobs\284_verify_v124_export_cleanup.py", line 8, in <module>
+    assert doc and doc.dataFile and doc.dataFile.name=='autoDrommate chassis v1'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+[screenshot failed]
+Traceback (most recent call last):
+  File "C:/Users/admin/Desktop/robot/autoDrommate/cad/fusion_addins/ClaudeBridge/ClaudeBridge.py", line 53, in _run_job
+    vp.refresh()
+    ^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'refresh'

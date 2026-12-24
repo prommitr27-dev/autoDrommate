@@ -1,0 +1,2 @@
+ok=True time=12.9s at=2026-12-24 09:46:42
+{"status": "saved_v125_verified_audit_exported", "version": 125, "document_modified": false, "solid_count": 378, "timeline_count": 1025, "unchanged_other_solids": 373, "all_parts_shown": false, "retired_esp32_void_indices": [64, 65, 66, 67], "preserved_functional_surfaces": 176, "wire_passes_checked": 3, "pending_jobs": [], "old_done_state_unchanged": true, "source_unchanged": true, "limitations": "Audit exports only, no new print release, edits, save or old-job replay. Actual fitting and M1 remain open."}

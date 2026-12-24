@@ -1,0 +1,10 @@
+ok=False time=25.6s at=2026-12-24 09:37:53
+
+Traceback (most recent call last):
+  File "C:/Users/admin/Desktop/robot/autoDrommate/cad/fusion_addins/ClaudeBridge/ClaudeBridge.py", line 44, in _run_job
+    exec(compile(src, path, 'exec'), g)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\robot\autoDrommate\cad\bridge\jobs\285_open_saved_cleanup_revision.py", line 24, in <module>
+    assert design and len(solids)==378 and design.timeline.count==1017
+                          ^^^^^^
+NameError: name 'solids' is not defined

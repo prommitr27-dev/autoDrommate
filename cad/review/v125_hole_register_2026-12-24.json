@@ -1,0 +1,5627 @@
+{
+  "source_native_version": 125,
+  "native_job": 289,
+  "protected_surface_count": 176,
+  "count_warning": "176 surfaces !=176 holes or bolts; cylindrical/conical segments can describe the same physical opening.",
+  "protected_surfaces": [
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 0,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          208.0,
+          -136.0,
+          50.504999999999995
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          52.0
+        ],
+        "radii_mm": [
+          1.6,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 0,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 1,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          208.0,
+          -124.0,
+          50.504999999999995
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          52.0
+        ],
+        "radii_mm": [
+          1.6,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 1,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 2,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          174.4,
+          -20.299999999999997,
+          52.0
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          54.0
+        ],
+        "radii_mm": [
+          1.6,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 2,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 3,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          161.5,
+          -68.3,
+          52.0
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          54.0
+        ],
+        "radii_mm": [
+          1.6,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 3,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 4,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          207.5,
+          -68.3,
+          52.0
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          54.0
+        ],
+        "radii_mm": [
+          1.6,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 4,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 5,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          201.4,
+          -20.299999999999997,
+          52.0
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          54.0
+        ],
+        "radii_mm": [
+          1.6,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 5,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 6,
+      "geometry": {
+        "kind": "cone",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          141.525,
+          -95.94,
+          50.620000000000005
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          51.25
+        ],
+        "radii_mm": [
+          2.5900793650793705,
+          1.3499999999999999
+        ]
+      },
+      "native_v125_check": {
+        "index": 6,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 7,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          141.525,
+          -95.94,
+          54.5
+        ],
+        "extent_fusion_mm": [
+          51.25,
+          59.0
+        ],
+        "radii_mm": [
+          1.35,
+          1.35
+        ]
+      },
+      "native_v125_check": {
+        "index": 7,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 8,
+      "geometry": {
+        "kind": "cone",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          141.525,
+          -40.06,
+          50.620000000000005
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          51.25
+        ],
+        "radii_mm": [
+          2.5900793650793705,
+          1.3499999999999999
+        ]
+      },
+      "native_v125_check": {
+        "index": 8,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 9,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          141.525,
+          -40.06,
+          54.5
+        ],
+        "extent_fusion_mm": [
+          51.25,
+          59.0
+        ],
+        "radii_mm": [
+          1.35,
+          1.35
+        ]
+      },
+      "native_v125_check": {
+        "index": 9,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 10,
+      "geometry": {
+        "kind": "cone",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          122.475,
+          -40.06,
+          50.620000000000005
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          51.25
+        ],
+        "radii_mm": [
+          2.5900793650793705,
+          1.35
+        ]
+      },
+      "native_v125_check": {
+        "index": 10,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 11,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          122.475,
+          -40.06,
+          54.5
+        ],
+        "extent_fusion_mm": [
+          51.25,
+          59.0
+        ],
+        "radii_mm": [
+          1.35,
+          1.35
+        ]
+      },
+      "native_v125_check": {
+        "index": 11,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 12,
+      "geometry": {
+        "kind": "cone",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          122.475,
+          -95.94,
+          50.620000000000005
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          51.25
+        ],
+        "radii_mm": [
+          2.5900793650793705,
+          1.35
+        ]
+      },
+      "native_v125_check": {
+        "index": 12,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 13,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          122.475,
+          -95.94,
+          54.5
+        ],
+        "extent_fusion_mm": [
+          51.25,
+          59.0
+        ],
+        "radii_mm": [
+          1.35,
+          1.35
+        ]
+      },
+      "native_v125_check": {
+        "index": 13,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 14,
+      "geometry": {
+        "kind": "cone",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          109.0,
+          -18.0,
+          50.895
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          51.8
+        ],
+        "radii_mm": [
+          3.241988950276248,
+          1.7999999999999998
+        ]
+      },
+      "native_v125_check": {
+        "index": 14,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 15,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          109.0,
+          -18.0,
+          54.5
+        ],
+        "extent_fusion_mm": [
+          51.8,
+          59.0
+        ],
+        "radii_mm": [
+          1.7999999999999998,
+          1.7999999999999998
+        ]
+      },
+      "native_v125_check": {
+        "index": 15,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 16,
+      "geometry": {
+        "kind": "cone",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          48.0,
+          -18.0,
+          50.895
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          51.8
+        ],
+        "radii_mm": [
+          3.241988950276248,
+          1.7999999999999998
+        ]
+      },
+      "native_v125_check": {
+        "index": 16,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 17,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          48.0,
+          -18.0,
+          54.5
+        ],
+        "extent_fusion_mm": [
+          51.8,
+          59.0
+        ],
+        "radii_mm": [
+          1.7999999999999998,
+          1.7999999999999998
+        ]
+      },
+      "native_v125_check": {
+        "index": 17,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 18,
+      "geometry": {
+        "kind": "cone",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          48.0,
+          -49.0,
+          50.895
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          51.8
+        ],
+        "radii_mm": [
+          3.241988950276248,
+          1.7999999999999998
+        ]
+      },
+      "native_v125_check": {
+        "index": 18,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 19,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          48.0,
+          -49.0,
+          54.5
+        ],
+        "extent_fusion_mm": [
+          51.8,
+          59.0
+        ],
+        "radii_mm": [
+          1.7999999999999998,
+          1.7999999999999998
+        ]
+      },
+      "native_v125_check": {
+        "index": 19,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 20,
+      "geometry": {
+        "kind": "cone",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          109.0,
+          -49.0,
+          50.895
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          51.8
+        ],
+        "radii_mm": [
+          3.241988950276248,
+          1.7999999999999998
+        ]
+      },
+      "native_v125_check": {
+        "index": 20,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 21,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          109.0,
+          -49.0,
+          54.5
+        ],
+        "extent_fusion_mm": [
+          51.8,
+          59.0
+        ],
+        "radii_mm": [
+          1.7999999999999998,
+          1.7999999999999998
+        ]
+      },
+      "native_v125_check": {
+        "index": 21,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 22,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          104.5,
+          -19.5,
+          54.5
+        ],
+        "extent_fusion_mm": [
+          54.0,
+          54.01
+        ],
+        "radii_mm": [
+          1.6,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 22,
+        "material_mm3": 0.004132417623054777,
+        "baseline_mm3": 0.004132417623054777
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 23,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          50.5,
+          -19.5,
+          54.5
+        ],
+        "extent_fusion_mm": [
+          54.0,
+          54.01
+        ],
+        "radii_mm": [
+          1.6,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 23,
+        "material_mm3": 0.04914253977728801,
+        "baseline_mm3": 0.04914253977728801
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 24,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          50.5,
+          -49.5,
+          54.5
+        ],
+        "extent_fusion_mm": [
+          54.0,
+          54.01
+        ],
+        "radii_mm": [
+          1.6,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 24,
+        "material_mm3": 0.053070251667986394,
+        "baseline_mm3": 0.053070251667986394
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 25,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          104.5,
+          -49.5,
+          54.5
+        ],
+        "extent_fusion_mm": [
+          54.0,
+          54.01
+        ],
+        "radii_mm": [
+          1.6,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 25,
+        "material_mm3": 0.008305183350827975,
+        "baseline_mm3": 0.008305183350827975
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 26,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "x",
+        "axis_point_fusion_mm": [
+          217.65,
+          -36.0,
+          59.0
+        ],
+        "extent_fusion_mm": [
+          219.30000000000004,
+          221.29999999999998
+        ],
+        "radii_mm": [
+          1.6,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 26,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 27,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "x",
+        "axis_point_fusion_mm": [
+          217.65,
+          -36.0,
+          59.0
+        ],
+        "extent_fusion_mm": [
+          213.5,
+          216.7
+        ],
+        "radii_mm": [
+          1.6,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 27,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 28,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "x",
+        "axis_point_fusion_mm": [
+          32.35,
+          -36.0,
+          59.0
+        ],
+        "extent_fusion_mm": [
+          33.3,
+          36.5
+        ],
+        "radii_mm": [
+          1.6,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 28,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 29,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "x",
+        "axis_point_fusion_mm": [
+          32.35,
+          -36.0,
+          59.0
+        ],
+        "extent_fusion_mm": [
+          28.700000000000003,
+          30.700000000000003
+        ],
+        "radii_mm": [
+          1.6,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 29,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 30,
+      "geometry": {
+        "kind": "cone",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          175.0,
+          -114.0,
+          50.795
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          51.505294117647054
+        ],
+        "radii_mm": [
+          3.1894409937888253,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 30,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 31,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          175.0,
+          -114.0,
+          52.0
+        ],
+        "extent_fusion_mm": [
+          51.505294117647054,
+          54.0
+        ],
+        "radii_mm": [
+          1.6,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 31,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 32,
+      "geometry": {
+        "kind": "cone",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          70.0,
+          -114.0,
+          50.795
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          51.505294117647054
+        ],
+        "radii_mm": [
+          3.1894409937888253,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 32,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 33,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          70.0,
+          -114.0,
+          52.0
+        ],
+        "extent_fusion_mm": [
+          51.505294117647054,
+          54.0
+        ],
+        "radii_mm": [
+          1.6,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 33,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 34,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          115.0000000121534,
+          -101.00000001215338,
+          49.0
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          54.0
+        ],
+        "radii_mm": [
+          3.0000000121533787,
+          3.0000000121533787
+        ]
+      },
+      "native_v125_check": {
+        "index": 34,
+        "material_mm3": 0.9915957683067657,
+        "baseline_mm3": 0.9915957683067657
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 35,
+      "geometry": {
+        "kind": "cone",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          107.0,
+          -96.0,
+          50.595
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          51.19999999999999
+        ],
+        "radii_mm": [
+          2.2900826446281,
+          1.1
+        ]
+      },
+      "native_v125_check": {
+        "index": 35,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 36,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          107.0,
+          -96.0,
+          54.5
+        ],
+        "extent_fusion_mm": [
+          51.19999999999999,
+          54.01
+        ],
+        "radii_mm": [
+          1.1,
+          1.1
+        ]
+      },
+      "native_v125_check": {
+        "index": 36,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 37,
+      "geometry": {
+        "kind": "cone",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          107.0,
+          -40.0,
+          50.595
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          51.19999999999999
+        ],
+        "radii_mm": [
+          2.2900826446281,
+          1.1
+        ]
+      },
+      "native_v125_check": {
+        "index": 37,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 38,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          107.0,
+          -40.0,
+          54.5
+        ],
+        "extent_fusion_mm": [
+          51.19999999999999,
+          54.01
+        ],
+        "radii_mm": [
+          1.1,
+          1.1
+        ]
+      },
+      "native_v125_check": {
+        "index": 38,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 39,
+      "geometry": {
+        "kind": "cone",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          143.0,
+          -40.0,
+          50.595
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          51.19999999999999
+        ],
+        "radii_mm": [
+          2.2900826446281,
+          1.1
+        ]
+      },
+      "native_v125_check": {
+        "index": 39,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 40,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          143.0,
+          -40.0,
+          54.5
+        ],
+        "extent_fusion_mm": [
+          51.19999999999999,
+          53.5
+        ],
+        "radii_mm": [
+          1.1,
+          1.1
+        ]
+      },
+      "native_v125_check": {
+        "index": 40,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 41,
+      "geometry": {
+        "kind": "cone",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          143.0,
+          -96.0,
+          50.595
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          51.19999999999999
+        ],
+        "radii_mm": [
+          2.2900826446281,
+          1.1
+        ]
+      },
+      "native_v125_check": {
+        "index": 41,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 42,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          143.0,
+          -96.0,
+          54.5
+        ],
+        "extent_fusion_mm": [
+          51.19999999999999,
+          53.5
+        ],
+        "radii_mm": [
+          1.1,
+          1.1
+        ]
+      },
+      "native_v125_check": {
+        "index": 42,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 43,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          115.0000000121534,
+          -108.99999998784662,
+          49.0
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          54.0
+        ],
+        "radii_mm": [
+          3.0000000121533965,
+          3.0000000121533965
+        ]
+      },
+      "native_v125_check": {
+        "index": 43,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 44,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          134.99999998784662,
+          -101.00000001215336,
+          49.0
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          54.0
+        ],
+        "radii_mm": [
+          3.0000000121533787,
+          3.0000000121533787
+        ]
+      },
+      "native_v125_check": {
+        "index": 44,
+        "material_mm3": 0.9915957683070868,
+        "baseline_mm3": 0.9915957683070868
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 45,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          134.99999998784662,
+          -108.99999998784664,
+          49.0
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          54.0
+        ],
+        "radii_mm": [
+          3.000000012153361,
+          3.000000012153361
+        ]
+      },
+      "native_v125_check": {
+        "index": 45,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 46,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          193.00000001215338,
+          -89.99999998784665,
+          49.0
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          54.0
+        ],
+        "radii_mm": [
+          3.0000000121533787,
+          3.0000000121533787
+        ]
+      },
+      "native_v125_check": {
+        "index": 46,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 47,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          193.00000001215335,
+          -86.00000001215335,
+          49.0
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          54.0
+        ],
+        "radii_mm": [
+          3.000000012153343,
+          3.000000012153343
+        ]
+      },
+      "native_v125_check": {
+        "index": 47,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 48,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          204.99999998784662,
+          -86.00000001215341,
+          49.0
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          54.0
+        ],
+        "radii_mm": [
+          3.0000000121533787,
+          3.0000000121533787
+        ]
+      },
+      "native_v125_check": {
+        "index": 48,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 49,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          204.9999999878466,
+          -89.99999998784658,
+          49.0
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          54.0
+        ],
+        "radii_mm": [
+          3.000000012153432,
+          3.000000012153432
+        ]
+      },
+      "native_v125_check": {
+        "index": 49,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 50,
+      "geometry": {
+        "kind": "cone",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          100.0,
+          -14.0,
+          52.5
+        ],
+        "extent_fusion_mm": [
+          52.5,
+          54.0
+        ],
+        "radii_mm": [
+          1.6000000000000014,
+          3.100000000000005
+        ]
+      },
+      "native_v125_check": {
+        "index": 50,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 51,
+      "geometry": {
+        "kind": "cone",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          150.0,
+          -14.0,
+          52.5
+        ],
+        "extent_fusion_mm": [
+          52.5,
+          54.0
+        ],
+        "radii_mm": [
+          1.6000000000000014,
+          3.100000000000005
+        ]
+      },
+      "native_v125_check": {
+        "index": 51,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 52,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          100.0,
+          -14.0,
+          50.0
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          52.5
+        ],
+        "radii_mm": [
+          1.6000000000000014,
+          1.6000000000000014
+        ]
+      },
+      "native_v125_check": {
+        "index": 52,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 53,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          150.0,
+          -14.0,
+          50.0
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          52.5
+        ],
+        "radii_mm": [
+          1.6000000000000014,
+          1.6000000000000014
+        ]
+      },
+      "native_v125_check": {
+        "index": 53,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 54,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          100.0,
+          -77.0,
+          50.5
+        ],
+        "extent_fusion_mm": [
+          50.5,
+          54.0
+        ],
+        "radii_mm": [
+          2.5,
+          2.5
+        ]
+      },
+      "native_v125_check": {
+        "index": 54,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 55,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          150.0,
+          -77.0,
+          50.5
+        ],
+        "extent_fusion_mm": [
+          50.5,
+          54.0
+        ],
+        "radii_mm": [
+          2.5,
+          2.5
+        ]
+      },
+      "native_v125_check": {
+        "index": 55,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 56,
+      "geometry": {
+        "kind": "cone",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          28.0,
+          -25.0,
+          52.5
+        ],
+        "extent_fusion_mm": [
+          52.5,
+          54.0
+        ],
+        "radii_mm": [
+          1.6000000000000014,
+          3.100000000000005
+        ]
+      },
+      "native_v125_check": {
+        "index": 56,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 57,
+      "geometry": {
+        "kind": "cone",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          222.0,
+          -25.0,
+          52.5
+        ],
+        "extent_fusion_mm": [
+          52.5,
+          53.99999999999999
+        ],
+        "radii_mm": [
+          1.6000000000000014,
+          3.100000000000005
+        ]
+      },
+      "native_v125_check": {
+        "index": 57,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 58,
+      "geometry": {
+        "kind": "cone",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          28.0,
+          -49.0,
+          52.5
+        ],
+        "extent_fusion_mm": [
+          52.5,
+          54.0
+        ],
+        "radii_mm": [
+          1.6000000000000014,
+          3.1000000000000054
+        ]
+      },
+      "native_v125_check": {
+        "index": 58,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 59,
+      "geometry": {
+        "kind": "cone",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          222.0,
+          -49.0,
+          52.5
+        ],
+        "extent_fusion_mm": [
+          52.5,
+          53.99999999999999
+        ],
+        "radii_mm": [
+          1.6000000000000014,
+          3.100000000000005
+        ]
+      },
+      "native_v125_check": {
+        "index": 59,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 60,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          222.0,
+          -25.0,
+          50.0
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          52.5
+        ],
+        "radii_mm": [
+          1.6000000000000014,
+          1.6000000000000014
+        ]
+      },
+      "native_v125_check": {
+        "index": 60,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 61,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          28.0,
+          -49.0,
+          50.0
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          52.5
+        ],
+        "radii_mm": [
+          1.6000000000000014,
+          1.6000000000000014
+        ]
+      },
+      "native_v125_check": {
+        "index": 61,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 62,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          28.0,
+          -25.0,
+          50.0
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          52.5
+        ],
+        "radii_mm": [
+          1.6000000000000014,
+          1.6000000000000014
+        ]
+      },
+      "native_v125_check": {
+        "index": 62,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 63,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          222.0,
+          -49.0,
+          50.0
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          52.5
+        ],
+        "radii_mm": [
+          1.6000000000000014,
+          1.6000000000000014
+        ]
+      },
+      "native_v125_check": {
+        "index": 63,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 68,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          32.0,
+          -60.0,
+          50.0
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          54.0
+        ],
+        "radii_mm": [
+          1.6000000000000014,
+          1.6000000000000014
+        ]
+      },
+      "native_v125_check": {
+        "index": 68,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 69,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          218.0,
+          -60.0,
+          50.0
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          54.0
+        ],
+        "radii_mm": [
+          1.6000000000000014,
+          1.6000000000000014
+        ]
+      },
+      "native_v125_check": {
+        "index": 69,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 70,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          72.0,
+          -130.0,
+          52.0
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          52.0
+        ],
+        "radii_mm": [
+          1.5500000000000025,
+          1.5500000000000025
+        ]
+      },
+      "native_v125_check": {
+        "index": 70,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 71,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          178.0,
+          -130.0,
+          52.0
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          52.0
+        ],
+        "radii_mm": [
+          1.5500000000000114,
+          1.5500000000000114
+        ]
+      },
+      "native_v125_check": {
+        "index": 71,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 72,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          155.0,
+          -136.0,
+          52.0
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          52.0
+        ],
+        "radii_mm": [
+          1.6000000000000014,
+          1.6000000000000014
+        ]
+      },
+      "native_v125_check": {
+        "index": 72,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 73,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          50.0,
+          -136.0,
+          52.0
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          52.0
+        ],
+        "radii_mm": [
+          1.6000000000000014,
+          1.6000000000000014
+        ]
+      },
+      "native_v125_check": {
+        "index": 73,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 74,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          95.0,
+          -124.0,
+          52.0
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          52.0
+        ],
+        "radii_mm": [
+          1.6000000000000014,
+          1.6000000000000014
+        ]
+      },
+      "native_v125_check": {
+        "index": 74,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 75,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          155.0,
+          -124.0,
+          52.0
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          52.0
+        ],
+        "radii_mm": [
+          1.6000000000000014,
+          1.6000000000000014
+        ]
+      },
+      "native_v125_check": {
+        "index": 75,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 76,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          50.0,
+          -124.0,
+          52.0
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          52.0
+        ],
+        "radii_mm": [
+          1.6000000000000014,
+          1.6000000000000014
+        ]
+      },
+      "native_v125_check": {
+        "index": 76,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Front",
+      "surface_index_in_282": 77,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          95.0,
+          -136.0,
+          52.0
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          52.0
+        ],
+        "radii_mm": [
+          1.6000000000000014,
+          1.6000000000000014
+        ]
+      },
+      "native_v125_check": {
+        "index": 77,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Rear",
+      "surface_index_in_282": 0,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          210.0,
+          -182.0,
+          62.0
+        ],
+        "extent_fusion_mm": [
+          54.0,
+          64.0
+        ],
+        "radii_mm": [
+          3.5,
+          3.5
+        ]
+      },
+      "native_v125_check": {
+        "index": 0,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Rear",
+      "surface_index_in_282": 1,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          208.0,
+          -136.0,
+          53.495
+        ],
+        "extent_fusion_mm": [
+          52.0,
+          54.0
+        ],
+        "radii_mm": [
+          1.6,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 1,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Rear",
+      "surface_index_in_282": 2,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          208.0,
+          -124.0,
+          53.495
+        ],
+        "extent_fusion_mm": [
+          52.0,
+          54.0
+        ],
+        "radii_mm": [
+          1.6,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 2,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Rear",
+      "surface_index_in_282": 3,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          36.5,
+          -202.5,
+          52.0
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          54.0
+        ],
+        "radii_mm": [
+          1.35,
+          1.35
+        ]
+      },
+      "native_v125_check": {
+        "index": 3,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Rear",
+      "surface_index_in_282": 4,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          36.5,
+          -153.5,
+          52.0
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          54.0
+        ],
+        "radii_mm": [
+          1.35,
+          1.35
+        ]
+      },
+      "native_v125_check": {
+        "index": 4,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Rear",
+      "surface_index_in_282": 5,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          94.5,
+          -153.5,
+          52.0
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          54.0
+        ],
+        "radii_mm": [
+          1.35,
+          1.35
+        ]
+      },
+      "native_v125_check": {
+        "index": 5,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Rear",
+      "surface_index_in_282": 6,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          94.5,
+          -202.5,
+          52.0
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          54.0
+        ],
+        "radii_mm": [
+          1.35,
+          1.35
+        ]
+      },
+      "native_v125_check": {
+        "index": 6,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Rear",
+      "surface_index_in_282": 7,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          132.0,
+          -156.0,
+          57.0
+        ],
+        "extent_fusion_mm": [
+          54.0,
+          54.01
+        ],
+        "radii_mm": [
+          3.7,
+          3.7
+        ]
+      },
+      "native_v125_check": {
+        "index": 7,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Rear",
+      "surface_index_in_282": 8,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          132.0,
+          -125.0,
+          57.0
+        ],
+        "extent_fusion_mm": [
+          54.0,
+          54.01
+        ],
+        "radii_mm": [
+          3.7,
+          3.7
+        ]
+      },
+      "native_v125_check": {
+        "index": 8,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Rear",
+      "surface_index_in_282": 9,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          132.0,
+          -125.0,
+          57.0
+        ],
+        "extent_fusion_mm": [
+          54.0,
+          54.01
+        ],
+        "radii_mm": [
+          3.7,
+          3.7
+        ]
+      },
+      "native_v125_check": {
+        "index": 9,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Rear",
+      "surface_index_in_282": 10,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          133.5,
+          -126.5,
+          54.5
+        ],
+        "extent_fusion_mm": [
+          54.0,
+          54.01
+        ],
+        "radii_mm": [
+          1.6,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 10,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Rear",
+      "surface_index_in_282": 11,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "y",
+        "axis_point_fusion_mm": [
+          190.0,
+          -238.65000000000003,
+          59.0
+        ],
+        "extent_fusion_mm": [
+          -237.69999999999996,
+          -234.50000000000003
+        ],
+        "radii_mm": [
+          1.6,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 11,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Rear",
+      "surface_index_in_282": 12,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "y",
+        "axis_point_fusion_mm": [
+          190.0,
+          -238.65000000000003,
+          59.0
+        ],
+        "extent_fusion_mm": [
+          -242.3,
+          -240.3
+        ],
+        "radii_mm": [
+          1.6,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 12,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Rear",
+      "surface_index_in_282": 13,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "y",
+        "axis_point_fusion_mm": [
+          88.0,
+          -238.65000000000003,
+          59.0
+        ],
+        "extent_fusion_mm": [
+          -237.69999999999996,
+          -234.50000000000003
+        ],
+        "radii_mm": [
+          1.6,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 13,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Rear",
+      "surface_index_in_282": 14,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "y",
+        "axis_point_fusion_mm": [
+          88.0,
+          -238.65000000000003,
+          59.0
+        ],
+        "extent_fusion_mm": [
+          -242.3,
+          -240.3
+        ],
+        "radii_mm": [
+          1.6,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 14,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Rear",
+      "surface_index_in_282": 15,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "x",
+        "axis_point_fusion_mm": [
+          217.65,
+          -185.0,
+          59.0
+        ],
+        "extent_fusion_mm": [
+          219.30000000000004,
+          221.29999999999998
+        ],
+        "radii_mm": [
+          1.6,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 15,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Rear",
+      "surface_index_in_282": 16,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "x",
+        "axis_point_fusion_mm": [
+          217.65,
+          -185.0,
+          59.0
+        ],
+        "extent_fusion_mm": [
+          213.5,
+          216.7
+        ],
+        "radii_mm": [
+          1.6,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 16,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Rear",
+      "surface_index_in_282": 17,
+      "geometry": {
+        "kind": "cone",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          210.0,
+          -182.0,
+          53.230000000000004
+        ],
+        "extent_fusion_mm": [
+          52.45000000000001,
+          54.0
+        ],
+        "radii_mm": [
+          1.6,
+          3.1500000000000012
+        ]
+      },
+      "native_v125_check": {
+        "index": 17,
+        "material_mm3": 0.08253520497015028,
+        "baseline_mm3": 0.08253520497015028
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Rear",
+      "surface_index_in_282": 18,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          210.0,
+          -182.0,
+          55.0
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          52.45000000000001
+        ],
+        "radii_mm": [
+          1.6,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 18,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Rear",
+      "surface_index_in_282": 19,
+      "geometry": {
+        "kind": "cone",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          40.0,
+          -182.0,
+          53.230000000000004
+        ],
+        "extent_fusion_mm": [
+          52.45000000000001,
+          54.0
+        ],
+        "radii_mm": [
+          1.6,
+          3.1500000000000004
+        ]
+      },
+      "native_v125_check": {
+        "index": 19,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Rear",
+      "surface_index_in_282": 20,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          40.0,
+          -182.0,
+          55.0
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          52.45000000000001
+        ],
+        "radii_mm": [
+          1.6,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 20,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Rear",
+      "surface_index_in_282": 21,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          143.00000001215335,
+          -235.99999998784665,
+          49.0
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          54.0
+        ],
+        "radii_mm": [
+          3.000000012153343,
+          3.000000012153343
+        ]
+      },
+      "native_v125_check": {
+        "index": 21,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Rear",
+      "surface_index_in_282": 22,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          143.0000000121534,
+          -232.00000001215335,
+          49.0
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          54.0
+        ],
+        "radii_mm": [
+          3.0000000121533787,
+          3.0000000121533787
+        ]
+      },
+      "native_v125_check": {
+        "index": 22,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Rear",
+      "surface_index_in_282": 23,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          166.99999998784662,
+          -232.00000001215332,
+          49.0
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          54.0
+        ],
+        "radii_mm": [
+          3.0000000121533787,
+          3.0000000121533787
+        ]
+      },
+      "native_v125_check": {
+        "index": 23,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Rear",
+      "surface_index_in_282": 24,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          166.9999999878467,
+          -235.99999998784668,
+          49.0
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          54.0
+        ],
+        "radii_mm": [
+          3.0000000121533077,
+          3.0000000121533077
+        ]
+      },
+      "native_v125_check": {
+        "index": 24,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Rear",
+      "surface_index_in_282": 25,
+      "geometry": {
+        "kind": "cone",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          222.0,
+          -228.0,
+          52.5
+        ],
+        "extent_fusion_mm": [
+          52.5,
+          53.99999999999999
+        ],
+        "radii_mm": [
+          1.6000000000000014,
+          3.100000000000005
+        ]
+      },
+      "native_v125_check": {
+        "index": 25,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Rear",
+      "surface_index_in_282": 26,
+      "geometry": {
+        "kind": "cone",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          222.0,
+          -185.0,
+          52.5
+        ],
+        "extent_fusion_mm": [
+          52.5,
+          53.99999999999999
+        ],
+        "radii_mm": [
+          1.6000000000000014,
+          3.100000000000005
+        ]
+      },
+      "native_v125_check": {
+        "index": 26,
+        "material_mm3": 1.0381433593852258,
+        "baseline_mm3": 1.0381433593852258
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Rear",
+      "surface_index_in_282": 27,
+      "geometry": {
+        "kind": "cone",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          28.0,
+          -225.0,
+          52.5
+        ],
+        "extent_fusion_mm": [
+          52.5,
+          54.0
+        ],
+        "radii_mm": [
+          1.6000000000000014,
+          3.100000000000005
+        ]
+      },
+      "native_v125_check": {
+        "index": 27,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Rear",
+      "surface_index_in_282": 28,
+      "geometry": {
+        "kind": "cone",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          28.0,
+          -165.0,
+          52.5
+        ],
+        "extent_fusion_mm": [
+          52.5,
+          54.0
+        ],
+        "radii_mm": [
+          1.6000000000000014,
+          3.1000000000000054
+        ]
+      },
+      "native_v125_check": {
+        "index": 28,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Rear",
+      "surface_index_in_282": 29,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          222.0,
+          -185.0,
+          50.0
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          52.5
+        ],
+        "radii_mm": [
+          1.6000000000000014,
+          1.6000000000000014
+        ]
+      },
+      "native_v125_check": {
+        "index": 29,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Rear",
+      "surface_index_in_282": 30,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          28.0,
+          -225.0,
+          50.0
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          52.5
+        ],
+        "radii_mm": [
+          1.6000000000000014,
+          1.6000000000000014
+        ]
+      },
+      "native_v125_check": {
+        "index": 30,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Rear",
+      "surface_index_in_282": 31,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          28.0,
+          -165.0,
+          50.0
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          52.5
+        ],
+        "radii_mm": [
+          1.6000000000000014,
+          1.6000000000000014
+        ]
+      },
+      "native_v125_check": {
+        "index": 31,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Rear",
+      "surface_index_in_282": 32,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          222.0,
+          -228.0,
+          50.0
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          52.5
+        ],
+        "radii_mm": [
+          1.6000000000000014,
+          1.6000000000000014
+        ]
+      },
+      "native_v125_check": {
+        "index": 32,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Rear",
+      "surface_index_in_282": 33,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          205.0,
+          -150.0,
+          50.0
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          53.99999999999999
+        ],
+        "radii_mm": [
+          1.6000000000000014,
+          1.6000000000000014
+        ]
+      },
+      "native_v125_check": {
+        "index": 33,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Rear",
+      "surface_index_in_282": 34,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          45.0,
+          -150.0,
+          50.0
+        ],
+        "extent_fusion_mm": [
+          50.0,
+          54.0
+        ],
+        "radii_mm": [
+          1.6000000000000014,
+          1.6000000000000014
+        ]
+      },
+      "native_v125_check": {
+        "index": 34,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Rear",
+      "surface_index_in_282": 35,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          72.0,
+          -130.0,
+          54.0
+        ],
+        "extent_fusion_mm": [
+          52.0,
+          54.0
+        ],
+        "radii_mm": [
+          1.5500000000000025,
+          1.5500000000000025
+        ]
+      },
+      "native_v125_check": {
+        "index": 35,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Rear",
+      "surface_index_in_282": 36,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          178.0,
+          -130.0,
+          54.0
+        ],
+        "extent_fusion_mm": [
+          52.0,
+          54.0
+        ],
+        "radii_mm": [
+          1.5500000000000114,
+          1.5500000000000114
+        ]
+      },
+      "native_v125_check": {
+        "index": 36,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Rear",
+      "surface_index_in_282": 37,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          155.0,
+          -136.0,
+          54.0
+        ],
+        "extent_fusion_mm": [
+          52.0,
+          54.0
+        ],
+        "radii_mm": [
+          1.6000000000000014,
+          1.6000000000000014
+        ]
+      },
+      "native_v125_check": {
+        "index": 37,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Rear",
+      "surface_index_in_282": 38,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          50.0,
+          -136.0,
+          54.0
+        ],
+        "extent_fusion_mm": [
+          52.0,
+          54.0
+        ],
+        "radii_mm": [
+          1.6000000000000014,
+          1.6000000000000014
+        ]
+      },
+      "native_v125_check": {
+        "index": 38,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Rear",
+      "surface_index_in_282": 39,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          95.0,
+          -124.0,
+          54.0
+        ],
+        "extent_fusion_mm": [
+          52.0,
+          54.0
+        ],
+        "radii_mm": [
+          1.6000000000000014,
+          1.6000000000000014
+        ]
+      },
+      "native_v125_check": {
+        "index": 39,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Rear",
+      "surface_index_in_282": 40,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          155.0,
+          -124.0,
+          54.0
+        ],
+        "extent_fusion_mm": [
+          52.0,
+          54.0
+        ],
+        "radii_mm": [
+          1.6000000000000014,
+          1.6000000000000014
+        ]
+      },
+      "native_v125_check": {
+        "index": 40,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Rear",
+      "surface_index_in_282": 41,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          50.0,
+          -124.0,
+          54.0
+        ],
+        "extent_fusion_mm": [
+          52.0,
+          54.0
+        ],
+        "radii_mm": [
+          1.6000000000000014,
+          1.6000000000000014
+        ]
+      },
+      "native_v125_check": {
+        "index": 41,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Deck_Rear",
+      "surface_index_in_282": 42,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          95.0,
+          -136.0,
+          54.0
+        ],
+        "extent_fusion_mm": [
+          52.0,
+          54.0
+        ],
+        "radii_mm": [
+          1.6000000000000014,
+          1.6000000000000014
+        ]
+      },
+      "native_v125_check": {
+        "index": 42,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Cover_Front",
+      "surface_index_in_282": 0,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "x",
+        "axis_point_fusion_mm": [
+          222.8,
+          -100.0,
+          74.0
+        ],
+        "extent_fusion_mm": [
+          221.60000000000002,
+          224.0
+        ],
+        "radii_mm": [
+          1.6,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 0,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Cover_Front",
+      "surface_index_in_282": 1,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "x",
+        "axis_point_fusion_mm": [
+          27.199999999999996,
+          -100.0,
+          74.0
+        ],
+        "extent_fusion_mm": [
+          25.999999999999996,
+          28.4
+        ],
+        "radii_mm": [
+          1.6,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 1,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Cover_Front",
+      "surface_index_in_282": 2,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          155.0,
+          -20.0,
+          80.25
+        ],
+        "extent_fusion_mm": [
+          79.0,
+          82.0
+        ],
+        "radii_mm": [
+          1.6,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 2,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Cover_Front",
+      "surface_index_in_282": 3,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          95.0,
+          -20.0,
+          80.25
+        ],
+        "extent_fusion_mm": [
+          79.0,
+          82.0
+        ],
+        "radii_mm": [
+          1.6,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 3,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Cover_Front",
+      "surface_index_in_282": 4,
+      "geometry": {
+        "kind": "cone",
+        "axis": "x",
+        "axis_point_fusion_mm": [
+          223.20500000000004,
+          -36.0,
+          59.0
+        ],
+        "extent_fusion_mm": [
+          222.49470588235297,
+          224.0
+        ],
+        "radii_mm": [
+          1.6,
+          3.189440993788788
+        ]
+      },
+      "native_v125_check": {
+        "index": 4,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Cover_Front",
+      "surface_index_in_282": 5,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "x",
+        "axis_point_fusion_mm": [
+          223.05,
+          -36.0,
+          59.0
+        ],
+        "extent_fusion_mm": [
+          221.6,
+          222.49470588235297
+        ],
+        "radii_mm": [
+          1.6,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 5,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Cover_Front",
+      "surface_index_in_282": 6,
+      "geometry": {
+        "kind": "cone",
+        "axis": "x",
+        "axis_point_fusion_mm": [
+          26.795,
+          -36.0,
+          59.0
+        ],
+        "extent_fusion_mm": [
+          25.999999999999996,
+          27.50529411764706
+        ],
+        "radii_mm": [
+          3.189440993788821,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 6,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Cover_Front",
+      "surface_index_in_282": 7,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "x",
+        "axis_point_fusion_mm": [
+          26.95,
+          -36.0,
+          59.0
+        ],
+        "extent_fusion_mm": [
+          27.50529411764706,
+          28.4
+        ],
+        "radii_mm": [
+          1.6,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 7,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Cover_Front",
+      "surface_index_in_282": 8,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          175.0,
+          -114.0,
+          106.1
+        ],
+        "extent_fusion_mm": [
+          100.6,
+          112.59999999999998
+        ],
+        "radii_mm": [
+          6.2,
+          6.2
+        ]
+      },
+      "native_v125_check": {
+        "index": 8,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Cover_Front",
+      "surface_index_in_282": 9,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          70.0,
+          -114.0,
+          106.1
+        ],
+        "extent_fusion_mm": [
+          100.6,
+          112.59999999999998
+        ],
+        "radii_mm": [
+          6.2,
+          6.2
+        ]
+      },
+      "native_v125_check": {
+        "index": 9,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Cover_Front",
+      "surface_index_in_282": 10,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          190.0,
+          -124.0,
+          112.30000000000001
+        ],
+        "extent_fusion_mm": [
+          109.6,
+          112.6
+        ],
+        "radii_mm": [
+          1.6,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 10,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Cover_Front",
+      "surface_index_in_282": 11,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          60.0,
+          -124.0,
+          112.30000000000001
+        ],
+        "extent_fusion_mm": [
+          109.6,
+          112.6
+        ],
+        "radii_mm": [
+          1.6,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 11,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Cover_Front",
+      "surface_index_in_282": 12,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "y",
+        "axis_point_fusion_mm": [
+          125.0,
+          -8.8,
+          61.0
+        ],
+        "extent_fusion_mm": [
+          -10.0,
+          -7.59999999999998
+        ],
+        "radii_mm": [
+          1.6,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 12,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Cover_Front",
+      "surface_index_in_282": 13,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "y",
+        "axis_point_fusion_mm": [
+          205.0,
+          -8.8,
+          105.0
+        ],
+        "extent_fusion_mm": [
+          -10.0,
+          -7.59999999999998
+        ],
+        "radii_mm": [
+          1.6,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 13,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Cover_Front",
+      "surface_index_in_282": 14,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "y",
+        "axis_point_fusion_mm": [
+          45.0,
+          -8.8,
+          105.0
+        ],
+        "extent_fusion_mm": [
+          -10.0,
+          -7.59999999999998
+        ],
+        "radii_mm": [
+          1.6,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 14,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Cover_Front",
+      "surface_index_in_282": 15,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          174.5,
+          -99.0,
+          112.30000000000001
+        ],
+        "extent_fusion_mm": [
+          109.59999999999997,
+          115.0
+        ],
+        "radii_mm": [
+          1.6,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 15,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Cover_Front",
+      "surface_index_in_282": 16,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          174.5,
+          -55.0,
+          112.30000000000001
+        ],
+        "extent_fusion_mm": [
+          109.59999999999997,
+          115.0
+        ],
+        "radii_mm": [
+          1.6,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 16,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Cover_Front",
+      "surface_index_in_282": 17,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          75.5,
+          -99.0,
+          112.30000000000001
+        ],
+        "extent_fusion_mm": [
+          109.59999999999997,
+          115.0
+        ],
+        "radii_mm": [
+          1.6,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 17,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Cover_Front",
+      "surface_index_in_282": 18,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          75.5,
+          -55.0,
+          112.30000000000001
+        ],
+        "extent_fusion_mm": [
+          109.59999999999997,
+          115.0
+        ],
+        "radii_mm": [
+          1.6,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 18,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Cover_Rear",
+      "surface_index_in_282": 0,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "x",
+        "axis_point_fusion_mm": [
+          222.8,
+          -122.0,
+          74.0
+        ],
+        "extent_fusion_mm": [
+          221.60000000000002,
+          224.0
+        ],
+        "radii_mm": [
+          1.6,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 0,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Cover_Rear",
+      "surface_index_in_282": 1,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "x",
+        "axis_point_fusion_mm": [
+          27.199999999999996,
+          -122.0,
+          74.0
+        ],
+        "extent_fusion_mm": [
+          25.999999999999996,
+          28.4
+        ],
+        "radii_mm": [
+          1.6,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 1,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Cover_Rear",
+      "surface_index_in_282": 2,
+      "geometry": {
+        "kind": "cone",
+        "axis": "y",
+        "axis_point_fusion_mm": [
+          190.0,
+          -244.20499999999998,
+          59.0
+        ],
+        "extent_fusion_mm": [
+          -245.0,
+          -243.49470588235292
+        ],
+        "radii_mm": [
+          3.189440993788863,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 2,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Cover_Rear",
+      "surface_index_in_282": 3,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "y",
+        "axis_point_fusion_mm": [
+          190.0,
+          -244.05,
+          59.0
+        ],
+        "extent_fusion_mm": [
+          -243.49470588235292,
+          -242.59999999999997
+        ],
+        "radii_mm": [
+          1.6,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 3,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Cover_Rear",
+      "surface_index_in_282": 4,
+      "geometry": {
+        "kind": "cone",
+        "axis": "y",
+        "axis_point_fusion_mm": [
+          88.0,
+          -244.20499999999998,
+          59.0
+        ],
+        "extent_fusion_mm": [
+          -245.0,
+          -243.49470588235292
+        ],
+        "radii_mm": [
+          3.189440993788863,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 4,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Cover_Rear",
+      "surface_index_in_282": 5,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "y",
+        "axis_point_fusion_mm": [
+          88.0,
+          -244.05,
+          59.0
+        ],
+        "extent_fusion_mm": [
+          -243.49470588235292,
+          -242.59999999999997
+        ],
+        "radii_mm": [
+          1.6,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 5,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Cover_Rear",
+      "surface_index_in_282": 6,
+      "geometry": {
+        "kind": "cone",
+        "axis": "x",
+        "axis_point_fusion_mm": [
+          223.20500000000004,
+          -185.0,
+          59.0
+        ],
+        "extent_fusion_mm": [
+          222.49470588235297,
+          224.0
+        ],
+        "radii_mm": [
+          1.6,
+          3.189440993788788
+        ]
+      },
+      "native_v125_check": {
+        "index": 6,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Cover_Rear",
+      "surface_index_in_282": 7,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "x",
+        "axis_point_fusion_mm": [
+          223.05,
+          -185.0,
+          59.0
+        ],
+        "extent_fusion_mm": [
+          221.6,
+          222.49470588235297
+        ],
+        "radii_mm": [
+          1.6,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 7,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Cover_Rear",
+      "surface_index_in_282": 8,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          160.0,
+          -210.0,
+          113.79999999999998
+        ],
+        "extent_fusion_mm": [
+          112.59999999999998,
+          115.0
+        ],
+        "radii_mm": [
+          2.55,
+          2.55
+        ]
+      },
+      "native_v125_check": {
+        "index": 8,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Cover_Rear",
+      "surface_index_in_282": 9,
+      "geometry": {
+        "kind": "cone",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          190.0,
+          -124.0,
+          114.255
+        ],
+        "extent_fusion_mm": [
+          113.49999999999997,
+          115.0
+        ],
+        "radii_mm": [
+          1.6,
+          3.139735099337745
+        ]
+      },
+      "native_v125_check": {
+        "index": 9,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Cover_Rear",
+      "surface_index_in_282": 10,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          190.0,
+          -124.0,
+          113.79999999999998
+        ],
+        "extent_fusion_mm": [
+          112.59999999999998,
+          113.49999999999997
+        ],
+        "radii_mm": [
+          1.6,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 10,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Cover_Rear",
+      "surface_index_in_282": 11,
+      "geometry": {
+        "kind": "cone",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          60.0,
+          -124.0,
+          114.255
+        ],
+        "extent_fusion_mm": [
+          113.49999999999997,
+          115.0
+        ],
+        "radii_mm": [
+          1.6,
+          3.139735099337745
+        ]
+      },
+      "native_v125_check": {
+        "index": 11,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Cover_Rear",
+      "surface_index_in_282": 12,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          60.0,
+          -124.0,
+          113.79999999999998
+        ],
+        "extent_fusion_mm": [
+          112.59999999999998,
+          113.49999999999997
+        ],
+        "radii_mm": [
+          1.6,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 12,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Cover_Rear",
+      "surface_index_in_282": 13,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "y",
+        "axis_point_fusion_mm": [
+          78.0,
+          -243.8,
+          96.0
+        ],
+        "extent_fusion_mm": [
+          -245.0,
+          -242.59999999999997
+        ],
+        "radii_mm": [
+          1.6,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 13,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Cover_Rear",
+      "surface_index_in_282": 14,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "y",
+        "axis_point_fusion_mm": [
+          78.0,
+          -243.8,
+          64.0
+        ],
+        "extent_fusion_mm": [
+          -245.0,
+          -242.59999999999997
+        ],
+        "radii_mm": [
+          1.6,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 14,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Cover_Rear",
+      "surface_index_in_282": 15,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "y",
+        "axis_point_fusion_mm": [
+          46.0,
+          -243.8,
+          96.0
+        ],
+        "extent_fusion_mm": [
+          -245.0,
+          -242.59999999999997
+        ],
+        "radii_mm": [
+          1.6,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 15,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Cover_Rear",
+      "surface_index_in_282": 16,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "y",
+        "axis_point_fusion_mm": [
+          46.0,
+          -243.8,
+          64.0
+        ],
+        "extent_fusion_mm": [
+          -245.0,
+          -242.59999999999997
+        ],
+        "radii_mm": [
+          1.6,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 16,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Cover_Rear",
+      "surface_index_in_282": 17,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          185.0,
+          -210.0,
+          113.79999999999998
+        ],
+        "extent_fusion_mm": [
+          112.59999999999998,
+          115.0
+        ],
+        "radii_mm": [
+          11.2,
+          11.2
+        ]
+      },
+      "native_v125_check": {
+        "index": 17,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Cover_Rear",
+      "surface_index_in_282": 18,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "y",
+        "axis_point_fusion_mm": [
+          62.0,
+          -243.8,
+          80.0
+        ],
+        "extent_fusion_mm": [
+          -245.0,
+          -242.59999999999997
+        ],
+        "radii_mm": [
+          18.5,
+          18.5
+        ]
+      },
+      "native_v125_check": {
+        "index": 18,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Floor_B",
+      "surface_index_in_282": 0,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          106.25,
+          -230.0,
+          7.050000000000001
+        ],
+        "extent_fusion_mm": [
+          4.000000000000001,
+          10.0
+        ],
+        "radii_mm": [
+          2.0,
+          2.0
+        ]
+      },
+      "native_v125_check": {
+        "index": 0,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Floor_B",
+      "surface_index_in_282": 1,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          143.75,
+          -230.0,
+          7.050000000000001
+        ],
+        "extent_fusion_mm": [
+          4.000000000000001,
+          10.0
+        ],
+        "radii_mm": [
+          2.0,
+          2.0
+        ]
+      },
+      "native_v125_check": {
+        "index": 1,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Floor_B",
+      "surface_index_in_282": 2,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          210.0,
+          -182.0,
+          2.5
+        ],
+        "extent_fusion_mm": [
+          2.5,
+          5.0
+        ],
+        "radii_mm": [
+          1.6,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 2,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Floor_B",
+      "surface_index_in_282": 3,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          40.0,
+          -182.0,
+          2.5
+        ],
+        "extent_fusion_mm": [
+          2.5,
+          5.0
+        ],
+        "radii_mm": [
+          1.6,
+          1.6
+        ]
+      },
+      "native_v125_check": {
+        "index": 3,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Floor_B",
+      "surface_index_in_282": 4,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          200.0,
+          -196.0,
+          10.049999999999999
+        ],
+        "extent_fusion_mm": [
+          4.999999999999999,
+          15.0
+        ],
+        "radii_mm": [
+          3.5,
+          3.5
+        ]
+      },
+      "native_v125_check": {
+        "index": 4,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Floor_B",
+      "surface_index_in_282": 5,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          155.0,
+          -196.0,
+          10.049999999999999
+        ],
+        "extent_fusion_mm": [
+          4.999999999999999,
+          15.0
+        ],
+        "radii_mm": [
+          3.5,
+          3.5
+        ]
+      },
+      "native_v125_check": {
+        "index": 5,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Floor_B",
+      "surface_index_in_282": 6,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          155.0,
+          -184.0,
+          10.049999999999999
+        ],
+        "extent_fusion_mm": [
+          5.0,
+          15.099999999999998
+        ],
+        "radii_mm": [
+          3.5,
+          3.5
+        ]
+      },
+      "native_v125_check": {
+        "index": 6,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Floor_B",
+      "surface_index_in_282": 7,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          95.0,
+          -196.0,
+          10.049999999999999
+        ],
+        "extent_fusion_mm": [
+          4.999999999999999,
+          15.0
+        ],
+        "radii_mm": [
+          3.5,
+          3.5
+        ]
+      },
+      "native_v125_check": {
+        "index": 7,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Floor_B",
+      "surface_index_in_282": 8,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          95.0,
+          -184.0,
+          10.049999999999999
+        ],
+        "extent_fusion_mm": [
+          5.0,
+          15.099999999999998
+        ],
+        "radii_mm": [
+          3.5,
+          3.5
+        ]
+      },
+      "native_v125_check": {
+        "index": 8,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Floor_B",
+      "surface_index_in_282": 9,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          50.0,
+          -196.0,
+          10.049999999999999
+        ],
+        "extent_fusion_mm": [
+          5.0,
+          15.0
+        ],
+        "radii_mm": [
+          3.5,
+          3.5
+        ]
+      },
+      "native_v125_check": {
+        "index": 9,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Floor_B",
+      "surface_index_in_282": 10,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          125.0,
+          -230.0,
+          0.0
+        ],
+        "extent_fusion_mm": [
+          0.0,
+          10.0
+        ],
+        "radii_mm": [
+          14.499999999999993,
+          14.499999999999993
+        ]
+      },
+      "native_v125_check": {
+        "index": 10,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Floor_B",
+      "surface_index_in_282": 11,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          72.0,
+          -190.0,
+          5.0
+        ],
+        "extent_fusion_mm": [
+          2.5,
+          5.0
+        ],
+        "radii_mm": [
+          1.5500000000000025,
+          1.5500000000000025
+        ]
+      },
+      "native_v125_check": {
+        "index": 11,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Floor_B",
+      "surface_index_in_282": 12,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          178.0,
+          -190.0,
+          5.0
+        ],
+        "extent_fusion_mm": [
+          2.5,
+          5.0
+        ],
+        "radii_mm": [
+          1.5500000000000114,
+          1.5500000000000114
+        ]
+      },
+      "native_v125_check": {
+        "index": 12,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Floor_B",
+      "surface_index_in_282": 13,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          155.0,
+          -196.0,
+          5.0
+        ],
+        "extent_fusion_mm": [
+          2.5,
+          5.0
+        ],
+        "radii_mm": [
+          1.6000000000000014,
+          1.6000000000000014
+        ]
+      },
+      "native_v125_check": {
+        "index": 13,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Floor_B",
+      "surface_index_in_282": 14,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          50.0,
+          -196.0,
+          5.0
+        ],
+        "extent_fusion_mm": [
+          2.5,
+          5.0
+        ],
+        "radii_mm": [
+          1.6000000000000014,
+          1.6000000000000014
+        ]
+      },
+      "native_v125_check": {
+        "index": 14,
+        "material_mm3": 0.06998574920561752,
+        "baseline_mm3": 0.06998574920561752
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Floor_B",
+      "surface_index_in_282": 15,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          200.0,
+          -184.0,
+          5.0
+        ],
+        "extent_fusion_mm": [
+          2.5,
+          5.0
+        ],
+        "radii_mm": [
+          1.6000000000000014,
+          1.6000000000000014
+        ]
+      },
+      "native_v125_check": {
+        "index": 15,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Floor_B",
+      "surface_index_in_282": 16,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          95.0,
+          -184.0,
+          5.0
+        ],
+        "extent_fusion_mm": [
+          2.5,
+          5.0
+        ],
+        "radii_mm": [
+          1.6000000000000014,
+          1.6000000000000014
+        ]
+      },
+      "native_v125_check": {
+        "index": 16,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Floor_B",
+      "surface_index_in_282": 17,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          155.0,
+          -184.0,
+          5.0
+        ],
+        "extent_fusion_mm": [
+          2.5,
+          5.0
+        ],
+        "radii_mm": [
+          1.6000000000000014,
+          1.6000000000000014
+        ]
+      },
+      "native_v125_check": {
+        "index": 17,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Floor_B",
+      "surface_index_in_282": 18,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          50.0,
+          -184.0,
+          5.0
+        ],
+        "extent_fusion_mm": [
+          2.5,
+          5.0
+        ],
+        "radii_mm": [
+          1.6000000000000014,
+          1.6000000000000014
+        ]
+      },
+      "native_v125_check": {
+        "index": 18,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Floor_B",
+      "surface_index_in_282": 19,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          95.0,
+          -196.0,
+          5.0
+        ],
+        "extent_fusion_mm": [
+          2.5,
+          5.0
+        ],
+        "radii_mm": [
+          1.6000000000000014,
+          1.6000000000000014
+        ]
+      },
+      "native_v125_check": {
+        "index": 19,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    },
+    {
+      "part": "Floor_B",
+      "surface_index_in_282": 20,
+      "geometry": {
+        "kind": "cylinder",
+        "axis": "z",
+        "axis_point_fusion_mm": [
+          200.0,
+          -196.0,
+          5.0
+        ],
+        "extent_fusion_mm": [
+          2.5,
+          4.990000000000001
+        ],
+        "radii_mm": [
+          1.6000000000000014,
+          1.6000000000000014
+        ]
+      },
+      "native_v125_check": {
+        "index": 20,
+        "material_mm3": 0.0,
+        "baseline_mm3": 0.0
+      },
+      "role": "Protected existing hole/counterbore/countersink geometry; this row is a surface, not one unique bolt hole."
+    }
+  ],
+  "preserved_wire_passes": [
+    {
+      "part": "Deck_Front",
+      "geometry": {
+        "rect_xy_mm": [
+          112.0,
+          98.0,
+          138.0,
+          112.0
+        ],
+        "radius_mm": 3.0,
+        "z_mm": [
+          49.0,
+          65.0
+        ]
+      }
+    },
+    {
+      "part": "Deck_Front",
+      "geometry": {
+        "rect_xy_mm": [
+          190.0,
+          83.0,
+          208.0,
+          93.0
+        ],
+        "radius_mm": 3.0,
+        "z_mm": [
+          49.0,
+          65.0
+        ]
+      }
+    },
+    {
+      "part": "Deck_Rear",
+      "geometry": {
+        "rect_xy_mm": [
+          140.0,
+          229.0,
+          170.0,
+          239.0
+        ],
+        "radius_mm": 3.0,
+        "z_mm": [
+          49.0,
+          65.0
+        ]
+      }
+    }
+  ],
+  "retired_circular_features_excluding_handle": [
+    {
+      "part": "Deck_Front",
+      "xy_mm": [
+        115.475,
+        40.06
+      ],
+      "old_d_mm": 2.7,
+      "kind": "retired_PCA_bore",
+      "source": "137 old PCA ->190 x+7 relocation; old holes expressly left",
+      "actual_faces": [
+        {
+          "type": "adsk::core::Cone",
+          "diameter_mm": null,
+          "bounds_robot_mm": [
+            [
+              112.884921,
+              118.065079
+            ],
+            [
+              37.469921,
+              42.650079
+            ],
+            [
+              50.0,
+              51.25
+            ]
+          ],
+          "area_mm2": 21.79498030213888
+        },
+        {
+          "type": "adsk::core::Cylinder",
+          "diameter_mm": 2.7,
+          "bounds_robot_mm": [
+            [
+              114.125,
+              116.825
+            ],
+            [
+              38.71,
+              41.41
+            ],
+            [
+              51.25,
+              54.01
+            ]
+          ],
+          "area_mm2": 23.411148454551125
+        },
+        {
+          "type": "adsk::core::Cylinder",
+          "diameter_mm": 6.0,
+          "bounds_robot_mm": [
+            [
+              112.475,
+              118.475
+            ],
+            [
+              37.06,
+              43.06
+            ],
+            [
+              54.0,
+              54.01
+            ]
+          ],
+          "area_mm2": 0.1884955592152831
+        }
+      ],
+      "old_cylinder_present": true
+    },
+    {
+      "part": "Deck_Front",
+      "xy_mm": [
+        115.475,
+        95.94
+      ],
+      "old_d_mm": 2.7,
+      "kind": "retired_PCA_bore",
+      "source": "137 old PCA ->190 x+7 relocation; old holes expressly left",
+      "actual_faces": [
+        {
+          "type": "adsk::core::Cone",
+          "diameter_mm": null,
+          "bounds_robot_mm": [
+            [
+              112.884921,
+              118.065079
+            ],
+            [
+              93.349921,
+              98.137108
+            ],
+            [
+              50.0,
+              51.25
+            ]
+          ],
+          "area_mm2": 20.261667838266405
+        },
+        {
+          "type": "adsk::core::Cylinder",
+          "diameter_mm": 2.7,
+          "bounds_robot_mm": [
+            [
+              114.125,
+              116.825
+            ],
+            [
+              94.59,
+              97.29
+            ],
+            [
+              51.25,
+              54.01
+            ]
+          ],
+          "area_mm2": 23.411148454551125
+        },
+        {
+          "type": "adsk::core::Cylinder",
+          "diameter_mm": 6.0,
+          "bounds_robot_mm": [
+            [
+              112.475,
+              118.475
+            ],
+            [
+              92.94,
+              98.94
+            ],
+            [
+              53.5,
+              54.01
+            ]
+          ],
+          "area_mm2": 2.390352522903875
+        }
+      ],
+      "old_cylinder_present": true
+    },
+    {
+      "part": "Deck_Front",
+      "xy_mm": [
+        134.525,
+        40.06
+      ],
+      "old_d_mm": 2.7,
+      "kind": "retired_PCA_bore",
+      "source": "137 old PCA ->190 x+7 relocation; old holes expressly left",
+      "actual_faces": [
+        {
+          "type": "adsk::core::Cone",
+          "diameter_mm": null,
+          "bounds_robot_mm": [
+            [
+              131.934921,
+              137.115079
+            ],
+            [
+              37.469921,
+              42.650079
+            ],
+            [
+              50.0,
+              51.25
+            ]
+          ],
+          "area_mm2": 21.79498030213888
+        },
+        {
+          "type": "adsk::core::Cylinder",
+          "diameter_mm": 2.7,
+          "bounds_robot_mm": [
+            [
+              133.175,
+              135.875
+            ],
+            [
+              38.71,
+              41.41
+            ],
+            [
+              51.25,
+              54.01
+            ]
+          ],
+          "area_mm2": 23.411148454551125
+        },
+        {
+          "type": "adsk::core::Cylinder",
+          "diameter_mm": 6.0,
+          "bounds_robot_mm": [
+            [
+              131.525,
+              137.525
+            ],
+            [
+              37.06,
+              43.06
+            ],
+            [
+              54.0,
+              54.01
+            ]
+          ],
+          "area_mm2": 0.1884955592152831
+        }
+      ],
+      "old_cylinder_present": true
+    },
+    {
+      "part": "Deck_Front",
+      "xy_mm": [
+        134.525,
+        95.94
+      ],
+      "old_d_mm": 2.7,
+      "kind": "retired_PCA_bore",
+      "source": "137 old PCA ->190 x+7 relocation; old holes expressly left",
+      "actual_faces": [
+        {
+          "type": "adsk::core::Cone",
+          "diameter_mm": null,
+          "bounds_robot_mm": [
+            [
+              131.934921,
+              137.115079
+            ],
+            [
+              93.349921,
+              98.137108
+            ],
+            [
+              50.0,
+              51.25
+            ]
+          ],
+          "area_mm2": 20.261667838266316
+        },
+        {
+          "type": "adsk::core::Cylinder",
+          "diameter_mm": 2.7,
+          "bounds_robot_mm": [
+            [
+              133.175,
+              135.875
+            ],
+            [
+              94.59,
+              97.29
+            ],
+            [
+              51.25,
+              54.01
+            ]
+          ],
+          "area_mm2": 23.411148454551125
+        },
+        {
+          "type": "adsk::core::Cylinder",
+          "diameter_mm": 6.0,
+          "bounds_robot_mm": [
+            [
+              131.525,
+              137.525
+            ],
+            [
+              92.94,
+              98.94
+            ],
+            [
+              53.5,
+              54.01
+            ]
+          ],
+          "area_mm2": 2.3903525229039024
+        }
+      ],
+      "old_cylinder_present": true
+    },
+    {
+      "part": "Deck_Rear",
+      "xy_mm": [
+        45.0,
+        235.0
+      ],
+      "old_d_mm": 3.2,
+      "kind": "retired_rear_post",
+      "source": "RaiseDeckBattery5200V1 moves post to40/210,182; deck old hole not filled",
+      "actual_faces": [
+        {
+          "type": "adsk::core::Cylinder",
+          "diameter_mm": 3.200000000000003,
+          "bounds_robot_mm": [
+            [
+              43.4,
+              46.6
+            ],
+            [
+              233.4,
+              236.6
+            ],
+            [
+              50.0,
+              54.0
+            ]
+          ],
+          "area_mm2": 40.21238596594942
+        }
+      ],
+      "old_cylinder_present": true
+    },
+    {
+      "part": "Deck_Rear",
+      "xy_mm": [
+        205.0,
+        235.0
+      ],
+      "old_d_mm": 3.2,
+      "kind": "retired_rear_post",
+      "source": "RaiseDeckBattery5200V1 moves post to40/210,182; deck old hole not filled",
+      "actual_faces": [
+        {
+          "type": "adsk::core::Cylinder",
+          "diameter_mm": 3.200000000000003,
+          "bounds_robot_mm": [
+            [
+              203.4,
+              206.6
+            ],
+            [
+              233.4,
+              236.6
+            ],
+            [
+              50.0,
+              54.0
+            ]
+          ],
+          "area_mm2": 40.21238596594942
+        }
+      ],
+      "old_cylinder_present": true
+    },
+    {
+      "part": "Deck_Front",
+      "xy_mm": [
+        31.5,
+        21.0
+      ],
+      "old_d_mm": 8.2,
+      "kind": "retired_magnet_pocket",
+      "source": "ReshapeCoverV2 relocated center;156 fills obsolete centers; magnets retired",
+      "actual_faces": [
+        {
+          "type": "adsk::core::Cylinder",
+          "diameter_mm": 8.200000000000003,
+          "bounds_robot_mm": [
+            [
+              29.55102,
+              35.6
+            ],
+            [
+              18.652335,
+              25.1
+            ],
+            [
+              50.9,
+              54.0
+            ]
+          ],
+          "area_mm2": 32.73538799538864
+        },
+        {
+          "type": "adsk::core::Cylinder",
+          "diameter_mm": 8.200000000000003,
+          "bounds_robot_mm": [
+            [
+              27.4,
+              28.183493
+            ],
+            [
+              19.551973,
+              23.410557
+            ],
+            [
+              50.9,
+              54.0
+            ]
+          ],
+          "area_mm2": 11.301625443628225
+        }
+      ],
+      "old_cylinder_present": true,
+      "surrounding_material_missing_at_angles_4p2mm": [
+        100,
+        110,
+        120,
+        130,
+        140,
+        150,
+        160
+      ]
+    },
+    {
+      "part": "Deck_Front",
+      "xy_mm": [
+        218.5,
+        21.0
+      ],
+      "old_d_mm": 8.2,
+      "kind": "retired_magnet_pocket",
+      "source": "ReshapeCoverV2 relocated center;156 fills obsolete centers; magnets retired",
+      "actual_faces": [
+        {
+          "type": "adsk::core::Cylinder",
+          "diameter_mm": 8.200000000000003,
+          "bounds_robot_mm": [
+            [
+              221.816507,
+              222.6
+            ],
+            [
+              19.551973,
+              23.410557
+            ],
+            [
+              50.9,
+              54.0
+            ]
+          ],
+          "area_mm2": 11.301625443628335
+        },
+        {
+          "type": "adsk::core::Cylinder",
+          "diameter_mm": 8.200000000000003,
+          "bounds_robot_mm": [
+            [
+              214.4,
+              220.44898
+            ],
+            [
+              18.652335,
+              25.1
+            ],
+            [
+              50.9,
+              54.0
+            ]
+          ],
+          "area_mm2": 32.73538799538854
+        }
+      ],
+      "old_cylinder_present": true,
+      "surrounding_material_missing_at_angles_4p2mm": [
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80
+      ]
+    },
+    {
+      "part": "Cover_Front",
+      "xy_mm": [
+        31.5,
+        21.0
+      ],
+      "old_d_mm": 8.2,
+      "kind": "retired_magnet_pocket",
+      "source": "ReshapeCoverV2 relocated center;156 fills obsolete centers; magnets retired",
+      "actual_faces": [
+        {
+          "type": "adsk::core::Cylinder",
+          "diameter_mm": 8.2,
+          "bounds_robot_mm": [
+            [
+              27.4,
+              35.6
+            ],
+            [
+              18.652335,
+              25.1
+            ],
+            [
+              54.0,
+              57.1
+            ]
+          ],
+          "area_mm2": 52.26648219992154
+        },
+        {
+          "type": "adsk::core::Cylinder",
+          "diameter_mm": 12.0,
+          "bounds_robot_mm": [
+            [
+              28.4,
+              37.5
+            ],
+            [
+              15.018852,
+              27.0
+            ],
+            [
+              54.0,
+              108.105887
+            ]
+          ],
+          "area_mm2": 1096.3718313410295
+        }
+      ],
+      "old_cylinder_present": true,
+      "surrounding_material_missing_at_angles_4p2mm": []
+    },
+    {
+      "part": "Cover_Front",
+      "xy_mm": [
+        218.5,
+        21.0
+      ],
+      "old_d_mm": 8.2,
+      "kind": "retired_magnet_pocket",
+      "source": "ReshapeCoverV2 relocated center;156 fills obsolete centers; magnets retired",
+      "actual_faces": [
+        {
+          "type": "adsk::core::Cylinder",
+          "diameter_mm": 8.2,
+          "bounds_robot_mm": [
+            [
+              214.4,
+              222.6
+            ],
+            [
+              18.652335,
+              25.1
+            ],
+            [
+              54.0,
+              57.1
+            ]
+          ],
+          "area_mm2": 52.26648219992149
+        },
+        {
+          "type": "adsk::core::Cylinder",
+          "diameter_mm": 12.0,
+          "bounds_robot_mm": [
+            [
+              212.5,
+              221.6
+            ],
+            [
+              15.018852,
+              27.0
+            ],
+            [
+              54.0,
+              108.105887
+            ]
+          ],
+          "area_mm2": 1096.3718313410268
+        }
+      ],
+      "old_cylinder_present": true,
+      "surrounding_material_missing_at_angles_4p2mm": []
+    },
+    {
+      "part": "Deck_Rear",
+      "xy_mm": [
+        31.5,
+        231.0
+      ],
+      "old_d_mm": 8.2,
+      "kind": "retired_magnet_pocket",
+      "source": "ReshapeCoverV2 relocated center;156 fills obsolete centers; magnets retired",
+      "actual_faces": [
+        {
+          "type": "adsk::core::Cylinder",
+          "diameter_mm": 8.200000000000003,
+          "bounds_robot_mm": [
+            [
+              27.4,
+              35.6
+            ],
+            [
+              226.9,
+              235.1
+            ],
+            [
+              50.9,
+              54.0
+            ]
+          ],
+          "area_mm2": 79.54189488558073
+        }
+      ],
+      "old_cylinder_present": true,
+      "surrounding_material_missing_at_angles_4p2mm": [
+        230,
+        240,
+        250
+      ]
+    },
+    {
+      "part": "Deck_Rear",
+      "xy_mm": [
+        218.5,
+        231.0
+      ],
+      "old_d_mm": 8.2,
+      "kind": "retired_magnet_pocket",
+      "source": "ReshapeCoverV2 relocated center;156 fills obsolete centers; magnets retired",
+      "actual_faces": [
+        {
+          "type": "adsk::core::Cylinder",
+          "diameter_mm": 8.200000000000003,
+          "bounds_robot_mm": [
+            [
+              214.4,
+              222.6
+            ],
+            [
+              226.9,
+              235.1
+            ],
+            [
+              50.9,
+              54.0
+            ]
+          ],
+          "area_mm2": 68.68761072297676
+        }
+      ],
+      "old_cylinder_present": true,
+      "surrounding_material_missing_at_angles_4p2mm": [
+        280,
+        290,
+        300,
+        310,
+        320,
+        330,
+        340,
+        350
+      ]
+    },
+    {
+      "part": "Cover_Rear",
+      "xy_mm": [
+        31.5,
+        231.0
+      ],
+      "old_d_mm": 8.2,
+      "kind": "retired_magnet_pocket",
+      "source": "ReshapeCoverV2 relocated center;156 fills obsolete centers; magnets retired",
+      "actual_faces": [
+        {
+          "type": "adsk::core::Cylinder",
+          "diameter_mm": 12.0,
+          "bounds_robot_mm": [
+            [
+              28.4,
+              37.5
+            ],
+            [
+              225.0,
+              237.0
+            ],
+            [
+              54.0,
+              108.105887
+            ]
+          ],
+          "area_mm2": 1128.4824001903592
+        },
+        {
+          "type": "adsk::core::Cylinder",
+          "diameter_mm": 8.2,
+          "bounds_robot_mm": [
+            [
+              27.4,
+              35.6
+            ],
+            [
+              226.9,
+              235.1
+            ],
+            [
+              54.0,
+              57.1
+            ]
+          ],
+          "area_mm2": 79.85928525425243
+        }
+      ],
+      "old_cylinder_present": true,
+      "surrounding_material_missing_at_angles_4p2mm": []
+    },
+    {
+      "part": "Cover_Rear",
+      "xy_mm": [
+        218.5,
+        231.0
+      ],
+      "old_d_mm": 8.2,
+      "kind": "retired_magnet_pocket",
+      "source": "ReshapeCoverV2 relocated center;156 fills obsolete centers; magnets retired",
+      "actual_faces": [
+        {
+          "type": "adsk::core::Cylinder",
+          "diameter_mm": 8.2,
+          "bounds_robot_mm": [
+            [
+              214.4,
+              222.6
+            ],
+            [
+              226.9,
+              235.1
+            ],
+            [
+              54.0,
+              57.1
+            ]
+          ],
+          "area_mm2": 79.85928525425243
+        },
+        {
+          "type": "adsk::core::Cylinder",
+          "diameter_mm": 12.0,
+          "bounds_robot_mm": [
+            [
+              212.5,
+              221.6
+            ],
+            [
+              225.0,
+              237.0
+            ],
+            [
+              54.0,
+              108.105887
+            ]
+          ],
+          "area_mm2": 1128.4824001903567
+        }
+      ],
+      "old_cylinder_present": true,
+      "surrounding_material_missing_at_angles_4p2mm": []
+    },
+    {
+      "part": "Deck_Front",
+      "xy_mm": [
+        165.5,
+        78.2
+      ],
+      "old_d_mm": 3.2,
+      "reason": "Old ESP32 footprint; job204 used rounded centers, remnants cleaned in v125; current ESP32 axes differ."
+    },
+    {
+      "part": "Deck_Front",
+      "xy_mm": [
+        208.9,
+        27.39
+      ],
+      "old_d_mm": 3.2,
+      "reason": "Old ESP32 footprint; job204 used rounded centers, remnants cleaned in v125; current ESP32 axes differ."
+    },
+    {
+      "part": "Deck_Front",
+      "xy_mm": [
+        160.5,
+        25.68
+      ],
+      "old_d_mm": 3.2,
+      "reason": "Old ESP32 footprint; job204 used rounded centers, remnants cleaned in v125; current ESP32 axes differ."
+    },
+    {
+      "part": "Deck_Front",
+      "xy_mm": [
+        193.46,
+        78.2
+      ],
+      "old_d_mm": 3.2,
+      "reason": "Old ESP32 footprint; job204 used rounded centers, remnants cleaned in v125; current ESP32 axes differ."
+    }
+  ],
+  "retired_count_excluding_handle": 18,
+  "separate_retired_handle_holes": [
+    {
+      "part": "Cover_Rear",
+      "xy_mm": [
+        86,
+        192
+      ],
+      "diameter_mm": 3.2,
+      "roof_z_mm": [
+        112.6,
+        115
+      ]
+    },
+    {
+      "part": "Cover_Rear",
+      "xy_mm": [
+        164,
+        192
+      ],
+      "diameter_mm": 3.2,
+      "roof_z_mm": [
+        112.6,
+        115
+      ]
+    }
+  ],
+  "drawing_rule": "Keep P26 retired without renumbering later parts. Dimension current functional interfaces only. Existing prints are not automatically reprinted for cleanup. Physical assembly and M1 remain pending."
+}

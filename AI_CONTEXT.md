@@ -1,7 +1,7 @@
 # AI Context
 งานวางแผนหลัก (gate G0-G7) อยู่ใน engineering_project/ ถ้าขัดกับไฟล์ใน docs/ ให้ยึด engineering_project/01_REQUIREMENTS.md
 ## ข้อกำหนดยืนยันจากแชต
-- autoDrommate อยู่ระหว่าง M1 พิมพ์/ลองสวม: nativeล่าสุดFusionv122เซฟ/ตรวจ22ธ.ค.2026 N20holderช่อง11.8×9.9เพิ่มกว้าง0.4รวมตามโจหลังชิ้นเดิมใส่ได้แต่ฝืน คงพื้น/แกน/รูยึด อีก382solidsไม่เปลี่ยน **Deck_Front+N20v122กำลังพิมพ์** รอผลลองสวม รุ่นใหม่ยังไม่ผ่านจริง ใช้Adapterเก่า ทะเบียนCAD33ตำแหน่ง(1v122+1v121+2v120+29v118) Floor_B/Deck_Rear/Guard/Holder/หมุดมีรายงานพิมพ์แล้ว ไม่สั่งซ้ำ Floor_AพักJ4 ดู[สถานะ](engineering_project/PROJECT_STATE.md) ไม่ข้ามทั้งหุ่น
+- autoDrommate อยู่ระหว่าง M1 พิมพ์/ลองสวม: nativeล่าสุดFusionv125ตรวจ24ธ.ค.2026 ไม่มีแก้ค้าง378solids/timeline1025 ถอดTop_Handle/อุดรูเลิกใช้18จุดพร้อมเศษอุดบน5ชิ้น คงผิวรูใช้งาน176ผิว+ช่องสาย3ช่อง อีก373solidsคงเดิม ทะเบียน32ตำแหน่ง(5v125+1v122+1v121+1v120+24v118) 5STLละเอียดจากPR5ตรวจผ่านแล้ว Deck_Front/Rear/Floor_Bมีชิ้นพิมพ์แล้ว ไม่สั่งซ้ำ; N20v122ยังรอผลfit ใช้Adapterเก่า Floor_AรอRuby1Proแดง2ตัว/JSTและJ4จริงที่5/8มม. ดู[สถานะ](engineering_project/PROJECT_STATE.md) ไม่ข้ามทั้งหุ่น
 - กว้าง × ยาวรวมไม่เกิน 25 × 25 ซม.
 - โครง PETG แบบ Modular
 - Brio 4K มี 2 ตัว ติดตั้ง 1 ตัวบน Pan-Tilt (2026-11-25, engineering_project/18)

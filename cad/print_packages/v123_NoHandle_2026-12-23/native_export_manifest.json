@@ -1,0 +1,70 @@
+{
+  "status": "saved_v123_verified_cover_exported_needs_mesh_validation",
+  "saved_version": 123,
+  "latest_cloud": 123,
+  "document_modified": false,
+  "solid_count": 378,
+  "timeline_count": 999,
+  "catalog_print_parts": 32,
+  "removed_print_part": "Top_Handle",
+  "removed_dummy_fasteners": [
+    "M3x10 bolt from under roof [ISO 4762] handle x86",
+    "M3x10 bolt from under roof [ISO 4762] handle x164",
+    "M3 hex nut [ISO 4032, round approx] in handle foot x86",
+    "M3 hex nut [ISO 4032, round approx] in handle foot x164"
+  ],
+  "spec": {
+    "removed_part": "Top_Handle",
+    "removed_dummy_names": [
+      "M3x10 bolt from under roof [ISO 4762] handle x86",
+      "M3x10 bolt from under roof [ISO 4762] handle x164",
+      "M3 hex nut [ISO 4032, round approx] in handle foot x86",
+      "M3 hex nut [ISO 4032, round approx] in handle foot x164"
+    ],
+    "hole_xy_mm": [
+      [
+        86.0,
+        192.0
+      ],
+      [
+        164.0,
+        192.0
+      ]
+    ],
+    "hole_diameter_mm": 3.2,
+    "roof_z_mm": [
+      112.6,
+      115.0
+    ],
+    "plug_diameter_mm": 3.22,
+    "reason": "Joo removes handle, will carry chassis by supporting the robot; no handle required",
+    "expected_catalog_print_parts": 32,
+    "expected_solids": 378,
+    "unchanged_other_solids": 377
+  },
+  "added_cover_mm3": 38.60389052731334,
+  "brep_volume_mm3": 124698.19597666763,
+  "brep_faces": 97,
+  "brep_lumps": 1,
+  "bounds_robot_mm": [
+    [
+      26.0,
+      224.0
+    ],
+    [
+      120.0,
+      245.0
+    ],
+    [
+      54.0,
+      115.0
+    ]
+  ],
+  "all_remaining_parts_shown": true,
+  "unchanged_other_solids": 377,
+  "pending_jobs": [],
+  "old_done_state_unchanged": true,
+  "raw_file": "C:\\Users\\admin\\Desktop\\robot\\autoDrommate\\cad\\print_packages\\v123_NoHandle_2026-12-23\\_raw_fusion\\Cover_Rear.stl",
+  "raw_sha256": "cc69293b9ee820e1c9e5d56124022c92cb96a87177dce7cd121bb79b70f00299",
+  "limitations": "Only authorized handle removal/roof patch. Other large-part analysis pending; actual switch/cable fits and M1 remain open. No slicing/printing."
+}

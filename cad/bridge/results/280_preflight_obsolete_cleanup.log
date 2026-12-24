@@ -1,0 +1,12 @@
+ok=False time=7.5s at=2026-12-23 10:28:21
+
+Traceback (most recent call last):
+  File "C:/Users/admin/Desktop/robot/autoDrommate/cad/fusion_addins/ClaudeBridge/ClaudeBridge.py", line 44, in _run_job
+    exec(compile(src, path, 'exec'), g)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\robot\autoDrommate\cad\bridge\jobs\280_preflight_obsolete_cleanup.py", line 24, in <module>
+    result=helper.build(app,doc,design)
+  File "C:\Users\admin\Desktop\robot\autoDrommate\cad\bridge\helpers\retired_hole_cleanup.py", line 169, in build
+    assert abs((bb.maxPoint.z-bb.minPoint.z)*10-thickness)<1e-5
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
