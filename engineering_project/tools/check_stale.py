@@ -25,6 +25,7 @@ def markdown_files():
 
 # (regex, what replaced it)
 RETIRED = [
+    (r"N20v122ยังไม่มีรายงานผลใหม่หลัง22ธ\.ค\.|N20v122ยังไม่มีผลเสร็จ/ลองสวมรุ่นใหม่", "Joo confirmed N20 holder v122 accepts the motor on 2026-12-24; this is insertion fit only, not powered/load/full brush testing"),
     (r"\*\*v122เซฟ/ตรวจแล้ว\*\*|v122/latest122 ไม่มีแก้ค้าง|ทะเบียนCADล่าสุดv121", "Current CAD baseline is saved/verified v125, 378 solids/timeline1025; 32 active catalog positions, Top_Handle retired; old version entries must be marked historical (2026-12-24)"),
     (r"nativeล่าสุดFusionv121|Nativeล่าสุดFusionv121", "Current native122 verified272; N20 width11.8x9.9, other382 solids preserved. Mark genuine history explicitly."),
     (r"^\| WARDEN-P06 \|.*อุโมงค์11\.4x9\.9", "N20 P06 current channel11.8x9.9 after Joo requested0.4 total widening; physical revised fit pending."),
