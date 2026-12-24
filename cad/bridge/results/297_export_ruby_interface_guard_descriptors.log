@@ -1,0 +1,2 @@
+ok=True time=1.5s at=2026-12-24 16:24:10
+{"status": "ruby_original_interface_guards_read_only", "guard_surfaces": 110, "source_state": [false, 1025, 1025]}
