@@ -1,5 +1,7 @@
 # Ruby mount — native check and measurement handoff, 24 December 2026
 
+Side-layout update: Joo supplied a [cropped side illustration](../../engineering_project/evidence/ruby_mount/2026-12-24_Joo_side_reference.png) and explicitly confirms JST front at the same level as the sensor face. Thus front projection from the sensor-side PCB surface is5mm and nominal ground clearance6mm for both. Retain earlier overall JST7×9×6 envelope separately. Do not infer metric dimensions from pixels or claim physical fit. The side view does not resolve transverse M3/head placement; a face-on view remains necessary before fixing the production layout. No repeated height request or CAD audit is needed for this new side-layout information alone.
+
 Latest check292: saved/latestv125, pre-existing modifiedtrue retained before/after, 378 solids/timeline1025. Geometry and visibility match291 for all solids; no geometry or save operation. [Evidence](../bridge/results/292_check_current_ruby_height_read_only.json). Earlier291's unmodified state below is historical.
 
 - Existing chassis inspected through new job291: saved/latestv125, unmodified, 378 solids, timeline/marker1025. Geometry, visibility and camera unchanged. Job290 remains held; no old job replay or done-state reset.

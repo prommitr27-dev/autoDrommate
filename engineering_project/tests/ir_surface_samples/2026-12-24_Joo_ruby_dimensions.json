@@ -7,12 +7,15 @@
     "2_hole_center_to_edge": {"value": 9.5, "edge_description_verbatim": "ขอบด้านเซนเซอร์", "confirmed_datum": "short sensor-end PCB edge"},
     "3_total_solder_tip_to_sensor_face_height": 7,
     "3_pcb_sensor_side_surface_to_sensor_face_height": 5,
-    "4_plugged_jst_envelope": {"width": 7, "length": 9, "height": 6}
+    "4_plugged_jst_envelope": {"width": 7, "length": 9, "height": 6},
+    "jst_front_projection": {"same_level_as_sensor_face": true, "source": "Joo explicit follow-up: ตัวjstสูงเท่าหัวอ่าน", "pcb_sensor_side_surface_to_front_mm": 5}
   },
   "unresolved": [
     "Transverse hole/head position and plugged JST projection beyond PCB edge have not been independently established. Do not assume centered or zero projection."
   ],
   "nominal_sensor_face_to_ground": 6,
+  "nominal_jst_front_to_ground_mm": 6,
+  "side_reference": {"path": "engineering_project/evidence/ruby_mount/2026-12-24_Joo_side_reference.png", "sha256": "40d53f918b3986d55316b5e811b3773193f04c294c421faa14d6ee7a8e31e135", "kind": "user-supplied cropped side illustration; qualitative layout only", "numeric_dimensions_inferred_from_pixels": false},
   "derived_height_mm": {"pcb_sensor_side_surface_above_ground": 11, "solder_tip_above_ground": 13, "pcb_thickness_plus_rear_solder_projection": 2},
   "derived_height_limits": "11=6+5;13=6+7;2=7-5 includes PCB thickness and rear solder, not rear solder alone. Design heights, not assembled measurements.",
   "cad_geometry_modified": false,
