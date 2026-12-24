@@ -1,0 +1,21 @@
+{
+  "source": "Joo measurements in chat, 2026-12-24",
+  "units": "mm",
+  "reported": {
+    "board_footprint_user_supplied": {"width": 8.5, "length": 23, "independently_measured_by_codex": false},
+    "1_hole_center_to_head_center_longitudinal": 5,
+    "2_hole_center_to_edge": {"value": 9.5, "edge_description_verbatim": "ขอบด้านเซนเซอร์", "confirmed_datum": "short sensor-end PCB edge"},
+    "3_total_solder_tip_to_sensor_face_height": 7,
+    "4_plugged_jst_envelope": {"width": 7, "length": 9, "height": 6}
+  },
+  "unresolved": [
+    "PCB surface to sensor face and separate rear solder projection are not supplied; 7 is their total assembly envelope, not a PCB support offset.",
+    "Transverse hole/head position and plugged JST projection beyond PCB edge have not been independently established. Do not assume centered or zero projection."
+  ],
+  "nominal_sensor_face_to_ground": 6,
+  "cad_geometry_modified": false,
+  "cad_base_last_verified": "v125, job291: saved/latest125, modified false, 378 solids, timeline1025, source geometry/display unchanged",
+  "inspection_job": "291 passed; 290 remains held, never executed",
+  "datum_confirmation": "Joo confirmed 9.5 is to short sensor-end edge and 7 is from solder tip to sensor, in follow-up chat on2026-12-24",
+  "status": "reported datums confirmed; current native inspection and mount contact/plug routing validation remain"
+}

@@ -1,0 +1,10 @@
+# Ruby mount — native check and measurement handoff, 24 December 2026
+
+- Existing chassis inspected through new job291: saved/latestv125, unmodified, 378 solids, timeline/marker1025. Geometry, visibility and camera unchanged. Job290 remains held; no old job replay or done-state reset.
+- [Native evidence](../bridge/results/291_open_v125_ruby_interfaces_read_only.json); [user-reported dimensions](../../engineering_project/tests/ir_surface_samples/2026-12-24_Joo_ruby_dimensions.json).
+- User supplies board8.5×23mm, hole-to-head longitudinal5mm, hole-to-short-sensor-end9.5mm, total solder-tip-to-sensor-face7mm, plugged-JST envelope7×9×6mm. The7mm is **not** PCB-to-sensor-face height.
+- Nominal sensor face clearance6mm is selected, not physically verified after installation. Native caster groundz−10mm is an assumed design datum, not a new physical floor-clearance measurement.
+- Current reference optical axes: robotXY(34.4,8)/(215.6,8). Old TCRT solids occupyz−2..5mm. Floor_A body boundsz−2..15mm. Current front vertical M3-clearance surfaces include(43.5,6.3),(206.5,6.3),(38,16.5),(216,17.5), diameter3.2mm. These are protected existing interfaces, not automatically available new Ruby screw locations.
+- Conservative envelope only: with assumed groundz−10 and target6, the new face would bez−4 and the reported7mm total extends toz3. This overlaps the floor's vertical range; **it is a possible packaging conflict, not a measured material interference result**. Do not cut Floor_A from a bounding box or erase a protected hole.
+- Before a production mount: obtain PCB-front-surface-to-sensor-face height to place a solder-free PCB support. Confirm transverse head/hole location and JST projection/orientation through a top/side view or adjustable interface; do not invent a centered hole or zero plug projection. Determine the actual assembled floor datum or provide a height-adjustable mount and verify6mm on the robot.
+- Next: construct and check candidate mount/clearance against native v125, including screw-head/tool access, optical opening, skirt/bumper and JST removal. Apply only after checks. No new print release, no M1 closure.
