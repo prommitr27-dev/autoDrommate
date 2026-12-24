@@ -509,8 +509,18 @@
         "bottom_shell_layers": 5,
         "layer_height_mm": 0.2,
         "source": "Joo chose30% for these two parts on2026-12-24",
-        "applied_to_slicer": false,
-        "physical_strength_validated": false
+        "applied_to_slicer": true,
+        "physical_strength_validated": false,
+        "applied_by_codex": false,
+        "observed_in_slicer": "FlashStudio24Dec read-only UI: object30%/4walls/.20mm;globalGyroid/5top/5bottom;240nozzle/75TexturedPEI;supporton/raft0"
+      },
+      "latest_plate_preview": {
+        "estimated_total_minutes": 288,
+        "estimated_filament_g": 60.74,
+        "estimated_filament_m": 19.89,
+        "scope": "Combined tray+door plate, not per-part or actual consumption",
+        "print_started_reported": false,
+        "record": "../../../engineering_project/tests/print_trials/2026-12-24_tray_door_preview.md"
       }
     },
     {
@@ -1007,8 +1017,18 @@
         "bottom_shell_layers": 5,
         "layer_height_mm": 0.2,
         "source": "Joo chose30% for these two parts on2026-12-24",
-        "applied_to_slicer": false,
-        "physical_strength_validated": false
+        "applied_to_slicer": true,
+        "physical_strength_validated": false,
+        "applied_by_codex": false,
+        "observed_in_slicer": "FlashStudio24Dec read-only UI: object30%/4walls/.20mm;globalGyroid/5top/5bottom;240nozzle/75TexturedPEI;supporton/raft0"
+      },
+      "latest_plate_preview": {
+        "estimated_total_minutes": 288,
+        "estimated_filament_g": 60.74,
+        "estimated_filament_m": 19.89,
+        "scope": "Combined tray+door plate, not per-part or actual consumption",
+        "print_started_reported": false,
+        "record": "../../../engineering_project/tests/print_trials/2026-12-24_tray_door_preview.md"
       }
     },
     {

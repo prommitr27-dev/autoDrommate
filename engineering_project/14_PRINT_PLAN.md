@@ -1,5 +1,7 @@
 # 14 แผนพิมพ์ — ชุดเตรียมไฟล์ v118 (2026-12-15)
 
+> **ตรวจUI24ธ.ค.แล้ว:** FlashStudioมีสองไฟล์/infill30%รายชิ้น/wall4/layer0.20 GlobalGyroid/top5/bottom5/หัว240°C/เตียงTexturedPEI75°C SupportOn/Raft0 Preview4ชม.48นาที/60.74gรวม ยังไม่ใช่รายงานเริ่มหรือพิมพ์เสร็จ Codexไม่ได้เปลี่ยนค่าหรือกดพิมพ์ [หลักฐาน](tests/print_trials/2026-12-24_tray_door_preview.md)
+
 ## รอบถัดไป24ธ.ค. — ถาดและฝาแบต infill30%
 
 | ชิ้น | Infill | ผนัง | ชั้นบน/ล่าง |
