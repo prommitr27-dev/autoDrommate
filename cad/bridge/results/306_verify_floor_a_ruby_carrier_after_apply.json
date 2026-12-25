@@ -1,0 +1,24 @@
+{
+  "status": "verify_floor_a_ruby_carrier_after_apply",
+  "version": 127,
+  "latest": 127,
+  "modified": false,
+  "solid_count": 378,
+  "timeline_count": 1049,
+  "timeline_marker": 1049,
+  "floor_bounds": [
+    [
+      25.0,
+      225.0
+    ],
+    [
+      -0.0,
+      200.0
+    ],
+    [
+      -4.5,
+      15.0
+    ]
+  ],
+  "scope": "Read only after job304 save"
+}
