@@ -1,5 +1,7 @@
 # NEXT STEPS (อัปเดต 2026-12-24 — nativev126รูปทรงตรงv125; Ruby/J4และfitจริงยังค้าง M1เปิด)
 
+> **คิวพิมพ์ที่ยังเหลือ:** จบ Battery_Door + Ruby CableSidePlus1 ก่อน → Debris_Tray → Skirt_RL/RR → Skirt_FL/FR → Cover_Rear/Cover_Front → Wheel_Liner_L/R และ Front_Bumper/Front_Grille; ค่อยพิมพ์ Face_Plate/Eye_L/Eye_R/Fender_L/R/Camera_Window_Cap/PanTilt_Shroud/Fan_Cover/Stripe_L/R/Cover_Post_L/R. `Floor_A` ยังพักรอรวมแท่น Ruby, `Brush_Adapter` ใช้ตัวเก่าไม่พิมพ์ซ้ำ และยังไม่ประกอบทั้งหุ่นจนชิ้นโครงหลักครบ
+
 > **ตัดสินใจล่าสุด:** โจรับ Ruby รุ่น CableSidePlus1 offsetรวม2.6มม. และไม่ต้องทดสอบชิ้นลองเพิ่ม ใช้ZIPรุ่นนี้เป็นรุ่นสุดท้ายของชุดทดลอง จากนี้ไปประกอบ/เดินสายตามรุ่นนี้ ไม่สร้าง Ruby trial เพิ่ม ไม่แก้Floor_A และยังไม่ปิดM1จนกว่างานหลักจะตรวจครบ
 
 > **รุ่นล่าสุด:** เลื่อนร่อง Ruby เข้าฝั่งร่องรับสายเพิ่ม1มม. จากรุ่น299 รวม2.6มม. จากชิ้นเดิม งาน300ผ่านบน Fusion v126 และมี[ZIPรุ่น CableSidePlus1](../cad/print_candidates/Ruby_Adjustable_2026-12-24/Ruby_Test_STL_4files_CableSidePlus1.zip) ให้พิมพ์ทดสอบ ไม่แก้Floor_Aหรือวงจร
