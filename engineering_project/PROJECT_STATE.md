@@ -1,5 +1,13 @@
 # PROJECT_STATE (สถานะล่าสุด 2026-12-24)
 
+## 2026-12-25 — อัปเดตรอบพิมพ์ปัจจุบัน
+
+โจแจ้งว่ากำลังพิมพ์ `Skirt_FL`, `Skirt_FR` และ `Cover_Front v125` จาก ZIP คิวพิมพ์ที่เตรียมไว้ ยังไม่ถือว่าพิมพ์เสร็จหรือ fit ผ่านจนกว่าจะมีผล/ภาพชิ้นจริง
+
+## 2026-12-25 — Floor_A carrier Ruby apply สำเร็จ v127
+
+หลังตรวจ preflight งาน304 apply carrier รางขอบ/ตัวกันปลาย/ทางนำสายเข้า `Floor_A` จริงและ save เป็น **v127** แล้ว งาน306ยืนยัน saved/latest127, 378 solids, timeline/marker1049, modified false และ body อื่นไม่เปลี่ยน ไม่มี collision กับชิ้นอื่น รูเดิมยังอยู่ ไฟล์พิมพ์อยู่ใน [v127 package](../cad/print_packages/v127_Ruby_carrier_2026-12-25/Floor_A_Ruby_v127_Print_Package.zip) M1ยังเปิดรอพิมพ์/ลองสวมจริง
+
 ## 2026-12-25 — สร้าง Floor_A carrier Ruby candidate แล้ว
 
 งาน303สร้าง carrier แบบรางขอบ/ตัวกันปลาย/ทางนำสายรวมกับสำเนาชั่วคราวของ Floor_A และ export [ZIP candidate](../cad/print_candidates/Floor_A_Ruby_Carrier_2026-12-25/Floor_A_Ruby_Carrier_v126_TEST.zip) แล้ว ตรวจ native ไม่ชน body อื่นและไม่แก้รูเดิม ต้นฉบับ v126 ยังไม่ถูก save ทับ Candidate นี้ต้องพิมพ์และตรวจสวมจริงก่อนถือเป็นรุ่นผลิต M1เปิด

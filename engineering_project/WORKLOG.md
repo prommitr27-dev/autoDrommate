@@ -1,5 +1,13 @@
 # WORKLOG
 
+## 2026-12-25 — รายงานรอบพิมพ์ปัจจุบัน
+
+โจแจ้งว่ากำลังพิมพ์ `01_12_Skirt_FL.stl`, `01_13_Skirt_FR.stl` และ `01_10_Cover_Front_v125.stl` จาก remaining print queue บันทึกเป็นสถานะกำลังพิมพ์ ยังไม่อ้างผลเสร็จ/fitผ่าน
+
+## 2026-12-25 — Apply carrier Ruby เข้า Floor_A และ save v127
+
+งาน304 apply carrier รางขอบ/ตัวกันปลาย/ทางนำสายเข้า Floor_A จริง หลัง preflight302ผ่าน งานตรวจ collision กับ body อื่นเป็นศูนย์และยืนยัน body อื่นคงเดิม saveสำเร็จเป็นv127 งาน306ยืนยันsaved/latest127 modifiedfalse 378solids timeline/marker1049 รูเดิมไม่หาย จัดพาธSTLที่ถูกต้องและZIP `Floor_A_Ruby_v127_Print_Package.zip` รวม Floor_A v127 + Ruby CableSidePlus1 ให้โจพิมพ์/ลองสวมจริง M1ยังเปิด
+
 ## 2026-12-25 — สร้าง Floor_A carrier Ruby candidate งาน303
 
 ทำ carrier แยกเป็นรางขอบ ตัวกันปลาย และทางนำสาย แล้วรวมเข้ากับสำเนาชั่วคราวของ Floor_A ใน Fusion งาน303ผ่าน: source v126 modifiedเดิมคงไว้,378solids/timeline1025ไม่เปลี่ยน, candidateไม่ชน body อื่นและไม่ลบรูเดิม Export Floor_A_Ruby_Carrier_v126_TEST.stl/F3D/ZIPแล้ว ยังไม่save source CAD และยังไม่ถือว่าเป็นรุ่นผลิตจนพิมพ์/ลองสวม Ruby/JST/วัดหัวอ่าน6มม.ผ่าน

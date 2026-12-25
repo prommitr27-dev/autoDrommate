@@ -1,5 +1,9 @@
 # NEXT STEPS (อัปเดต 2026-12-24 — nativev126รูปทรงตรงv125; Ruby/J4และfitจริงยังค้าง M1เปิด)
 
+> **กำลังพิมพ์ตอนนี้:** `Skirt_FL`, `Skirt_FR`, `Cover_Front v125` ยังรอผลพิมพ์จริงและการลองสวม ไม่เริ่มชิ้นถัดไปซ้ำจนกว่าจะรายงานผลรอบนี้
+
+> **Floor_A v127 พร้อมพิมพ์:** carrier Ruby ถูก apply ใน Fusion แล้ว save v127 งาน306ตรวจ saved/latest127,378solids/timeline1049 และไม่ชน body อื่น ใช้[ZIP package](../cad/print_packages/v127_Ruby_carrier_2026-12-25/Floor_A_Ruby_v127_Print_Package.zip) พิมพ์คู่กับ Ruby CableSidePlus1 แล้วลองบอร์ด/JST/หัวอ่าน6มม. ก่อนประกอบจริง
+
 > **Floor_A carrier candidate พร้อมแล้ว:** [ZIP](../cad/print_candidates/Floor_A_Ruby_Carrier_2026-12-25/Floor_A_Ruby_Carrier_v126_TEST.zip) รวม Floor_A ที่มี carrier Ruby กับ Ruby CableSidePlus1 และ F3Dสำเนา ตรวจ native ไม่ชน body อื่น/ไม่กินรูเดิม แต่ยังเป็น TEST CANDIDATE จาก temporary copy ต้องพิมพ์และตรวจสวมจริงก่อน save เป็นรุ่นผลิต
 
 > **ไฟล์คิวพิมพ์ชุดถัดไปพร้อมแล้ว:** [Remaining_Print_Queue_2026-12-25.zip](../cad/print_packages/remaining_print_queue_2026-12-25/Remaining_Print_Queue_2026-12-25.zip) มี 22 ชิ้น เรียงเริ่ม Skirt_RL/RR/FL/FR แล้ว Cover, Wheel_Liner, Front_Bumper/Grille และชิ้นตกแต่ง ไม่รวม Floor_A ที่รอ carrier Ruby และไม่รวมชิ้นที่พิมพ์แล้ว/กำลังพิมพ์
