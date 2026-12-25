@@ -1,0 +1,13 @@
+ok=False time=2.0s at=2026-12-25 13:40:00
+
+Traceback (most recent call last):
+  File "C:/Users/admin/Desktop/robot/autoDrommate/cad/fusion_addins/ClaudeBridge/ClaudeBridge.py", line 44, in _run_job
+    exec(compile(src, path, 'exec'), g)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\robot\autoDrommate\cad\bridge\jobs\311_remove_remaining_tcrt_refs_saved.py", line 10, in <module>
+    for o,b,key in legacy: assert o.deleteMe()
+                                  ~~~~~~~~~~^^
+  File "C:\Users/admin/AppData/Local/Autodesk/webdeploy/production/dad436f0fa7ae4c40cb28318de703cf712be1dc7/Api/Python/packages\adsk\fusion.py", line 61900, in deleteMe
+    return _fusion.Occurrence_deleteMe(self)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+RuntimeError: 4 : An API Object refers to a deleted Object

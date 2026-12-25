@@ -1,0 +1,2 @@
+ok=True time=0.5s at=2026-12-25 13:39:23
+{"version": 127, "latest": 127, "modified": true, "solids": 376, "legacy_rows": ["TCRT5000 module PCB references (237):1 | TCRT5000 PCB LEFT 30.5 x 13.5 - fit reference", "TCRT5000 module PCB references (237):1 | TCRT5000 PCB RIGHT 30.5 x 13.5 - fit reference"]}

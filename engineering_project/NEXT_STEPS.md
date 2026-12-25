@@ -1,5 +1,7 @@
 # NEXT STEPS (อัปเดต 2026-12-24 — nativev126รูปทรงตรงv125; Ruby/J4และfitจริงยังค้าง M1เปิด)
 
+> **ผลย้าย Ruby ไปมุม TCRT:** ตำแหน่งเดิมซ้าย/ขวาทับ guard รอบรูน็อต จึงย้ายไม่ได้โดยรักษารูเดิม ไม่สร้าง Floor_A รุ่นมุมนี้เพิ่ม ใช้ carrier v127 ตำแหน่งที่ผ่าน clearance ต่อไป
+
 > **กำลังพิมพ์ตอนนี้:** `Skirt_FL`, `Skirt_FR`, `Cover_Front v125` ยังรอผลพิมพ์จริงและการลองสวม ไม่เริ่มชิ้นถัดไปซ้ำจนกว่าจะรายงานผลรอบนี้
 
 > **Floor_A v127 พร้อมพิมพ์:** carrier Ruby ถูก apply ใน Fusion แล้ว save v127 งาน306ตรวจ saved/latest127,378solids/timeline1049 และไม่ชน body อื่น ใช้[ZIP package](../cad/print_packages/v127_Ruby_carrier_2026-12-25/Floor_A_Ruby_v127_Print_Package.zip) พิมพ์คู่กับ Ruby CableSidePlus1 แล้วลองบอร์ด/JST/หัวอ่าน6มม. ก่อนประกอบจริง

@@ -1,0 +1,2 @@
+ok=True time=7.6s at=2026-12-25 13:44:52
+{"status": "ruby_at_legacy_tcrt_corner_preflight", "version": 127, "attempts": [{"side": "L", "station": [34.4, 8], "guard_losses_mm3": [114.17061582310633, 46.45446213950918], "collisions": []}, {"side": "R", "station": [215.6, 8], "guard_losses_mm3": [114.17061582310663, 46.45446213950887], "collisions": []}], "source_unchanged": true, "scope": "Read only; no move/apply/save"}

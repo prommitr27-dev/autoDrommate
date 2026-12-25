@@ -1,0 +1,10 @@
+ok=False time=0.2s at=2026-12-25 13:40:37
+
+Traceback (most recent call last):
+  File "C:/Users/admin/Desktop/robot/autoDrommate/cad/fusion_addins/ClaudeBridge/ClaudeBridge.py", line 44, in _run_job
+    exec(compile(src, path, 'exec'), g)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\robot\autoDrommate\cad\bridge\jobs\312_remove_tcrt_unique_occurrence_saved.py", line 8, in <module>
+    occ={o.fullPathName:o for o,b in legacy};assert len(occ)==1
+                                                    ^^^^^^^^^^^
+AssertionError
