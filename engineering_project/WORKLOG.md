@@ -1,5 +1,13 @@
 # WORKLOG
 
+## 2026-12-25 — สร้าง Floor_A carrier Ruby candidate งาน303
+
+ทำ carrier แยกเป็นรางขอบ ตัวกันปลาย และทางนำสาย แล้วรวมเข้ากับสำเนาชั่วคราวของ Floor_A ใน Fusion งาน303ผ่าน: source v126 modifiedเดิมคงไว้,378solids/timeline1025ไม่เปลี่ยน, candidateไม่ชน body อื่นและไม่ลบรูเดิม Export Floor_A_Ruby_Carrier_v126_TEST.stl/F3D/ZIPแล้ว ยังไม่save source CAD และยังไม่ถือว่าเป็นรุ่นผลิตจนพิมพ์/ลองสวม Ruby/JST/วัดหัวอ่าน6มม.ผ่าน
+
+## 2026-12-25 — เตรียม ZIP คิวพิมพ์ชิ้นที่ยังเหลือ
+
+ตามคำสั่งโจ เตรียม `Remaining_Print_Queue_2026-12-25.zip` รวม22ชิ้นที่ยังไม่เสร็จ เรียง Skirt_RL/RR/FL/FR → Cover_Rear/Front → Wheel_Liner → Front_Bumper/Grille → Camera/PanTilt/Fan → Face/Eye/Fender/Stripe/Cover_Post ตัดFloor_Aที่รอ carrier Ruby, Adapterที่ใช้ตัวเก่า และชิ้นที่พิมพ์แล้ว/อยู่ในรอบปัจจุบันออก ไม่ได้สั่งพิมพ์หรือเปลี่ยนขนาด
+
 ## 2026-12-25 — ตรวจตำแหน่ง Ruby บน Floor_A ก่อนแก้
 
 งาน301วางซองผิดแกนและถูกเก็บเป็นผลตรวจที่ไม่ใช้ งาน302แก้แกนตาม Ruby ที่หมุนแล้วตรวจตำแหน่งซ้าย/ขวา `(53.5,5)`/`(196.5,5)` ผ่าน: guardเดิม88ผิวไม่เสียหายและไม่ชน body อื่น source v126 ไม่modified/378solids/timeline1025 คงเดิม ผลยังเป็น clearance preflight เท่านั้น ไม่ได้สร้าง carrier หรือ apply Floor_A เพราะช่องอย่างเดียวไม่ทำให้บอร์ดยึดอยู่ ขั้นถัดไปออกแบบ carrier แยกพร้อมจุดขัน แล้วตรวจซ้ำก่อน export Floor_A

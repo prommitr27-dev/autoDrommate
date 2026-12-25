@@ -1,5 +1,9 @@
 # PROJECT_STATE (สถานะล่าสุด 2026-12-24)
 
+## 2026-12-25 — สร้าง Floor_A carrier Ruby candidate แล้ว
+
+งาน303สร้าง carrier แบบรางขอบ/ตัวกันปลาย/ทางนำสายรวมกับสำเนาชั่วคราวของ Floor_A และ export [ZIP candidate](../cad/print_candidates/Floor_A_Ruby_Carrier_2026-12-25/Floor_A_Ruby_Carrier_v126_TEST.zip) แล้ว ตรวจ native ไม่ชน body อื่นและไม่แก้รูเดิม ต้นฉบับ v126 ยังไม่ถูก save ทับ Candidate นี้ต้องพิมพ์และตรวจสวมจริงก่อนถือเป็นรุ่นผลิต M1เปิด
+
 ## 2026-12-25 — Preflight ตำแหน่ง Ruby บน Floor_A ผ่านเฉพาะ clearance
 
 งาน302ตรวจตำแหน่งหมุนซ้าย/ขวาที่ sensor station `(53.5,5)` และ `(196.5,5)` บน native v126: ไม่เสียเนื้อรอบรูเดิม 88 guard regions และไม่ชน body อื่น แต่ผลนี้ยืนยันเฉพาะช่องผ่าน/clearance ยังไม่มี carrier และจุดยึดที่ปลอดภัย จึงยังไม่ apply หรือ export Floor_A ผลิตใหม่เพื่อไม่ให้ได้แผ่นที่ใส่เซนเซอร์แล้วล็อกไม่ได้ M1เปิด

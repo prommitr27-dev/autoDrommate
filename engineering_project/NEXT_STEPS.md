@@ -1,5 +1,9 @@
 # NEXT STEPS (อัปเดต 2026-12-24 — nativev126รูปทรงตรงv125; Ruby/J4และfitจริงยังค้าง M1เปิด)
 
+> **Floor_A carrier candidate พร้อมแล้ว:** [ZIP](../cad/print_candidates/Floor_A_Ruby_Carrier_2026-12-25/Floor_A_Ruby_Carrier_v126_TEST.zip) รวม Floor_A ที่มี carrier Ruby กับ Ruby CableSidePlus1 และ F3Dสำเนา ตรวจ native ไม่ชน body อื่น/ไม่กินรูเดิม แต่ยังเป็น TEST CANDIDATE จาก temporary copy ต้องพิมพ์และตรวจสวมจริงก่อน save เป็นรุ่นผลิต
+
+> **ไฟล์คิวพิมพ์ชุดถัดไปพร้อมแล้ว:** [Remaining_Print_Queue_2026-12-25.zip](../cad/print_packages/remaining_print_queue_2026-12-25/Remaining_Print_Queue_2026-12-25.zip) มี 22 ชิ้น เรียงเริ่ม Skirt_RL/RR/FL/FR แล้ว Cover, Wheel_Liner, Front_Bumper/Grille และชิ้นตกแต่ง ไม่รวม Floor_A ที่รอ carrier Ruby และไม่รวมชิ้นที่พิมพ์แล้ว/กำลังพิมพ์
+
 > **ผลตรวจ Floor_A:** งาน302ผ่าน clearance ของช่อง Ruby ซ้าย/ขวาและไม่กินรูเดิม/ไม่ชนชิ้นอื่น แต่ยังขาด carrier/จุดขันยึด Ruby กับ Floor_A จึงยังไม่ส่ง Floor_A รุ่นผลิตใหม่ ขั้นถัดไปทำ carrier แยกที่ยึดได้จริง แล้วตรวจ native อีกครั้งก่อน apply/export
 
 > **อัปเดต:** `Debris_Tray v118` พิมพ์แล้ว ตัดออกจากคิวค้าง ขั้นถัดไปหลังจบ Battery_Door/Ruby คือ `Skirt_RL/RR`, `Skirt_FL/FR`, แล้ว Cover/Wheel/Front ตามลำดับเดิม
