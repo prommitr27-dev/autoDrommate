@@ -2,6 +2,8 @@
 
 ## ไฟล์ส่งซ้ำล่าสุด
 
+- [ZIPชิ้นลองรุ่นเลื่อนเข้าฝั่งร่องรับสาย1.6มม.](./Ruby_Test_STL_4files_CableSideShifted.zip) — ใช้รุ่นนี้แทนชิ้นเดิมหลังเทสพบรูเยื้องครึ่งรู
+
 - [ถาดเก็บฝุ่น Debris_Tray v118](../../print_packages/v118_2026-12-15/STL/08_Debris_Tray.stl) — ต้องตรวจSupportตรงโค้งก่อนพิมพ์ งานเพิ่มSupportเฉพาะจุดยังค้าง
 - [ฝาแบต Battery_Door v120](../../print_packages/v120_Deck_Door_clearance_2026-12-21/STL/16_Battery_Door_v120.stl)
 - [ZIPชิ้นลองRubyพร้อมแหวน3ความหนา](./Ruby_Test_STL_4files.zip)
@@ -17,6 +19,7 @@
 - [ZIPรวมSTLชิ้นลองและแหวนรองทั้ง3ความหนา](./Ruby_Test_STL_4files.zip) — คัดลอกไฟล์เดิม4ไฟล์ไม่เปลี่ยนgeometry ตรวจอ่านกลับตรงต้นฉบับแล้ว รวมคู่มือภาษาไทย ไม่ใช่G-codeหรือคำสั่งเริ่มพิมพ์
 
 - [ชิ้นลองสวม STL](./_native_preflight_293/Ruby_Pocket_Fit_Stand_TEST.stl) — 14.9×38.4×15มม. พิมพ์1ชิ้น
+- [ชิ้นลองสวมรุ่นเลื่อนฝั่งร่องรับสาย1.6มม.](./_native_preflight_299_cable_side/Ruby_Pocket_Fit_Stand_CABLE_SIDE_SHIFTED_TEST.stl) — 14.9×38.4×15มม. ใช้หลังผลเทสล่าสุด
 - [แบบ Fusion F3D ของชิ้นลอง](./_native_preflight_293/Ruby_Pocket_Fit_Stand_TEST.f3d) — ไฟล์ต้นแบบแยก ไม่ใช่รุ่นใหม่ของหุ่นบนคลาวด์
 - แหวนรองเผื่อปรับระยะ: [0.4](./_native_preflight_293/Ruby_Shim_0p4mm_TEST.stl), [0.8](./_native_preflight_293/Ruby_Shim_0p8mm_TEST.stl), [1.2มม.](./_native_preflight_293/Ruby_Shim_1p2mm_TEST.stl) ใช้เฉพาะที่ต้องการ หรือใช้แหวนรองที่มีอยู่ ไม่ใช่อินเสิร์ต
 - [ภาพวางพิมพ์/กลับด้านใช้งาน](../../review/ruby_adjustable_fit_stand_2026-12-24.png)

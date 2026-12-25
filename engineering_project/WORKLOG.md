@@ -1,5 +1,9 @@
 # WORKLOG
 
+## 2026-12-25 — Ruby trial เลื่อนเข้าฝั่งร่องรับสาย
+
+โจเทสชิ้นเดิมแล้วพบรูเยื้องครึ่งรู จึงสั่งเลื่อนไปฝั่งร่องรับสาย/JST งาน299ใช้ offset1.6มม. รันบน Fusion v126 ผ่าน `ok=True`; source document savedv126 ไม่modifiedก่อน/หลัง,378solids,timeline1025,geometry/visibilityไม่เปลี่ยน งานสร้างSTL/F3Dแยกใน `_native_preflight_299_cable_side` ไม่applyFloor_A ไม่แก้ชิ้นผลิต ไม่รันงานเก่าซ้ำ ตรวจSTLแยกผ่าน watertight/1solid/ขนาด และสร้างZIP `Ruby_Test_STL_4files_CableSideShifted.zip` ให้พิมพ์ใหม่ รอผลสวมจริงรอบสอง M1เปิด
+
 ## 2026-12-24 — ปรับแผนตามโจ
 
 โจยืนยันว่า Support Debris_Tray จัดการเองแล้ว และไม่ต้องรันงาน298ตรวจฝาแบต เพราะแนวเยื้องเป็นความตั้งใจของแบบ ขณะนี้กำลังพิมพ์ชิ้นลอง Ruby พร้อม Battery_Door รอผลพิมพ์/ลองสวมจริง ไม่ถือว่าพิมพ์สำเร็จหรือfitผ่านจนกว่าจะมีรายงานจากโจ
