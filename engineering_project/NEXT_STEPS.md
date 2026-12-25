@@ -1,5 +1,7 @@
 # NEXT STEPS (อัปเดต 2026-12-24 — nativev126รูปทรงตรงv125; Ruby/J4และfitจริงยังค้าง M1เปิด)
 
+> **ผลตรวจ Floor_A:** งาน302ผ่าน clearance ของช่อง Ruby ซ้าย/ขวาและไม่กินรูเดิม/ไม่ชนชิ้นอื่น แต่ยังขาด carrier/จุดขันยึด Ruby กับ Floor_A จึงยังไม่ส่ง Floor_A รุ่นผลิตใหม่ ขั้นถัดไปทำ carrier แยกที่ยึดได้จริง แล้วตรวจ native อีกครั้งก่อน apply/export
+
 > **อัปเดต:** `Debris_Tray v118` พิมพ์แล้ว ตัดออกจากคิวค้าง ขั้นถัดไปหลังจบ Battery_Door/Ruby คือ `Skirt_RL/RR`, `Skirt_FL/FR`, แล้ว Cover/Wheel/Front ตามลำดับเดิม
 
 > **คิวพิมพ์ที่ยังเหลือ:** จบ Battery_Door + Ruby CableSidePlus1 ก่อน → Debris_Tray → Skirt_RL/RR → Skirt_FL/FR → Cover_Rear/Cover_Front → Wheel_Liner_L/R และ Front_Bumper/Front_Grille; ค่อยพิมพ์ Face_Plate/Eye_L/Eye_R/Fender_L/R/Camera_Window_Cap/PanTilt_Shroud/Fan_Cover/Stripe_L/R/Cover_Post_L/R. `Floor_A` ยังพักรอรวมแท่น Ruby, `Brush_Adapter` ใช้ตัวเก่าไม่พิมพ์ซ้ำ และยังไม่ประกอบทั้งหุ่นจนชิ้นโครงหลักครบ

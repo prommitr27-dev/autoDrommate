@@ -1,0 +1,43 @@
+{
+  "status": "floor_a_ruby_integration_preflight",
+  "version": 126,
+  "source_state": [
+    true,
+    1025,
+    1025
+  ],
+  "solid_count": 378,
+  "guard_regions": 88,
+  "attempts": [
+    {
+      "side": "L",
+      "sensor_station_robot_mm": [
+        53.5,
+        5
+      ],
+      "guard_losses_mm3": [],
+      "other_body_collisions": [
+        {
+          "body": "Brush D40x150 + N20 (dummy) v2:1 | brush",
+          "mm3": 1374.5871700967166
+        }
+      ]
+    },
+    {
+      "side": "R",
+      "sensor_station_robot_mm": [
+        196.5,
+        5
+      ],
+      "guard_losses_mm3": [],
+      "other_body_collisions": [
+        {
+          "body": "Brush D40x150 + N20 (dummy) v2:1 | brush",
+          "mm3": 1374.5871700967189
+        }
+      ]
+    }
+  ],
+  "source_unchanged": true,
+  "scope": "Read only; no apply/save/export. A passing pocket still requires a separate carrier/fastener design before production Floor_A."
+}
