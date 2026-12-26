@@ -3,7 +3,7 @@
 import secrets
 from datetime import UTC, datetime
 from decimal import Decimal
-from typing import Annotated
+from typing import Annotated, Literal
 
 from fastapi import (
     APIRouter,
@@ -144,6 +144,102 @@ def status_data() -> dict:
 @router.get("/status")
 def robot_status(_: ActiveAdmin):
     return status_data()
+
+
+# --- Automatic mission (proposal in pi/REQUESTS.md, to agree with Joo) ---------
+# The Pi's mission state machine (doc 20 §4) pushes a snapshot here; the web only
+# reads it and can ask the Pi to start or stop (doc 20 §10). Kept in memory: the
+# robot sends a fresh snapshot every second or so, and a restart simply waits for
+# the next one.
+
+MissionState = Literal[
+    "INIT",
+    "READY",
+    "PERIMETER",
+    "METER_STOP",
+    "SWEEP",
+    "ROW_END",
+    "OBSTACLE_WAIT",
+    "STOPPED",
+    "FAULT",
+    "DONE",
+]
+
+
+class MissionMeter(BaseModel):
+    index: int = Field(ge=1, le=6)
+    kind: Literal["water", "electricity"]
+    value: str | None = Field(default=None, max_length=12)
+    capture_id: int | None = None
+
+
+class MissionReport(BaseModel):
+    state: MissionState
+    current_meter: int | None = Field(default=None, ge=1, le=6)
+    battery_v: float | None = Field(default=None, ge=0, le=20)
+    fault: str | None = Field(default=None, max_length=200)
+    meters: list[MissionMeter] = Field(default_factory=list, max_length=6)
+
+
+class MissionStore:
+    def __init__(self):
+        self.report: MissionReport | None = None
+        self.updated_at: datetime | None = None
+
+
+mission = MissionStore()
+
+
+def mission_data() -> dict:
+    report = mission.report
+    meters = []
+    if report is not None:
+        for meter in sorted(report.meters, key=lambda item: item.index):
+            meters.append(
+                {
+                    "index": meter.index,
+                    "kind": meter.kind,
+                    "value": meter.value,
+                    "image_url": None
+                    if meter.capture_id is None
+                    else f"/robot/captures/{meter.capture_id}/image",
+                }
+            )
+    return {
+        "state": None if report is None else report.state,
+        "current_meter": None if report is None else report.current_meter,
+        "battery_v": None if report is None else report.battery_v,
+        "fault": None if report is None else report.fault,
+        "meters": meters,
+        "updated_at": mission.updated_at,
+        "pi_connected": "pi" in hub.connections,
+    }
+
+
+@router.post("/device/pi/mission")
+def pi_mission_report(body: MissionReport, _: Annotated[None, Depends(pi_token)]):
+    now = datetime.now(UTC)
+    mission.report = body
+    mission.updated_at = now
+    hub.last_seen["pi"] = now
+    return {"accepted": True}
+
+
+@router.get("/mission")
+def mission_status(_: ActiveAdmin):
+    return mission_data()
+
+
+@router.post("/mission/start")
+async def mission_start(_: ActiveAdmin):
+    await hub.send("pi", {"type": "mission", "command": "START"})
+    return {"accepted": True}
+
+
+@router.post("/mission/stop")
+async def mission_stop(_: ActiveAdmin):
+    await hub.send("pi", {"type": "mission", "command": "STOP"})
+    return {"accepted": True}
 
 
 @router.post("/esp32/command")
